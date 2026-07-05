@@ -24,11 +24,11 @@
   reliability_tier: primary_official
 - id: S-2026-07-02-3
   publisher: Federal Reserve Bank of St. Louis (FRED)
-  title: "CBOE Volatility Index: VIX (VIXCLS) — daily series, 2026-07-02 observation"
+  title: "CBOE Volatility Index: VIX (VIXCLS) — daily series, prior-close reference available at collection time"
   url: https://fred.stlouisfed.org/series/VIXCLS
   accessed_at: 2026-07-05T12:43:32Z
   published_at: 2026-07-02T13:38:00Z
-  source_type: official_close
+  source_type: official_series_prior_close
   retrieval_method: web_fetch
   mutable: true
   paywall: false

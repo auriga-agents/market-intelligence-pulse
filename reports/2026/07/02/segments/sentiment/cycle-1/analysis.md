@@ -20,8 +20,10 @@ C-2026-07-02-SENT-AAII-BEAR, C-2026-07-02-SENT-AAII-SPREAD].
 
 Institutional positioning told a different story. **CBOE VIX** settled at
 **16.15**, down **0.44 points (-2.65%)** on the day into the holiday weekend
-— a calm vol read confirmed by both the CBOE tradable-products page and the
-FRED VIXCLS daily series [C-2026-07-02-SENT-VIX,
+— a calm vol read anchored to Cboe's VIX close; FRED's VIXCLS series is used
+only as the prior-close reference behind the day-over-day change because its
+public daily series had not yet posted the July 2 observation at collection
+time [C-2026-07-02-SENT-VIX,
 C-2026-07-02-SENT-VIX-CHANGE]. The **CBOE equity put/call ratio** dropped to
 **0.53** from 0.69 the prior session, indicating reduced hedging demand and
 complacent options positioning heading into the long weekend
@@ -59,13 +61,12 @@ confirms the anxiety is concentrated where the drawdown is, not broad-based.
 
 - `S-2026-07-02-1` — CNN Fear & Greed composite reading.
 - `S-2026-07-02-2` — CBOE VIX spot settlement.
-- `S-2026-07-02-3` — FRED VIXCLS daily VIX series.
+- `S-2026-07-02-3` — FRED VIXCLS prior-close reference.
 - `S-2026-07-02-4` — YCharts CBOE equity put/call ratio daily.
 - `S-2026-07-02-5` — AAII Sentiment Survey (week ending 2026-07-01).
 - `S-2026-07-02-6` — ETF.com daily ETF flows (published 2026-07-02).
 
 All readings are traceable through `sources.yaml` and `claims.jsonl`.
-Confidence is marked `high` where two independent primary sources agree (VIX
-close) or the survey publisher is the primary source (AAII), and `medium`
-where a single reliable aggregator backs the figure (Fear & Greed, put/call,
-ETF flows).
+Confidence is marked `high` where the primary publisher directly backs the
+observation (VIX close, AAII), and `medium` where a single reliable aggregator
+backs the figure (Fear & Greed, put/call, ETF flows).

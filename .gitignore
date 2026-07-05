@@ -1,0 +1,3 @@
+# Working files the pipeline writes locally (validation/privacy proofs, scratch) — never commit them.
+tmp/
+.DS_Store

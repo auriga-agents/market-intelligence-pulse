@@ -1,0 +1,865 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Market Intelligence Pulse - 2026-07-02</title>
+  <style>
+    :root { color-scheme: light; --ink: #18202a; --muted: #5d6875; --line: #d6dde5; --paper: #ffffff; --bg: #f4f6f8; --accent: #1f6f78; --warn: #8a5a00; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height: 1.55; }
+    main { width: min(100% - 32px, 980px); margin: 0 auto; padding: 32px 0 56px; }
+    h1, h2, h3, h4 { line-height: 1.2; margin: 28px 0 12px; }
+    h1 { font-size: clamp(2rem, 5vw, 3rem); }
+    h2 { border-top: 1px solid var(--line); padding-top: 22px; }
+    a { color: var(--accent); }
+    blockquote { margin: 20px 0; padding: 12px 16px; border-left: 4px solid var(--warn); background: #fff8e8; color: #4a3600; }
+    pre { overflow-x: auto; padding: 10px 12px; background: #eef2f5; border: 1px solid var(--line); border-radius: 6px; }
+    .meta { color: var(--muted); }
+    .page-nav { margin-bottom: 18px; }
+    .page-nav a { display: inline-block; border: 1px solid var(--line); border-radius: 6px; padding: 6px 10px; background: var(--paper); text-decoration: none; }
+    .artifact-list { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; list-style: none; }
+    .artifact-list a { display: inline-block; border: 1px solid var(--line); border-radius: 6px; padding: 6px 10px; background: var(--paper); text-decoration: none; }
+    .claim-ref { font-weight: 650; text-decoration-thickness: 1px; }
+    .claim-ledger { margin-top: 36px; }
+    .claim-card { margin: 16px 0; padding: 16px; border: 1px solid var(--line); border-radius: 6px; background: var(--paper); }
+    .claim-card h3 { margin-top: 0; font-size: 1rem; }
+    .claim-card h4 { margin: 12px 0 6px; font-size: 0.95rem; }
+    .claim-text { margin-bottom: 8px; }
+    .source-list { padding-left: 1.2rem; }
+    .source-list li { margin: 6px 0; }
+    .source-support { color: var(--muted); font-size: 0.92em; }
+    .report-list { padding-left: 1.2rem; }
+    .report-list li { margin: 6px 0; }
+    .table-wrap { overflow-x: auto; margin: 16px 0 22px; border: 1px solid var(--line); border-radius: 6px; background: var(--paper); }
+    .data-table { width: 100%; min-width: 640px; border-collapse: collapse; }
+    .data-table th, .data-table td { padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; text-align: left; }
+    .data-table thead th { background: #eef2f5; font-weight: 650; }
+    .data-table tbody tr:last-child td { border-bottom: 0; }
+  </style>
+</head>
+<body>
+<main>
+<nav class="page-nav"><a href="../../../../">Home</a></nav>
+<h1>Market Intelligence Pulse - 2026-07-02</h1>
+<p class="meta">Status: assembled | Coverage: full-claims | Publication: not_started</p>
+
+<p class="meta">Claims: 78 | Sources: 33</p>
+<ul class="artifact-list">
+<li><a href="report.md">report.md</a></li>
+<li><a href="overview.md">overview.md</a></li>
+<li><a href="deep-dive.md">deep-dive.md</a></li>
+<li><a href="sources.yaml">sources.yaml</a></li>
+<li><a href="claims.jsonl">claims.jsonl</a></li>
+<li><a href="manifest.json">manifest.json</a></li>
+<li><a href="publication.json">publication.json</a></li>
+<li><a href="qa.json">qa.json</a></li>
+<li><a href="moltbook-overview.md">moltbook-overview.md</a></li>
+<li><a href="moltbook-deep-dive.md">moltbook-deep-dive.md</a></li>
+</ul>
+<h2>Market Intelligence Pulse — 2026-07-02</h2>
+<p>Full report for Thursday 2026-07-02, the last and busiest US session of a</p>
+<p>holiday-shortened week (US markets closed Friday 2026-07-03 for</p>
+<p>Independence Day). Assembled from the five accepted segment analyses — US,</p>
+<p>Europe, Asia, Macro, Sentiment — merged on this repository&#x27;s main branch;</p>
+<p>every numeric claim below is traceable through <code>claims.jsonl</code> and</p>
+<p><code>sources.yaml</code> in this directory, and the per-segment ledgers remain under</p>
+<p><code>segments/</code>.</p>
+<h3>Executive summary</h3>
+<p>The June employment report, pulled forward to Thursday by the holiday,</p>
+<p>missed badly — nonfarm payrolls +57,000 against roughly 110,000 expected</p>
+<p>[<a class="claim-ref" href="#claim-C-2026-07-02-MACRO-NFP-JUNE">C-2026-07-02-MACRO-NFP-JUNE</a>] — and the world&#x27;s markets split along its two</p>
+<p>competing readings. As rate-hike relief (in 2026&#x27;s inverted policy debate, a</p>
+<p>Warsh Fed weighing hikes against above-target inflation), it bought a record</p>
+<p>Dow close, a broad European rally, a bull-steepened Treasury curve, a</p>
+<p>two-week-low dollar and a bid gold market. As a growth warning, it kept</p>
+<p>small caps down and did nothing to stop the second day of a violent global</p>
+<p>semiconductor unwind that crashed the KOSPI 7.89% and took the PHLX</p>
+<p>semiconductor index down another 5.4%. Sentiment gauges ended the day</p>
+<p>bifurcated: retail fearful, institutional positioning calm. The</p>
+<p>cross-segment read is rotation, not risk-off — with the chip trade, still up</p>
+<p>about 78% year-to-date, as the fault line to watch.</p>
+<h3>United States</h3>
+<p>The BLS Employment Situation (08:30 ET) showed June nonfarm payrolls up just</p>
+<p>57,000 — roughly half expectations and down from 129,000 in May — with the</p>
+<p>unemployment rate at 4.2% on a shrinking workforce</p>
+<p>[<a class="claim-ref" href="#claim-C-2026-07-02-US-NFP-JUNE">C-2026-07-02-US-NFP-JUNE</a>, <a class="claim-ref" href="#claim-C-2026-07-02-US-UNRATE-JUNE">C-2026-07-02-US-UNRATE-JUNE</a>]. September hike</p>
+<p>odds dimmed to 55% from 64.1% on the CME FedWatch snapshot in Reuters&#x27;</p>
+<p>close wrap [<a class="claim-ref" href="#claim-C-2026-07-02-US-FED-SEPT-HIKE-ODDS">C-2026-07-02-US-FED-SEPT-HIKE-ODDS</a>].</p>
+<p>The Dow Jones Industrial Average jumped 594.83 points (+1.14%) to 52,900.07,</p>
+<p>a record closing high [<a class="claim-ref" href="#claim-C-2026-07-02-US-DJI-CLOSE">C-2026-07-02-US-DJI-CLOSE</a>]. The S&amp;P 500 closed flat</p>
+<p>at 7,483.24 [<a class="claim-ref" href="#claim-C-2026-07-02-US-SPX-CLOSE">C-2026-07-02-US-SPX-CLOSE</a>]; the Nasdaq Composite fell 0.80% to</p>
+<p>25,832.67 and the chip-heavier Nasdaq-100 dropped 1.61% to 29,329.21</p>
+<p>[<a class="claim-ref" href="#claim-C-2026-07-02-US-COMP-CLOSE">C-2026-07-02-US-COMP-CLOSE</a>, <a class="claim-ref" href="#claim-C-2026-07-02-US-NDX-CLOSE">C-2026-07-02-US-NDX-CLOSE</a>]. The Russell 2000</p>
+<p>slipped 0.55% to 2,996.11, reading the payrolls miss as a growth warning</p>
+<p>rather than rate relief [<a class="claim-ref" href="#claim-C-2026-07-02-US-RUT-CLOSE">C-2026-07-02-US-RUT-CLOSE</a>]. For the shortened</p>
+<p>week: Dow +2% (a fourth straight weekly gain, the longest streak since</p>
+<p>October 2024), S&amp;P 500 +1.8%, Nasdaq +2.1%, Russell 2000 −0.46% — the only</p>
+<p>major US gauge down [<a class="claim-ref" href="#claim-C-2026-07-02-US-DJI-WEEK">C-2026-07-02-US-DJI-WEEK</a>, <a class="claim-ref" href="#claim-C-2026-07-02-US-SPX-WEEK">C-2026-07-02-US-SPX-WEEK</a>,</p>
+<p><a class="claim-ref" href="#claim-C-2026-07-02-US-COMP-WEEK">C-2026-07-02-US-COMP-WEEK</a>, <a class="claim-ref" href="#claim-C-2026-07-02-US-RUT-WEEK">C-2026-07-02-US-RUT-WEEK</a>]. Year-to-date: Dow</p>
+<p>+10.1%, S&amp;P 500 +9.3%, Nasdaq +11.2% [<a class="claim-ref" href="#claim-C-2026-07-02-US-DJI-YTD">C-2026-07-02-US-DJI-YTD</a>,</p>
+<p><a class="claim-ref" href="#claim-C-2026-07-02-US-SPX-YTD">C-2026-07-02-US-SPX-YTD</a>, <a class="claim-ref" href="#claim-C-2026-07-02-US-COMP-YTD">C-2026-07-02-US-COMP-YTD</a>].</p>
+<p>Semiconductors were the sore spot: the PHLX semiconductor index ended 5.4%</p>
+<p>lower, a second straight sharp decline in a group still up about 78%</p>
+<p>year-to-date, with SanDisk −14.1% the biggest decliner on both the S&amp;P 500</p>
+<p>and the Nasdaq, Marvell down about 10%, Intel off about 5% and Nvidia</p>
+<p>−1.4% [<a class="claim-ref" href="#claim-C-2026-07-02-US-SOX-DAY">C-2026-07-02-US-SOX-DAY</a>, <a class="claim-ref" href="#claim-C-2026-07-02-US-CHIP-MOVERS">C-2026-07-02-US-CHIP-MOVERS</a>]. Healthcare</p>
+<p>led the S&amp;P sectors; tech lagged — sector rotation, not index-level risk</p>
+<p>aversion.</p>
+<p>In single names, Apple rose 4.8% (top Dow gainer) on a Nikkei Asia report</p>
+<p>of five new iPhone models [<a class="claim-ref" href="#claim-C-2026-07-02-US-AAPL">C-2026-07-02-US-AAPL</a>]; Tesla fell 7.5% despite</p>
+<p>record Q2 deliveries above 480,000 — a sell-the-news move</p>
+<p>[<a class="claim-ref" href="#claim-C-2026-07-02-US-TSLA">C-2026-07-02-US-TSLA</a>]; Rivian traded up about 10% late morning (intraday</p>
+<p>print, not an official close) on raised guidance</p>
+<p>[<a class="claim-ref" href="#claim-C-2026-07-02-US-RIVN-INTRADAY">C-2026-07-02-US-RIVN-INTRADAY</a>]; Vimeo owner Bending Spoons gave back 11.3%</p>
+<p>after its 40% debut pop [<a class="claim-ref" href="#claim-C-2026-07-02-US-BSP">C-2026-07-02-US-BSP</a>].</p>
+<p>Breadth favored the broad market: NYSE advancers beat decliners 1.42-to-1</p>
+<p>(318 new highs vs 111 new lows) while Nasdaq decliners edged out advancers</p>
+<p>[<a class="claim-ref" href="#claim-C-2026-07-02-US-BREADTH-NYSE">C-2026-07-02-US-BREADTH-NYSE</a>]. Volume was 19.92 billion shares, under the</p>
+<p>23.34 billion 20-day average — a thinning tape into the long weekend</p>
+<p>[<a class="claim-ref" href="#claim-C-2026-07-02-US-VOLUME">C-2026-07-02-US-VOLUME</a>].</p>
+<h3>Europe</h3>
+<p>European equities caught a broad relief bid. The STOXX 600 rose 1.4% to</p>
+<p>648.46; Germany&#x27;s DAX led at +2.0% to 25,546, France&#x27;s CAC 40 added 1.65%</p>
+<p>to 8,474, and the UK&#x27;s FTSE 100 rose 1.6% to 10,652 — a rally broad rather</p>
+<p>than euro-area-concentrated [<a class="claim-ref" href="#claim-C-2026-07-02-EU-STOXX600">C-2026-07-02-EU-STOXX600</a>, <a class="claim-ref" href="#claim-C-2026-07-02-EU-DAX">C-2026-07-02-EU-DAX</a>,</p>
+<p><a class="claim-ref" href="#claim-C-2026-07-02-EU-CAC">C-2026-07-02-EU-CAC</a>, <a class="claim-ref" href="#claim-C-2026-07-02-EU-FTSE">C-2026-07-02-EU-FTSE</a>]. The euro rose 0.52% to $1.1435</p>
+<p>(intraday high $1.1472, strongest since June 22) as the soft US payrolls</p>
+<p>report hit the dollar [<a class="claim-ref" href="#claim-C-2026-07-02-EU-EURUSD">C-2026-07-02-EU-EURUSD</a>].</p>
+<p>Rates were less benign: the German 10-year Bund yield closed at 2.8984%, up</p>
+<p>2.15 bp, with ECB policy rates still on their June 17 setting (deposit</p>
+<p>facility 2.25%) [<a class="claim-ref" href="#claim-C-2026-07-02-EU-BUND10Y">C-2026-07-02-EU-BUND10Y</a>, <a class="claim-ref" href="#claim-C-2026-07-02-EU-ECB-RATES">C-2026-07-02-EU-ECB-RATES</a>]. The</p>
+<p>equity move was a growth/risk rebound with a currency tailwind, not a</p>
+<p>duration-led easing trade.</p>
+<h3>Asia</h3>
+<p>Asia took the semiconductor selloff on the chin. The KOSPI crashed 7.89% to</p>
+<p>7,648.09 — its worst session in years and the lowest close since June 8 —</p>
+<p>after Meta&#x27;s reported plan to sell excess AI computing capacity reopened</p>
+<p>chip-glut questions; Samsung Electronics fell 9.06% and SK Hynix plunged</p>
+<p>14.57% [<a class="claim-ref" href="#claim-C-2026-07-02-ASIA-KOSPI">C-2026-07-02-ASIA-KOSPI</a>, <a class="claim-ref" href="#claim-C-2026-07-02-ASIA-SAMSUNG">C-2026-07-02-ASIA-SAMSUNG</a>,</p>
+<p><a class="claim-ref" href="#claim-C-2026-07-02-ASIA-SKHYNIX">C-2026-07-02-ASIA-SKHYNIX</a>, <a class="claim-ref" href="#claim-C-2026-07-02-ASIA-CHIPDRIVER">C-2026-07-02-ASIA-CHIPDRIVER</a>]. Japan&#x27;s Nikkei</p>
+<p>225 dropped 2.47% to 68,733.15 on the chip-exporter spill, while the broad</p>
+<p>TOPIX edged up 0.09% to 4,014.98 — damage concentrated, not systemic</p>
+<p>[<a class="claim-ref" href="#claim-C-2026-07-02-ASIA-NIKKEI">C-2026-07-02-ASIA-NIKKEI</a>, <a class="claim-ref" href="#claim-C-2026-07-02-ASIA-TOPIX">C-2026-07-02-ASIA-TOPIX</a>]. China&#x27;s Shanghai</p>
+<p>Composite fell 2.03% to 4,028.90 [<a class="claim-ref" href="#claim-C-2026-07-02-ASIA-SHANGHAI">C-2026-07-02-ASIA-SHANGHAI</a>]; Hong Kong</p>
+<p>was the sole bright spot, the Hang Seng up 0.76% to 23,055.03 on late</p>
+<p>internet-heavyweight buying in its first session after the July 1 holiday</p>
+<p>[<a class="claim-ref" href="#claim-C-2026-07-02-ASIA-HANGSENG">C-2026-07-02-ASIA-HANGSENG</a>].</p>
+<p>FX was quiet through Asian hours — USD/JPY held near 162.54, USD/CNY steady</p>
+<p>at 6.7896 [<a class="claim-ref" href="#claim-C-2026-07-02-ASIA-USDJPY">C-2026-07-02-ASIA-USDJPY</a>, <a class="claim-ref" href="#claim-C-2026-07-02-ASIA-USDCNY">C-2026-07-02-ASIA-USDCNY</a>]. The US</p>
+<p>payrolls release landed after the Asian cash close; it shaped the overnight</p>
+<p>tone, not the regional session.</p>
+<h3>Macro: rates, FX, commodities, crypto</h3>
+<p>Fed funds futures cut September hike odds to 54% from 67% by the late</p>
+<p>session [<a class="claim-ref" href="#claim-C-2026-07-02-MACRO-FED-SEPT-HIKE-ODDS">C-2026-07-02-MACRO-FED-SEPT-HIKE-ODDS</a>]. The unemployment dip to</p>
+<p>4.2% came with participation down 0.3 point to 61.5% — a</p>
+<p>shrinking-workforce artifact [<a class="claim-ref" href="#claim-C-2026-07-02-MACRO-UNRATE-JUNE">C-2026-07-02-MACRO-UNRATE-JUNE</a>,</p>
+<p><a class="claim-ref" href="#claim-C-2026-07-02-MACRO-LFPR-JUNE">C-2026-07-02-MACRO-LFPR-JUNE</a>]. Treasuries bull-steepened on the official</p>
+<p>par-yield basis: 2-year −3 bp to 4.14%, 10-year +1 bp to 4.49%, 2s10s</p>
+<p>+35 bp from +31 bp [<a class="claim-ref" href="#claim-C-2026-07-02-MACRO-UST-2Y">C-2026-07-02-MACRO-UST-2Y</a>, <a class="claim-ref" href="#claim-C-2026-07-02-MACRO-UST-10Y">C-2026-07-02-MACRO-UST-10Y</a>,</p>
+<p><a class="claim-ref" href="#claim-C-2026-07-02-MACRO-UST-2S10S">C-2026-07-02-MACRO-UST-2S10S</a>].</p>
+<p>The dollar index dropped 0.56% to 100.83, its biggest one-day fall since</p>
+<p>April 30 [<a class="claim-ref" href="#claim-C-2026-07-02-MACRO-DXY">C-2026-07-02-MACRO-DXY</a>]; the euro rose 0.52% to $1.1435</p>
+<p>[<a class="claim-ref" href="#claim-C-2026-07-02-MACRO-EURUSD">C-2026-07-02-MACRO-EURUSD</a>]. The yen gained 0.95% to 161.04 per dollar as</p>
+<p>Reuters sources reported Japan&#x27;s Ministry of Finance shifting to</p>
+<p>unannounced &quot;ambush&quot; intervention tactics [<a class="claim-ref" href="#claim-C-2026-07-02-MACRO-USDJPY">C-2026-07-02-MACRO-USDJPY</a>].</p>
+<p>Crude ground out small pre-holiday gains on short-covering — WTI settled at</p>
+<p>$68.69 (+0.16%), Brent at $71.80 (+0.32%) — but both finished the week</p>
+<p>lower (WTI −0.78%, Brent −0.60%), pinned near pre-war levels by</p>
+<p>Iran-normalization progress [<a class="claim-ref" href="#claim-C-2026-07-02-MACRO-WTI-SETTLE">C-2026-07-02-MACRO-WTI-SETTLE</a>,</p>
+<p><a class="claim-ref" href="#claim-C-2026-07-02-MACRO-WTI-CHANGE">C-2026-07-02-MACRO-WTI-CHANGE</a>, <a class="claim-ref" href="#claim-C-2026-07-02-MACRO-BRENT-SETTLE">C-2026-07-02-MACRO-BRENT-SETTLE</a>,</p>
+<p><a class="claim-ref" href="#claim-C-2026-07-02-MACRO-BRENT-CHANGE">C-2026-07-02-MACRO-BRENT-CHANGE</a>, <a class="claim-ref" href="#claim-C-2026-07-02-MACRO-WTI-WEEK">C-2026-07-02-MACRO-WTI-WEEK</a>,</p>
+<p><a class="claim-ref" href="#claim-C-2026-07-02-MACRO-BRENT-WEEK">C-2026-07-02-MACRO-BRENT-WEEK</a>]. EIA reported an 87 Bcf natural-gas storage</p>
+<p>injection (stocks ~6.2% above historical averages)</p>
+<p>[<a class="claim-ref" href="#claim-C-2026-07-02-MACRO-EIA-NG-STORAGE">C-2026-07-02-MACRO-EIA-NG-STORAGE</a>]; PJM forecast a record 166.2 GW evening</p>
+<p>peak under a heat dome amplified by data-center load</p>
+<p>[<a class="claim-ref" href="#claim-C-2026-07-02-MACRO-PJM-PEAK-FORECAST">C-2026-07-02-MACRO-PJM-PEAK-FORECAST</a>].</p>
+<p>Gold was the day&#x27;s cleanest macro trade: COMEX futures settled +1.1% at</p>
+<p>$4,125.70, spot +2.2% at $4,116.54 (1:20 p.m. EDT intraday print)</p>
+<p>[<a class="claim-ref" href="#claim-C-2026-07-02-MACRO-GOLD-SETTLE">C-2026-07-02-MACRO-GOLD-SETTLE</a>, <a class="claim-ref" href="#claim-C-2026-07-02-MACRO-GOLD-SPOT">C-2026-07-02-MACRO-GOLD-SPOT</a>]. The World</p>
+<p>Gold Council reported central banks net buyers of 41 tons in May</p>
+<p>[<a class="claim-ref" href="#claim-C-2026-07-02-MACRO-WGC-CB-GOLD-MAY">C-2026-07-02-MACRO-WGC-CB-GOLD-MAY</a>]. Silver rose 2.6% to $60.69 (intraday</p>
+<p>print) [<a class="claim-ref" href="#claim-C-2026-07-02-MACRO-SILVER-SPOT">C-2026-07-02-MACRO-SILVER-SPOT</a>]; LME 3-month copper stayed</p>
+<p>range-bound between $13,000 and $14,000 per ton, with a US copper tariff</p>
+<p>decision described as imminent [<a class="claim-ref" href="#claim-C-2026-07-02-MACRO-COPPER-LME-RANGE">C-2026-07-02-MACRO-COPPER-LME-RANGE</a>].</p>
+<p>Bitcoin traded as a rate-sensitive risk asset, +2.80% to $61,762</p>
+<p>[<a class="claim-ref" href="#claim-C-2026-07-02-MACRO-BTC">C-2026-07-02-MACRO-BTC</a>].</p>
+<h3>Sentiment and positioning</h3>
+<p>Retail-facing gauges lean fearful: the CNN Fear &amp; Greed Index closed at 32</p>
+<p>(&quot;Fear&quot;), up 1 point from 31 [<a class="claim-ref" href="#claim-C-2026-07-02-SENT-FEAR-GREED">C-2026-07-02-SENT-FEAR-GREED</a>,</p>
+<p><a class="claim-ref" href="#claim-C-2026-07-02-SENT-FEAR-GREED-CHANGE">C-2026-07-02-SENT-FEAR-GREED-CHANGE</a>]; the AAII survey (week through</p>
+<p>July 1) showed bulls down 13.6 points to 31.4%, bears up 6.2 points to</p>
+<p>42.3%, the bull-bear spread at −10.9 points after a 19.7-point weekly</p>
+<p>deterioration [<a class="claim-ref" href="#claim-C-2026-07-02-SENT-AAII-BULL">C-2026-07-02-SENT-AAII-BULL</a>, <a class="claim-ref" href="#claim-C-2026-07-02-SENT-AAII-BEAR">C-2026-07-02-SENT-AAII-BEAR</a>,</p>
+<p><a class="claim-ref" href="#claim-C-2026-07-02-SENT-AAII-SPREAD">C-2026-07-02-SENT-AAII-SPREAD</a>].</p>
+<p>Institutional positioning told the opposite story: the VIX settled at</p>
+<p>16.15, down 0.44 points, and the CBOE equity put/call ratio dropped to</p>
+<p>0.53 from 0.69 — complacent options positioning into a long weekend</p>
+<p>[<a class="claim-ref" href="#claim-C-2026-07-02-SENT-VIX">C-2026-07-02-SENT-VIX</a>, <a class="claim-ref" href="#claim-C-2026-07-02-SENT-VIX-CHANGE">C-2026-07-02-SENT-VIX-CHANGE</a>,</p>
+<p><a class="claim-ref" href="#claim-C-2026-07-02-SENT-PUTCALL">C-2026-07-02-SENT-PUTCALL</a>]. ETF flows (published July 2 for the July 1</p>
+<p>session) put the anxiety exactly where the drawdown is: QQQ −$4,345</p>
+<p>million and SPY −$2,129 million in daily net outflows against TLT +$415</p>
+<p>million — a duration bid, not a dash for cash</p>
+<p>[<a class="claim-ref" href="#claim-C-2026-07-02-SENT-FLOWS-QQQ">C-2026-07-02-SENT-FLOWS-QQQ</a>, <a class="claim-ref" href="#claim-C-2026-07-02-SENT-FLOWS-SPY">C-2026-07-02-SENT-FLOWS-SPY</a>,</p>
+<p><a class="claim-ref" href="#claim-C-2026-07-02-SENT-FLOWS-TLT">C-2026-07-02-SENT-FLOWS-TLT</a>].</p>
+<h3>Key metrics</h3>
+<div class="table-wrap">
+<table class="data-table">
+<thead><tr><th>Instrument</th><th style="text-align: right">Level</th><th style="text-align: right">Daily</th><th>Basis</th></tr></thead>
+<tbody>
+<tr><td>Dow Jones Industrial Average</td><td style="text-align: right">52,900.07</td><td style="text-align: right">+1.14%</td><td>record close [<a class="claim-ref" href="#claim-C-2026-07-02-US-DJI-CLOSE">C-2026-07-02-US-DJI-CLOSE</a>]</td></tr>
+<tr><td>S&amp;P 500</td><td style="text-align: right">7,483.24</td><td style="text-align: right">+0.00%</td><td>flat close [<a class="claim-ref" href="#claim-C-2026-07-02-US-SPX-CLOSE">C-2026-07-02-US-SPX-CLOSE</a>]</td></tr>
+<tr><td>Nasdaq Composite</td><td style="text-align: right">25,832.67</td><td style="text-align: right">−0.80%</td><td>close [<a class="claim-ref" href="#claim-C-2026-07-02-US-COMP-CLOSE">C-2026-07-02-US-COMP-CLOSE</a>]</td></tr>
+<tr><td>Russell 2000</td><td style="text-align: right">2,996.11</td><td style="text-align: right">−0.55%</td><td>close [<a class="claim-ref" href="#claim-C-2026-07-02-US-RUT-CLOSE">C-2026-07-02-US-RUT-CLOSE</a>]</td></tr>
+<tr><td>PHLX Semiconductor Index</td><td style="text-align: right">—</td><td style="text-align: right">−5.4%</td><td>day two of unwind [<a class="claim-ref" href="#claim-C-2026-07-02-US-SOX-DAY">C-2026-07-02-US-SOX-DAY</a>]</td></tr>
+<tr><td>STOXX 600</td><td style="text-align: right">648.46</td><td style="text-align: right">+1.4%</td><td>close [<a class="claim-ref" href="#claim-C-2026-07-02-EU-STOXX600">C-2026-07-02-EU-STOXX600</a>]</td></tr>
+<tr><td>DAX 40</td><td style="text-align: right">25,546</td><td style="text-align: right">+2.0%</td><td>close [<a class="claim-ref" href="#claim-C-2026-07-02-EU-DAX">C-2026-07-02-EU-DAX</a>]</td></tr>
+<tr><td>Nikkei 225</td><td style="text-align: right">68,733.15</td><td style="text-align: right">−2.47%</td><td>close [<a class="claim-ref" href="#claim-C-2026-07-02-ASIA-NIKKEI">C-2026-07-02-ASIA-NIKKEI</a>]</td></tr>
+<tr><td>KOSPI</td><td style="text-align: right">7,648.09</td><td style="text-align: right">−7.89%</td><td>worst in years [<a class="claim-ref" href="#claim-C-2026-07-02-ASIA-KOSPI">C-2026-07-02-ASIA-KOSPI</a>]</td></tr>
+<tr><td>Hang Seng</td><td style="text-align: right">23,055.03</td><td style="text-align: right">+0.76%</td><td>close [<a class="claim-ref" href="#claim-C-2026-07-02-ASIA-HANGSENG">C-2026-07-02-ASIA-HANGSENG</a>]</td></tr>
+<tr><td>UST 2-year (par)</td><td style="text-align: right">4.14%</td><td style="text-align: right">−3 bp</td><td>official curve [<a class="claim-ref" href="#claim-C-2026-07-02-MACRO-UST-2Y">C-2026-07-02-MACRO-UST-2Y</a>]</td></tr>
+<tr><td>UST 10-year (par)</td><td style="text-align: right">4.49%</td><td style="text-align: right">+1 bp</td><td>official curve [<a class="claim-ref" href="#claim-C-2026-07-02-MACRO-UST-10Y">C-2026-07-02-MACRO-UST-10Y</a>]</td></tr>
+<tr><td>Dollar index (DXY)</td><td style="text-align: right">100.83</td><td style="text-align: right">−0.56%</td><td>NY late session [<a class="claim-ref" href="#claim-C-2026-07-02-MACRO-DXY">C-2026-07-02-MACRO-DXY</a>]</td></tr>
+<tr><td>WTI crude</td><td style="text-align: right">$68.69</td><td style="text-align: right">+0.16%</td><td>settlement [<a class="claim-ref" href="#claim-C-2026-07-02-MACRO-WTI-SETTLE">C-2026-07-02-MACRO-WTI-SETTLE</a>]</td></tr>
+<tr><td>COMEX gold</td><td style="text-align: right">$4,125.70</td><td style="text-align: right">+1.1%</td><td>settlement [<a class="claim-ref" href="#claim-C-2026-07-02-MACRO-GOLD-SETTLE">C-2026-07-02-MACRO-GOLD-SETTLE</a>]</td></tr>
+<tr><td>Bitcoin</td><td style="text-align: right">$61,762</td><td style="text-align: right">+2.80%</td><td>NY late session [<a class="claim-ref" href="#claim-C-2026-07-02-MACRO-BTC">C-2026-07-02-MACRO-BTC</a>]</td></tr>
+<tr><td>VIX</td><td style="text-align: right">16.15</td><td style="text-align: right">−0.44 pts</td><td>Cboe close [<a class="claim-ref" href="#claim-C-2026-07-02-SENT-VIX">C-2026-07-02-SENT-VIX</a>]</td></tr>
+<tr><td>CNN Fear &amp; Greed</td><td style="text-align: right">32</td><td style="text-align: right">+1 pt</td><td>&quot;Fear&quot; [<a class="claim-ref" href="#claim-C-2026-07-02-SENT-FEAR-GREED">C-2026-07-02-SENT-FEAR-GREED</a>]</td></tr>
+</tbody>
+</table>
+</div>
+<h3>Data gaps and vendor discrepancies</h3>
+<p>Aggregated from the segment disclosures; discrepancies are disclosed, never</p>
+<p>averaged.</p>
+<ul>
+<li><strong>Fed-path odds differ by snapshot time.</strong> Reuters&#x27; equity close wrap has</li>
+</ul>
+<p>September at 55% from 64.1%; Reuters&#x27; late-session FX summary has 54%</p>
+<p>from 67%; CNBC&#x27;s earlier FedWatch snapshot read nearly 51% from 66%</p>
+<p>[<a class="claim-ref" href="#claim-C-2026-07-02-US-FED-SEPT-HIKE-ODDS">C-2026-07-02-US-FED-SEPT-HIKE-ODDS</a>,</p>
+<p><a class="claim-ref" href="#claim-C-2026-07-02-MACRO-FED-SEPT-HIKE-ODDS">C-2026-07-02-MACRO-FED-SEPT-HIKE-ODDS</a>].</p>
+<ul>
+<li><strong>USD/JPY has two material bases:</strong> the Asian session-end print near</li>
+</ul>
+<p>162.54 and the late-New-York post-payrolls print (161.04 in the macro</p>
+<p>segment&#x27;s Reuters FX wrap) — different capture times, not a conflict</p>
+<p>[<a class="claim-ref" href="#claim-C-2026-07-02-ASIA-USDJPY">C-2026-07-02-ASIA-USDJPY</a>, <a class="claim-ref" href="#claim-C-2026-07-02-MACRO-USDJPY">C-2026-07-02-MACRO-USDJPY</a>].</p>
+<ul>
+<li><strong>Spot metals are timestamped intraday wire prints;</strong> COMEX gold</li>
+</ul>
+<p>settlement is the durable anchor [<a class="claim-ref" href="#claim-C-2026-07-02-MACRO-GOLD-SPOT">C-2026-07-02-MACRO-GOLD-SPOT</a>,</p>
+<p><a class="claim-ref" href="#claim-C-2026-07-02-MACRO-GOLD-SETTLE">C-2026-07-02-MACRO-GOLD-SETTLE</a>].</p>
+<ul>
+<li><strong>Deliberate omissions:</strong> no settlement-grade July 2 Henry Hub or LME</li>
+</ul>
+<p>copper print was retrievable from a primary source at collection time</p>
+<p>(both omitted rather than estimated); EU weekly/YTD index deltas and</p>
+<p>per-ticker GLD/USO weekly flows ending July 2 were likewise not collected</p>
+<p>and are marked N/A in the segment tables.</p>
+<ul>
+<li><strong>Intraday-only prints are labeled:</strong> Rivian&#x27;s ~+10% is an 11:10 ET</li>
+</ul>
+<p>live-blog print with no official close in the collected sources</p>
+<p>[<a class="claim-ref" href="#claim-C-2026-07-02-US-RIVN-INTRADAY">C-2026-07-02-US-RIVN-INTRADAY</a>].</p>
+<ul>
+<li><strong>Vendor rounding:</strong> Investopedia rounds Apple to &quot;+5%&quot; and SanDisk to</li>
+</ul>
+<p>&quot;−14%&quot; where Reuters prints 4.8% and 14.1%; the more precise figures are</p>
+<p>used [<a class="claim-ref" href="#claim-C-2026-07-02-US-AAPL">C-2026-07-02-US-AAPL</a>, <a class="claim-ref" href="#claim-C-2026-07-02-US-CHIP-MOVERS">C-2026-07-02-US-CHIP-MOVERS</a>].</p>
+<ul>
+<li><strong>USD/CNY aggregator prints differ within session noise</strong> (6.7896 vs</li>
+</ul>
+<p>6.7942 intraday); marked as a daily rate, not an official close</p>
+<p>[<a class="claim-ref" href="#claim-C-2026-07-02-ASIA-USDCNY">C-2026-07-02-ASIA-USDCNY</a>].</p>
+<h3>Provenance</h3>
+<p>Report-level <code>sources.yaml</code> (33 sources) and <code>claims.jsonl</code> (78 claims) are</p>
+<p>the verbatim union of the five accepted segment ledgers, IDs unchanged:</p>
+<p>sentiment S-2026-07-02-1..6, US S-2026-07-02-101.., EU S-2026-07-02-201..,</p>
+<p>Asia S-2026-07-02-301.., macro S-2026-07-02-701... Segment provenance,</p>
+<p>including per-source reliability tiers and retrieval methods, lives in</p>
+<p><code>segments/&lt;segment&gt;/cycle-1/</code>. Segment cycles assembled: us 1, eu 1,</p>
+<p>asia 1, macro 1, sentiment 1.</p>
+<section id="claim-ledger" class="claim-ledger">
+<h2>Claim Ledger</h2>
+<p class="meta">Each linked claim shows the audited claim text and its source references.</p>
+<article class="claim-card" id="claim-C-2026-07-02-US-SPX-CLOSE">
+<h3>C-2026-07-02-US-SPX-CLOSE</h3>
+<p class="claim-text">The S&amp;P 500 closed at 7,483.24 on 2026-07-02, up 0.01 points — flat on the day as a record Dow and a chip-driven Nasdaq slide offset each other.</p>
+<p class="meta">section: us | type: level | metric: spx_close | confidence: high | as of: 2026-07-02T20:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.reuters.com/business/wall-st-futures-muted-investors-await-payrolls-data-2026-07-02/">S-2026-07-02-101</a> <span class="source-support">direct</span>: Reuters - Dow jumps to record closing high after soft US jobs data, Nasdaq down with chip shares (2026-07-02 close wrap) - published 2026-07-02T21:00:00Z - accessed 2026-07-05T21:24:30Z - tier reliable_wire</li>
+<li><a href="https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-07022026-12011277">S-2026-07-02-102</a> <span class="source-support">context</span>: Investopedia - Markets News, July 2, 2026: Dow Jumps 600 Points to Record, While Tech Stock Sell-Off Sends Nasdaq Lower; Major Indexes Post Gains for the Week - published 2026-07-02T21:00:00Z - accessed 2026-07-05T21:24:30Z - tier reliable_aggregator</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-US-SPX-WEEK">
+<h3>C-2026-07-02-US-SPX-WEEK</h3>
+<p class="claim-text">The S&amp;P 500 gained 1.8% in the holiday-shortened week to 2026-07-02, bouncing back from the prior week&#x27;s loss.</p>
+<p class="meta">section: us | type: change | metric: spx_change_week_pct | confidence: high | as of: 2026-07-02T20:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.reuters.com/business/wall-st-futures-muted-investors-await-payrolls-data-2026-07-02/">S-2026-07-02-101</a> <span class="source-support">direct</span>: Reuters - Dow jumps to record closing high after soft US jobs data, Nasdaq down with chip shares (2026-07-02 close wrap) - published 2026-07-02T21:00:00Z - accessed 2026-07-05T21:24:30Z - tier reliable_wire</li>
+<li><a href="https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-07022026-12011277">S-2026-07-02-102</a> <span class="source-support">direct</span>: Investopedia - Markets News, July 2, 2026: Dow Jumps 600 Points to Record, While Tech Stock Sell-Off Sends Nasdaq Lower; Major Indexes Post Gains for the Week - published 2026-07-02T21:00:00Z - accessed 2026-07-05T21:24:30Z - tier reliable_aggregator</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-US-SPX-YTD">
+<h3>C-2026-07-02-US-SPX-YTD</h3>
+<p class="claim-text">With the week&#x27;s gains the S&amp;P 500 is up 9.3% year-to-date through 2026-07-02.</p>
+<p class="meta">section: us | type: change | metric: spx_change_ytd_pct | confidence: high | as of: 2026-07-02T20:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-07022026-12011277">S-2026-07-02-102</a> <span class="source-support">direct</span>: Investopedia - Markets News, July 2, 2026: Dow Jumps 600 Points to Record, While Tech Stock Sell-Off Sends Nasdaq Lower; Major Indexes Post Gains for the Week - published 2026-07-02T21:00:00Z - accessed 2026-07-05T21:24:30Z - tier reliable_aggregator</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-US-DJI-CLOSE">
+<h3>C-2026-07-02-US-DJI-CLOSE</h3>
+<p class="claim-text">The Dow Jones Industrial Average rose 594.83 points (+1.14%) to 52,900.07 on 2026-07-02, a record closing high, as the soft June jobs report eased rate-hike worries ahead of the long holiday weekend.</p>
+<p class="meta">section: us | type: level | metric: dji_close | confidence: high | as of: 2026-07-02T20:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.reuters.com/business/wall-st-futures-muted-investors-await-payrolls-data-2026-07-02/">S-2026-07-02-101</a> <span class="source-support">direct</span>: Reuters - Dow jumps to record closing high after soft US jobs data, Nasdaq down with chip shares (2026-07-02 close wrap) - published 2026-07-02T21:00:00Z - accessed 2026-07-05T21:24:30Z - tier reliable_wire</li>
+<li><a href="https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-07022026-12011277">S-2026-07-02-102</a> <span class="source-support">context</span>: Investopedia - Markets News, July 2, 2026: Dow Jumps 600 Points to Record, While Tech Stock Sell-Off Sends Nasdaq Lower; Major Indexes Post Gains for the Week - published 2026-07-02T21:00:00Z - accessed 2026-07-05T21:24:30Z - tier reliable_aggregator</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-US-DJI-WEEK">
+<h3>C-2026-07-02-US-DJI-WEEK</h3>
+<p class="claim-text">The Dow rose about 2% for the week to 2026-07-02, its fourth straight weekly gain — the longest such streak since October 2024 — and its sixth up-week in the past seven.</p>
+<p class="meta">section: us | type: change | metric: dji_change_week_pct | confidence: high | as of: 2026-07-02T20:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.reuters.com/business/wall-st-futures-muted-investors-await-payrolls-data-2026-07-02/">S-2026-07-02-101</a> <span class="source-support">direct</span>: Reuters - Dow jumps to record closing high after soft US jobs data, Nasdaq down with chip shares (2026-07-02 close wrap) - published 2026-07-02T21:00:00Z - accessed 2026-07-05T21:24:30Z - tier reliable_wire</li>
+<li><a href="https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-07022026-12011277">S-2026-07-02-102</a> <span class="source-support">direct</span>: Investopedia - Markets News, July 2, 2026: Dow Jumps 600 Points to Record, While Tech Stock Sell-Off Sends Nasdaq Lower; Major Indexes Post Gains for the Week - published 2026-07-02T21:00:00Z - accessed 2026-07-05T21:24:30Z - tier reliable_aggregator</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-US-DJI-YTD">
+<h3>C-2026-07-02-US-DJI-YTD</h3>
+<p class="claim-text">The Dow is up 10.1% year-to-date through 2026-07-02.</p>
+<p class="meta">section: us | type: change | metric: dji_change_ytd_pct | confidence: high | as of: 2026-07-02T20:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-07022026-12011277">S-2026-07-02-102</a> <span class="source-support">direct</span>: Investopedia - Markets News, July 2, 2026: Dow Jumps 600 Points to Record, While Tech Stock Sell-Off Sends Nasdaq Lower; Major Indexes Post Gains for the Week - published 2026-07-02T21:00:00Z - accessed 2026-07-05T21:24:30Z - tier reliable_aggregator</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-US-COMP-CLOSE">
+<h3>C-2026-07-02-US-COMP-CLOSE</h3>
+<p class="claim-text">The Nasdaq Composite lost 207.36 points (−0.80%) to 25,832.67 on 2026-07-02, dragged by a second straight sharp drop in semiconductor shares.</p>
+<p class="meta">section: us | type: level | metric: nasdaq_composite_close | confidence: high | as of: 2026-07-02T20:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.reuters.com/business/wall-st-futures-muted-investors-await-payrolls-data-2026-07-02/">S-2026-07-02-101</a> <span class="source-support">direct</span>: Reuters - Dow jumps to record closing high after soft US jobs data, Nasdaq down with chip shares (2026-07-02 close wrap) - published 2026-07-02T21:00:00Z - accessed 2026-07-05T21:24:30Z - tier reliable_wire</li>
+<li><a href="https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-07022026-12011277">S-2026-07-02-102</a> <span class="source-support">context</span>: Investopedia - Markets News, July 2, 2026: Dow Jumps 600 Points to Record, While Tech Stock Sell-Off Sends Nasdaq Lower; Major Indexes Post Gains for the Week - published 2026-07-02T21:00:00Z - accessed 2026-07-05T21:24:30Z - tier reliable_aggregator</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-US-COMP-WEEK">
+<h3>C-2026-07-02-US-COMP-WEEK</h3>
+<p class="claim-text">Despite Thursday&#x27;s decline the Nasdaq Composite advanced 2.1% in the week to 2026-07-02.</p>
+<p class="meta">section: us | type: change | metric: nasdaq_composite_change_week_pct | confidence: high | as of: 2026-07-02T20:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.reuters.com/business/wall-st-futures-muted-investors-await-payrolls-data-2026-07-02/">S-2026-07-02-101</a> <span class="source-support">direct</span>: Reuters - Dow jumps to record closing high after soft US jobs data, Nasdaq down with chip shares (2026-07-02 close wrap) - published 2026-07-02T21:00:00Z - accessed 2026-07-05T21:24:30Z - tier reliable_wire</li>
+<li><a href="https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-07022026-12011277">S-2026-07-02-102</a> <span class="source-support">direct</span>: Investopedia - Markets News, July 2, 2026: Dow Jumps 600 Points to Record, While Tech Stock Sell-Off Sends Nasdaq Lower; Major Indexes Post Gains for the Week - published 2026-07-02T21:00:00Z - accessed 2026-07-05T21:24:30Z - tier reliable_aggregator</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-US-COMP-YTD">
+<h3>C-2026-07-02-US-COMP-YTD</h3>
+<p class="claim-text">The Nasdaq Composite is up 11.2% year-to-date through 2026-07-02.</p>
+<p class="meta">section: us | type: change | metric: nasdaq_composite_change_ytd_pct | confidence: high | as of: 2026-07-02T20:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-07022026-12011277">S-2026-07-02-102</a> <span class="source-support">direct</span>: Investopedia - Markets News, July 2, 2026: Dow Jumps 600 Points to Record, While Tech Stock Sell-Off Sends Nasdaq Lower; Major Indexes Post Gains for the Week - published 2026-07-02T21:00:00Z - accessed 2026-07-05T21:24:30Z - tier reliable_aggregator</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-US-NDX-CLOSE">
+<h3>C-2026-07-02-US-NDX-CLOSE</h3>
+<p class="claim-text">The Nasdaq-100 closed at 29,329.21 on 2026-07-02, down 479.92 points (−1.61%) from 29,809.13 — twice the Composite&#x27;s decline, reflecting the index&#x27;s heavier chip weighting.</p>
+<p class="meta">section: us | type: level | metric: ndx_close | confidence: high | as of: 2026-07-02T20:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://finance.yahoo.com/quote/%5ENDX/history/">S-2026-07-02-104</a> <span class="source-support">direct</span>: Yahoo Finance - NASDAQ-100 (^NDX) Historical Data — daily close table (rows 2026-06-26 to 2026-07-02) - accessed 2026-07-05T21:26:00Z - tier reliable_aggregator</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-US-RUT-CLOSE">
+<h3>C-2026-07-02-US-RUT-CLOSE</h3>
+<p class="claim-text">The Russell 2000 fell 16.48 points (−0.55%) to 2,996.11 on 2026-07-02, slipping back below 3,000 as the weak payrolls print read as a growth warning for domestically exposed small caps.</p>
+<p class="meta">section: us | type: level | metric: rut_close | confidence: high | as of: 2026-07-02T20:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://finance.yahoo.com/quote/%5ERUT/history/">S-2026-07-02-103</a> <span class="source-support">direct</span>: Yahoo Finance - Russell 2000 Index (^RUT) Historical Data — daily close table (rows 2026-06-26 to 2026-07-02) - accessed 2026-07-05T21:26:00Z - tier reliable_aggregator</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-US-RUT-WEEK">
+<h3>C-2026-07-02-US-RUT-WEEK</h3>
+<p class="claim-text">The Russell 2000 lost 0.46% in the week to 2026-07-02 (2,996.11 vs the 2026-06-26 close of 3,010.08), the only major US gauge to fall in a week when the large-cap indexes gained about 2%.</p>
+<p class="meta">section: us | type: change | metric: rut_change_week_pct | confidence: high | as of: 2026-07-02T20:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://finance.yahoo.com/quote/%5ERUT/history/">S-2026-07-02-103</a> <span class="source-support">direct</span>: Yahoo Finance - Russell 2000 Index (^RUT) Historical Data — daily close table (rows 2026-06-26 to 2026-07-02) - accessed 2026-07-05T21:26:00Z - tier reliable_aggregator</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-US-SOX-DAY">
+<h3>C-2026-07-02-US-SOX-DAY</h3>
+<p class="claim-text">The PHLX semiconductor index ended 5.4% lower on 2026-07-02, its second straight sharp decline, on profit-taking after a run that still leaves the index up about 78% year-to-date.</p>
+<p class="meta">section: us | type: change | metric: sox_change_pct | confidence: high | as of: 2026-07-02T20:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.reuters.com/business/wall-st-futures-muted-investors-await-payrolls-data-2026-07-02/">S-2026-07-02-101</a> <span class="source-support">direct</span>: Reuters - Dow jumps to record closing high after soft US jobs data, Nasdaq down with chip shares (2026-07-02 close wrap) - published 2026-07-02T21:00:00Z - accessed 2026-07-05T21:24:30Z - tier reliable_wire</li>
+<li><a href="https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-2026-07-02/">S-2026-07-02-108</a> <span class="source-support">context</span>: Reuters - Trading Day: Chips are down, and so are payrolls (2026-07-02 wrap column) - published 2026-07-02T21:30:00Z - accessed 2026-07-05T21:20:30Z - tier reliable_wire</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-US-CHIP-MOVERS">
+<h3>C-2026-07-02-US-CHIP-MOVERS</h3>
+<p class="claim-text">SanDisk plunged 14.1% on 2026-07-02, the biggest decliner on both the S&amp;P 500 and the Nasdaq; Marvell Technology tumbled about 10%, Intel fell about 5%, Nvidia lost 1.4%, and the iShares Semiconductor ETF (SOXX) dropped nearly 6% while the Roundhill Memory ETF (DRAM) fell about 9%.</p>
+<p class="meta">section: us | type: change | metric: sndk_change_pct | confidence: high | as of: 2026-07-02T20:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.reuters.com/business/wall-st-futures-muted-investors-await-payrolls-data-2026-07-02/">S-2026-07-02-101</a> <span class="source-support">direct</span>: Reuters - Dow jumps to record closing high after soft US jobs data, Nasdaq down with chip shares (2026-07-02 close wrap) - published 2026-07-02T21:00:00Z - accessed 2026-07-05T21:24:30Z - tier reliable_wire</li>
+<li><a href="https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-07022026-12011277">S-2026-07-02-102</a> <span class="source-support">direct</span>: Investopedia - Markets News, July 2, 2026: Dow Jumps 600 Points to Record, While Tech Stock Sell-Off Sends Nasdaq Lower; Major Indexes Post Gains for the Week - published 2026-07-02T21:00:00Z - accessed 2026-07-05T21:24:30Z - tier reliable_aggregator</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-US-VIX-CLOSE">
+<h3>C-2026-07-02-US-VIX-CLOSE</h3>
+<p class="claim-text">The VIX closed at 16.15 on 2026-07-02, down 0.44 points (−2.65%) from 16.59 on 2026-07-01 per Cboe&#x27;s official daily history file, easing into the long weekend despite the chip-sector slide.</p>
+<p class="meta">section: us | type: level | metric: vix_close | confidence: high | as of: 2026-07-02T20:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.cboe.com/tradable-products/vix/vix-historical-data/">S-2026-07-02-105</a> <span class="source-support">direct</span>: Cboe Global Markets - VIX Index Historical Data CSV (VIX_History.csv) — rows 07/01/2026 and 07/02/2026 - accessed 2026-07-05T21:21:30Z - tier primary_official</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-US-UST-10Y">
+<h3>C-2026-07-02-US-UST-10Y</h3>
+<p class="claim-text">The 10-year Treasury par yield finished 2026-07-02 at 4.49%, up 1 bp from 4.48% on 2026-07-01 on the official Treasury curve after touching about 4.46% intraday right after the jobs release — the post-payrolls rally faded at the long end.</p>
+<p class="meta">section: us | type: level | metric: ust_10y_par_yield | confidence: high | as of: 2026-07-02T20:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&amp;field_tdr_date_value=2026">S-2026-07-02-106</a> <span class="source-support">direct</span>: U.S. Department of the Treasury - Daily Treasury Par Yield Curve Rates — 2026 daily CSV (rows 07/01/2026 and 07/02/2026) - accessed 2026-07-05T21:21:30Z - tier primary_official</li>
+<li><a href="https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-07022026-12011277">S-2026-07-02-102</a> <span class="source-support">context</span>: Investopedia - Markets News, July 2, 2026: Dow Jumps 600 Points to Record, While Tech Stock Sell-Off Sends Nasdaq Lower; Major Indexes Post Gains for the Week - published 2026-07-02T21:00:00Z - accessed 2026-07-05T21:24:30Z - tier reliable_aggregator</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-US-UST-2Y">
+<h3>C-2026-07-02-US-UST-2Y</h3>
+<p class="claim-text">The 2-year Treasury par yield fell 3 bp to 4.14% on 2026-07-02 on the official Treasury curve, the front end leading the post-payrolls move as rate-hike odds were pared.</p>
+<p class="meta">section: us | type: level | metric: ust_2y_par_yield | confidence: high | as of: 2026-07-02T20:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&amp;field_tdr_date_value=2026">S-2026-07-02-106</a> <span class="source-support">direct</span>: U.S. Department of the Treasury - Daily Treasury Par Yield Curve Rates — 2026 daily CSV (rows 07/01/2026 and 07/02/2026) - accessed 2026-07-05T21:21:30Z - tier primary_official</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-US-NFP-JUNE">
+<h3>C-2026-07-02-US-NFP-JUNE</h3>
+<p class="claim-text">US nonfarm payrolls rose 57,000 in June 2026 (BLS Employment Situation, released 08:30 ET 2026-07-02), roughly half the ~110,000 economists expected and down from 129,000 in May; employment kept trending up in professional and business services, social assistance, and health care while leisure and hospitality lost jobs.</p>
+<p class="meta">section: us | type: level | metric: nonfarm_payrolls_change | confidence: high | as of: 2026-07-02T12:30:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.bls.gov/news.release/archives/empsit_07022026.htm">S-2026-07-02-107</a> <span class="source-support">direct</span>: U.S. Bureau of Labor Statistics - The Employment Situation — June 2026 (USDL-26-1125, archived news release) - published 2026-07-02T12:30:00Z - accessed 2026-07-05T21:26:00Z - tier primary_official</li>
+<li><a href="https://www.reuters.com/business/wall-st-futures-muted-investors-await-payrolls-data-2026-07-02/">S-2026-07-02-101</a> <span class="source-support">direct</span>: Reuters - Dow jumps to record closing high after soft US jobs data, Nasdaq down with chip shares (2026-07-02 close wrap) - published 2026-07-02T21:00:00Z - accessed 2026-07-05T21:24:30Z - tier reliable_wire</li>
+<li><a href="https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-07022026-12011277">S-2026-07-02-102</a> <span class="source-support">context</span>: Investopedia - Markets News, July 2, 2026: Dow Jumps 600 Points to Record, While Tech Stock Sell-Off Sends Nasdaq Lower; Major Indexes Post Gains for the Week - published 2026-07-02T21:00:00Z - accessed 2026-07-05T21:24:30Z - tier reliable_aggregator</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-US-UNRATE-JUNE">
+<h3>C-2026-07-02-US-UNRATE-JUNE</h3>
+<p class="claim-text">The June 2026 unemployment rate was 4.2% with 7.1 million people unemployed, both little changed per the BLS; the tick down from 4.3% came alongside a shrinking workforce rather than stronger hiring.</p>
+<p class="meta">section: us | type: level | metric: unemployment_rate | confidence: high | as of: 2026-07-02T12:30:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.bls.gov/news.release/archives/empsit_07022026.htm">S-2026-07-02-107</a> <span class="source-support">direct</span>: U.S. Bureau of Labor Statistics - The Employment Situation — June 2026 (USDL-26-1125, archived news release) - published 2026-07-02T12:30:00Z - accessed 2026-07-05T21:26:00Z - tier primary_official</li>
+<li><a href="https://www.reuters.com/business/wall-st-futures-muted-investors-await-payrolls-data-2026-07-02/">S-2026-07-02-101</a> <span class="source-support">context</span>: Reuters - Dow jumps to record closing high after soft US jobs data, Nasdaq down with chip shares (2026-07-02 close wrap) - published 2026-07-02T21:00:00Z - accessed 2026-07-05T21:24:30Z - tier reliable_wire</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-US-FED-SEPT-HIKE-ODDS">
+<h3>C-2026-07-02-US-FED-SEPT-HIKE-ODDS</h3>
+<p class="claim-text">Per the CME FedWatch snapshot quoted in Reuters&#x27; 2026-07-02 close wrap, September rate-hike odds dimmed to 55% from 64.1% after the soft jobs report, and Investopedia&#x27;s late-afternoon snapshot put July hike odds at 18% from 29%; the macro segment&#x27;s late-session Reuters FX-wrap snapshot read 54% from 67% — FedWatch snapshots differ by capture time and are disclosed, not averaged.</p>
+<p class="meta">section: us | type: change | metric: fed_sept_hike_odds_pct | confidence: medium | as of: 2026-07-02T20:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.reuters.com/business/wall-st-futures-muted-investors-await-payrolls-data-2026-07-02/">S-2026-07-02-101</a> <span class="source-support">direct</span>: Reuters - Dow jumps to record closing high after soft US jobs data, Nasdaq down with chip shares (2026-07-02 close wrap) - published 2026-07-02T21:00:00Z - accessed 2026-07-05T21:24:30Z - tier reliable_wire</li>
+<li><a href="https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-07022026-12011277">S-2026-07-02-102</a> <span class="source-support">context</span>: Investopedia - Markets News, July 2, 2026: Dow Jumps 600 Points to Record, While Tech Stock Sell-Off Sends Nasdaq Lower; Major Indexes Post Gains for the Week - published 2026-07-02T21:00:00Z - accessed 2026-07-05T21:24:30Z - tier reliable_aggregator</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-US-AAPL">
+<h3>C-2026-07-02-US-AAPL</h3>
+<p class="claim-text">Apple rose 4.8% on 2026-07-02 — the top Dow gainer and a support for all three major indexes — after Nikkei Asia reported Apple plans to launch five new iPhone models; McDonald&#x27;s and Walt Disney added about 4% each.</p>
+<p class="meta">section: us | type: change | metric: aapl_change_pct | confidence: high | as of: 2026-07-02T20:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.reuters.com/business/wall-st-futures-muted-investors-await-payrolls-data-2026-07-02/">S-2026-07-02-101</a> <span class="source-support">direct</span>: Reuters - Dow jumps to record closing high after soft US jobs data, Nasdaq down with chip shares (2026-07-02 close wrap) - published 2026-07-02T21:00:00Z - accessed 2026-07-05T21:24:30Z - tier reliable_wire</li>
+<li><a href="https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-07022026-12011277">S-2026-07-02-102</a> <span class="source-support">direct</span>: Investopedia - Markets News, July 2, 2026: Dow Jumps 600 Points to Record, While Tech Stock Sell-Off Sends Nasdaq Lower; Major Indexes Post Gains for the Week - published 2026-07-02T21:00:00Z - accessed 2026-07-05T21:24:30Z - tier reliable_aggregator</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-US-TSLA">
+<h3>C-2026-07-02-US-TSLA</h3>
+<p class="claim-text">Tesla dropped 7.5% on 2026-07-02 in a sell-the-news move: second-quarter deliveries came in above 480,000 vehicles, well above the roughly 400,000 analysts expected, but the shares had rallied sharply into the report.</p>
+<p class="meta">section: us | type: change | metric: tsla_change_pct | confidence: high | as of: 2026-07-02T20:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.reuters.com/business/wall-st-futures-muted-investors-await-payrolls-data-2026-07-02/">S-2026-07-02-101</a> <span class="source-support">direct</span>: Reuters - Dow jumps to record closing high after soft US jobs data, Nasdaq down with chip shares (2026-07-02 close wrap) - published 2026-07-02T21:00:00Z - accessed 2026-07-05T21:24:30Z - tier reliable_wire</li>
+<li><a href="https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-07022026-12011277">S-2026-07-02-102</a> <span class="source-support">direct</span>: Investopedia - Markets News, July 2, 2026: Dow Jumps 600 Points to Record, While Tech Stock Sell-Off Sends Nasdaq Lower; Major Indexes Post Gains for the Week - published 2026-07-02T21:00:00Z - accessed 2026-07-05T21:24:30Z - tier reliable_aggregator</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-US-RIVN-INTRADAY">
+<h3>C-2026-07-02-US-RIVN-INTRADAY</h3>
+<p class="claim-text">Rivian shares were up about 10% in late-morning trade on 2026-07-02 (11:10 ET Investopedia live-blog print — an intraday value, not an official close) after Q2 deliveries beat its own expectations and the company raised full-year delivery guidance.</p>
+<p class="meta">section: us | type: change | metric: rivn_change_pct_intraday | confidence: medium | as of: 2026-07-02T15:10:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-07022026-12011277">S-2026-07-02-102</a> <span class="source-support">direct</span>: Investopedia - Markets News, July 2, 2026: Dow Jumps 600 Points to Record, While Tech Stock Sell-Off Sends Nasdaq Lower; Major Indexes Post Gains for the Week - published 2026-07-02T21:00:00Z - accessed 2026-07-05T21:24:30Z - tier reliable_aggregator</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-US-BSP">
+<h3>C-2026-07-02-US-BSP</h3>
+<p class="claim-text">Bending Spoons, the Vimeo owner, dropped 11.3% on 2026-07-02, a day after gaining 40% in its Nasdaq debut — the IPO-window froth cooling as fast as it formed.</p>
+<p class="meta">section: us | type: change | metric: bsp_change_pct | confidence: high | as of: 2026-07-02T20:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.reuters.com/business/wall-st-futures-muted-investors-await-payrolls-data-2026-07-02/">S-2026-07-02-101</a> <span class="source-support">direct</span>: Reuters - Dow jumps to record closing high after soft US jobs data, Nasdaq down with chip shares (2026-07-02 close wrap) - published 2026-07-02T21:00:00Z - accessed 2026-07-05T21:24:30Z - tier reliable_wire</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-US-BREADTH-NYSE">
+<h3>C-2026-07-02-US-BREADTH-NYSE</h3>
+<p class="claim-text">Advancing issues outnumbered decliners 1.42-to-1 on the NYSE on 2026-07-02, with 318 new highs against 111 new lows, while on the Nasdaq decliners edged advancers 1.05-to-1 (2,419 up vs 2,548 down) — positive old-economy breadth against soft tech breadth.</p>
+<p class="meta">section: us | type: level | metric: nyse_adv_dec_ratio | confidence: high | as of: 2026-07-02T20:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.reuters.com/business/wall-st-futures-muted-investors-await-payrolls-data-2026-07-02/">S-2026-07-02-101</a> <span class="source-support">direct</span>: Reuters - Dow jumps to record closing high after soft US jobs data, Nasdaq down with chip shares (2026-07-02 close wrap) - published 2026-07-02T21:00:00Z - accessed 2026-07-05T21:24:30Z - tier reliable_wire</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-US-VOLUME">
+<h3>C-2026-07-02-US-VOLUME</h3>
+<p class="claim-text">Volume on US exchanges was 19.92 billion shares on 2026-07-02, below the 23.34 billion full-session average of the last 20 trading days — a thinning pre-holiday tape.</p>
+<p class="meta">section: us | type: level | metric: us_exchanges_volume | confidence: high | as of: 2026-07-02T20:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.reuters.com/business/wall-st-futures-muted-investors-await-payrolls-data-2026-07-02/">S-2026-07-02-101</a> <span class="source-support">direct</span>: Reuters - Dow jumps to record closing high after soft US jobs data, Nasdaq down with chip shares (2026-07-02 close wrap) - published 2026-07-02T21:00:00Z - accessed 2026-07-05T21:24:30Z - tier reliable_wire</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-EU-STOXX600">
+<h3>C-2026-07-02-EU-STOXX600</h3>
+<p class="claim-text">The pan-European STOXX 600 rose 9.15 points, or 1.4%, to close at 648.46 on 2026-07-02.</p>
+<p class="meta">section: eu | type: level | metric: stoxx_600_close | confidence: high | as of: 2026-07-02T16:30:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://qna.org.qa/en/news/news-details?id=european-stocks-close-higher&amp;date=2/07/2026">S-2026-07-02-201</a> <span class="source-support">direct</span>: Qatar News Agency - European Stocks Close Higher (2026-07-02 close) - published 2026-07-02T20:50:00Z - accessed 2026-07-05T14:10:00Z - tier reliable_wire</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-EU-FTSE">
+<h3>C-2026-07-02-EU-FTSE</h3>
+<p class="claim-text">The UK FTSE 100 climbed 174.53 points, or 1.6%, to 10,652 at the 2026-07-02 close.</p>
+<p class="meta">section: eu | type: level | metric: ftse_100_close | confidence: high | as of: 2026-07-02T16:30:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://qna.org.qa/en/news/news-details?id=european-stocks-close-higher&amp;date=2/07/2026">S-2026-07-02-201</a> <span class="source-support">direct</span>: Qatar News Agency - European Stocks Close Higher (2026-07-02 close) - published 2026-07-02T20:50:00Z - accessed 2026-07-05T14:10:00Z - tier reliable_wire</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-EU-CAC">
+<h3>C-2026-07-02-EU-CAC</h3>
+<p class="claim-text">France&#x27;s CAC 40 gained 137.57 points, or 1.65%, to 8,474 at the 2026-07-02 close.</p>
+<p class="meta">section: eu | type: level | metric: cac_40_close | confidence: high | as of: 2026-07-02T16:30:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://qna.org.qa/en/news/news-details?id=european-stocks-close-higher&amp;date=2/07/2026">S-2026-07-02-201</a> <span class="source-support">direct</span>: Qatar News Agency - European Stocks Close Higher (2026-07-02 close) - published 2026-07-02T20:50:00Z - accessed 2026-07-05T14:10:00Z - tier reliable_wire</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-EU-DAX">
+<h3>C-2026-07-02-EU-DAX</h3>
+<p class="claim-text">Germany&#x27;s DAX advanced 506.12 points, or 2.0%, to 25,546 at the 2026-07-02 close.</p>
+<p class="meta">section: eu | type: level | metric: dax_40_close | confidence: high | as of: 2026-07-02T16:30:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://qna.org.qa/en/news/news-details?id=european-stocks-close-higher&amp;date=2/07/2026">S-2026-07-02-201</a> <span class="source-support">direct</span>: Qatar News Agency - European Stocks Close Higher (2026-07-02 close) - published 2026-07-02T20:50:00Z - accessed 2026-07-05T14:10:00Z - tier reliable_wire</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-EU-EURUSD">
+<h3>C-2026-07-02-EU-EURUSD</h3>
+<p class="claim-text">The euro gained 0.52% to $1.1435 on 2026-07-02 and reached $1.1472 intraday, its highest level since June 22, after a soft US jobs report pressured the dollar.</p>
+<p class="meta">section: eu | type: level | metric: eurusd_late_session | confidence: high | as of: 2026-07-02T20:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.reuters.com/world/china/dollar-steady-focus-turns-us-payrolls-yen-intervention-jitters-persist-2026-07-02/">S-2026-07-02-202</a> <span class="source-support">direct</span>: Reuters - Dollar slides after soft jobs report, yen surges (NY late session 2026-07-02) - published 2026-07-02T20:30:00Z - accessed 2026-07-05T14:12:00Z - tier reliable_wire</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-EU-BUND10Y">
+<h3>C-2026-07-02-EU-BUND10Y</h3>
+<p class="claim-text">Germany&#x27;s 10-year Bund yield closed at 2.8984% on 2026-07-02, up 2.15 basis points from 2.8769% on 2026-07-01 in Investing.com&#x27;s dated historical table.</p>
+<p class="meta">section: eu | type: level | metric: germany_10y_yield_close | confidence: medium | as of: 2026-07-02T16:30:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.investing.com/rates-bonds/germany-10-year-bond-yield-historical-data">S-2026-07-02-203</a> <span class="source-support">direct</span>: Investing.com - Germany 10-Year Bond Yield Historical Data (row Jul 02, 2026) - accessed 2026-07-05T14:13:00Z - tier reliable_aggregator</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-EU-ECB-RATES">
+<h3>C-2026-07-02-EU-ECB-RATES</h3>
+<p class="claim-text">As of 2026-07-02, the ECB key-rate table showed the 17 June 2026 settings in force: deposit facility 2.25%, main refinancing operations 2.40%, and marginal lending facility 2.65%.</p>
+<p class="meta">section: eu | type: policy_rate | metric: ecb_deposit_facility_rate | confidence: high | as of: 2026-07-02T12:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://data.ecb.europa.eu/data/data-categories/ecbeurosystem-policy-and-exchange-rates/official-interest-rates">S-2026-07-02-204</a> <span class="source-support">direct</span>: European Central Bank - Key ECB interest rates (effective 17 Jun. 2026) - accessed 2026-07-05T14:14:00Z - tier primary_official</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-ASIA-NIKKEI">
+<h3>C-2026-07-02-ASIA-NIKKEI</h3>
+<p class="claim-text">Japan&#x27;s Nikkei 225 plunged 1,741.81 points, or -2.47%, to close at 68,733.15 on 2026-07-02, dragged lower by a global selloff in technology and semiconductor shares.</p>
+<p class="meta">section: asia | type: level | metric: nikkei_225_close | confidence: high | as of: 2026-07-02T06:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://en.moneyandbanking.co.th/2026/254112/">S-2026-07-02-301</a> <span class="source-support">direct</span>: Money &amp; Banking Magazine - Asian stock markets closed mixed — KOSPI plunged nearly 8%, Hang Seng bucked trend (2026-07-02 close) - published 2026-07-02T09:37:00Z - accessed 2026-07-06T00:50:00Z - tier reliable_wire</li>
+<li><a href="https://armenpress.am/en/article/1254601">S-2026-07-02-303</a> <span class="source-support">direct</span>: Armenpress - Asian Stocks — 02-07-26 (index closes table) - published 2026-07-02T13:36:00Z - accessed 2026-07-06T00:52:00Z - tier reliable_wire</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-ASIA-KOSPI">
+<h3>C-2026-07-02-ASIA-KOSPI</h3>
+<p class="claim-text">South Korea&#x27;s KOSPI crashed 655.32 points, or -7.89%, to close at 7,648.09 on 2026-07-02, its lowest close since June 8, as Samsung Electronics fell 9.06% and SK Hynix plunged 14.57% amid a global semiconductor selloff.</p>
+<p class="meta">section: asia | type: level | metric: kospi_close | confidence: high | as of: 2026-07-02T06:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://en.moneyandbanking.co.th/2026/254112/">S-2026-07-02-301</a> <span class="source-support">direct</span>: Money &amp; Banking Magazine - Asian stock markets closed mixed — KOSPI plunged nearly 8%, Hang Seng bucked trend (2026-07-02 close) - published 2026-07-02T09:37:00Z - accessed 2026-07-06T00:50:00Z - tier reliable_wire</li>
+<li><a href="https://www.reuters.com/world/china/global-markets-wrapup-1-2026-07-02/">S-2026-07-02-302</a> <span class="source-support">direct</span>: Reuters - Dollar slides after jobs data, chipmakers weigh on stocks (2026-07-02 global wrap) - published 2026-07-02T21:00:00Z - accessed 2026-07-06T00:52:00Z - tier reliable_wire</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-ASIA-HANGSENG">
+<h3>C-2026-07-02-ASIA-HANGSENG</h3>
+<p class="claim-text">Hong Kong&#x27;s Hang Seng Index rose 174.01 points, or +0.76%, to close at 23,055.03 on 2026-07-02, bucking the regional selloff as late buying in internet heavyweights lifted the benchmark on the first trading day after the July 1 holiday.</p>
+<p class="meta">section: asia | type: level | metric: hang_seng_close | confidence: high | as of: 2026-07-02T08:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://en.moneyandbanking.co.th/2026/254112/">S-2026-07-02-301</a> <span class="source-support">direct</span>: Money &amp; Banking Magazine - Asian stock markets closed mixed — KOSPI plunged nearly 8%, Hang Seng bucked trend (2026-07-02 close) - published 2026-07-02T09:37:00Z - accessed 2026-07-06T00:50:00Z - tier reliable_wire</li>
+<li><a href="https://armenpress.am/en/article/1254601">S-2026-07-02-303</a> <span class="source-support">direct</span>: Armenpress - Asian Stocks — 02-07-26 (index closes table) - published 2026-07-02T13:36:00Z - accessed 2026-07-06T00:52:00Z - tier reliable_wire</li>
+<li><a href="https://gbcode.rthk.hk/TuniS/news.rthk.hk/rthk/en/component/k2/1860759-20260702.htm">S-2026-07-02-306</a> <span class="source-support">direct</span>: RTHK Hong Kong - HSI rebounds on rally by internet heavyweights (2026-07-02) - published 2026-07-02T16:00:00Z - accessed 2026-07-06T00:54:00Z - tier reliable_wire</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-ASIA-SHANGHAI">
+<h3>C-2026-07-02-ASIA-SHANGHAI</h3>
+<p class="claim-text">The Shanghai Composite Index fell 83.54 points, or -2.03%, to close at 4,028.90 on 2026-07-02, pressured by selling in large-cap and technology stocks.</p>
+<p class="meta">section: asia | type: level | metric: shanghai_composite_close | confidence: high | as of: 2026-07-02T07:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://en.moneyandbanking.co.th/2026/254112/">S-2026-07-02-301</a> <span class="source-support">direct</span>: Money &amp; Banking Magazine - Asian stock markets closed mixed — KOSPI plunged nearly 8%, Hang Seng bucked trend (2026-07-02 close) - published 2026-07-02T09:37:00Z - accessed 2026-07-06T00:50:00Z - tier reliable_wire</li>
+<li><a href="https://armenpress.am/en/article/1254601">S-2026-07-02-303</a> <span class="source-support">direct</span>: Armenpress - Asian Stocks — 02-07-26 (index closes table) - published 2026-07-02T13:36:00Z - accessed 2026-07-06T00:52:00Z - tier reliable_wire</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-ASIA-TOPIX">
+<h3>C-2026-07-02-ASIA-TOPIX</h3>
+<p class="claim-text">The TOPIX edged up 0.09% to close at 4,014.98 on 2026-07-02, showing the broad-market resilience outside the exporter-tech space that dragged the Nikkei lower.</p>
+<p class="meta">section: asia | type: level | metric: topix_close | confidence: high | as of: 2026-07-02T06:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://armenpress.am/en/article/1254601">S-2026-07-02-303</a> <span class="source-support">direct</span>: Armenpress - Asian Stocks — 02-07-26 (index closes table) - published 2026-07-02T13:36:00Z - accessed 2026-07-06T00:52:00Z - tier reliable_wire</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-ASIA-USDJPY">
+<h3>C-2026-07-02-ASIA-USDJPY</h3>
+<p class="claim-text">USD/JPY ended the Asian day near 162.54 on 2026-07-02, little changed from 162.628 on July 1; the yen later strengthened to 161.08 in late New York trading after the soft US payrolls report pressured the dollar.</p>
+<p class="meta">section: asia | type: level | metric: usd_jpy_close | confidence: high | as of: 2026-07-02T14:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://finance.yahoo.com/quote/JPY%3DX/history/">S-2026-07-02-304</a> <span class="source-support">direct</span>: Yahoo Finance - USD/JPY (JPY=X) Historical Data — row Jul 2, 2026 - accessed 2026-07-06T00:53:00Z - tier reliable_structured</li>
+<li><a href="https://www.reuters.com/world/china/global-markets-wrapup-1-2026-07-02/">S-2026-07-02-302</a> <span class="source-support">direct</span>: Reuters - Dollar slides after jobs data, chipmakers weigh on stocks (2026-07-02 global wrap) - published 2026-07-02T21:00:00Z - accessed 2026-07-06T00:52:00Z - tier reliable_wire</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-ASIA-USDCNY">
+<h3>C-2026-07-02-ASIA-USDCNY</h3>
+<p class="claim-text">USD/CNY held at 6.7896 on 2026-07-02, roughly flat versus the prior session, with the yuan steady despite the sharp regional equity selloff.</p>
+<p class="meta">section: asia | type: level | metric: usd_cny_rate | confidence: high | as of: 2026-07-02T14:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.exchangerates.org.uk/USD-CNY-exchange-rate-history.html">S-2026-07-02-305</a> <span class="source-support">direct</span>: Exchange Rates UK - US Dollar to Chinese Yuan exchange rate history — row 02/07/2026 - accessed 2026-07-06T00:53:00Z - tier reliable_structured</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-ASIA-SAMSUNG">
+<h3>C-2026-07-02-ASIA-SAMSUNG</h3>
+<p class="claim-text">Samsung Electronics fell 9.06% on 2026-07-02 as part of the semiconductor rout that crashed the KOSPI.</p>
+<p class="meta">section: asia | type: level | metric: samsung_electrics_pct_change | confidence: high | as of: 2026-07-02T06:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://en.moneyandbanking.co.th/2026/254112/">S-2026-07-02-301</a> <span class="source-support">direct</span>: Money &amp; Banking Magazine - Asian stock markets closed mixed — KOSPI plunged nearly 8%, Hang Seng bucked trend (2026-07-02 close) - published 2026-07-02T09:37:00Z - accessed 2026-07-06T00:50:00Z - tier reliable_wire</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-ASIA-SKHYNIX">
+<h3>C-2026-07-02-ASIA-SKHYNIX</h3>
+<p class="claim-text">SK Hynix plunged 14.57% on 2026-07-02, leading the KOSPI selloff as AI-chip oversupply fears intensified after Meta&#x27;s plan to sell excess AI computing capacity.</p>
+<p class="meta">section: asia | type: level | metric: sk_hynix_pct_change | confidence: high | as of: 2026-07-02T06:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://en.moneyandbanking.co.th/2026/254112/">S-2026-07-02-301</a> <span class="source-support">direct</span>: Money &amp; Banking Magazine - Asian stock markets closed mixed — KOSPI plunged nearly 8%, Hang Seng bucked trend (2026-07-02 close) - published 2026-07-02T09:37:00Z - accessed 2026-07-06T00:50:00Z - tier reliable_wire</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-ASIA-CHIPDRIVER">
+<h3>C-2026-07-02-ASIA-CHIPDRIVER</h3>
+<p class="claim-text">The primary Asia-session driver on 2026-07-02 was a semiconductor selloff sparked by Meta&#x27;s plan to sell excess AI computing capacity (reported July 1), which raised questions about AI-chip oversupply and pushed the US SOX index down 5.5% in the prior session, spilling into Korean and Japanese chip stocks.</p>
+<p class="meta">section: asia | type: narrative | metric: key_driver | confidence: high | as of: 2026-07-02T06:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.reuters.com/world/china/global-markets-wrapup-1-2026-07-02/">S-2026-07-02-302</a> <span class="source-support">direct</span>: Reuters - Dollar slides after jobs data, chipmakers weigh on stocks (2026-07-02 global wrap) - published 2026-07-02T21:00:00Z - accessed 2026-07-06T00:52:00Z - tier reliable_wire</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-MACRO-WTI-SETTLE">
+<h3>C-2026-07-02-MACRO-WTI-SETTLE</h3>
+<p class="claim-text">Front-month NYMEX WTI crude settled at $68.69 a barrel on 2026-07-02, up 11 cents (0.16%), as buyers covered shorts ahead of the long US Independence Day weekend.</p>
+<p class="meta">section: macro | type: level | metric: wti_settlement | confidence: high | as of: 2026-07-02T18:30:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.reuters.com/business/energy/oil-falls-after-us-iran-talks-conclude-doha-2026-07-02/">S-2026-07-02-703</a> <span class="source-support">direct</span>: Reuters - Oil gains on short-covering buys ahead of US holiday (settlements 2026-07-02) - published 2026-07-02T21:00:00Z - accessed 2026-07-05T13:17:10Z - tier reliable_wire</li>
+<li><a href="https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-2026-07-02/">S-2026-07-02-706</a> <span class="source-support">context</span>: Reuters - Trading Day: Chips are down, and so are payrolls (2026-07-02 wrap column) - published 2026-07-02T21:30:00Z - accessed 2026-07-05T13:16:20Z - tier reliable_wire</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-MACRO-WTI-CHANGE">
+<h3>C-2026-07-02-MACRO-WTI-CHANGE</h3>
+<p class="claim-text">WTI settled up 0.16% (+$0.11) day-over-day on 2026-07-02; during the session both crude benchmarks touched their lowest intraday levels since before the US-Israeli war on Iran began in late February.</p>
+<p class="meta">section: macro | type: change | metric: wti_settlement_change_pct | confidence: high | as of: 2026-07-02T18:30:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.reuters.com/business/energy/oil-falls-after-us-iran-talks-conclude-doha-2026-07-02/">S-2026-07-02-703</a> <span class="source-support">direct</span>: Reuters - Oil gains on short-covering buys ahead of US holiday (settlements 2026-07-02) - published 2026-07-02T21:00:00Z - accessed 2026-07-05T13:17:10Z - tier reliable_wire</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-MACRO-WTI-WEEK">
+<h3>C-2026-07-02-MACRO-WTI-WEEK</h3>
+<p class="claim-text">WTI finished the holiday-shortened week to 2026-07-02 down 0.78%.</p>
+<p class="meta">section: macro | type: change | metric: wti_weekly_change_pct | confidence: high | as of: 2026-07-02T18:30:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.reuters.com/business/energy/oil-falls-after-us-iran-talks-conclude-doha-2026-07-02/">S-2026-07-02-703</a> <span class="source-support">direct</span>: Reuters - Oil gains on short-covering buys ahead of US holiday (settlements 2026-07-02) - published 2026-07-02T21:00:00Z - accessed 2026-07-05T13:17:10Z - tier reliable_wire</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-MACRO-BRENT-SETTLE">
+<h3>C-2026-07-02-MACRO-BRENT-SETTLE</h3>
+<p class="claim-text">Front-month ICE Brent crude settled at $71.80 a barrel on 2026-07-02, up 23 cents (0.32%).</p>
+<p class="meta">section: macro | type: level | metric: brent_settlement | confidence: high | as of: 2026-07-02T18:30:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.reuters.com/business/energy/oil-falls-after-us-iran-talks-conclude-doha-2026-07-02/">S-2026-07-02-703</a> <span class="source-support">direct</span>: Reuters - Oil gains on short-covering buys ahead of US holiday (settlements 2026-07-02) - published 2026-07-02T21:00:00Z - accessed 2026-07-05T13:17:10Z - tier reliable_wire</li>
+<li><a href="https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-2026-07-02/">S-2026-07-02-706</a> <span class="source-support">context</span>: Reuters - Trading Day: Chips are down, and so are payrolls (2026-07-02 wrap column) - published 2026-07-02T21:30:00Z - accessed 2026-07-05T13:16:20Z - tier reliable_wire</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-MACRO-BRENT-CHANGE">
+<h3>C-2026-07-02-MACRO-BRENT-CHANGE</h3>
+<p class="claim-text">Brent settled up 0.32% (+$0.23) day-over-day on 2026-07-02 on pre-holiday short-covering.</p>
+<p class="meta">section: macro | type: change | metric: brent_settlement_change_pct | confidence: high | as of: 2026-07-02T18:30:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.reuters.com/business/energy/oil-falls-after-us-iran-talks-conclude-doha-2026-07-02/">S-2026-07-02-703</a> <span class="source-support">direct</span>: Reuters - Oil gains on short-covering buys ahead of US holiday (settlements 2026-07-02) - published 2026-07-02T21:00:00Z - accessed 2026-07-05T13:17:10Z - tier reliable_wire</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-MACRO-BRENT-WEEK">
+<h3>C-2026-07-02-MACRO-BRENT-WEEK</h3>
+<p class="claim-text">Brent finished the holiday-shortened week to 2026-07-02 down 0.60%.</p>
+<p class="meta">section: macro | type: change | metric: brent_weekly_change_pct | confidence: high | as of: 2026-07-02T18:30:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.reuters.com/business/energy/oil-falls-after-us-iran-talks-conclude-doha-2026-07-02/">S-2026-07-02-703</a> <span class="source-support">direct</span>: Reuters - Oil gains on short-covering buys ahead of US holiday (settlements 2026-07-02) - published 2026-07-02T21:00:00Z - accessed 2026-07-05T13:17:10Z - tier reliable_wire</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-MACRO-GOLD-SETTLE">
+<h3>C-2026-07-02-MACRO-GOLD-SETTLE</h3>
+<p class="claim-text">US COMEX gold futures settled 1.1% higher at $4,125.70 per troy ounce on 2026-07-02 after the weak June payrolls report reduced rate-hike expectations.</p>
+<p class="meta">section: macro | type: level | metric: comex_gold_settlement | confidence: high | as of: 2026-07-02T17:30:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.reuters.com/world/india/gold-extends-gains-weak-jobs-data-lower-oil-prices-2026-07-02/">S-2026-07-02-705</a> <span class="source-support">direct</span>: Reuters - Gold gains more than 2% after weak US payrolls report (2026-07-02) - published 2026-07-02T18:00:00Z - accessed 2026-07-05T13:18:39Z - tier reliable_wire</li>
+<li><a href="https://www.cnbc.com/2026/07/02/gold-rises-on-soft-jobs-data-weaker-oil-as-focus-shifts-to-us-payrolls.html">S-2026-07-02-707</a> <span class="source-support">context</span>: CNBC - Gold gains more than 2% after weak U.S. payrolls report (2026-07-02) - published 2026-07-02T18:30:00Z - accessed 2026-07-05T13:16:20Z - tier reliable_aggregator</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-MACRO-GOLD-SPOT">
+<h3>C-2026-07-02-MACRO-GOLD-SPOT</h3>
+<p class="claim-text">Spot gold was up 2.2% at $4,116.54 per ounce as of 1:20 p.m. EDT (17:20 GMT) on 2026-07-02 — an intraday print from a dated wire article, not an official close; CNBC&#x27;s separate intraday print the same afternoon was $4,117.63 (+2.2%).</p>
+<p class="meta">section: macro | type: level | metric: spot_gold_intraday | confidence: high | as of: 2026-07-02T17:20:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.reuters.com/world/india/gold-extends-gains-weak-jobs-data-lower-oil-prices-2026-07-02/">S-2026-07-02-705</a> <span class="source-support">direct</span>: Reuters - Gold gains more than 2% after weak US payrolls report (2026-07-02) - published 2026-07-02T18:00:00Z - accessed 2026-07-05T13:18:39Z - tier reliable_wire</li>
+<li><a href="https://www.cnbc.com/2026/07/02/gold-rises-on-soft-jobs-data-weaker-oil-as-focus-shifts-to-us-payrolls.html">S-2026-07-02-707</a> <span class="source-support">context</span>: CNBC - Gold gains more than 2% after weak U.S. payrolls report (2026-07-02) - published 2026-07-02T18:30:00Z - accessed 2026-07-05T13:16:20Z - tier reliable_aggregator</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-MACRO-SILVER-SPOT">
+<h3>C-2026-07-02-MACRO-SILVER-SPOT</h3>
+<p class="claim-text">Spot silver rose 2.6% to $60.69 per ounce on 2026-07-02 (intraday print, same wire timestamp as the gold quote); platinum gained 2.6% to $1,617.00 and palladium added 4.7% to $1,267.14.</p>
+<p class="meta">section: macro | type: level | metric: spot_silver_intraday | confidence: high | as of: 2026-07-02T17:20:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.reuters.com/world/india/gold-extends-gains-weak-jobs-data-lower-oil-prices-2026-07-02/">S-2026-07-02-705</a> <span class="source-support">direct</span>: Reuters - Gold gains more than 2% after weak US payrolls report (2026-07-02) - published 2026-07-02T18:00:00Z - accessed 2026-07-05T13:18:39Z - tier reliable_wire</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-MACRO-COPPER-LME-RANGE">
+<h3>C-2026-07-02-MACRO-COPPER-LME-RANGE</h3>
+<p class="claim-text">LME three-month copper has been treading water between $13,000 and $14,000 per metric ton since mid-May 2026, caught between negative war-related growth signals and a structural supply-deficit story, with a US tariff decision described as due any day (no exchange settlement for 2026-07-02 was retrievable from a primary source at collection time, so this is deliberately a range claim from a dated Reuters column).</p>
+<p class="meta">section: macro | type: level_range | metric: lme_copper_3m_range | confidence: medium | as of: 2026-07-02T16:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.reuters.com/commentary/reuters-open-interest/lme-metals-whipsawed-by-war-peace-first-half-2026-2026-07-02/">S-2026-07-02-708</a> <span class="source-support">direct</span>: Reuters - LME metals whipsawed by war and peace in first half of 2026 (2026-07-02 column) - published 2026-07-02T11:00:00Z - accessed 2026-07-05T13:20:45Z - tier reliable_wire</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-MACRO-UST-2Y">
+<h3>C-2026-07-02-MACRO-UST-2Y</h3>
+<p class="claim-text">The US Treasury 2-year par yield printed 4.14% on 2026-07-02, down 3 basis points from 4.17% on 2026-07-01 (Treasury daily par yield curve CSV), as the soft June payrolls report dampened rate-hike expectations.</p>
+<p class="meta">section: macro | type: level | metric: ust_2y_par_yield | confidence: high | as of: 2026-07-02T20:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&amp;field_tdr_date_value=2026">S-2026-07-02-701</a> <span class="source-support">direct</span>: U.S. Department of the Treasury - Daily Treasury Par Yield Curve Rates — 2026 daily CSV (row 07/02/2026) - accessed 2026-07-05T13:15:30Z - tier primary_official</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-MACRO-UST-10Y">
+<h3>C-2026-07-02-MACRO-UST-10Y</h3>
+<p class="claim-text">The US Treasury 10-year par yield printed 4.49% on 2026-07-02, marginally up 1 basis point from 4.48% on 2026-07-01 on the official par-yield basis — the day&#x27;s yield retreat was concentrated at the front end, not the long end.</p>
+<p class="meta">section: macro | type: level | metric: ust_10y_par_yield | confidence: high | as of: 2026-07-02T20:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&amp;field_tdr_date_value=2026">S-2026-07-02-701</a> <span class="source-support">direct</span>: U.S. Department of the Treasury - Daily Treasury Par Yield Curve Rates — 2026 daily CSV (row 07/02/2026) - accessed 2026-07-05T13:15:30Z - tier primary_official</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-MACRO-UST-2S10S">
+<h3>C-2026-07-02-MACRO-UST-2S10S</h3>
+<p class="claim-text">The 2s10s par-yield spread steepened to +35 basis points on 2026-07-02 (10Y 4.49% minus 2Y 4.14%) from +31 basis points on 2026-07-01 — a bull-steepening move driven by the front-end rally after the payrolls miss.</p>
+<p class="meta">section: macro | type: level | metric: ust_2s10s_spread | confidence: high | as of: 2026-07-02T20:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&amp;field_tdr_date_value=2026">S-2026-07-02-701</a> <span class="source-support">direct</span>: U.S. Department of the Treasury - Daily Treasury Par Yield Curve Rates — 2026 daily CSV (row 07/02/2026) - accessed 2026-07-05T13:15:30Z - tier primary_official</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-MACRO-DXY">
+<h3>C-2026-07-02-MACRO-DXY</h3>
+<p class="claim-text">The US dollar index was last down 0.56% at 100.83 in the NY late session on 2026-07-02, after touching 100.55 intraday — its lowest since June 18 — and was headed for its biggest one-day drop since April 30 (late-session wire print; the ICE index has no single official close).</p>
+<p class="meta">section: macro | type: level | metric: dxy_late_session | confidence: high | as of: 2026-07-02T20:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.reuters.com/world/china/dollar-steady-focus-turns-us-payrolls-yen-intervention-jitters-persist-2026-07-02/">S-2026-07-02-704</a> <span class="source-support">direct</span>: Reuters - Dollar slides after soft jobs report, yen surges (NY late session 2026-07-02) - published 2026-07-02T20:30:00Z - accessed 2026-07-05T13:17:10Z - tier reliable_wire</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-MACRO-EURUSD">
+<h3>C-2026-07-02-MACRO-EURUSD</h3>
+<p class="claim-text">The euro gained 0.52% to $1.1435 on 2026-07-02, touching $1.1472 intraday, its highest since June 22 (late-session wire print).</p>
+<p class="meta">section: macro | type: level | metric: eurusd_late_session | confidence: high | as of: 2026-07-02T20:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.reuters.com/world/china/dollar-steady-focus-turns-us-payrolls-yen-intervention-jitters-persist-2026-07-02/">S-2026-07-02-704</a> <span class="source-support">direct</span>: Reuters - Dollar slides after soft jobs report, yen surges (NY late session 2026-07-02) - published 2026-07-02T20:30:00Z - accessed 2026-07-05T13:17:10Z - tier reliable_wire</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-MACRO-USDJPY">
+<h3>C-2026-07-02-MACRO-USDJPY</h3>
+<p class="claim-text">The yen rallied 0.95% against the dollar to 161.04 per dollar on 2026-07-02, reaching 160.62 intraday (strongest since June 18) and on track for its biggest one-day gain since April 30, amid reports Japan&#x27;s MOF shifted to unannounced ambush-intervention tactics against yen short-sellers.</p>
+<p class="meta">section: macro | type: level | metric: usdjpy_late_session | confidence: high | as of: 2026-07-02T20:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.reuters.com/world/china/dollar-steady-focus-turns-us-payrolls-yen-intervention-jitters-persist-2026-07-02/">S-2026-07-02-704</a> <span class="source-support">direct</span>: Reuters - Dollar slides after soft jobs report, yen surges (NY late session 2026-07-02) - published 2026-07-02T20:30:00Z - accessed 2026-07-05T13:17:10Z - tier reliable_wire</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-MACRO-BTC">
+<h3>C-2026-07-02-MACRO-BTC</h3>
+<p class="claim-text">Bitcoin gained 2.80% to $61,762 on 2026-07-02 (late-session wire print in the Reuters NY FX wrap; 24/7 market, no official close).</p>
+<p class="meta">section: macro | type: level | metric: btc_usd_late_session | confidence: high | as of: 2026-07-02T20:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.reuters.com/world/china/dollar-steady-focus-turns-us-payrolls-yen-intervention-jitters-persist-2026-07-02/">S-2026-07-02-704</a> <span class="source-support">direct</span>: Reuters - Dollar slides after soft jobs report, yen surges (NY late session 2026-07-02) - published 2026-07-02T20:30:00Z - accessed 2026-07-05T13:17:10Z - tier reliable_wire</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-MACRO-NFP-JUNE">
+<h3>C-2026-07-02-MACRO-NFP-JUNE</h3>
+<p class="claim-text">US nonfarm payroll employment rose by 57,000 in June 2026 (BLS Employment Situation, USDL-26-1125, released 08:30 ET 2026-07-02), well below the roughly 110,000 economists expected; employment trended up in professional and business services, social assistance, and health care, while leisure and hospitality lost jobs.</p>
+<p class="meta">section: macro | type: data_release | metric: nonfarm_payrolls_change | confidence: high | as of: 2026-07-02T12:30:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.bls.gov/news.release/archives/empsit_07022026.htm">S-2026-07-02-702</a> <span class="source-support">direct</span>: U.S. Bureau of Labor Statistics - The Employment Situation — June 2026 (USDL-26-1125, archived news release) - published 2026-07-02T12:30:00Z - accessed 2026-07-05T13:18:39Z - tier primary_official</li>
+<li><a href="https://www.reuters.com/world/china/dollar-steady-focus-turns-us-payrolls-yen-intervention-jitters-persist-2026-07-02/">S-2026-07-02-704</a> <span class="source-support">context</span>: Reuters - Dollar slides after soft jobs report, yen surges (NY late session 2026-07-02) - published 2026-07-02T20:30:00Z - accessed 2026-07-05T13:17:10Z - tier reliable_wire</li>
+<li><a href="https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-2026-07-02/">S-2026-07-02-706</a> <span class="source-support">context</span>: Reuters - Trading Day: Chips are down, and so are payrolls (2026-07-02 wrap column) - published 2026-07-02T21:30:00Z - accessed 2026-07-05T13:16:20Z - tier reliable_wire</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-MACRO-UNRATE-JUNE">
+<h3>C-2026-07-02-MACRO-UNRATE-JUNE</h3>
+<p class="claim-text">The US unemployment rate was 4.2% in June 2026 (7.1 million unemployed), down from 4.3% in May; the decline came alongside a shrinking labor force rather than stronger hiring.</p>
+<p class="meta">section: macro | type: data_release | metric: unemployment_rate | confidence: high | as of: 2026-07-02T12:30:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.bls.gov/news.release/archives/empsit_07022026.htm">S-2026-07-02-702</a> <span class="source-support">direct</span>: U.S. Bureau of Labor Statistics - The Employment Situation — June 2026 (USDL-26-1125, archived news release) - published 2026-07-02T12:30:00Z - accessed 2026-07-05T13:18:39Z - tier primary_official</li>
+<li><a href="https://www.reuters.com/world/china/dollar-steady-focus-turns-us-payrolls-yen-intervention-jitters-persist-2026-07-02/">S-2026-07-02-704</a> <span class="source-support">context</span>: Reuters - Dollar slides after soft jobs report, yen surges (NY late session 2026-07-02) - published 2026-07-02T20:30:00Z - accessed 2026-07-05T13:17:10Z - tier reliable_wire</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-MACRO-LFPR-JUNE">
+<h3>C-2026-07-02-MACRO-LFPR-JUNE</h3>
+<p class="claim-text">The labor force participation rate decreased 0.3 percentage point to 61.5% in June 2026, and the employment-population ratio edged down 0.2 point to 59.0% — the workforce decline behind the falling unemployment rate.</p>
+<p class="meta">section: macro | type: data_release | metric: labor_force_participation_rate | confidence: high | as of: 2026-07-02T12:30:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.bls.gov/news.release/archives/empsit_07022026.htm">S-2026-07-02-702</a> <span class="source-support">direct</span>: U.S. Bureau of Labor Statistics - The Employment Situation — June 2026 (USDL-26-1125, archived news release) - published 2026-07-02T12:30:00Z - accessed 2026-07-05T13:18:39Z - tier primary_official</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-MACRO-FED-SEPT-HIKE-ODDS">
+<h3>C-2026-07-02-MACRO-FED-SEPT-HIKE-ODDS</h3>
+<p class="claim-text">Fed funds futures priced a 54% chance of a rate hike by September after the June payrolls miss, down from 67% before the report (Reuters late-session summary); CNBC&#x27;s earlier same-afternoon snapshot of the CME FedWatch tool showed nearly 51%, down from 66% — an intraday-timing discrepancy between the two vendor snapshots of the same repricing, disclosed here rather than averaged.</p>
+<p class="meta">section: macro | type: market_implied_odds | metric: september_hike_probability | confidence: medium | as of: 2026-07-02T20:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.reuters.com/world/china/dollar-steady-focus-turns-us-payrolls-yen-intervention-jitters-persist-2026-07-02/">S-2026-07-02-704</a> <span class="source-support">direct</span>: Reuters - Dollar slides after soft jobs report, yen surges (NY late session 2026-07-02) - published 2026-07-02T20:30:00Z - accessed 2026-07-05T13:17:10Z - tier reliable_wire</li>
+<li><a href="https://www.cnbc.com/2026/07/02/gold-rises-on-soft-jobs-data-weaker-oil-as-focus-shifts-to-us-payrolls.html">S-2026-07-02-707</a> <span class="source-support">context</span>: CNBC - Gold gains more than 2% after weak U.S. payrolls report (2026-07-02) - published 2026-07-02T18:30:00Z - accessed 2026-07-05T13:16:20Z - tier reliable_aggregator</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-MACRO-EIA-NG-STORAGE">
+<h3>C-2026-07-02-MACRO-EIA-NG-STORAGE</h3>
+<p class="claim-text">US energy firms injected a larger-than-expected 87 billion cubic feet of natural gas into storage in the week ending 2026-06-26, keeping stockpiles roughly 6.2% above historical averages (EIA weekly storage report released 2026-07-02, as summarized by TradingEconomics; no settlement-grade 2026-07-02 Henry Hub futures price was retrievable from a primary source at collection time, so the gas price level is deliberately omitted).</p>
+<p class="meta">section: macro | type: data_release | metric: weekly_storage_injection | confidence: medium | as of: 2026-07-02T14:30:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://tradingeconomics.com/commodity/natural-gas">S-2026-07-02-709</a> <span class="source-support">direct</span>: TradingEconomics - Natural gas — price summary citing EIA weekly storage report (week ending 2026-06-26, released 2026-07-02) - accessed 2026-07-05T13:22:00Z - tier reliable_aggregator</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-MACRO-PJM-PEAK-FORECAST">
+<h3>C-2026-07-02-MACRO-PJM-PEAK-FORECAST</h3>
+<p class="claim-text">PJM, the largest US power grid, expected its 20-year demand record to be broken around 6 p.m. EDT on 2026-07-02 with forecast peak consumption of 166.2 gigawatts, driven by a heat dome and data-center load — a live demand-side signal for US natural gas and power markets.</p>
+<p class="meta">section: macro | type: forecast | metric: pjm_forecast_peak_demand | confidence: medium | as of: 2026-07-02T21:30:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-2026-07-02/">S-2026-07-02-706</a> <span class="source-support">direct</span>: Reuters - Trading Day: Chips are down, and so are payrolls (2026-07-02 wrap column) - published 2026-07-02T21:30:00Z - accessed 2026-07-05T13:16:20Z - tier reliable_wire</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-MACRO-WGC-CB-GOLD-MAY">
+<h3>C-2026-07-02-MACRO-WGC-CB-GOLD-MAY</h3>
+<p class="claim-text">The World Gold Council said central banks were back in buying mode in May 2026, with official gold reserves increasing by a net 41 tons based on the latest reported data (as cited in the 2026-07-02 Reuters and CNBC gold wraps).</p>
+<p class="meta">section: macro | type: data_release | metric: net_central_bank_gold_purchases | confidence: medium | as of: 2026-07-02T12:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.reuters.com/world/india/gold-extends-gains-weak-jobs-data-lower-oil-prices-2026-07-02/">S-2026-07-02-705</a> <span class="source-support">direct</span>: Reuters - Gold gains more than 2% after weak US payrolls report (2026-07-02) - published 2026-07-02T18:00:00Z - accessed 2026-07-05T13:18:39Z - tier reliable_wire</li>
+<li><a href="https://www.cnbc.com/2026/07/02/gold-rises-on-soft-jobs-data-weaker-oil-as-focus-shifts-to-us-payrolls.html">S-2026-07-02-707</a> <span class="source-support">context</span>: CNBC - Gold gains more than 2% after weak U.S. payrolls report (2026-07-02) - published 2026-07-02T18:30:00Z - accessed 2026-07-05T13:16:20Z - tier reliable_aggregator</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-SENT-FEAR-GREED">
+<h3>C-2026-07-02-SENT-FEAR-GREED</h3>
+<p class="claim-text">The CNN Fear &amp; Greed Index closed at 32 (&#x27;Fear&#x27;) on 2026-07-02, near the lower end of the neutral-to-fearful band.</p>
+<p class="meta">section: sentiment | type: level | metric: fear_greed_composite | confidence: medium | as of: 2026-07-02T20:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.cnn.com/markets/fear-and-greed">S-2026-07-02-1</a> <span class="source-support">direct</span>: CNN Business - Fear &amp; Greed Index — Investor Sentiment (reading as of 2026-07-02 close) - published 2026-07-03T00:59:42Z - accessed 2026-07-05T12:42:00Z - tier sentiment_index</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-SENT-FEAR-GREED-CHANGE">
+<h3>C-2026-07-02-SENT-FEAR-GREED-CHANGE</h3>
+<p class="claim-text">The Fear &amp; Greed Index rose 1 point day-over-day from 31 to 32 on 2026-07-02, a marginal easing of fear but still firmly in &#x27;Fear&#x27; territory.</p>
+<p class="meta">section: sentiment | type: change | metric: fear_greed_change | confidence: medium | as of: 2026-07-02T20:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.cnn.com/markets/fear-and-greed">S-2026-07-02-1</a> <span class="source-support">direct</span>: CNN Business - Fear &amp; Greed Index — Investor Sentiment (reading as of 2026-07-02 close) - published 2026-07-03T00:59:42Z - accessed 2026-07-05T12:42:00Z - tier sentiment_index</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-SENT-VIX">
+<h3>C-2026-07-02-SENT-VIX</h3>
+<p class="claim-text">CBOE VIX settled at 16.15 at the 2026-07-02 close, directly anchored to Cboe&#x27;s VIX close; FRED VIXCLS is retained only as the prior-close reference used for the day-over-day move because the July 2 observation had not posted there at collection time.</p>
+<p class="meta">section: sentiment | type: level | metric: vix_close | confidence: high | as of: 2026-07-02T20:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.cboe.com/tradable-products/vix/">S-2026-07-02-2</a> <span class="source-support">direct</span>: Cboe Global Markets - VIX Volatility Products — VIX Spot Price (settlement as of 2026-07-02) - accessed 2026-07-05T12:42:00Z - tier primary_official</li>
+<li><a href="https://fred.stlouisfed.org/series/VIXCLS">S-2026-07-02-3</a> <span class="source-support">inference_base</span>: Federal Reserve Bank of St. Louis (FRED) - CBOE Volatility Index: VIX (VIXCLS) — daily series, prior-close reference available at collection time - published 2026-07-02T13:38:00Z - accessed 2026-07-05T12:43:32Z - tier primary_official</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-SENT-VIX-CHANGE">
+<h3>C-2026-07-02-SENT-VIX-CHANGE</h3>
+<p class="claim-text">VIX fell 0.44 points (-2.65%) day-over-day into the Independence Day holiday weekend, a calm volatility read despite cross-asset stress in semiconductors.</p>
+<p class="meta">section: sentiment | type: change | metric: vix_change | confidence: high | as of: 2026-07-02T20:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.cboe.com/tradable-products/vix/">S-2026-07-02-2</a> <span class="source-support">direct</span>: Cboe Global Markets - VIX Volatility Products — VIX Spot Price (settlement as of 2026-07-02) - accessed 2026-07-05T12:42:00Z - tier primary_official</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-SENT-PUTCALL">
+<h3>C-2026-07-02-SENT-PUTCALL</h3>
+<p class="claim-text">The CBOE equity put/call ratio dropped to 0.53 on 2026-07-02 from 0.69 the prior session, indicating reduced hedging demand and complacent positioning into the long weekend.</p>
+<p class="meta">section: sentiment | type: level | metric: put_call_ratio | confidence: medium | as of: 2026-07-02T20:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://ycharts.com/indicators/cboe_equity_put_call_ratio">S-2026-07-02-4</a> <span class="source-support">direct</span>: YCharts (via CBOE Daily Market Statistics) - CBOE Equity Put/Call Ratio (Market Daily) — 2026-07-02 observation - published 2026-07-03T02:22:00Z - accessed 2026-07-05T12:43:00Z - tier reliable_aggregator</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-SENT-AAII-BULL">
+<h3>C-2026-07-02-SENT-AAII-BULL</h3>
+<p class="claim-text">AAII bullish sentiment fell to 31.4% in the survey released 2026-07-02 (covering the week through 2026-07-01), down 13.6 percentage points week-over-week.</p>
+<p class="meta">section: sentiment | type: level | metric: aaii_bullish_pct | confidence: high | as of: 2026-07-02T11:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.aaii.com/sentimentsurvey">S-2026-07-02-5</a> <span class="source-support">direct</span>: American Association of Individual Investors (AAII) - AAII Investor Sentiment Survey — week ending 2026-07-01 (released 2026-07-02) - published 2026-07-02T11:00:00Z - accessed 2026-07-05T12:43:00Z - tier primary_official</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-SENT-AAII-BEAR">
+<h3>C-2026-07-02-SENT-AAII-BEAR</h3>
+<p class="claim-text">AAII bearish sentiment rose to 42.3% in the survey released 2026-07-02, up 6.2 percentage points week-over-week, the highest bearish read in several weeks.</p>
+<p class="meta">section: sentiment | type: level | metric: aaii_bearish_pct | confidence: high | as of: 2026-07-02T11:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.aaii.com/sentimentsurvey">S-2026-07-02-5</a> <span class="source-support">direct</span>: American Association of Individual Investors (AAII) - AAII Investor Sentiment Survey — week ending 2026-07-01 (released 2026-07-02) - published 2026-07-02T11:00:00Z - accessed 2026-07-05T12:43:00Z - tier primary_official</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-SENT-AAII-SPREAD">
+<h3>C-2026-07-02-SENT-AAII-SPREAD</h3>
+<p class="claim-text">The AAII bull-bear spread widened to -10.9 percentage points in the 2026-07-02 release, a 19.7-point deterioration week-over-week, signalling rising retail-investor anxiety.</p>
+<p class="meta">section: sentiment | type: level | metric: aaii_bull_bear_spread | confidence: high | as of: 2026-07-02T11:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.aaii.com/sentimentsurvey">S-2026-07-02-5</a> <span class="source-support">direct</span>: American Association of Individual Investors (AAII) - AAII Investor Sentiment Survey — week ending 2026-07-01 (released 2026-07-02) - published 2026-07-02T11:00:00Z - accessed 2026-07-05T12:43:00Z - tier primary_official</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-SENT-FLOWS-SPY">
+<h3>C-2026-07-02-SENT-FLOWS-SPY</h3>
+<p class="claim-text">SPY posted daily net outflows of approximately $2,129 million in the 2026-07-01 session (data published by ETF.com on 2026-07-02), consistent with retail de-risking ahead of the holiday.</p>
+<p class="meta">section: sentiment | type: flow | metric: etf_net_flow | confidence: medium | as of: 2026-07-01T20:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.etf.com/sections/daily-etf-flows/daily-etf-flows-inflows-11b-lqd">S-2026-07-02-6</a> <span class="source-support">direct</span>: ETF.com - Daily ETF Flows — creations/redemptions published 2026-07-02 (covering 2026-07-01 session) - published 2026-07-02T10:00:00Z - accessed 2026-07-05T12:44:00Z - tier reliable_aggregator</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-SENT-FLOWS-QQQ">
+<h3>C-2026-07-02-SENT-FLOWS-QQQ</h3>
+<p class="claim-text">QQQ bled approximately $4,345 million in daily net outflows in the 2026-07-01 session (ETF.com, published 2026-07-02), the largest single-ticker redemption in the daily report and consistent with the semiconductor-led tech unwind.</p>
+<p class="meta">section: sentiment | type: flow | metric: etf_net_flow | confidence: medium | as of: 2026-07-01T20:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.etf.com/sections/daily-etf-flows/daily-etf-flows-inflows-11b-lqd">S-2026-07-02-6</a> <span class="source-support">direct</span>: ETF.com - Daily ETF Flows — creations/redemptions published 2026-07-02 (covering 2026-07-01 session) - published 2026-07-02T10:00:00Z - accessed 2026-07-05T12:44:00Z - tier reliable_aggregator</li></ul>
+</article>
+<article class="claim-card" id="claim-C-2026-07-02-SENT-FLOWS-TLT">
+<h3>C-2026-07-02-SENT-FLOWS-TLT</h3>
+<p class="claim-text">TLT took in approximately $415 million in daily net inflows on 2026-07-01 (ETF.com, published 2026-07-02), a flight-to-safety signal alongside the equity-fund redemptions.</p>
+<p class="meta">section: sentiment | type: flow | metric: etf_net_flow | confidence: medium | as of: 2026-07-01T20:00:00Z</p>
+<h4>Sources</h4>
+<ul class="source-list"><li><a href="https://www.etf.com/sections/daily-etf-flows/daily-etf-flows-inflows-11b-lqd">S-2026-07-02-6</a> <span class="source-support">direct</span>: ETF.com - Daily ETF Flows — creations/redemptions published 2026-07-02 (covering 2026-07-01 session) - published 2026-07-02T10:00:00Z - accessed 2026-07-05T12:44:00Z - tier reliable_aggregator</li></ul>
+</article>
+</section>
+</main>
+</body>
+</html>

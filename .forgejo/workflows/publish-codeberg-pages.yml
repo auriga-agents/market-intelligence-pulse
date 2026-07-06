@@ -9,13 +9,15 @@ jobs:
   publish:
     runs-on: codeberg-tiny
     steps:
-      - uses: actions/checkout@v5
-
-      - name: Prepare static site
+      # actions/checkout initializes a SHA-1 repo and cannot fetch from this
+      # SHA-256 repository (couldn't find remote ref <64-hex>); native git
+      # clone negotiates the object format itself.
+      - name: Clone pages branch and prepare static site
         run: |
+          git clone --depth 1 --single-branch --branch pages ${{ forge.server_url }}/${{ forge.repository }}.git repo
           rm -rf _site
           mkdir -p _site
-          cp -R index.html reports _site/
+          cp -R repo/index.html repo/reports _site/
 
       - name: Upload to git-pages
         uses: https://codeberg.org/git-pages/action@v2

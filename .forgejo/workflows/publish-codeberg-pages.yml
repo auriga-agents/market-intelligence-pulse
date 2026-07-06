@@ -18,8 +18,8 @@ jobs:
           cp -R index.html reports _site/
 
       - name: Upload to git-pages
-        uses: actions/git-pages@v2
+        uses: https://codeberg.org/git-pages/action@v2
         with:
-          site: https://${{ forge.event.repository.owner.username }}.codeberg.page/${{ forge.event.repository.name }}/
+          site: https://${{ forge.repository_owner }}.codeberg.page/market-intelligence-pulse/
           token: ${{ forge.token }}
           source: _site/

@@ -1,0 +1,25 @@
+name: Publish Codeberg Pages
+
+on:
+  push:
+    branches:
+      - pages
+
+jobs:
+  publish:
+    runs-on: codeberg-tiny
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Prepare static site
+        run: |
+          rm -rf _site
+          mkdir -p _site
+          cp -R index.html reports _site/
+
+      - name: Upload to git-pages
+        uses: actions/git-pages@v2
+        with:
+          site: https://${{ forge.event.repository.owner.username }}.codeberg.page/${{ forge.event.repository.name }}/
+          token: ${{ forge.token }}
+          source: _site/

@@ -74,8 +74,8 @@ sector demand caps the metal near $4,300 in Q3 and $4,500 in Q4 — a
 consolidation call, not a breakdown call, with the Fed-minutes catalyst
 ahead [C-2026-07-06-MACRO-GOLD-SPOT]. **Spot silver eased 0.3% to $62.17**
 after touching its highest since June 23 [C-2026-07-06-MACRO-SILVER-SPOT].
-The industrial complex was quiet: **copper closed effectively flat at
-$6.2320/lb**, holding near the top of its 52-week range
+The industrial complex was quiet: **copper closed at $6.2413/lb, up
+0.13%** — essentially flat, near the top of its 52-week range
 [C-2026-07-06-MACRO-COPPER], and **Henry Hub natural gas rose 1.85% to
 $3.245/MMBtu** on heavy volume — still a fraction of the war-driven 52-week
 high of $7.827 [C-2026-07-06-MACRO-NATGAS].
@@ -112,6 +112,13 @@ theme.
   so both are held at medium confidence. CME's own settlement pages are
   JavaScript-gated and could not be captured as primary anchors
   [C-2026-07-06-MACRO-COPPER, C-2026-07-06-MACRO-NATGAS].
+- **Copper row revision:** Investing.com revised its Jul 06 copper row
+  after initial capture — the 2026-07-07 09:31Z pull printed 6.2320
+  (-0.02%, open 6.1735); the row later consolidated to close 6.2413,
+  +0.13% (open 6.2353, high 6.2620, low 6.1708), independently
+  reproduced by the cycle-1 reviewer and re-verified at 12:18Z. The
+  claim carries the consolidated row; the natural-gas row was re-checked
+  at the same time and was unchanged [C-2026-07-06-MACRO-COPPER].
 - **Spot gold and silver** are stamped intraday snapshots (18:45 GMT); the
   durable Monday anchor is the COMEX August settlement
   [C-2026-07-06-MACRO-GOLD-FUT-SETTLE].

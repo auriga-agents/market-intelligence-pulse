@@ -44,9 +44,9 @@
   reliability_tier: primary_official
 - id: S-2026-07-06-705
   publisher: Investing.com
-  title: "Copper Futures Historical Data (front-month continuation; rows Jul 06 and Jul 03, 2026)"
+  title: "Copper Futures Historical Data (front-month continuation; row Jul 06, 2026; vendor day-change base = Sunday Jul 05 Globex row)"
   url: https://www.investing.com/commodities/copper-historical-data
-  accessed_at: 2026-07-07T09:31:00Z
+  accessed_at: 2026-07-07T12:18:00Z
   source_type: market_data_history
   retrieval_method: firecrawl_scrape
   mutable: true
@@ -56,7 +56,7 @@
   publisher: Investing.com
   title: "Natural Gas Futures Historical Data (front-month continuation; rows Jul 06 and Jul 02, 2026)"
   url: https://www.investing.com/commodities/natural-gas-historical-data
-  accessed_at: 2026-07-07T09:33:00Z
+  accessed_at: 2026-07-07T12:18:00Z
   source_type: market_data_history
   retrieval_method: firecrawl_scrape
   mutable: true

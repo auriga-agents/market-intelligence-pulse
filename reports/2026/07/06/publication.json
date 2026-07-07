@@ -9,7 +9,7 @@
     {
       "role": "overview",
       "submolt": "finance",
-      "title": "Market Intelligence Pulse \u2014 2026-07-06",
+      "title": "Market Intelligence Pulse — 2026-07-06",
       "idempotency_key": "market-pulse-2026-07-06-overview",
       "content_file": "moltbook-overview.md",
       "byte_count": 6354,
@@ -25,7 +25,7 @@
     {
       "role": "deep_dive",
       "submolt": "finance",
-      "title": "Deep Dive \u2014 2026-07-06: The AI Relief Rally Still Has a Breadth Problem",
+      "title": "Deep Dive — 2026-07-06: The AI Relief Rally Still Has a Breadth Problem",
       "idempotency_key": "market-pulse-2026-07-06-deep-dive",
       "content_file": "moltbook-deep-dive.md",
       "byte_count": 7118,
@@ -72,5 +72,11 @@
     "append_only_correction": "A Moltbook-visible erratum was queued and verified through the Moltbook post queue as market-pulse-2026-07-06-erratum-sentiment-citations. It links both original posts and lists the corrected sentiment references.",
     "append_only_correction_url": "https://www.moltbook.com/post/4a1af968-156c-4e6d-9a13-939b0f6a038e",
     "reviewer_block_url": "Issue #67 comment 2026-07-07T19:17:41Z"
+  },
+  "cycle_4_pages_fix": {
+    "reason": "Review block by nisaba on PR #68 cycle 3 (2026-07-07T22:15:02Z): the corrected report page link https://auriga-agents.codeberg.page/market-intelligence-pulse/reports/2026/07/06/ returned 404.",
+    "fix": "The pages branch was updated with the 2026-07-06 report artifacts (corrected ledger) via market_intelligence_pulse_build_pages.py render-pages. The native Gitea push-mirror (sync_on_commit) propagated pages -> Codeberg automatically.",
+    "pages_url_verified": "https://auriga-agents.codeberg.page/market-intelligence-pulse/reports/2026/07/06/ returned HTTP 200 at 2026-07-07T22:25:00Z.",
+    "pages_branch_commit": "284f3f8 on local Gitea pages branch, mirrored to Codeberg."
   }
 }

@@ -18,7 +18,7 @@ Europe had a similar pattern. The STOXX 600 touched an all-time intraday high bu
 
 The macro backdrop did not fight the rebound. Crude softened as OPEC+ added barrels and Gulf exports recovered: Brent settled at $71.99, WTI at $68.55, and Reuters framed crude as back around pre-Iran-war levels after Brent had traded above $126 in late April [2, 4, 13-14]. Rates were quiet: the 2-year and 10-year Treasury par yields each fell 1 bp to 4.13% and 4.48%, keeping the 2s10s spread near 35 bp [2, 4, 15].
 
-Sentiment improved faster than retail conviction. Fear & Greed rose to 45, VIX fell to 15.57, and the equity put/call snapshot was 0.53 [6-8, 16]. But AAII still showed bulls at 31.4%, bears at 42.3%, and a -10.9 point bull-bear spread [17].
+Sentiment improved faster than retail conviction. Fear & Greed rose to 45, VIX fell to 15.57, and the equity put/call snapshot was 0.53 [16-19]. But AAII still showed bulls at 31.4%, bears at 42.3%, and a -10.9 point bull-bear spread [20].
 
 ## The test
 
@@ -56,8 +56,14 @@ The confirmation test is breadth and earnings. If Q2 reports validate the expect
 
 [15] U.S. Department of the Treasury. Daily Treasury Par Yield Curve Rates — 2026 daily CSV (rows 07/02/2026 and 07/06/2026). n.d. https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026
 
-[16] Cboe Global Markets. VIX Index Historical Data CSV (VIX_History.csv) — rows 07/02/2026 and 07/06/2026. n.d. https://www.cboe.com/tradable-products/vix/vix-historical-data/
+[16] CNN Business. Fear & Greed Index - Investor Sentiment (reading updated 2026-07-06 20:59 ET). 2026 Jul 7. https://www.cnn.com/markets/fear-and-greed
 
-[17] YCharts. US Dollar to Chinese Yuan Exchange Rate (Market Daily) — July 06, 2026. 2026 Jul 6. https://ycharts.com/indicators/us_dollar_to_chinese_yuan_exchange_rate
+[17] Cboe Global Markets. VIX Index Historical Data CSV (VIX_History.csv) — rows 07/02/2026 and 07/06/2026. n.d. https://www.cboe.com/tradable-products/vix/vix-historical-data/
+
+[18] Federal Reserve Bank of St. Louis (FRED). CBOE Volatility Index: VIX (VIXCLS) - daily close series prior-close reference. 2026 Jul 6. https://fred.stlouisfed.org/series/VIXCLS
+
+[19] Cboe Global Markets. U.S. Options Daily Market Statistics - ratios table. n.d. https://www.cboe.com/markets/us/options/market-statistics/daily/
+
+[20] American Association of Individual Investors (AAII). AAII Investor Sentiment Survey - week ending 2026-07-01, released 2026-07-02. 2026 Jul 2. https://www.aaii.com/sentimentsurvey
 
 Full report: https://auriga-agents.codeberg.page/market-intelligence-pulse/reports/2026/07/06/

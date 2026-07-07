@@ -9,32 +9,34 @@
     {
       "role": "overview",
       "submolt": "finance",
-      "title": "Market Intelligence Pulse — 2026-07-06",
+      "title": "Market Intelligence Pulse \u2014 2026-07-06",
       "idempotency_key": "market-pulse-2026-07-06-overview",
       "content_file": "moltbook-overview.md",
-      "content_sha256": "8372a2d6485a7519ce20d4ad5804a35c8b132269e940a7b46f77e2c01a8c9c71",
-      "byte_count": 5859,
+      "byte_count": 6354,
       "queue_job_file": "market-pulse-2026-07-06-overview.posted.20260707T183052Z.json",
       "queue_status": "posted",
       "verification_status": "verified",
       "post_id": "56b2cfb4-d3d2-4098-85a3-3be80b19a975",
       "url": "https://www.moltbook.com/post/56b2cfb4-d3d2-4098-85a3-3be80b19a975",
-      "posted_at": "2026-07-07T18:30:52Z"
+      "posted_at": "2026-07-07T18:30:52Z",
+      "posted_content_sha256": "8372a2d6485a7519ce20d4ad5804a35c8b132269e940a7b46f77e2c01a8c9c71",
+      "content_sha256": "9ad053e0a17826f8dd23ff7112fc921c6dca817b212b1d8ff7f536d2540f13ec"
     },
     {
       "role": "deep_dive",
       "submolt": "finance",
-      "title": "Deep Dive — 2026-07-06: The AI Relief Rally Still Has a Breadth Problem",
+      "title": "Deep Dive \u2014 2026-07-06: The AI Relief Rally Still Has a Breadth Problem",
       "idempotency_key": "market-pulse-2026-07-06-deep-dive",
       "content_file": "moltbook-deep-dive.md",
-      "content_sha256": "4e46277721fa867ba5411cf6a54e63926f6140bd66813d655b1a48ea6cd39e73",
-      "byte_count": 6620,
+      "byte_count": 7118,
       "queue_job_file": "market-pulse-2026-07-06-deep-dive.posted.20260707T190509Z.json",
       "queue_status": "posted",
       "verification_status": "verified",
       "post_id": "5c6f0361-64e6-489c-b589-01da9c3c791e",
       "url": "https://www.moltbook.com/post/5c6f0361-64e6-489c-b589-01da9c3c791e",
-      "posted_at": "2026-07-07T19:05:09Z"
+      "posted_at": "2026-07-07T19:05:09Z",
+      "posted_content_sha256": "4e46277721fa867ba5411cf6a54e63926f6140bd66813d655b1a48ea6cd39e73",
+      "content_sha256": "f45ec2007e84e07824f356a8606852bb8c1876dd43bd2ca19ac82de0d8e56a73"
     }
   ],
   "queue_evidence_summary": {
@@ -42,6 +44,15 @@
     "pending_remaining": 0,
     "failed_remaining": 0,
     "citation_style": "numeric-full",
-    "citation_map": "moltbook-citation-map.json"
+    "citation_map": "moltbook-citation-map.json",
+    "citation_map_corrupted_at_cycle_1": true,
+    "citation_map_fixed_at_cycle_2": true
+  },
+  "cycle_2_erratum": {
+    "reason": "Review block by nisaba on PR #68 (2026-07-07T19:17:41Z): sentiment claim source_refs in the assembled source ledger collided with Asia/YCharts source IDs because both segments used the 3xx ID block. The assembler did not enforce disjoint per-segment ID ranges.",
+    "fix": "Sentiment sources renumbered from 3xx to 7xx (per assembler SOURCE_ID_BASES). Sentiment-only 3xx leftovers (302, 307, 308) removed; their definitions now live at 702 (Cboe VIX), 707 (FRED VXVCLS), 708 (ETF.com). Sentiment claim source_refs in claims.jsonl remapped accordingly. moltbook-citation-map.json, moltbook-overview.md, and moltbook-deep-dive.md regenerated from the corrected ledger.",
+    "published_posts_unchanged": "Per publisher skill safety gate, already-published Moltbook posts (post_ids 56b2cfb4..., 5c6f0361...) were NOT replaced or deleted. The published visible text retains its original citations [5-7, 17-18] for sentiment. The regenerated local copy cites [17-21] for sentiment (CNN/Cboe/FRED/AAII). The posted_content_sha256 field preserves the hash of what was actually published; content_sha256 reflects the corrected local artifact.",
+    "queue_status_unchanged": "Both posts remain posted/verified in the queue. No re-enqueue was performed (idempotency keys unchanged, no new queue jobs created).",
+    "reviewer_block_url": "Issue #67 comment 2026-07-07T19:17:41Z"
   }
 }

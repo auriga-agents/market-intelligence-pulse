@@ -1,0 +1,67 @@
+# Sentiment segment sources for Market Intelligence Pulse 2026-07-06.
+# Real, source-backed entries collected 2026-07-07 for the 2026-07-06 US
+# trading session.
+- id: S-2026-07-06-1
+  publisher: CNN Business
+  title: "Fear & Greed Index - Investor Sentiment (reading updated 2026-07-06 20:59:49 ET)"
+  url: https://www.cnn.com/markets/fear-and-greed
+  accessed_at: 2026-07-07T10:03:00Z
+  published_at: 2026-07-07T00:59:49Z
+  source_type: sentiment_index
+  retrieval_method: firecrawl_search
+  mutable: true
+  paywall: false
+  reliability_tier: sentiment_index
+- id: S-2026-07-06-2
+  publisher: Cboe Global Markets
+  title: "VIX daily price history CSV - 2026-07-06 close"
+  url: https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv
+  accessed_at: 2026-07-07T10:05:00Z
+  source_type: official_close
+  retrieval_method: web_fetch
+  mutable: true
+  paywall: false
+  reliability_tier: primary_official
+- id: S-2026-07-06-3
+  publisher: Cboe Global Markets
+  title: "VIX futures market data table - July and August 2026 settlements"
+  url: https://www.cboe.com/tradable-products/vix/vix-futures/
+  accessed_at: 2026-07-07T10:04:24Z
+  source_type: official_futures_table
+  retrieval_method: web_fetch
+  mutable: true
+  paywall: false
+  reliability_tier: primary_official
+- id: S-2026-07-06-4
+  publisher: YCharts (via Cboe Daily Market Statistics)
+  title: "Cboe Equity Put/Call Ratio - public daily feed lag check"
+  url: https://ycharts.com/indicators/cboe_equity_put_call_ratio
+  accessed_at: 2026-07-07T10:03:00Z
+  published_at: 2026-07-03T02:22:00Z
+  source_type: options_positioning
+  retrieval_method: firecrawl_search
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_aggregator
+- id: S-2026-07-06-5
+  publisher: American Association of Individual Investors (AAII)
+  title: "AAII Investor Sentiment Survey - week ending 2026-07-01, released 2026-07-02"
+  url: https://www.aaii.com/sentimentsurvey
+  accessed_at: 2026-07-07T10:04:27Z
+  published_at: 2026-07-02T11:00:00Z
+  source_type: survey
+  retrieval_method: firecrawl_search
+  mutable: true
+  paywall: false
+  reliability_tier: primary_official
+- id: S-2026-07-06-6
+  publisher: ETF.com
+  title: "Daily ETF Flows: TLT Takes In $629M - flows for 2026-06-26, published 2026-06-29"
+  url: https://www.etf.com/sections/daily-etf-flows/daily-etf-flows-tlt-takes-629m
+  accessed_at: 2026-07-07T10:04:29Z
+  published_at: 2026-06-29T10:00:00Z
+  source_type: fund_flows_daily_lagged
+  retrieval_method: web_fetch
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_aggregator

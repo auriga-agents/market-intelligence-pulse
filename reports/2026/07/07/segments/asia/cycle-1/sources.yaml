@@ -1,0 +1,117 @@
+# Asia segment sources for Market Intelligence Pulse 2026-07-07.
+# Real, source-backed entries collected 2026-07-08 for the 2026-07-07
+# Asian trading session (Tuesday). Asia segment uses the 3xx id block.
+- id: S-2026-07-07-301
+  publisher: TradingEconomics
+  title: "Japan Stock Market Index (JP225) - July 7, 2026 Nikkei close note and component table"
+  url: https://tradingeconomics.com/japan/stock-market
+  accessed_at: 2026-07-08T12:15:00Z
+  source_type: market_data_aggregator
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_aggregator
+- id: S-2026-07-07-302
+  publisher: TradingEconomics
+  title: "China Shanghai Composite Stock Market Index - July 7, 2026 close note and component table"
+  url: https://tradingeconomics.com/china/stock-market
+  accessed_at: 2026-07-08T12:18:00Z
+  source_type: market_data_aggregator
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_aggregator
+- id: S-2026-07-07-303
+  publisher: TradingEconomics
+  title: "Hong Kong Stock Market Index (HK50) - July 7, 2026 Hang Seng close note"
+  url: https://tradingeconomics.com/hong-kong/stock-market
+  accessed_at: 2026-07-08T12:22:00Z
+  source_type: market_data_aggregator
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_aggregator
+- id: S-2026-07-07-304
+  publisher: TradingEconomics
+  title: "South Korea Stock Market (KOSPI) - July 8 close note with prior-session (July 7) derivation"
+  url: https://tradingeconomics.com/south-korea/stock-market
+  accessed_at: 2026-07-08T12:28:00Z
+  source_type: market_data_aggregator
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_aggregator
+- id: S-2026-07-07-305
+  publisher: The Star (Malaysia) / Reuters wire
+  title: "S.Korea's KOSPI tumbles 8%, triggering circuit breakers for sixth time this year"
+  url: https://www.thestar.com.my/business/business-news/2026/07/07/skorea039s-kospi-tumbles-8-triggering-circuit-breakers-for-sixth-time-this-year
+  accessed_at: 2026-07-08T12:30:00Z
+  published_at: 2026-07-07T05:46:00Z
+  source_type: wire_wrap
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_wire
+- id: S-2026-07-07-306
+  publisher: Reuters
+  title: "Tech stocks slide on AI valuation doubts; oil jumps after Middle East attacks"
+  url: https://www.reuters.com/world/china/global-markets-global-markets-2026-07-07/
+  accessed_at: 2026-07-08T12:32:00Z
+  published_at: 2026-07-08T07:05:00Z
+  source_type: wire_wrap
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_wire
+- id: S-2026-07-07-307
+  publisher: Reuters (via US News)
+  title: "Morning Bid: Samsung Boom, Market Gloom"
+  url: https://money.usnews.com/investing/news/articles/2026-07-07/morning-bid-samsung-boom-market-gloom
+  accessed_at: 2026-07-08T12:10:00Z
+  published_at: 2026-07-07T06:00:00Z
+  source_type: market_wrap
+  retrieval_method: firecrawl_search
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_wire
+- id: S-2026-07-07-308
+  publisher: MTFX Group
+  title: "USD to JPY Historical Exchange Rates - July 7, 2026"
+  url: https://www.mtfxgroup.com/tools/historical-currency-exchange-rates/usd-to-jpy-rate/
+  accessed_at: 2026-07-08T12:08:00Z
+  source_type: historical_price_series
+  retrieval_method: firecrawl_search
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_structured
+- id: S-2026-07-07-309
+  publisher: OFX
+  title: "USD to CNY Historical Exchange Rate - July 7, 2026"
+  url: https://www.ofx.com/en-us/forex-news/historical-exchange-rates/usd/cny/
+  accessed_at: 2026-07-08T12:09:00Z
+  source_type: historical_price_series
+  retrieval_method: firecrawl_search
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_structured
+- id: S-2026-07-07-310
+  publisher: BBC News
+  title: "Japan raises interest rate to highest for 31 years - BoJ policy rate to 1%"
+  url: https://www.bbc.com/news/articles/cjdgl213dpzo
+  accessed_at: 2026-07-08T12:35:00Z
+  source_type: central_bank_policy
+  retrieval_method: firecrawl_search
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_wire
+- id: S-2026-07-07-311
+  publisher: Reuters
+  title: "Some Bank of Japan members call for faster rate hikes, June summary shows"
+  url: https://www.reuters.com/world/asia-pacific/some-boj-called-further-rate-hikes-june-summary-shows-2026-06-24/
+  accessed_at: 2026-07-08T12:36:00Z
+  published_at: 2026-06-24T06:00:00Z
+  source_type: central_bank_policy
+  retrieval_method: firecrawl_search
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_wire

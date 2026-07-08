@@ -756,12 +756,12 @@
     "errors": [],
     "fits_hard_limit": true,
     "fits_safe_limit": true,
-    "generated_at": "2026-07-07T20:01:09Z",
+    "generated_at": "2026-07-08T04:24:00Z",
     "limits": {
       "hard_post_json_body_bytes": 8191,
       "safe_post_json_body_bytes": 7600
     },
-    "post_json_body_bytes": 7330,
+    "post_json_body_bytes": 7335,
     "reference_count": 20,
     "references": [
       {
@@ -1058,7 +1058,7 @@
     "title": "Deep Dive — 2026-07-06: The AI Relief Rally Still Has a Breadth Problem",
     "warnings": []
   },
-  "generated_at": "2026-07-07T20:01:09Z",
+  "generated_at": "2026-07-08T04:24:00Z",
   "overview": {
     "citation_group_count": 9,
     "claim_map": {
@@ -1668,12 +1668,12 @@
     "errors": [],
     "fits_hard_limit": true,
     "fits_safe_limit": true,
-    "generated_at": "2026-07-07T20:01:09Z",
+    "generated_at": "2026-07-08T04:24:00Z",
     "limits": {
       "hard_post_json_body_bytes": 8191,
       "safe_post_json_body_bytes": 7600
     },
-    "post_json_body_bytes": 6521,
+    "post_json_body_bytes": 6526,
     "reference_count": 21,
     "references": [
       {

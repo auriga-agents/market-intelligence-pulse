@@ -8,7 +8,7 @@ Monday's tape repaired the prior week's semiconductor shock, but it did not broa
 
 Under the index gains, the risk signal was selective. Decliners outnumbered advancers inside the S&P 500 by 1.3-to-1, and US exchange volume was light at 16.8 billion shares versus a 23.4 billion 20-day average [C-2026-07-06-US-BREADTH-SPX, C-2026-07-06-US-VOLUME]. Europe showed the same late-cycle shape: the STOXX 600 touched an all-time intraday high but closed down 0.35%, while Germany's DAX set a record close on stronger industrial orders [C-2026-07-06-EU-STOXX600, C-2026-07-06-EU-DAX, C-2026-07-06-EU-DE-ORDERS-MAY]. Asia was mixed rather than uniformly risk-on, with Hong Kong up 1.1%, mainland growth boards lower, and Korea still soft around SK Hynix and AI-chip positioning [C-2026-07-06-ASIA-HANGSENG, C-2026-07-06-ASIA-CHINEXT, C-2026-07-06-ASIA-KOSPI, C-2026-07-06-ASIA-SKHYNIX-ADR].
 
-Macro was quieter and more constructive at the margin. Crude kept bleeding war premium as OPEC+ added barrels and Gulf exports recovered, with Brent settling at $71.99 and WTI at $68.55, both down 0.2% [C-2026-07-06-MACRO-BRENT, C-2026-07-06-MACRO-WTI, C-2026-07-06-MACRO-OPEC-SUPPLY]. Treasuries barely moved — the 2-year and 10-year par yields each fell 1 bp to 4.13% and 4.48% — while the dollar index was essentially flat around 100.85-100.86 [C-2026-07-06-MACRO-UST2Y, C-2026-07-06-MACRO-UST10Y, C-2026-07-06-MACRO-DXY-YAHOO, C-2026-07-06-MACRO-DXY-REUTERS]. Sentiment improved: Fear & Greed rose to 45, VIX fell to 15.57, and options ratios stayed call-heavy, even as the latest AAII survey still showed a -10.9 point bull-bear spread [C-2026-07-06-SENT-FEAR-GREED, C-2026-07-06-SENT-VIX, C-2026-07-06-SENT-CBOE-EQUITY-PUTCALL, C-2026-07-06-SENT-AAII-SPREAD].
+Macro was quieter and more constructive at the margin. Crude kept bleeding war premium as OPEC+ added barrels and Gulf exports recovered, with Brent settling at $71.99 and WTI at $68.55, both down 0.2% [C-2026-07-06-MACRO-BRENT, C-2026-07-06-MACRO-WTI, C-2026-07-06-MACRO-OPEC-SUPPLY]. Treasuries barely moved — the 2-year and 10-year par yields each fell 1 bp to 4.13% and 4.48% — while the dollar index was essentially flat around 100.85-100.86 [C-2026-07-06-MACRO-UST2Y, C-2026-07-06-MACRO-UST10Y, C-2026-07-06-MACRO-DXY-YAHOO, C-2026-07-06-MACRO-DXY-REUTERS]. Sentiment improved: Fear & Greed rose to 44.0286, VIX fell to 15.57, and options ratios stayed call-heavy, even as the latest AAII survey still showed a -10.9 point bull-bear spread [C-2026-07-06-SENT-FEAR-GREED, C-2026-07-06-SENT-VIX, C-2026-07-06-SENT-CBOE-EQUITY-PUTCALL, C-2026-07-06-SENT-AAII-SPREAD].
 
 ## United States
 
@@ -42,7 +42,7 @@ The dollar was steady: Reuters quoted DXY at 100.86 and Yahoo's daily row put it
 
 ## Sentiment and positioning
 
-Fast sentiment improved. CNN Fear & Greed printed 45, up 2 points on the day and 15 points on the week, shifting from fear toward neutral [C-2026-07-06-SENT-FEAR-GREED, C-2026-07-06-SENT-FEAR-GREED-DAY, C-2026-07-06-SENT-FEAR-GREED-WEEK]. VIX closed at 15.57, down 0.58 points from the prior US session, and Cboe's equity put/call snapshot was 0.53, consistent with call-heavy positioning [C-2026-07-06-SENT-VIX, C-2026-07-06-SENT-VIX-CHANGE, C-2026-07-06-SENT-CBOE-EQUITY-PUTCALL].
+Fast sentiment improved. CNN Fear & Greed printed 44.0286, up 1.0286 points on the day and 13.5714 points on the week, improving within fear [C-2026-07-06-SENT-FEAR-GREED, C-2026-07-06-SENT-FEAR-GREED-DAY, C-2026-07-06-SENT-FEAR-GREED-WEEK]. VIX closed at 15.57, down 0.58 points from the prior US session, and Cboe's equity put/call snapshot was 0.53, consistent with call-heavy positioning [C-2026-07-06-SENT-VIX, C-2026-07-06-SENT-VIX-CHANGE, C-2026-07-06-SENT-CBOE-EQUITY-PUTCALL].
 
 The slower retail survey did not yet confirm the rebound. AAII bullish sentiment was 31.4%, bearish sentiment was 42.3%, and the bull-bear spread stood at -10.9 percentage points for the survey week ending July 1 [C-2026-07-06-SENT-AAII-BULL, C-2026-07-06-SENT-AAII-BEAR, C-2026-07-06-SENT-AAII-SPREAD]. The fresh term-structure gap matters too: no July 6 3-month-volatility close was asserted; the latest available FRED VXVCLS context was July 2 at 19.04 [C-2026-07-06-SENT-VXV-PRIOR].
 
@@ -68,7 +68,7 @@ The slower retail survey did not yet confirm the rebound. AAII bullish sentiment
 | Gold futures | $4,167.50 | +1.0% | US futures settlement [C-2026-07-06-MACRO-GOLD] |
 | Bitcoin | $63,995.02 | +0.7% vs July 5 | Yahoo daily row [C-2026-07-06-MACRO-BTC] |
 | VIX | 15.57 | -0.58 pts | Cboe close [C-2026-07-06-SENT-VIX] |
-| CNN Fear & Greed | 45 | +2 pts | neutral [C-2026-07-06-SENT-FEAR-GREED] |
+| CNN Fear & Greed | 44.0286 | +1.0286 pts | fear [C-2026-07-06-SENT-FEAR-GREED] |
 
 ## Data gaps and vendor discrepancies
 

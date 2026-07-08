@@ -8,7 +8,7 @@ Monday's post-holiday session repaired the semiconductor shock, but only narrowl
 
 **Macro was calmer because energy softened.** Brent settled at $71.99 and WTI at $68.55, both down 0.2%, as OPEC+ added barrels and Gulf exports recovered [3-4, 13-14]. Treasuries and the dollar barely moved: the US 2-year and 10-year par yields each fell 1 bp to 4.13% and 4.48%, while DXY sat around 100.85-100.86 [3-4, 14-16].
 
-**Sentiment is better, not broad.** Fear & Greed rose to 45, VIX fell to 15.57, and Cboe's equity put/call snapshot was 0.53, but the latest AAII survey still had bulls at 31.4%, bears at 42.3%, and a -10.9 point bull-bear spread [17-21]. The read: calm has returned to prices faster than conviction has returned to the crowd. Watch whether Q2 earnings broaden the AI bid, or whether thin-volume leadership turns Monday's rebound into another crowded-trade head fake.
+**Sentiment is better, not broad.** Fear & Greed rose to 44.0286, VIX fell to 15.57, and Cboe's equity put/call snapshot was 0.53, but the latest AAII survey still had bulls at 31.4%, bears at 42.3%, and a -10.9 point bull-bear spread [17-21]. The read: calm has returned to prices faster than conviction has returned to the crowd. Watch whether Q2 earnings broaden the AI bid, or whether thin-volume leadership turns Monday's rebound into another crowded-trade head fake.
 
 ## References
 

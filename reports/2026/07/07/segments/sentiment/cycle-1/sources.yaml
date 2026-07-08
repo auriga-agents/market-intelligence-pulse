@@ -1,0 +1,57 @@
+# Sentiment segment sources for Market Intelligence Pulse 2026-07-07.
+# Real, source-backed entries collected 2026-07-08/09 for the 2026-07-07 US
+# trading session. Sentiment segment uses the 3xx id block.
+- id: S-2026-07-07-301
+  publisher: CNN Business
+  title: "Fear & Greed Index - Investor Sentiment (previous-close reading for 2026-07-07 session)"
+  url: https://www.cnn.com/markets/fear-and-greed
+  canonical_url: https://edition.cnn.com/markets/fear-and-greed
+  accessed_at: 2026-07-08T22:05:00Z
+  published_at: 2026-07-08T00:59:00Z
+  source_type: sentiment_index
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: sentiment_index
+- id: S-2026-07-07-302
+  publisher: Cboe Global Markets
+  title: "VIX Index Historical Data CSV (VIX_History.csv) - rows 07/06/2026 and 07/07/2026"
+  url: https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv
+  canonical_url: https://www.cboe.com/tradable-products/vix/vix-historical-data/
+  accessed_at: 2026-07-08T22:10:00Z
+  source_type: official_close_series
+  retrieval_method: curl
+  mutable: true
+  paywall: false
+  reliability_tier: primary_official
+- id: S-2026-07-07-303
+  publisher: Cboe Global Markets
+  title: "U.S. Options Daily Market Statistics - ratios table"
+  url: https://www.cboe.com/markets/us/options/market-statistics/daily/
+  accessed_at: 2026-07-08T22:08:00Z
+  source_type: official_market_statistics
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: primary_official
+- id: S-2026-07-07-304
+  publisher: American Association of Individual Investors (AAII)
+  title: "AAII Investor Sentiment Survey - week ending 2026-07-01, released 2026-07-02"
+  url: https://www.aaii.com/sentimentsurvey
+  accessed_at: 2026-07-08T22:07:00Z
+  published_at: 2026-07-02T11:00:00Z
+  source_type: survey
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: primary_official
+- id: S-2026-07-07-305
+  publisher: ETF.com
+  title: "ETF.com Daily ETF Flows section index - no dated 2026-07-07 per-ticker article available"
+  url: https://www.etf.com/sections/daily-etf-flows
+  accessed_at: 2026-07-08T22:09:00Z
+  source_type: fund_flows_search_surface
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_aggregator

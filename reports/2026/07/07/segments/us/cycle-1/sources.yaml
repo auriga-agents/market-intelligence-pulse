@@ -1,0 +1,78 @@
+# US segment sources for Market Intelligence Pulse 2026-07-07.
+# Real, source-backed entries collected 2026-07-08 for the 2026-07-07 US
+# trading session. US segment uses the 1xx id block.
+- id: S-2026-07-07-101
+  publisher: Associated Press
+  title: "How major US stock indexes fared Tuesday 7/7/2026"
+  url: https://www.king5.com/article/syndication/associatedpress/how-major-us-stock-indexes-fared-tuesday-772026/616-062ec680-35ca-44d7-8cd8-f5046367d556
+  accessed_at: 2026-07-08T09:10:00Z
+  published_at: 2026-07-07T20:25:05Z
+  source_type: wire_market_table
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_wire
+- id: S-2026-07-07-102
+  publisher: Investopedia
+  title: "Markets News, July 7, 2026: Major Indexes Close Lower, Chip Stocks Drop; Oil Prices Jump"
+  url: https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-07072026-12013187
+  accessed_at: 2026-07-08T09:08:00Z
+  published_at: 2026-07-07T20:00:00Z
+  source_type: market_wrap
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_aggregator
+- id: S-2026-07-07-103
+  publisher: CNBC
+  title: "Stock market today: Live updates, July 7-8 2026"
+  url: https://www.cnbc.com/2026/07/07/stock-market-today-live-updates.html
+  accessed_at: 2026-07-08T09:08:00Z
+  published_at: 2026-07-08T08:00:00Z
+  source_type: live_market_wrap
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_aggregator
+- id: S-2026-07-07-104
+  publisher: Nasdaq OMX
+  title: "NASDAQ-100 (NDX) Index History - 2026-07-07 row"
+  url: https://indexes.nasdaqomx.com/Index/History/NDX
+  accessed_at: 2026-07-08T09:17:00Z
+  source_type: official_index_close
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: primary_official
+- id: S-2026-07-07-105
+  publisher: Cboe Global Markets
+  title: "VIX Index Historical Data CSV (VIX_History.csv) - rows 07/06/2026 and 07/07/2026"
+  url: https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv
+  canonical_url: https://www.cboe.com/tradable-products/vix/vix-historical-data/
+  accessed_at: 2026-07-08T09:09:00Z
+  source_type: official_close_series
+  retrieval_method: curl
+  mutable: true
+  paywall: false
+  reliability_tier: primary_official
+- id: S-2026-07-07-106
+  publisher: U.S. Department of the Treasury
+  title: "Daily Treasury Par Yield Curve Rates - 2026 daily CSV (rows 07/06/2026 and 07/07/2026)"
+  url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv
+  canonical_url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026
+  accessed_at: 2026-07-08T09:07:00Z
+  source_type: official_data
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: primary_official
+- id: S-2026-07-07-107
+  publisher: Yahoo Finance
+  title: "Russell 2000 Index (^RUT) Historical Data - rows 2026-07-06 and 2026-07-07"
+  url: https://finance.yahoo.com/quote/%5ERUT/history/
+  accessed_at: 2026-07-08T09:15:00Z
+  source_type: index_close_series
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_aggregator

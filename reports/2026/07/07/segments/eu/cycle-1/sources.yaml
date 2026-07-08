@@ -1,0 +1,94 @@
+# EU segment sources for Market Intelligence Pulse 2026-07-07.
+# Real, source-backed entries collected 2026-07-08 for the 2026-07-07
+# European trading session. EU segment uses the 2xx id block.
+- id: S-2026-07-07-201
+  publisher: TradingEconomics
+  title: "Euro Area Stock Market Index (EU50) - July 7, 2026 AI trade reversal and STOXX/Euro STOXX close notes"
+  url: https://tradingeconomics.com/euro-area/stock-market
+  accessed_at: 2026-07-08T09:55:00Z
+  source_type: market_data_aggregator
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_aggregator
+- id: S-2026-07-07-202
+  publisher: TradingEconomics
+  title: "Germany Stock Market Index (DE40) - July 7, 2026 DAX close and component table"
+  url: https://tradingeconomics.com/germany/stock-market
+  accessed_at: 2026-07-08T09:42:00Z
+  source_type: market_data_aggregator
+  retrieval_method: firecrawl_search
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_aggregator
+- id: S-2026-07-07-203
+  publisher: TradingEconomics
+  title: "United Kingdom Stock Market Index (GB100) - July 7, 2026 FTSE close and component table"
+  url: https://tradingeconomics.com/united-kingdom/stock-market
+  accessed_at: 2026-07-08T09:49:00Z
+  source_type: market_data_aggregator
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_aggregator
+- id: S-2026-07-07-204
+  publisher: TradingEconomics
+  title: "France Stock Market Index (FR40) - July 7, 2026 CAC close and component table"
+  url: https://tradingeconomics.com/france/stock-market
+  accessed_at: 2026-07-08T09:49:00Z
+  source_type: market_data_aggregator
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_aggregator
+- id: S-2026-07-07-205
+  publisher: Investing.com
+  title: "Germany 10-Year Bond Yield Historical Data (rows Jul 07 and Jul 06, 2026)"
+  url: https://www.investing.com/rates-bonds/germany-10-year-bond-yield-historical-data
+  accessed_at: 2026-07-08T09:44:00Z
+  source_type: market_data_history
+  retrieval_method: firecrawl_search
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_aggregator
+- id: S-2026-07-07-206
+  publisher: TradingEconomics
+  title: "Germany 10-Year Bond Yield - July 7, 2026 Bund-yield narrative"
+  url: https://tradingeconomics.com/germany/government-bond-yield
+  accessed_at: 2026-07-08T09:55:00Z
+  source_type: market_data_aggregator
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_aggregator
+- id: S-2026-07-07-207
+  publisher: European Central Bank
+  title: "Key ECB interest rates (effective 17 Jun. 2026)"
+  url: https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html
+  canonical_url: https://data.ecb.europa.eu/data/data-categories/ecbeurosystem-policy-and-exchange-rates/official-interest-rates
+  accessed_at: 2026-07-08T09:55:00Z
+  source_type: official_data
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: primary_official
+- id: S-2026-07-07-208
+  publisher: TradingEconomics
+  title: "Euro US Dollar Exchange Rate - July 7, 2026 euro and ECB-pricing narrative"
+  url: https://tradingeconomics.com/euro-area/currency
+  accessed_at: 2026-07-08T09:49:00Z
+  source_type: market_data_aggregator
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_aggregator
+- id: S-2026-07-07-209
+  publisher: Reuters
+  title: "European shares flat as gains in consumer stocks offset tech weakness (2026-07-07)"
+  url: https://www.reuters.com/markets/europe/european-shares-flat-ai-caution-prevails-focus-defence-stocks-2026-07-07/
+  accessed_at: 2026-07-08T09:58:00Z
+  source_type: wire_market_wrap
+  retrieval_method: firecrawl_search
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_wire

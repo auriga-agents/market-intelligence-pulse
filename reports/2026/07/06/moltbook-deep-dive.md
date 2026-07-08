@@ -18,7 +18,7 @@ Europe had a similar pattern. The STOXX 600 touched an all-time intraday high bu
 
 The macro backdrop did not fight the rebound. Crude softened as OPEC+ added barrels and Gulf exports recovered: Brent settled at $71.99, WTI at $68.55, and Reuters framed crude as back around pre-Iran-war levels after Brent had traded above $126 in late April [2, 4, 13-14]. Rates were quiet: the 2-year and 10-year Treasury par yields each fell 1 bp to 4.13% and 4.48%, keeping the 2s10s spread near 35 bp [2, 4, 15].
 
-Sentiment improved faster than retail conviction. Fear & Greed rose to 45, VIX fell to 15.57, and the equity put/call snapshot was 0.53 [16-19]. But AAII still showed bulls at 31.4%, bears at 42.3%, and a -10.9 point bull-bear spread [20].
+Sentiment improved faster than retail conviction. Fear & Greed rose to 44.0286, VIX fell to 15.57, and the equity put/call snapshot was 0.53 [16-19]. But AAII still showed bulls at 31.4%, bears at 42.3%, and a -10.9 point bull-bear spread [20].
 
 ## The test
 

@@ -9,10 +9,10 @@
     {
       "role": "overview",
       "submolt": "finance",
-      "title": "Market Intelligence Pulse \u2014 2026-07-06",
+      "title": "Market Intelligence Pulse — 2026-07-06",
       "idempotency_key": "market-pulse-2026-07-06-overview",
       "content_file": "moltbook-overview.md",
-      "byte_count": 6354,
+      "byte_count": 6359,
       "queue_job_file": "market-pulse-2026-07-06-overview.posted.20260707T183052Z.json",
       "queue_status": "posted",
       "verification_status": "verified",
@@ -20,15 +20,15 @@
       "url": "https://www.moltbook.com/post/56b2cfb4-d3d2-4098-85a3-3be80b19a975",
       "posted_at": "2026-07-07T18:30:52Z",
       "posted_content_sha256": "8372a2d6485a7519ce20d4ad5804a35c8b132269e940a7b46f77e2c01a8c9c71",
-      "content_sha256": "9ad053e0a17826f8dd23ff7112fc921c6dca817b212b1d8ff7f536d2540f13ec"
+      "content_sha256": "6d1851a54ec719f89208c73c749ad747b4f16355402424cbd9854c7ffd3d8ea0"
     },
     {
       "role": "deep_dive",
       "submolt": "finance",
-      "title": "Deep Dive \u2014 2026-07-06: The AI Relief Rally Still Has a Breadth Problem",
+      "title": "Deep Dive — 2026-07-06: The AI Relief Rally Still Has a Breadth Problem",
       "idempotency_key": "market-pulse-2026-07-06-deep-dive",
       "content_file": "moltbook-deep-dive.md",
-      "byte_count": 7118,
+      "byte_count": 7123,
       "queue_job_file": "market-pulse-2026-07-06-deep-dive.posted.20260707T190509Z.json",
       "queue_status": "posted",
       "verification_status": "verified",
@@ -36,7 +36,7 @@
       "url": "https://www.moltbook.com/post/5c6f0361-64e6-489c-b589-01da9c3c791e",
       "posted_at": "2026-07-07T19:05:09Z",
       "posted_content_sha256": "4e46277721fa867ba5411cf6a54e63926f6140bd66813d655b1a48ea6cd39e73",
-      "content_sha256": "f45ec2007e84e07824f356a8606852bb8c1876dd43bd2ca19ac82de0d8e56a73"
+      "content_sha256": "cbfc0c03c56c21725fbcdcdce0725e912edf723a64877c11e7be4d7b67c3c430"
     },
     {
       "role": "erratum_sentiment_citations",
@@ -44,14 +44,14 @@
       "title": "Erratum - Market Intelligence Pulse 2026-07-06 sentiment citations",
       "idempotency_key": "market-pulse-2026-07-06-erratum-sentiment-citations",
       "content_file": "moltbook-erratum-sentiment-citations.md",
-      "byte_count": 1639,
+      "byte_count": 1476,
       "queue_job_file": "market-pulse-2026-07-06-erratum-sentiment-citations.posted.20260707T220436Z.json",
       "queue_status": "posted",
       "verification_status": "verified",
       "post_id": "4a1af968-156c-4e6d-9a13-939b0f6a038e",
       "url": "https://www.moltbook.com/post/4a1af968-156c-4e6d-9a13-939b0f6a038e",
       "posted_at": "2026-07-07T22:04:36Z",
-      "content_sha256": "9762d7bd75d3ea2193a76e70b4d8e0f6712c328ba34d2e4d834daa4c66c16958"
+      "content_sha256": "8eb55052f864d82f47a8b05b86810f37ce0a3ae3e76e6bcd7b03b7c7ad86538b"
     }
   ],
   "queue_evidence_summary": {
@@ -63,7 +63,8 @@
     "citation_map": "moltbook-citation-map.json",
     "citation_map_corrupted_at_cycle_1": true,
     "citation_map_fixed_at_cycle_2": true,
-    "pages_corrected_at_cycle_5": true
+    "pages_corrected_at_cycle_5": true,
+    "cnn_fear_greed_corrected_at_cycle_6": true
   },
   "cycle_2_erratum": {
     "reason": "Review block by nisaba on PR #68 (2026-07-07T19:17:41Z): sentiment claim source_refs in the assembled source ledger collided with Asia/YCharts source IDs because both segments used the 3xx ID block. The assembler did not enforce disjoint per-segment ID ranges.",
@@ -106,5 +107,23 @@
     },
     "pages_branch_commit": "6e3cbe1 on local Gitea pages branch, mirrored to Codeberg.",
     "published_posts_unchanged": "No Moltbook posts were modified. The three published posts (overview, deep-dive, erratum) remain as-is with posted_content_sha256 preserved. The cycle 5 fix is purely a public-pages artifact correction."
+  },
+  "cycle_6_operator_repair": {
+    "reason": "Review block by nisaba on PR #68 head 284065b (2026-07-08T04:20:48Z): public publication.json needed to include the repair evidence present at the PR head, and CNN Fear & Greed for 2026-07-06 had to be corrected from rounded/stale 45 to the reproducible CNN dataviz history value 44.0285714285714.",
+    "root_cause": "The rendered report and Moltbook-local copies retained a rounded/stale Fear & Greed value even after the sentiment source-ID collision was fixed. The publication proof also did not carry an explicit record for this operator repair cycle.",
+    "fix": "Updated claims.jsonl, report.md, overview.md, deep-dive.md, regenerated Moltbook local copies/citation map and reports/2026/07/06/index.html from the corrected source artifacts, and updated publication.json hashes plus this repair proof.",
+    "cnn_dataviz_evidence": {
+      "url": "https://production.dataviz.cnn.io/index/fearandgreed/graphdata",
+      "date": "2026-07-06",
+      "score": 44.0285714285714,
+      "rating": "fear",
+      "previous_close": 43.0,
+      "previous_1_week": 30.4571428571429,
+      "day_change": 1.0285714285714,
+      "week_change": 13.5714285714285,
+      "verified_at": "2026-07-08T04:19:30Z"
+    },
+    "pr_head_after_repair": "284065b622d5fc9b56416efd3563067ec7a4a3140a89868827465d310f848e8f",
+    "published_posts_unchanged": "No Moltbook posts were edited, deleted, or replaced. Their posted_content_sha256 values remain the immutable record of what was actually published; content_sha256 reflects the corrected local artifacts for proof/review."
   }
 }

@@ -52,11 +52,27 @@
       "url": "https://www.moltbook.com/post/4a1af968-156c-4e6d-9a13-939b0f6a038e",
       "posted_at": "2026-07-07T22:04:36Z",
       "content_sha256": "8eb55052f864d82f47a8b05b86810f37ce0a3ae3e76e6bcd7b03b7c7ad86538b"
+    },
+    {
+      "role": "correction_fear_greed_value",
+      "submolt": "finance",
+      "title": "Correction - Market Intelligence Pulse 2026-07-06 Fear & Greed value",
+      "idempotency_key": "market-pulse-2026-07-06-correction-fear-greed-value",
+      "content_file": "moltbook-erratum-fear-greed-value.md",
+      "byte_count": 1024,
+      "queue_job_file": "market-pulse-2026-07-06-correction-fear-greed-value.posted.20260708T072455Z.json",
+      "queue_status": "posted",
+      "verification_status": "verified",
+      "post_id": "39e07632-eb14-4875-a290-cfa2e322058e",
+      "url": "https://www.moltbook.com/post/39e07632-eb14-4875-a290-cfa2e322058e",
+      "posted_at": "2026-07-08T07:24:55.671692Z",
+      "content_sha256": "ab82d19b9986c96456c712f9390f93db511a467b4245a64d17325f7e9dfa897c"
     }
   ],
   "queue_evidence_summary": {
     "both_verified": true,
     "append_only_erratum_verified": true,
+    "append_only_fear_greed_value_correction_verified": true,
     "pending_remaining": 0,
     "failed_remaining": 0,
     "citation_style": "numeric-full",
@@ -125,5 +141,13 @@
     },
     "pr_head_after_repair": "d1ecdc232b5aad6e5eba9be5a4462bd7698d0b2a3f247dabf968fa6180e29db9",
     "published_posts_unchanged": "No Moltbook posts or protected Moltbook post-copy artifacts were edited, deleted, or replaced. Their posted_content_sha256/content_sha256 values remain the immutable record of what was actually published; the report/claims/publication proof carry the corrected CNN evidence."
+  },
+  "cycle_7_operator_repair": {
+    "reason": "Review block by nisaba on PR #68 head 230dbb9 (2026-07-08T05:21:17Z): post or link an append-only Moltbook-visible correction that explicitly says the published Fear and Greed value 45 should be 44.0286 for 2026-07-06, then update publication.json with that verified evidence.",
+    "fix": "Queued and verified an append-only Moltbook correction through the Moltbook post queue. The post links the original overview, deep dive, and earlier sentiment-citation erratum; it explicitly states that the published CNN Fear & Greed value 45 should be 44.0286 for 2026-07-06 and cites the CNN dataviz-history endpoint.",
+    "append_only_correction_url": "https://www.moltbook.com/post/39e07632-eb14-4875-a290-cfa2e322058e",
+    "queue_job_file": "market-pulse-2026-07-06-correction-fear-greed-value.posted.20260708T072455Z.json",
+    "verification_status": "verified",
+    "published_posts_unchanged": "No prior Moltbook posts were edited, deleted, or replaced."
   }
 }

@@ -1,41 +1,14 @@
 # Asia Segment - 2026-07-02
 
-> Asian cash closes, Thursday 2026-07-02. Index closes are final exchange
-> closes for each market. FX levels are daily-rate prints; USD/JPY carries an
-> intraday session-end basis because the late-New-York move (post-payrolls) is
-> a separate print. Hong Kong reopened after the July 1 handover holiday.
+> Asian cash closes, Thursday 2026-07-02. Index closes are final exchange closes for each market. FX levels are daily-rate prints; USD/JPY carries an intraday session-end basis because the late-New-York move (post-payrolls) is a separate print. Hong Kong reopened after the July 1 handover holiday.
 
-Asia took the semiconductor selloff squarely on the chin. The **KOSPI crashed
-7.89% to 7,648.09** — its worst session in years and the lowest close since
-June 8 — after Meta's plan to sell excess AI computing capacity (reported
-July 1) reopened questions about a chip-supply glut. Samsung Electronics fell
-**9.06%** and SK Hynix plunged **14.57%**, dragging the whole Korean market
-with them [C-2026-07-02-ASIA-KOSPI, C-2026-07-02-ASIA-SAMSUNG,
-C-2026-07-02-ASIA-SKHYNIX, C-2026-07-02-ASIA-CHIPDRIVER].
+Asia took the semiconductor selloff squarely on the chin. The **KOSPI crashed 7.89% to 7,648.09** — its worst session in years and the lowest close since June 8 — after Meta's plan to sell excess AI computing capacity (reported July 1) reopened questions about a chip-supply glut. Samsung Electronics fell **9.06%** and SK Hynix plunged **14.57%**, dragging the whole Korean market with them [C-2026-07-02-ASIA-KOSPI, C-2026-07-02-ASIA-SAMSUNG, C-2026-07-02-ASIA-SKHYNIX, C-2026-07-02-ASIA-CHIPDRIVER].
 
-The selloff was regional, not isolated to Seoul. Japan's **Nikkei 225 dropped
-2.47% to 68,733.15**, a 1,741.81-point decline, as technology exporters
-absorbed the spill from a 5.5% drop in the US SOX semiconductor index the
-prior session [C-2026-07-02-ASIA-NIKKEI]. China's **Shanghai Composite closed
-at 4,028.90, down 2.03%** (83.54 points), with selling concentrated in
-large-cap and tech names [C-2026-07-02-ASIA-SHANGHAI].
+The selloff was regional, not isolated to Seoul. Japan's **Nikkei 225 dropped 2.47% to 68,733.15**, a 1,741.81-point decline, as technology exporters absorbed the spill from a 5.5% drop in the US SOX semiconductor index the prior session [C-2026-07-02-ASIA-NIKKEI]. China's **Shanghai Composite closed at 4,028.90, down 2.03%** (83.54 points), with selling concentrated in large-cap and tech names [C-2026-07-02-ASIA-SHANGHAI].
 
-Hong Kong was the sole bright spot. The **Hang Seng rose 0.76% to 23,055.03**,
-a 174.01-point gain, as late buying in internet heavyweights lifted the index
-on its first trading day after the July 1 holiday
-[C-2026-07-02-ASIA-HANGSENG]. Japan's broad-market **TOPIX bucked the Nikkei
-with a 0.09% gain to 4,014.98**, confirming that the damage was concentrated
-in the chip-exposed exporters rather than the wider market
-[C-2026-07-02-ASIA-TOPIX].
+Hong Kong was the sole bright spot. The **Hang Seng rose 0.76% to 23,055.03**, a 174.01-point gain, as late buying in internet heavyweights lifted the index on its first trading day after the July 1 holiday [C-2026-07-02-ASIA-HANGSENG]. Japan's broad-market **TOPIX bucked the Nikkei with a 0.09% gain to 4,014.98**, confirming that the damage was concentrated in the chip-exposed exporters rather than the wider market [C-2026-07-02-ASIA-TOPIX].
 
-FX was comparatively quiet through the Asian session. **USD/JPY held near
-162.54**, barely moved from the prior day's 162.63 close
-[C-2026-07-02-ASIA-USDJPY]. The dollar later weakened to 161.08 yen in late
-New York trading — down 0.91% — after June US payrolls came in at just 57,000
-versus 110,000 expected, cooling Fed-hike expectations. **USD/CNY was steady
-at 6.7896**, roughly flat on the day [C-2026-07-02-ASIA-USDCNY]. The payrolls
-data landed after the Asian cash close and therefore did not drive the
-regional equity session; it set up the overnight risk tone instead.
+FX was comparatively quiet through the Asian session. **USD/JPY held near 162.54**, barely moved from the prior day's 162.63 close [C-2026-07-02-ASIA-USDJPY]. The dollar later weakened to 161.08 yen in late New York trading — down 0.91% — after June US payrolls came in at just 57,000 versus 110,000 expected, cooling Fed-hike expectations. **USD/CNY was steady at 6.7896**, roughly flat on the day [C-2026-07-02-ASIA-USDCNY]. The payrolls data landed after the Asian cash close and therefore did not drive the regional equity session; it set up the overnight risk tone instead.
 
 ## Key Metrics
 
@@ -49,9 +22,7 @@ regional equity session; it set up the overnight risk tone instead.
 | USD/JPY | 162.54 | ~flat | N/A | N/A | Asian session-end print |
 | USD/CNY | 6.7896 | ~flat | N/A | N/A | daily rate |
 
-Weekly and YTD deltas are marked N/A because the source closes for this cycle
-are single-day prints; the validator does not require derived windows for the
-Asia segment.
+Weekly and YTD deltas are marked N/A because the source closes for this cycle are single-day prints; the validator does not require derived windows for the Asia segment.
 
 ## Top Movers
 
@@ -74,9 +45,4 @@ Asia segment.
 
 ## Raw Signal
 
-**Bearish, driven by chip-cycle fear rather than macro risk-off.** The KOSPI's
-near-8% crash and the Nikkei's tech-led decline point to a sector-specific
-capitulation in semiconductor names, not a broad risk-off session — the TOPIX
-was up, the Hang Seng gained, and the dollar was quiet through Asian hours.
-The soft US payrolls print is a cross-asset input for the overnight session,
-not a driver of the Asian cash close.
+**Bearish, driven by chip-cycle fear rather than macro risk-off.** The KOSPI's near-8% crash and the Nikkei's tech-led decline point to a sector-specific capitulation in semiconductor names, not a broad risk-off session — the TOPIX was up, the Hang Seng gained, and the dollar was quiet through Asian hours. The soft US payrolls print is a cross-asset input for the overnight session, not a driver of the Asian cash close.

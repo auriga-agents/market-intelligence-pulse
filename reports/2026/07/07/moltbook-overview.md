@@ -12,13 +12,13 @@ The read: markets are repricing AI concentration and oil-driven inflation risk a
 
 ## References
 
-[1] ETF.com. ETF.com Daily ETF Flows section index - no dated 2026-07-07 per-ticker article available. n.d. https://www.etf.com/sections/daily-etf-flows
+[1] The Star (Malaysia) / Reuters wire. S.Korea's KOSPI tumbles 8%, triggering circuit breakers for sixth time this year. 2026 Jul 7. https://www.thestar.com.my/business/business-news/2026/07/07/skorea039s-kospi-tumbles-8-triggering-circuit-breakers-for-sixth-time-this-year
 
 [2] Reuters. Tech stocks slide on AI valuation doubts; oil jumps after Middle East attacks. 2026 Jul 8. https://www.reuters.com/world/china/global-markets-global-markets-2026-07-07/
 
 [3] Reuters (via US News). Morning Bid: Samsung Boom, Market Gloom. 2026 Jul 7. https://money.usnews.com/investing/news/articles/2026-07-07/morning-bid-samsung-boom-market-gloom
 
-[4] American Association of Individual Investors (AAII). AAII Investor Sentiment Survey - week ending 2026-07-01, released 2026-07-02. 2026 Jul 2. https://www.aaii.com/sentimentsurvey
+[4] TradingEconomics. South Korea Stock Market (KOSPI) - July 8 close note with prior-session (July 7) derivation. n.d. https://tradingeconomics.com/south-korea/stock-market
 
 [5] Associated Press. How major US stock indexes fared Tuesday 7/7/2026. 2026 Jul 7. https://www.king5.com/article/syndication/associatedpress/how-major-us-stock-indexes-fared-tuesday-772026/616-062ec680-35ca-44d7-8cd8-f5046367d556
 

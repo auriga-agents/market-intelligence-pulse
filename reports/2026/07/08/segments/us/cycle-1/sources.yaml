@@ -1,0 +1,64 @@
+# US segment sources for Market Intelligence Pulse 2026-07-08.
+# Real, source-backed entries collected 2026-07-09 for the 2026-07-08 US trading session.
+- id: S-2026-07-08-101
+  publisher: Reuters
+  title: "S&P 500 ends down after Trump says Iran deal is 'over'"
+  url: https://www.reuters.com/business/us-stock-futures-tumble-trump-says-iran-deal-is-over-oil-climbs-2026-07-08/
+  accessed_at: 2026-07-09T01:05:00Z
+  published_at: 2026-07-08T23:13:00Z
+  source_type: market_close_article
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_wire
+- id: S-2026-07-08-102
+  publisher: U.S. Department of the Treasury
+  title: "Daily Treasury Par Yield Curve Rates, 2026 CSV - row 07/08/2026"
+  url: "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv"
+  canonical_url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView
+  accessed_at: 2026-07-09T01:07:00Z
+  source_type: official_rate_series
+  retrieval_method: curl
+  mutable: true
+  paywall: false
+  reliability_tier: primary_official
+- id: S-2026-07-08-103
+  publisher: Yahoo Finance
+  title: "Russell 2000 Index (^RUT) quote page"
+  url: https://finance.yahoo.com/quote/%5ERUT/
+  accessed_at: 2026-07-09T01:10:00Z
+  source_type: quote_surface
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: market_data_aggregator
+- id: S-2026-07-08-104
+  publisher: Yahoo Finance
+  title: "NASDAQ-100 (^NDX) quote page"
+  url: https://finance.yahoo.com/quote/%5ENDX/
+  accessed_at: 2026-07-09T01:09:00Z
+  source_type: quote_surface
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: market_data_aggregator
+- id: S-2026-07-08-105
+  publisher: Yahoo Finance
+  title: "CBOE Volatility Index (^VIX) quote page"
+  url: https://finance.yahoo.com/quote/%5EVIX/
+  accessed_at: 2026-07-09T01:11:00Z
+  source_type: quote_surface
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: market_data_aggregator
+- id: S-2026-07-08-106
+  publisher: Yahoo Finance
+  title: "US Dollar Index (DX-Y.NYB) quote page"
+  url: https://finance.yahoo.com/quote/DX-Y.NYB/
+  accessed_at: 2026-07-09T01:10:00Z
+  source_type: quote_surface
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: market_data_aggregator

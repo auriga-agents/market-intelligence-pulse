@@ -43,11 +43,31 @@
   reliability_tier: reliable_aggregator
 - id: S-2026-07-08-205
   publisher: TradingEconomics
-  title: "Germany 10-Year Bond Yield - Bund near 2.98% as oil and ECB-hike bets rise"
+  title: "Germany 10-Year Bond Yield - intraday rates context as oil and ECB-hike bets rise"
   url: https://tradingeconomics.com/germany/government-bond-yield
   accessed_at: 2026-07-09T01:24:00Z
   source_type: market_data_aggregator
   retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_aggregator
+- id: S-2026-07-08-209
+  publisher: Wall Street Journal
+  title: "Germany 10 Year Government Bond TMBMKDE-10Y historical prices"
+  url: https://www.wsj.com/market-data/quotes/bond/BX/TMBMKDE-10Y/historical-prices
+  accessed_at: 2026-07-09T02:15:00Z
+  source_type: market_data_aggregator
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_aggregator
+- id: S-2026-07-08-210
+  publisher: Investing.com
+  title: "Germany 10-Year Bond Yield Historical Data search result"
+  url: https://www.investing.com/rates-bonds/germany-10-year-bond-yield-historical-data
+  accessed_at: 2026-07-09T02:15:00Z
+  source_type: market_data_aggregator
+  retrieval_method: firecrawl_search
   mutable: true
   paywall: false
   reliability_tier: reliable_aggregator

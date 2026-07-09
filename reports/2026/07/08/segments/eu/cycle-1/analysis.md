@@ -1,6 +1,6 @@
 # EU Segment - 2026-07-08
 
-> Wednesday's European session turned from a sector rotation into a broad risk-off close. The renewed US-Iran escalation pushed oil and inflation risk back into the center of the tape, Bund yields stayed near the 3% area, and investors cut cyclicals, banks, luxury, industrials and AI-linked exposure together.
+> Wednesday's European session turned from a sector rotation into a broad risk-off close. The renewed US-Iran escalation pushed oil and inflation risk back into the center of the tape, Bund yields broke above 3% at the close, and investors cut cyclicals, banks, luxury, industrials and AI-linked exposure together.
 
 ## Indexes: geopolitical and rates shock broadens the selloff
 
@@ -14,7 +14,7 @@ London finally joined the decline after Tuesday's energy-led resilience. The Tra
 
 ## Rates, FX, and policy
 
-Rates kept the equity shock from looking like a pure geopolitical headline. TradingEconomics' Bund page still had the July 7 historical row at collection time, but it placed the 10-year yield near **2.9722%**, with the narrative saying the yield approached **2.98%**, its highest since June 19, because crude had surged and traders lifted ECB-hike bets [C-2026-07-08-EU-BUND10Y]. The artifact therefore uses the Bund level as a carryover/rates-context claim rather than a clean July 8 final close.
+Rates kept the equity shock from looking like a pure geopolitical headline. WSJ's Tullett Prebon historical table showed Germany's 10-year government-bond yield closing **above 3% at 3.095%** on July 8, with an open of 2.999%, high of 3.097%, and low of 2.991%; Firecrawl search metadata for Investing.com independently reported a July 8 close of **3.0732%** [C-2026-07-08-EU-BUND10Y]. That makes the rates story materially sharper than the earlier intraday TradingEconomics context near 2.97%-2.98%: the close was a confirmed break above 3%, not merely an approach toward it [C-2026-07-08-EU-BUND10Y].
 
 The euro did not rally as a haven. TradingEconomics' July 8 EUR/USD page put the exchange rate at **1.1414**, up only **0.01%** from the prior session, and said the currency held near $1.14, close to its weakest level in a year, as oil-driven inflation risk clouded the Eurozone outlook and markets priced more than 30 bp of additional ECB tightening this year [C-2026-07-08-EU-EURUSD].
 
@@ -30,7 +30,7 @@ The official policy anchor was unchanged. The ECB key-rate table still showed th
 | FTSE 100 / GB100 | 10,489 | -1.66% | N/A | N/A | Firecrawl search metadata for TE UK page; scrape body stale |
 | CAC 40 / FR40 | 8,253 / 8,291.20 | -2.2% / -2.18% | N/A | N/A | TE July 8 close note / dated row variance |
 | EUR/USD | 1.1414 | +0.01% | N/A | N/A | TE July 8 FX page |
-| German 10Y Bund | about 2.97%-2.98% | near +3 bp versus prior context | N/A | N/A | TE Bund page; July 8 final row unavailable |
+| German 10Y Bund | 3.095% WSJ close / 3.0732% Investing.com search metadata | above 3%; WSJ prior close 2.999% | N/A | N/A | WSJ July 8 historical close, cross-checked against Investing.com search metadata |
 | ECB deposit facility | 2.25% | unchanged since 2026-06-17 | N/A | N/A | official ECB policy-rate table |
 
 ## Top Movers
@@ -46,7 +46,7 @@ The official policy anchor was unchanged. The ECB key-rate table still showed th
 2. The DAX extended Tuesday's AI-driven reversal into a broader 2.32% drop as valuation pressure, oil inflation and geopolitical risk hit semiconductors, software, defense, transport and industrials together [C-2026-07-08-EU-DAX, C-2026-07-08-EU-GERMANY-SECTORS].
 3. France added a domestic political-risk layer to the regional selloff, with luxury, banks and industrials all under pressure while TotalEnergies benefited from oil [C-2026-07-08-EU-CAC, C-2026-07-08-EU-FRANCE-SECTORS].
 4. EUR/USD stayed near $1.14 even as markets priced more ECB tightening, showing that the oil shock was read as a growth-risk problem as much as an inflation impulse [C-2026-07-08-EU-EURUSD].
-5. ECB spot policy did not change; the movement was in market expectations around future tightening and energy inflation [C-2026-07-08-EU-ECB-RATES, C-2026-07-08-EU-BUND10Y].
+5. ECB spot policy did not change; the movement was in market expectations around future tightening and energy inflation, with the German 10-year yield closing above 3% [C-2026-07-08-EU-ECB-RATES, C-2026-07-08-EU-BUND10Y].
 
 ## Data Gaps / Conflicts
 
@@ -54,7 +54,7 @@ The official policy anchor was unchanged. The ECB key-rate table still showed th
 - **DAX close precision:** The German page headline and translated snippets varied between about 24,897 and 24,874. The stats table showed actual 24,873.90 versus prior 25,465.25; that table is the metric basis.
 - **CAC precision:** TradingEconomics' July 8 France narrative says the CAC closed at 8,253, the dated row says 8,291.20, and the stats table says actual 8,296.50. The artifact keeps all precision in the gap note and uses the row/narrative for claims.
 - **FTSE 100 basis:** The UK page scrape body still exposed July 7 rows, while Firecrawl search metadata for that same page reported July 8 GB100 10,489, -1.66%, and the live news list included "FTSE 100 Tumbles by Over 1.5%". The FTSE claim is therefore medium confidence and not treated as a primary close.
-- **Bund finality:** The Bund page had not rolled to a dated July 8 final table at collection time; it is used for rates context near 2.97%-2.98%, not as a final settlement.
+- **Bund finality:** The first-cycle artifact used stale TradingEconomics intraday context near 2.97%-2.98%. The rework replaces that with July 8 historical-close evidence: WSJ's Tullett Prebon table prints 3.095%, while Firecrawl search metadata for Investing.com prints 3.0732%; the exact vendor close differs modestly, but both sources put the July 8 close above 3%.
 
 ## Raw Signal
 

@@ -138,7 +138,7 @@ Moltbook publication is controlled by the project pipeline and queue evidence. F
 
 ## Operational Boundary
 
-Runtime scripts, service credentials, local leases, process locks, queue internals, and scheduler configuration are not stored in this repository. They live in the OpenClaw project-control runtime and are operated through promoted tooling.
+Runtime scripts, service credentials, local leases, process locks, queue internals, and scheduler configuration are not stored in this repository. They live in the project-control runtime and are operated through promoted tooling.
 
 This repository should remain safe to mirror publicly:
 

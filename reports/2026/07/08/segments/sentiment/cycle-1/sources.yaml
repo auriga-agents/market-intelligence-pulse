@@ -1,0 +1,80 @@
+# Sentiment segment sources for Market Intelligence Pulse 2026-07-08.
+# Real, source-backed entries collected 2026-07-09 for the 2026-07-08 US
+# trading session. Sentiment segment uses the 3xx id block.
+- id: S-2026-07-08-301
+  publisher: CNN Business
+  title: "Fear & Greed Index - Investor Sentiment (July 8 post-close reading)"
+  url: https://www.cnn.com/markets/fear-and-greed
+  canonical_url: https://edition.cnn.com/markets/fear-and-greed
+  accessed_at: 2026-07-09T00:45:00Z
+  published_at: 2026-07-08T23:59:55Z
+  source_type: sentiment_index
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: sentiment_index
+- id: S-2026-07-08-302
+  publisher: Cboe Global Markets
+  title: "VIX Index Historical Data CSV (VIX_History.csv) - rows 07/07/2026 and 07/08/2026"
+  url: https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv
+  canonical_url: https://www.cboe.com/tradable-products/vix/vix-historical-data/
+  accessed_at: 2026-07-09T00:48:00Z
+  source_type: official_close_series
+  retrieval_method: curl
+  mutable: true
+  paywall: false
+  reliability_tier: primary_official
+- id: S-2026-07-08-303
+  publisher: Cboe Global Markets
+  title: "U.S. Options Daily Market Statistics - ratios table"
+  url: https://www.cboe.com/markets/us/options/market-statistics/daily/
+  accessed_at: 2026-07-09T00:46:00Z
+  source_type: official_market_statistics
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: primary_official
+- id: S-2026-07-08-304
+  publisher: American Association of Individual Investors (AAII)
+  title: "AAII Investor Sentiment Survey - week ending 2026-07-01, released 2026-07-02"
+  url: https://www.aaii.com/sentimentsurvey
+  accessed_at: 2026-07-09T00:47:00Z
+  published_at: 2026-07-02T11:00:00Z
+  source_type: survey
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: primary_official
+- id: S-2026-07-08-305
+  publisher: Federal Reserve Bank of St. Louis (FRED)
+  title: "CBOE S&P 500 3-Month Volatility Index (VXVCLS)"
+  url: https://fred.stlouisfed.org/series/VXVCLS
+  accessed_at: 2026-07-09T00:49:00Z
+  published_at: 2026-07-08T13:37:00Z
+  source_type: volatility_term_structure
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_aggregator
+- id: S-2026-07-08-306
+  publisher: Reuters
+  title: "Fed policymakers' inflation concerns grew at June meeting, minutes show"
+  url: https://www.reuters.com/business/fed-minutes-due-analysts-debate-whether-warsh-will-curtail-them-2026-07-08/
+  accessed_at: 2026-07-09T00:50:00Z
+  published_at: 2026-07-08T10:04:00Z
+  source_type: market_news
+  retrieval_method: firecrawl_search
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_news
+- id: S-2026-07-08-307
+  publisher: ETF.com
+  title: "Daily ETF Flows: Inflows of $1.1B for LQD"
+  url: https://www.etf.com/sections/daily-etf-flows/daily-etf-flows-inflows-11b-lqd
+  accessed_at: 2026-07-09T00:51:00Z
+  published_at: 2026-07-02T10:00:00Z
+  source_type: fund_flows_article
+  retrieval_method: firecrawl_search
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_aggregator

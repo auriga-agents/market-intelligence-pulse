@@ -1,0 +1,65 @@
+- id: S-2026-07-08-401
+  publisher: Reuters
+  title: "Oil rises more than a dollar per barrel as US launches fresh strikes against Iran"
+  url: https://www.reuters.com/business/energy/oil-rises-more-than-dollar-per-barrel-us-launches-fresh-strikes-against-iran-2026-07-08/
+  accessed_at: 2026-07-09T06:42:00Z
+  published_at: 2026-07-08T21:00:00Z
+  source_type: wire_market_article
+  retrieval_method: firecrawl_search
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_wire
+- id: S-2026-07-08-402
+  publisher: Reuters
+  title: "Gold drifts lower after Trump says deal with Iran is 'over'"
+  url: https://www.reuters.com/world/india/gold-eases-fresh-us-iran-tensions-lift-oil-prices-rate-hike-bets-2026-07-08/
+  accessed_at: 2026-07-09T06:42:00Z
+  published_at: 2026-07-08T18:30:00Z
+  source_type: wire_market_article
+  retrieval_method: firecrawl_search
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_wire
+- id: S-2026-07-08-403
+  publisher: Reuters
+  title: "Fed policymakers' inflation concerns grew at June meeting, minutes show"
+  url: https://www.reuters.com/business/fed-minutes-due-analysts-debate-whether-warsh-will-curtail-them-2026-07-08/
+  accessed_at: 2026-07-09T06:48:00Z
+  published_at: 2026-07-08T18:00:00Z
+  source_type: central_bank_policy_article
+  retrieval_method: firecrawl_search
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_wire
+- id: S-2026-07-08-404
+  publisher: U.S. Department of the Treasury
+  title: "Daily Treasury Par Yield Curve Rates, 2026 CSV - rows 07/07/2026 and 07/08/2026"
+  url: "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv"
+  canonical_url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView
+  accessed_at: 2026-07-09T06:40:00Z
+  source_type: official_rate_series
+  retrieval_method: curl
+  mutable: true
+  paywall: false
+  reliability_tier: primary_official
+- id: S-2026-07-08-405
+  publisher: Yahoo Finance
+  title: "Chart API daily rows for BZ=F, CL=F, GC=F, SI=F, HG=F, NG=F, DX-Y.NYB and BTC-USD"
+  url: https://query1.finance.yahoo.com/v8/finance/chart/
+  accessed_at: 2026-07-09T06:39:00Z
+  source_type: market_data_aggregator
+  retrieval_method: curl
+  mutable: true
+  paywall: false
+  reliability_tier: market_data_aggregator
+- id: S-2026-07-08-406
+  publisher: Fortune
+  title: "Current price of Bitcoin for July 8, 2026"
+  url: https://fortune.com/article/price-of-bitcoin-07-08-2026/
+  accessed_at: 2026-07-09T06:45:00Z
+  published_at: 2026-07-08T12:45:00Z
+  source_type: crypto_price_article
+  retrieval_method: firecrawl_search
+  mutable: true
+  paywall: false
+  reliability_tier: market_data_aggregator

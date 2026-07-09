@@ -1,0 +1,1814 @@
+{
+  "deep_dive": {
+    "citation_group_count": 17,
+    "claim_map": {
+      "C-2026-07-07-ASIA-JAPAN-CHIP-DECLINE": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-701",
+            "source_key": "S701",
+            "support": "direct",
+            "visible_reference_key": "cnn business|https://edition.cnn.com/markets/fear-and-greed",
+            "visible_reference_number": 5
+          }
+        ],
+        "visible_reference_numbers": [
+          5
+        ]
+      },
+      "C-2026-07-07-ASIA-KIOXIA": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-705",
+            "source_key": "S705",
+            "support": "direct",
+            "visible_reference_key": "etf.com|https://www.etf.com/sections/daily-etf-flows",
+            "visible_reference_number": 1
+          }
+        ],
+        "visible_reference_numbers": [
+          1
+        ]
+      },
+      "C-2026-07-07-ASIA-KOSPI": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-704",
+            "source_key": "S704",
+            "support": "direct",
+            "visible_reference_key": "american association of individual investors (aaii)|https://www.aaii.com/sentimentsurvey",
+            "visible_reference_number": 4
+          },
+          {
+            "source_id": "S-2026-07-07-705",
+            "source_key": "S705",
+            "support": "context",
+            "visible_reference_key": "etf.com|https://www.etf.com/sections/daily-etf-flows",
+            "visible_reference_number": 1
+          }
+        ],
+        "visible_reference_numbers": [
+          1,
+          4
+        ]
+      },
+      "C-2026-07-07-ASIA-KOSPI-CIRCUIT-BREAKER": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-705",
+            "source_key": "S705",
+            "support": "direct",
+            "visible_reference_key": "etf.com|https://www.etf.com/sections/daily-etf-flows",
+            "visible_reference_number": 1
+          }
+        ],
+        "visible_reference_numbers": [
+          1
+        ]
+      },
+      "C-2026-07-07-ASIA-KOSPI-YTD": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-705",
+            "source_key": "S705",
+            "support": "direct",
+            "visible_reference_key": "etf.com|https://www.etf.com/sections/daily-etf-flows",
+            "visible_reference_number": 1
+          }
+        ],
+        "visible_reference_numbers": [
+          1
+        ]
+      },
+      "C-2026-07-07-ASIA-NIKKEI": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-701",
+            "source_key": "S701",
+            "support": "direct",
+            "visible_reference_key": "cnn business|https://edition.cnn.com/markets/fear-and-greed",
+            "visible_reference_number": 5
+          },
+          {
+            "source_id": "S-2026-07-07-306",
+            "source_key": "S306",
+            "support": "context",
+            "visible_reference_key": "reuters|https://www.reuters.com/world/china/global-markets-global-markets-2026-07-07",
+            "visible_reference_number": 2
+          }
+        ],
+        "visible_reference_numbers": [
+          2,
+          5
+        ]
+      },
+      "C-2026-07-07-ASIA-SAMSUNG": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-705",
+            "source_key": "S705",
+            "support": "direct",
+            "visible_reference_key": "etf.com|https://www.etf.com/sections/daily-etf-flows",
+            "visible_reference_number": 1
+          },
+          {
+            "source_id": "S-2026-07-07-306",
+            "source_key": "S306",
+            "support": "context",
+            "visible_reference_key": "reuters|https://www.reuters.com/world/china/global-markets-global-markets-2026-07-07",
+            "visible_reference_number": 2
+          },
+          {
+            "source_id": "S-2026-07-07-307",
+            "source_key": "S307",
+            "support": "context",
+            "visible_reference_key": "reuters (via us news)|https://money.usnews.com/investing/news/articles/2026-07-07/morning-bid-samsung-boom-market-gloom",
+            "visible_reference_number": 3
+          }
+        ],
+        "visible_reference_numbers": [
+          1,
+          2,
+          3
+        ]
+      },
+      "C-2026-07-07-ASIA-SK-HYNIX": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-705",
+            "source_key": "S705",
+            "support": "direct",
+            "visible_reference_key": "etf.com|https://www.etf.com/sections/daily-etf-flows",
+            "visible_reference_number": 1
+          }
+        ],
+        "visible_reference_numbers": [
+          1
+        ]
+      },
+      "C-2026-07-07-EU-AI-HARDWARE": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-201",
+            "source_key": "S201",
+            "support": "direct",
+            "visible_reference_key": "tradingeconomics|https://tradingeconomics.com/euro-area/stock-market",
+            "visible_reference_number": 10
+          },
+          {
+            "source_id": "S-2026-07-07-202",
+            "source_key": "S202",
+            "support": "direct",
+            "visible_reference_key": "tradingeconomics|https://tradingeconomics.com/germany/stock-market",
+            "visible_reference_number": 12
+          },
+          {
+            "source_id": "S-2026-07-07-209",
+            "source_key": "S209",
+            "support": "context",
+            "visible_reference_key": "reuters|https://www.reuters.com/markets/europe/european-shares-flat-ai-caution-prevails-focus-defence-stocks-2026-07-07",
+            "visible_reference_number": 11
+          }
+        ],
+        "visible_reference_numbers": [
+          10,
+          11,
+          12
+        ]
+      },
+      "C-2026-07-07-EU-BUND10Y": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-205",
+            "source_key": "S205",
+            "support": "direct",
+            "visible_reference_key": "investing.com|https://www.investing.com/rates-bonds/germany-10-year-bond-yield-historical-data",
+            "visible_reference_number": 17
+          },
+          {
+            "source_id": "S-2026-07-07-206",
+            "source_key": "S206",
+            "support": "context",
+            "visible_reference_key": "tradingeconomics|https://tradingeconomics.com/germany/government-bond-yield",
+            "visible_reference_number": 18
+          }
+        ],
+        "visible_reference_numbers": [
+          17,
+          18
+        ]
+      },
+      "C-2026-07-07-EU-DAX": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-202",
+            "source_key": "S202",
+            "support": "direct",
+            "visible_reference_key": "tradingeconomics|https://tradingeconomics.com/germany/stock-market",
+            "visible_reference_number": 12
+          },
+          {
+            "source_id": "S-2026-07-07-201",
+            "source_key": "S201",
+            "support": "context",
+            "visible_reference_key": "tradingeconomics|https://tradingeconomics.com/euro-area/stock-market",
+            "visible_reference_number": 10
+          }
+        ],
+        "visible_reference_numbers": [
+          10,
+          12
+        ]
+      },
+      "C-2026-07-07-EU-FRANCE-SECTORS": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-204",
+            "source_key": "S204",
+            "support": "direct",
+            "visible_reference_key": "tradingeconomics|https://tradingeconomics.com/france/stock-market",
+            "visible_reference_number": 13
+          },
+          {
+            "source_id": "S-2026-07-07-201",
+            "source_key": "S201",
+            "support": "context",
+            "visible_reference_key": "tradingeconomics|https://tradingeconomics.com/euro-area/stock-market",
+            "visible_reference_number": 10
+          }
+        ],
+        "visible_reference_numbers": [
+          10,
+          13
+        ]
+      },
+      "C-2026-07-07-EU-FTSE": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-203",
+            "source_key": "S203",
+            "support": "direct",
+            "visible_reference_key": "tradingeconomics|https://tradingeconomics.com/united-kingdom/stock-market",
+            "visible_reference_number": 19
+          }
+        ],
+        "visible_reference_numbers": [
+          19
+        ]
+      },
+      "C-2026-07-07-EU-LUXURY": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-204",
+            "source_key": "S204",
+            "support": "direct",
+            "visible_reference_key": "tradingeconomics|https://tradingeconomics.com/france/stock-market",
+            "visible_reference_number": 13
+          }
+        ],
+        "visible_reference_numbers": [
+          13
+        ]
+      },
+      "C-2026-07-07-EU-STOXX600": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-201",
+            "source_key": "S201",
+            "support": "direct",
+            "visible_reference_key": "tradingeconomics|https://tradingeconomics.com/euro-area/stock-market",
+            "visible_reference_number": 10
+          },
+          {
+            "source_id": "S-2026-07-07-209",
+            "source_key": "S209",
+            "support": "context",
+            "visible_reference_key": "reuters|https://www.reuters.com/markets/europe/european-shares-flat-ai-caution-prevails-focus-defence-stocks-2026-07-07",
+            "visible_reference_number": 11
+          }
+        ],
+        "visible_reference_numbers": [
+          10,
+          11
+        ]
+      },
+      "C-2026-07-07-EU-UK-ENERGY": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-203",
+            "source_key": "S203",
+            "support": "direct",
+            "visible_reference_key": "tradingeconomics|https://tradingeconomics.com/united-kingdom/stock-market",
+            "visible_reference_number": 19
+          }
+        ],
+        "visible_reference_numbers": [
+          19
+        ]
+      },
+      "C-2026-07-07-MACRO-BRENT": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-401",
+            "source_key": "S401",
+            "support": "direct",
+            "visible_reference_key": "reuters|https://www.reuters.com/business/energy/oil-prices-gain-focus-shifts-supply-recovery-demand-2026-07-07",
+            "visible_reference_number": 14
+          },
+          {
+            "source_id": "S-2026-07-07-404",
+            "source_key": "S404",
+            "support": "context",
+            "visible_reference_key": "yahoo finance|https://query1.finance.yahoo.com/v8/finance/chart",
+            "visible_reference_number": 15
+          },
+          {
+            "source_id": "S-2026-07-07-402",
+            "source_key": "S402",
+            "support": "context",
+            "visible_reference_key": "investopedia|https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-07072026-12013187",
+            "visible_reference_number": 6
+          }
+        ],
+        "visible_reference_numbers": [
+          6,
+          14,
+          15
+        ]
+      },
+      "C-2026-07-07-MACRO-GOLD": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-404",
+            "source_key": "S404",
+            "support": "direct",
+            "visible_reference_key": "yahoo finance|https://query1.finance.yahoo.com/v8/finance/chart",
+            "visible_reference_number": 15
+          },
+          {
+            "source_id": "S-2026-07-07-402",
+            "source_key": "S402",
+            "support": "context",
+            "visible_reference_key": "investopedia|https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-07072026-12013187",
+            "visible_reference_number": 6
+          }
+        ],
+        "visible_reference_numbers": [
+          6,
+          15
+        ]
+      },
+      "C-2026-07-07-MACRO-OIL-HORMUZ": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-401",
+            "source_key": "S401",
+            "support": "direct",
+            "visible_reference_key": "reuters|https://www.reuters.com/business/energy/oil-prices-gain-focus-shifts-supply-recovery-demand-2026-07-07",
+            "visible_reference_number": 14
+          }
+        ],
+        "visible_reference_numbers": [
+          14
+        ]
+      },
+      "C-2026-07-07-MACRO-SILVER": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-404",
+            "source_key": "S404",
+            "support": "direct",
+            "visible_reference_key": "yahoo finance|https://query1.finance.yahoo.com/v8/finance/chart",
+            "visible_reference_number": 15
+          }
+        ],
+        "visible_reference_numbers": [
+          15
+        ]
+      },
+      "C-2026-07-07-MACRO-UST-SPREAD": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-403",
+            "source_key": "S403",
+            "support": "direct",
+            "visible_reference_key": "u.s. department of the treasury|https://home.treasury.gov/resource-center/data-chart-center/interest-rates/textview?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
+            "visible_reference_number": 16
+          }
+        ],
+        "visible_reference_numbers": [
+          16
+        ]
+      },
+      "C-2026-07-07-MACRO-UST10Y": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-403",
+            "source_key": "S403",
+            "support": "direct",
+            "visible_reference_key": "u.s. department of the treasury|https://home.treasury.gov/resource-center/data-chart-center/interest-rates/textview?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
+            "visible_reference_number": 16
+          },
+          {
+            "source_id": "S-2026-07-07-402",
+            "source_key": "S402",
+            "support": "context",
+            "visible_reference_key": "investopedia|https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-07072026-12013187",
+            "visible_reference_number": 6
+          }
+        ],
+        "visible_reference_numbers": [
+          6,
+          16
+        ]
+      },
+      "C-2026-07-07-MACRO-UST2Y": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-403",
+            "source_key": "S403",
+            "support": "direct",
+            "visible_reference_key": "u.s. department of the treasury|https://home.treasury.gov/resource-center/data-chart-center/interest-rates/textview?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
+            "visible_reference_number": 16
+          }
+        ],
+        "visible_reference_numbers": [
+          16
+        ]
+      },
+      "C-2026-07-07-MACRO-WTI": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-401",
+            "source_key": "S401",
+            "support": "direct",
+            "visible_reference_key": "reuters|https://www.reuters.com/business/energy/oil-prices-gain-focus-shifts-supply-recovery-demand-2026-07-07",
+            "visible_reference_number": 14
+          },
+          {
+            "source_id": "S-2026-07-07-404",
+            "source_key": "S404",
+            "support": "context",
+            "visible_reference_key": "yahoo finance|https://query1.finance.yahoo.com/v8/finance/chart",
+            "visible_reference_number": 15
+          },
+          {
+            "source_id": "S-2026-07-07-402",
+            "source_key": "S402",
+            "support": "context",
+            "visible_reference_key": "investopedia|https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-07072026-12013187",
+            "visible_reference_number": 6
+          }
+        ],
+        "visible_reference_numbers": [
+          6,
+          14,
+          15
+        ]
+      },
+      "C-2026-07-07-SENT-CBOE-EQUITY-PUTCALL": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-703",
+            "source_key": "S703",
+            "support": "direct",
+            "visible_reference_key": "cboe global markets|https://www.cboe.com/markets/us/options/market-statistics/daily",
+            "visible_reference_number": 21
+          }
+        ],
+        "visible_reference_numbers": [
+          21
+        ]
+      },
+      "C-2026-07-07-SENT-CBOE-PUTCALL": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-703",
+            "source_key": "S703",
+            "support": "direct",
+            "visible_reference_key": "cboe global markets|https://www.cboe.com/markets/us/options/market-statistics/daily",
+            "visible_reference_number": 21
+          }
+        ],
+        "visible_reference_numbers": [
+          21
+        ]
+      },
+      "C-2026-07-07-SENT-FEAR-GREED": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-701",
+            "source_key": "S701",
+            "support": "direct",
+            "visible_reference_key": "cnn business|https://edition.cnn.com/markets/fear-and-greed",
+            "visible_reference_number": 5
+          }
+        ],
+        "visible_reference_numbers": [
+          5
+        ]
+      },
+      "C-2026-07-07-SENT-FEAR-GREED-WEEK": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-701",
+            "source_key": "S701",
+            "support": "direct",
+            "visible_reference_key": "cnn business|https://edition.cnn.com/markets/fear-and-greed",
+            "visible_reference_number": 5
+          }
+        ],
+        "visible_reference_numbers": [
+          5
+        ]
+      },
+      "C-2026-07-07-SENT-VIX": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-702",
+            "source_key": "S702",
+            "support": "direct",
+            "visible_reference_key": "cboe global markets|https://www.cboe.com/tradable-products/vix/vix-historical-data",
+            "visible_reference_number": 20
+          }
+        ],
+        "visible_reference_numbers": [
+          20
+        ]
+      },
+      "C-2026-07-07-US-BREADTH": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-101",
+            "source_key": "S101",
+            "support": "direct",
+            "visible_reference_key": "associated press|https://www.king5.com/article/syndication/associatedpress/how-major-us-stock-indexes-fared-tuesday-772026/616-062ec680-35ca-44d7-8cd8-f5046367d556",
+            "visible_reference_number": 7
+          }
+        ],
+        "visible_reference_numbers": [
+          7
+        ]
+      },
+      "C-2026-07-07-US-CHIP-BASKET": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-102",
+            "source_key": "S102",
+            "support": "direct",
+            "visible_reference_key": "investopedia|https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-07072026-12013187",
+            "visible_reference_number": 6
+          }
+        ],
+        "visible_reference_numbers": [
+          6
+        ]
+      },
+      "C-2026-07-07-US-COMP-CLOSE": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-101",
+            "source_key": "S101",
+            "support": "direct",
+            "visible_reference_key": "associated press|https://www.king5.com/article/syndication/associatedpress/how-major-us-stock-indexes-fared-tuesday-772026/616-062ec680-35ca-44d7-8cd8-f5046367d556",
+            "visible_reference_number": 7
+          },
+          {
+            "source_id": "S-2026-07-07-102",
+            "source_key": "S102",
+            "support": "direct",
+            "visible_reference_key": "investopedia|https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-07072026-12013187",
+            "visible_reference_number": 6
+          },
+          {
+            "source_id": "S-2026-07-07-103",
+            "source_key": "S103",
+            "support": "context",
+            "visible_reference_key": "cnbc|https://www.cnbc.com/2026/07/07/stock-market-today-live-updates.html",
+            "visible_reference_number": 8
+          }
+        ],
+        "visible_reference_numbers": [
+          6,
+          7,
+          8
+        ]
+      },
+      "C-2026-07-07-US-ENERGY": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-102",
+            "source_key": "S102",
+            "support": "direct",
+            "visible_reference_key": "investopedia|https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-07072026-12013187",
+            "visible_reference_number": 6
+          }
+        ],
+        "visible_reference_numbers": [
+          6
+        ]
+      },
+      "C-2026-07-07-US-FOMC-MINUTES": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-103",
+            "source_key": "S103",
+            "support": "direct",
+            "visible_reference_key": "cnbc|https://www.cnbc.com/2026/07/07/stock-market-today-live-updates.html",
+            "visible_reference_number": 8
+          }
+        ],
+        "visible_reference_numbers": [
+          8
+        ]
+      },
+      "C-2026-07-07-US-NDX-CLOSE": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-104",
+            "source_key": "S104",
+            "support": "direct",
+            "visible_reference_key": "nasdaq omx|https://indexes.nasdaqomx.com/index/history/ndx",
+            "visible_reference_number": 9
+          }
+        ],
+        "visible_reference_numbers": [
+          9
+        ]
+      },
+      "C-2026-07-07-US-SPX-CLOSE": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-101",
+            "source_key": "S101",
+            "support": "direct",
+            "visible_reference_key": "associated press|https://www.king5.com/article/syndication/associatedpress/how-major-us-stock-indexes-fared-tuesday-772026/616-062ec680-35ca-44d7-8cd8-f5046367d556",
+            "visible_reference_number": 7
+          },
+          {
+            "source_id": "S-2026-07-07-102",
+            "source_key": "S102",
+            "support": "context",
+            "visible_reference_key": "investopedia|https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-07072026-12013187",
+            "visible_reference_number": 6
+          },
+          {
+            "source_id": "S-2026-07-07-103",
+            "source_key": "S103",
+            "support": "context",
+            "visible_reference_key": "cnbc|https://www.cnbc.com/2026/07/07/stock-market-today-live-updates.html",
+            "visible_reference_number": 8
+          }
+        ],
+        "visible_reference_numbers": [
+          6,
+          7,
+          8
+        ]
+      },
+      "C-2026-07-07-US-TSLA": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-102",
+            "source_key": "S102",
+            "support": "direct",
+            "visible_reference_key": "investopedia|https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-07072026-12013187",
+            "visible_reference_number": 6
+          }
+        ],
+        "visible_reference_numbers": [
+          6
+        ]
+      }
+    },
+    "errors": [
+      "post JSON body is 8621 bytes, over hard limit 8191"
+    ],
+    "fits_hard_limit": false,
+    "fits_safe_limit": false,
+    "generated_at": "2026-07-09T13:59:46Z",
+    "limits": {
+      "hard_post_json_body_bytes": 8191,
+      "safe_post_json_body_bytes": 7600
+    },
+    "post_json_body_bytes": 8621,
+    "reference_count": 21,
+    "references": [
+      {
+        "accessed_at_values": {
+          "S-2026-07-07-705": "2026-07-08T22:09:00Z"
+        },
+        "number": 1,
+        "published_at": null,
+        "publisher": "ETF.com",
+        "selected_source_id": "S-2026-07-07-705",
+        "source_ids": [
+          "S-2026-07-07-705"
+        ],
+        "title": "ETF.com Daily ETF Flows section index - no dated 2026-07-07 per-ticker article available",
+        "url": "https://www.etf.com/sections/daily-etf-flows"
+      },
+      {
+        "accessed_at_values": {
+          "S-2026-07-07-306": "2026-07-08T12:32:00Z"
+        },
+        "number": 2,
+        "published_at": "2026-07-08T07:05:00Z",
+        "publisher": "Reuters",
+        "selected_source_id": "S-2026-07-07-306",
+        "source_ids": [
+          "S-2026-07-07-306"
+        ],
+        "title": "Tech stocks slide on AI valuation doubts; oil jumps after Middle East attacks",
+        "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-07-07/"
+      },
+      {
+        "accessed_at_values": {
+          "S-2026-07-07-307": "2026-07-08T12:10:00Z"
+        },
+        "number": 3,
+        "published_at": "2026-07-07T06:00:00Z",
+        "publisher": "Reuters (via US News)",
+        "selected_source_id": "S-2026-07-07-307",
+        "source_ids": [
+          "S-2026-07-07-307"
+        ],
+        "title": "Morning Bid: Samsung Boom, Market Gloom",
+        "url": "https://money.usnews.com/investing/news/articles/2026-07-07/morning-bid-samsung-boom-market-gloom"
+      },
+      {
+        "accessed_at_values": {
+          "S-2026-07-07-704": "2026-07-08T22:07:00Z"
+        },
+        "number": 4,
+        "published_at": "2026-07-02T11:00:00Z",
+        "publisher": "American Association of Individual Investors (AAII)",
+        "selected_source_id": "S-2026-07-07-704",
+        "source_ids": [
+          "S-2026-07-07-704"
+        ],
+        "title": "AAII Investor Sentiment Survey - week ending 2026-07-01, released 2026-07-02",
+        "url": "https://www.aaii.com/sentimentsurvey"
+      },
+      {
+        "accessed_at_values": {
+          "S-2026-07-07-701": "2026-07-08T22:05:00Z"
+        },
+        "number": 5,
+        "published_at": "2026-07-08T00:59:00Z",
+        "publisher": "CNN Business",
+        "selected_source_id": "S-2026-07-07-701",
+        "source_ids": [
+          "S-2026-07-07-701"
+        ],
+        "title": "Fear & Greed Index - Investor Sentiment (previous-close reading for 2026-07-07 session)",
+        "url": "https://edition.cnn.com/markets/fear-and-greed"
+      },
+      {
+        "accessed_at_values": {
+          "S-2026-07-07-102": "2026-07-08T09:08:00Z",
+          "S-2026-07-07-402": "2026-07-09T08:40:00Z"
+        },
+        "number": 6,
+        "published_at": "2026-07-07T21:00:00Z",
+        "publisher": "Investopedia",
+        "selected_source_id": "S-2026-07-07-402",
+        "source_ids": [
+          "S-2026-07-07-102",
+          "S-2026-07-07-402"
+        ],
+        "title": "Markets News, July 7, 2026: Major Indexes Close Lower, Chip Stocks Drop; Oil Prices Jump as US Revokes Iran's License to Sell Oil Following Attacks",
+        "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-07072026-12013187"
+      },
+      {
+        "accessed_at_values": {
+          "S-2026-07-07-101": "2026-07-08T09:10:00Z"
+        },
+        "number": 7,
+        "published_at": "2026-07-07T20:25:05Z",
+        "publisher": "Associated Press",
+        "selected_source_id": "S-2026-07-07-101",
+        "source_ids": [
+          "S-2026-07-07-101"
+        ],
+        "title": "How major US stock indexes fared Tuesday 7/7/2026",
+        "url": "https://www.king5.com/article/syndication/associatedpress/how-major-us-stock-indexes-fared-tuesday-772026/616-062ec680-35ca-44d7-8cd8-f5046367d556"
+      },
+      {
+        "accessed_at_values": {
+          "S-2026-07-07-103": "2026-07-08T09:08:00Z"
+        },
+        "number": 8,
+        "published_at": "2026-07-08T08:00:00Z",
+        "publisher": "CNBC",
+        "selected_source_id": "S-2026-07-07-103",
+        "source_ids": [
+          "S-2026-07-07-103"
+        ],
+        "title": "Stock market today: Live updates, July 7-8 2026",
+        "url": "https://www.cnbc.com/2026/07/07/stock-market-today-live-updates.html"
+      },
+      {
+        "accessed_at_values": {
+          "S-2026-07-07-104": "2026-07-08T09:17:00Z"
+        },
+        "number": 9,
+        "published_at": null,
+        "publisher": "Nasdaq OMX",
+        "selected_source_id": "S-2026-07-07-104",
+        "source_ids": [
+          "S-2026-07-07-104"
+        ],
+        "title": "NASDAQ-100 (NDX) Index History - 2026-07-07 row",
+        "url": "https://indexes.nasdaqomx.com/Index/History/NDX"
+      },
+      {
+        "accessed_at_values": {
+          "S-2026-07-07-201": "2026-07-08T09:55:00Z"
+        },
+        "number": 10,
+        "published_at": null,
+        "publisher": "TradingEconomics",
+        "selected_source_id": "S-2026-07-07-201",
+        "source_ids": [
+          "S-2026-07-07-201"
+        ],
+        "title": "Euro Area Stock Market Index (EU50) - July 7, 2026 AI trade reversal and STOXX/Euro STOXX close notes",
+        "url": "https://tradingeconomics.com/euro-area/stock-market"
+      },
+      {
+        "accessed_at_values": {
+          "S-2026-07-07-209": "2026-07-08T09:58:00Z"
+        },
+        "number": 11,
+        "published_at": null,
+        "publisher": "Reuters",
+        "selected_source_id": "S-2026-07-07-209",
+        "source_ids": [
+          "S-2026-07-07-209"
+        ],
+        "title": "European shares flat as gains in consumer stocks offset tech weakness (2026-07-07)",
+        "url": "https://www.reuters.com/markets/europe/european-shares-flat-ai-caution-prevails-focus-defence-stocks-2026-07-07/"
+      },
+      {
+        "accessed_at_values": {
+          "S-2026-07-07-202": "2026-07-08T09:42:00Z"
+        },
+        "number": 12,
+        "published_at": null,
+        "publisher": "TradingEconomics",
+        "selected_source_id": "S-2026-07-07-202",
+        "source_ids": [
+          "S-2026-07-07-202"
+        ],
+        "title": "Germany Stock Market Index (DE40) - July 7, 2026 DAX close and component table",
+        "url": "https://tradingeconomics.com/germany/stock-market"
+      },
+      {
+        "accessed_at_values": {
+          "S-2026-07-07-204": "2026-07-08T09:49:00Z"
+        },
+        "number": 13,
+        "published_at": null,
+        "publisher": "TradingEconomics",
+        "selected_source_id": "S-2026-07-07-204",
+        "source_ids": [
+          "S-2026-07-07-204"
+        ],
+        "title": "France Stock Market Index (FR40) - July 7, 2026 CAC close and component table",
+        "url": "https://tradingeconomics.com/france/stock-market"
+      },
+      {
+        "accessed_at_values": {
+          "S-2026-07-07-401": "2026-07-09T08:45:00Z"
+        },
+        "number": 14,
+        "published_at": "2026-07-07T21:34:00Z",
+        "publisher": "Reuters",
+        "selected_source_id": "S-2026-07-07-401",
+        "source_ids": [
+          "S-2026-07-07-401"
+        ],
+        "title": "Oil jumps after settlement as US revokes general license for Iran oil sales",
+        "url": "https://www.reuters.com/business/energy/oil-prices-gain-focus-shifts-supply-recovery-demand-2026-07-07/"
+      },
+      {
+        "accessed_at_values": {
+          "S-2026-07-07-404": "2026-07-09T08:39:00Z"
+        },
+        "number": 15,
+        "published_at": null,
+        "publisher": "Yahoo Finance",
+        "selected_source_id": "S-2026-07-07-404",
+        "source_ids": [
+          "S-2026-07-07-404"
+        ],
+        "title": "Futures and macro chart API daily rows - BZ=F, CL=F, GC=F, SI=F, HG=F, NG=F, DX-Y.NYB, BTC-USD",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/"
+      },
+      {
+        "accessed_at_values": {
+          "S-2026-07-07-106": "2026-07-08T09:07:00Z",
+          "S-2026-07-07-403": "2026-07-09T08:38:00Z"
+        },
+        "number": 16,
+        "published_at": null,
+        "publisher": "U.S. Department of the Treasury",
+        "selected_source_id": "S-2026-07-07-106",
+        "source_ids": [
+          "S-2026-07-07-106",
+          "S-2026-07-07-403"
+        ],
+        "title": "Daily Treasury Par Yield Curve Rates - 2026 daily CSV (rows 07/06/2026 and 07/07/2026)",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026"
+      },
+      {
+        "accessed_at_values": {
+          "S-2026-07-07-205": "2026-07-08T09:44:00Z"
+        },
+        "number": 17,
+        "published_at": null,
+        "publisher": "Investing.com",
+        "selected_source_id": "S-2026-07-07-205",
+        "source_ids": [
+          "S-2026-07-07-205"
+        ],
+        "title": "Germany 10-Year Bond Yield Historical Data (rows Jul 07 and Jul 06, 2026)",
+        "url": "https://www.investing.com/rates-bonds/germany-10-year-bond-yield-historical-data"
+      },
+      {
+        "accessed_at_values": {
+          "S-2026-07-07-206": "2026-07-08T09:55:00Z"
+        },
+        "number": 18,
+        "published_at": null,
+        "publisher": "TradingEconomics",
+        "selected_source_id": "S-2026-07-07-206",
+        "source_ids": [
+          "S-2026-07-07-206"
+        ],
+        "title": "Germany 10-Year Bond Yield - July 7, 2026 Bund-yield narrative",
+        "url": "https://tradingeconomics.com/germany/government-bond-yield"
+      },
+      {
+        "accessed_at_values": {
+          "S-2026-07-07-203": "2026-07-08T09:49:00Z"
+        },
+        "number": 19,
+        "published_at": null,
+        "publisher": "TradingEconomics",
+        "selected_source_id": "S-2026-07-07-203",
+        "source_ids": [
+          "S-2026-07-07-203"
+        ],
+        "title": "United Kingdom Stock Market Index (GB100) - July 7, 2026 FTSE close and component table",
+        "url": "https://tradingeconomics.com/united-kingdom/stock-market"
+      },
+      {
+        "accessed_at_values": {
+          "S-2026-07-07-105": "2026-07-08T09:09:00Z",
+          "S-2026-07-07-702": "2026-07-08T22:10:00Z"
+        },
+        "number": 20,
+        "published_at": null,
+        "publisher": "Cboe Global Markets",
+        "selected_source_id": "S-2026-07-07-105",
+        "source_ids": [
+          "S-2026-07-07-105",
+          "S-2026-07-07-702"
+        ],
+        "title": "VIX Index Historical Data CSV (VIX_History.csv) - rows 07/06/2026 and 07/07/2026",
+        "url": "https://www.cboe.com/tradable-products/vix/vix-historical-data/"
+      },
+      {
+        "accessed_at_values": {
+          "S-2026-07-07-703": "2026-07-08T22:08:00Z"
+        },
+        "number": 21,
+        "published_at": null,
+        "publisher": "Cboe Global Markets",
+        "selected_source_id": "S-2026-07-07-703",
+        "source_ids": [
+          "S-2026-07-07-703"
+        ],
+        "title": "U.S. Options Daily Market Statistics - ratios table",
+        "url": "https://www.cboe.com/markets/us/options/market-statistics/daily/"
+      }
+    ],
+    "report_date": "2026-07-07",
+    "style": "numeric-full",
+    "title": "Deep Dive - 2026-07-07: AI Concentration Meets an Oil Shock",
+    "warnings": []
+  },
+  "generated_at": "2026-07-09T13:59:46Z",
+  "overview": {
+    "citation_group_count": 10,
+    "claim_map": {
+      "C-2026-07-07-ASIA-KOSPI": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-704",
+            "source_key": "S704",
+            "support": "direct",
+            "visible_reference_key": "american association of individual investors (aaii)|https://www.aaii.com/sentimentsurvey",
+            "visible_reference_number": 4
+          },
+          {
+            "source_id": "S-2026-07-07-705",
+            "source_key": "S705",
+            "support": "context",
+            "visible_reference_key": "etf.com|https://www.etf.com/sections/daily-etf-flows",
+            "visible_reference_number": 1
+          }
+        ],
+        "visible_reference_numbers": [
+          1,
+          4
+        ]
+      },
+      "C-2026-07-07-ASIA-KOSPI-CIRCUIT-BREAKER": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-705",
+            "source_key": "S705",
+            "support": "direct",
+            "visible_reference_key": "etf.com|https://www.etf.com/sections/daily-etf-flows",
+            "visible_reference_number": 1
+          }
+        ],
+        "visible_reference_numbers": [
+          1
+        ]
+      },
+      "C-2026-07-07-ASIA-SAMSUNG": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-705",
+            "source_key": "S705",
+            "support": "direct",
+            "visible_reference_key": "etf.com|https://www.etf.com/sections/daily-etf-flows",
+            "visible_reference_number": 1
+          },
+          {
+            "source_id": "S-2026-07-07-306",
+            "source_key": "S306",
+            "support": "context",
+            "visible_reference_key": "reuters|https://www.reuters.com/world/china/global-markets-global-markets-2026-07-07",
+            "visible_reference_number": 2
+          },
+          {
+            "source_id": "S-2026-07-07-307",
+            "source_key": "S307",
+            "support": "context",
+            "visible_reference_key": "reuters (via us news)|https://money.usnews.com/investing/news/articles/2026-07-07/morning-bid-samsung-boom-market-gloom",
+            "visible_reference_number": 3
+          }
+        ],
+        "visible_reference_numbers": [
+          1,
+          2,
+          3
+        ]
+      },
+      "C-2026-07-07-ASIA-SK-HYNIX": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-705",
+            "source_key": "S705",
+            "support": "direct",
+            "visible_reference_key": "etf.com|https://www.etf.com/sections/daily-etf-flows",
+            "visible_reference_number": 1
+          }
+        ],
+        "visible_reference_numbers": [
+          1
+        ]
+      },
+      "C-2026-07-07-EU-AI-HARDWARE": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-201",
+            "source_key": "S201",
+            "support": "direct",
+            "visible_reference_key": "tradingeconomics|https://tradingeconomics.com/euro-area/stock-market",
+            "visible_reference_number": 9
+          },
+          {
+            "source_id": "S-2026-07-07-202",
+            "source_key": "S202",
+            "support": "direct",
+            "visible_reference_key": "tradingeconomics|https://tradingeconomics.com/germany/stock-market",
+            "visible_reference_number": 10
+          },
+          {
+            "source_id": "S-2026-07-07-209",
+            "source_key": "S209",
+            "support": "context",
+            "visible_reference_key": "reuters|https://www.reuters.com/markets/europe/european-shares-flat-ai-caution-prevails-focus-defence-stocks-2026-07-07",
+            "visible_reference_number": 11
+          }
+        ],
+        "visible_reference_numbers": [
+          9,
+          10,
+          11
+        ]
+      },
+      "C-2026-07-07-EU-BUND10Y": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-205",
+            "source_key": "S205",
+            "support": "direct",
+            "visible_reference_key": "investing.com|https://www.investing.com/rates-bonds/germany-10-year-bond-yield-historical-data",
+            "visible_reference_number": 17
+          },
+          {
+            "source_id": "S-2026-07-07-206",
+            "source_key": "S206",
+            "support": "context",
+            "visible_reference_key": "tradingeconomics|https://tradingeconomics.com/germany/government-bond-yield",
+            "visible_reference_number": 18
+          }
+        ],
+        "visible_reference_numbers": [
+          17,
+          18
+        ]
+      },
+      "C-2026-07-07-EU-DAX": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-202",
+            "source_key": "S202",
+            "support": "direct",
+            "visible_reference_key": "tradingeconomics|https://tradingeconomics.com/germany/stock-market",
+            "visible_reference_number": 10
+          },
+          {
+            "source_id": "S-2026-07-07-201",
+            "source_key": "S201",
+            "support": "context",
+            "visible_reference_key": "tradingeconomics|https://tradingeconomics.com/euro-area/stock-market",
+            "visible_reference_number": 9
+          }
+        ],
+        "visible_reference_numbers": [
+          9,
+          10
+        ]
+      },
+      "C-2026-07-07-EU-FRANCE-SECTORS": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-204",
+            "source_key": "S204",
+            "support": "direct",
+            "visible_reference_key": "tradingeconomics|https://tradingeconomics.com/france/stock-market",
+            "visible_reference_number": 12
+          },
+          {
+            "source_id": "S-2026-07-07-201",
+            "source_key": "S201",
+            "support": "context",
+            "visible_reference_key": "tradingeconomics|https://tradingeconomics.com/euro-area/stock-market",
+            "visible_reference_number": 9
+          }
+        ],
+        "visible_reference_numbers": [
+          9,
+          12
+        ]
+      },
+      "C-2026-07-07-EU-FTSE": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-203",
+            "source_key": "S203",
+            "support": "direct",
+            "visible_reference_key": "tradingeconomics|https://tradingeconomics.com/united-kingdom/stock-market",
+            "visible_reference_number": 13
+          }
+        ],
+        "visible_reference_numbers": [
+          13
+        ]
+      },
+      "C-2026-07-07-EU-UK-ENERGY": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-203",
+            "source_key": "S203",
+            "support": "direct",
+            "visible_reference_key": "tradingeconomics|https://tradingeconomics.com/united-kingdom/stock-market",
+            "visible_reference_number": 13
+          }
+        ],
+        "visible_reference_numbers": [
+          13
+        ]
+      },
+      "C-2026-07-07-MACRO-BRENT": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-401",
+            "source_key": "S401",
+            "support": "direct",
+            "visible_reference_key": "reuters|https://www.reuters.com/business/energy/oil-prices-gain-focus-shifts-supply-recovery-demand-2026-07-07",
+            "visible_reference_number": 14
+          },
+          {
+            "source_id": "S-2026-07-07-404",
+            "source_key": "S404",
+            "support": "context",
+            "visible_reference_key": "yahoo finance|https://query1.finance.yahoo.com/v8/finance/chart",
+            "visible_reference_number": 15
+          },
+          {
+            "source_id": "S-2026-07-07-402",
+            "source_key": "S402",
+            "support": "context",
+            "visible_reference_key": "investopedia|https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-07072026-12013187",
+            "visible_reference_number": 6
+          }
+        ],
+        "visible_reference_numbers": [
+          6,
+          14,
+          15
+        ]
+      },
+      "C-2026-07-07-MACRO-OIL-HORMUZ": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-401",
+            "source_key": "S401",
+            "support": "direct",
+            "visible_reference_key": "reuters|https://www.reuters.com/business/energy/oil-prices-gain-focus-shifts-supply-recovery-demand-2026-07-07",
+            "visible_reference_number": 14
+          }
+        ],
+        "visible_reference_numbers": [
+          14
+        ]
+      },
+      "C-2026-07-07-MACRO-UST10Y": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-403",
+            "source_key": "S403",
+            "support": "direct",
+            "visible_reference_key": "u.s. department of the treasury|https://home.treasury.gov/resource-center/data-chart-center/interest-rates/textview?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
+            "visible_reference_number": 16
+          },
+          {
+            "source_id": "S-2026-07-07-402",
+            "source_key": "S402",
+            "support": "context",
+            "visible_reference_key": "investopedia|https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-07072026-12013187",
+            "visible_reference_number": 6
+          }
+        ],
+        "visible_reference_numbers": [
+          6,
+          16
+        ]
+      },
+      "C-2026-07-07-MACRO-UST2Y": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-403",
+            "source_key": "S403",
+            "support": "direct",
+            "visible_reference_key": "u.s. department of the treasury|https://home.treasury.gov/resource-center/data-chart-center/interest-rates/textview?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
+            "visible_reference_number": 16
+          }
+        ],
+        "visible_reference_numbers": [
+          16
+        ]
+      },
+      "C-2026-07-07-MACRO-WTI": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-401",
+            "source_key": "S401",
+            "support": "direct",
+            "visible_reference_key": "reuters|https://www.reuters.com/business/energy/oil-prices-gain-focus-shifts-supply-recovery-demand-2026-07-07",
+            "visible_reference_number": 14
+          },
+          {
+            "source_id": "S-2026-07-07-404",
+            "source_key": "S404",
+            "support": "context",
+            "visible_reference_key": "yahoo finance|https://query1.finance.yahoo.com/v8/finance/chart",
+            "visible_reference_number": 15
+          },
+          {
+            "source_id": "S-2026-07-07-402",
+            "source_key": "S402",
+            "support": "context",
+            "visible_reference_key": "investopedia|https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-07072026-12013187",
+            "visible_reference_number": 6
+          }
+        ],
+        "visible_reference_numbers": [
+          6,
+          14,
+          15
+        ]
+      },
+      "C-2026-07-07-SENT-CBOE-PUTCALL": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-703",
+            "source_key": "S703",
+            "support": "direct",
+            "visible_reference_key": "cboe global markets|https://www.cboe.com/markets/us/options/market-statistics/daily",
+            "visible_reference_number": 21
+          }
+        ],
+        "visible_reference_numbers": [
+          21
+        ]
+      },
+      "C-2026-07-07-SENT-FEAR-GREED": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-701",
+            "source_key": "S701",
+            "support": "direct",
+            "visible_reference_key": "cnn business|https://edition.cnn.com/markets/fear-and-greed",
+            "visible_reference_number": 19
+          }
+        ],
+        "visible_reference_numbers": [
+          19
+        ]
+      },
+      "C-2026-07-07-SENT-FEAR-GREED-WEEK": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-701",
+            "source_key": "S701",
+            "support": "direct",
+            "visible_reference_key": "cnn business|https://edition.cnn.com/markets/fear-and-greed",
+            "visible_reference_number": 19
+          }
+        ],
+        "visible_reference_numbers": [
+          19
+        ]
+      },
+      "C-2026-07-07-SENT-VIX": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-702",
+            "source_key": "S702",
+            "support": "direct",
+            "visible_reference_key": "cboe global markets|https://www.cboe.com/tradable-products/vix/vix-historical-data",
+            "visible_reference_number": 20
+          }
+        ],
+        "visible_reference_numbers": [
+          20
+        ]
+      },
+      "C-2026-07-07-US-BREADTH": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-101",
+            "source_key": "S101",
+            "support": "direct",
+            "visible_reference_key": "associated press|https://www.king5.com/article/syndication/associatedpress/how-major-us-stock-indexes-fared-tuesday-772026/616-062ec680-35ca-44d7-8cd8-f5046367d556",
+            "visible_reference_number": 5
+          }
+        ],
+        "visible_reference_numbers": [
+          5
+        ]
+      },
+      "C-2026-07-07-US-COMP-CLOSE": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-101",
+            "source_key": "S101",
+            "support": "direct",
+            "visible_reference_key": "associated press|https://www.king5.com/article/syndication/associatedpress/how-major-us-stock-indexes-fared-tuesday-772026/616-062ec680-35ca-44d7-8cd8-f5046367d556",
+            "visible_reference_number": 5
+          },
+          {
+            "source_id": "S-2026-07-07-102",
+            "source_key": "S102",
+            "support": "direct",
+            "visible_reference_key": "investopedia|https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-07072026-12013187",
+            "visible_reference_number": 6
+          },
+          {
+            "source_id": "S-2026-07-07-103",
+            "source_key": "S103",
+            "support": "context",
+            "visible_reference_key": "cnbc|https://www.cnbc.com/2026/07/07/stock-market-today-live-updates.html",
+            "visible_reference_number": 7
+          }
+        ],
+        "visible_reference_numbers": [
+          5,
+          6,
+          7
+        ]
+      },
+      "C-2026-07-07-US-FOMC-MINUTES": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-103",
+            "source_key": "S103",
+            "support": "direct",
+            "visible_reference_key": "cnbc|https://www.cnbc.com/2026/07/07/stock-market-today-live-updates.html",
+            "visible_reference_number": 7
+          }
+        ],
+        "visible_reference_numbers": [
+          7
+        ]
+      },
+      "C-2026-07-07-US-NDX-CLOSE": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-104",
+            "source_key": "S104",
+            "support": "direct",
+            "visible_reference_key": "nasdaq omx|https://indexes.nasdaqomx.com/index/history/ndx",
+            "visible_reference_number": 8
+          }
+        ],
+        "visible_reference_numbers": [
+          8
+        ]
+      },
+      "C-2026-07-07-US-OIL": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-102",
+            "source_key": "S102",
+            "support": "direct",
+            "visible_reference_key": "investopedia|https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-07072026-12013187",
+            "visible_reference_number": 6
+          }
+        ],
+        "visible_reference_numbers": [
+          6
+        ]
+      },
+      "C-2026-07-07-US-SPX-CLOSE": {
+        "source_refs": [
+          {
+            "source_id": "S-2026-07-07-101",
+            "source_key": "S101",
+            "support": "direct",
+            "visible_reference_key": "associated press|https://www.king5.com/article/syndication/associatedpress/how-major-us-stock-indexes-fared-tuesday-772026/616-062ec680-35ca-44d7-8cd8-f5046367d556",
+            "visible_reference_number": 5
+          },
+          {
+            "source_id": "S-2026-07-07-102",
+            "source_key": "S102",
+            "support": "context",
+            "visible_reference_key": "investopedia|https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-07072026-12013187",
+            "visible_reference_number": 6
+          },
+          {
+            "source_id": "S-2026-07-07-103",
+            "source_key": "S103",
+            "support": "context",
+            "visible_reference_key": "cnbc|https://www.cnbc.com/2026/07/07/stock-market-today-live-updates.html",
+            "visible_reference_number": 7
+          }
+        ],
+        "visible_reference_numbers": [
+          5,
+          6,
+          7
+        ]
+      }
+    },
+    "errors": [],
+    "fits_hard_limit": true,
+    "fits_safe_limit": true,
+    "generated_at": "2026-07-09T13:59:46Z",
+    "limits": {
+      "hard_post_json_body_bytes": 8191,
+      "safe_post_json_body_bytes": 7600
+    },
+    "post_json_body_bytes": 6332,
+    "reference_count": 21,
+    "references": [
+      {
+        "accessed_at_values": {
+          "S-2026-07-07-705": "2026-07-08T22:09:00Z"
+        },
+        "number": 1,
+        "published_at": null,
+        "publisher": "ETF.com",
+        "selected_source_id": "S-2026-07-07-705",
+        "source_ids": [
+          "S-2026-07-07-705"
+        ],
+        "title": "ETF.com Daily ETF Flows section index - no dated 2026-07-07 per-ticker article available",
+        "url": "https://www.etf.com/sections/daily-etf-flows"
+      },
+      {
+        "accessed_at_values": {
+          "S-2026-07-07-306": "2026-07-08T12:32:00Z"
+        },
+        "number": 2,
+        "published_at": "2026-07-08T07:05:00Z",
+        "publisher": "Reuters",
+        "selected_source_id": "S-2026-07-07-306",
+        "source_ids": [
+          "S-2026-07-07-306"
+        ],
+        "title": "Tech stocks slide on AI valuation doubts; oil jumps after Middle East attacks",
+        "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-07-07/"
+      },
+      {
+        "accessed_at_values": {
+          "S-2026-07-07-307": "2026-07-08T12:10:00Z"
+        },
+        "number": 3,
+        "published_at": "2026-07-07T06:00:00Z",
+        "publisher": "Reuters (via US News)",
+        "selected_source_id": "S-2026-07-07-307",
+        "source_ids": [
+          "S-2026-07-07-307"
+        ],
+        "title": "Morning Bid: Samsung Boom, Market Gloom",
+        "url": "https://money.usnews.com/investing/news/articles/2026-07-07/morning-bid-samsung-boom-market-gloom"
+      },
+      {
+        "accessed_at_values": {
+          "S-2026-07-07-704": "2026-07-08T22:07:00Z"
+        },
+        "number": 4,
+        "published_at": "2026-07-02T11:00:00Z",
+        "publisher": "American Association of Individual Investors (AAII)",
+        "selected_source_id": "S-2026-07-07-704",
+        "source_ids": [
+          "S-2026-07-07-704"
+        ],
+        "title": "AAII Investor Sentiment Survey - week ending 2026-07-01, released 2026-07-02",
+        "url": "https://www.aaii.com/sentimentsurvey"
+      },
+      {
+        "accessed_at_values": {
+          "S-2026-07-07-101": "2026-07-08T09:10:00Z"
+        },
+        "number": 5,
+        "published_at": "2026-07-07T20:25:05Z",
+        "publisher": "Associated Press",
+        "selected_source_id": "S-2026-07-07-101",
+        "source_ids": [
+          "S-2026-07-07-101"
+        ],
+        "title": "How major US stock indexes fared Tuesday 7/7/2026",
+        "url": "https://www.king5.com/article/syndication/associatedpress/how-major-us-stock-indexes-fared-tuesday-772026/616-062ec680-35ca-44d7-8cd8-f5046367d556"
+      },
+      {
+        "accessed_at_values": {
+          "S-2026-07-07-102": "2026-07-08T09:08:00Z",
+          "S-2026-07-07-402": "2026-07-09T08:40:00Z"
+        },
+        "number": 6,
+        "published_at": "2026-07-07T21:00:00Z",
+        "publisher": "Investopedia",
+        "selected_source_id": "S-2026-07-07-402",
+        "source_ids": [
+          "S-2026-07-07-102",
+          "S-2026-07-07-402"
+        ],
+        "title": "Markets News, July 7, 2026: Major Indexes Close Lower, Chip Stocks Drop; Oil Prices Jump as US Revokes Iran's License to Sell Oil Following Attacks",
+        "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-07072026-12013187"
+      },
+      {
+        "accessed_at_values": {
+          "S-2026-07-07-103": "2026-07-08T09:08:00Z"
+        },
+        "number": 7,
+        "published_at": "2026-07-08T08:00:00Z",
+        "publisher": "CNBC",
+        "selected_source_id": "S-2026-07-07-103",
+        "source_ids": [
+          "S-2026-07-07-103"
+        ],
+        "title": "Stock market today: Live updates, July 7-8 2026",
+        "url": "https://www.cnbc.com/2026/07/07/stock-market-today-live-updates.html"
+      },
+      {
+        "accessed_at_values": {
+          "S-2026-07-07-104": "2026-07-08T09:17:00Z"
+        },
+        "number": 8,
+        "published_at": null,
+        "publisher": "Nasdaq OMX",
+        "selected_source_id": "S-2026-07-07-104",
+        "source_ids": [
+          "S-2026-07-07-104"
+        ],
+        "title": "NASDAQ-100 (NDX) Index History - 2026-07-07 row",
+        "url": "https://indexes.nasdaqomx.com/Index/History/NDX"
+      },
+      {
+        "accessed_at_values": {
+          "S-2026-07-07-201": "2026-07-08T09:55:00Z"
+        },
+        "number": 9,
+        "published_at": null,
+        "publisher": "TradingEconomics",
+        "selected_source_id": "S-2026-07-07-201",
+        "source_ids": [
+          "S-2026-07-07-201"
+        ],
+        "title": "Euro Area Stock Market Index (EU50) - July 7, 2026 AI trade reversal and STOXX/Euro STOXX close notes",
+        "url": "https://tradingeconomics.com/euro-area/stock-market"
+      },
+      {
+        "accessed_at_values": {
+          "S-2026-07-07-202": "2026-07-08T09:42:00Z"
+        },
+        "number": 10,
+        "published_at": null,
+        "publisher": "TradingEconomics",
+        "selected_source_id": "S-2026-07-07-202",
+        "source_ids": [
+          "S-2026-07-07-202"
+        ],
+        "title": "Germany Stock Market Index (DE40) - July 7, 2026 DAX close and component table",
+        "url": "https://tradingeconomics.com/germany/stock-market"
+      },
+      {
+        "accessed_at_values": {
+          "S-2026-07-07-209": "2026-07-08T09:58:00Z"
+        },
+        "number": 11,
+        "published_at": null,
+        "publisher": "Reuters",
+        "selected_source_id": "S-2026-07-07-209",
+        "source_ids": [
+          "S-2026-07-07-209"
+        ],
+        "title": "European shares flat as gains in consumer stocks offset tech weakness (2026-07-07)",
+        "url": "https://www.reuters.com/markets/europe/european-shares-flat-ai-caution-prevails-focus-defence-stocks-2026-07-07/"
+      },
+      {
+        "accessed_at_values": {
+          "S-2026-07-07-204": "2026-07-08T09:49:00Z"
+        },
+        "number": 12,
+        "published_at": null,
+        "publisher": "TradingEconomics",
+        "selected_source_id": "S-2026-07-07-204",
+        "source_ids": [
+          "S-2026-07-07-204"
+        ],
+        "title": "France Stock Market Index (FR40) - July 7, 2026 CAC close and component table",
+        "url": "https://tradingeconomics.com/france/stock-market"
+      },
+      {
+        "accessed_at_values": {
+          "S-2026-07-07-203": "2026-07-08T09:49:00Z"
+        },
+        "number": 13,
+        "published_at": null,
+        "publisher": "TradingEconomics",
+        "selected_source_id": "S-2026-07-07-203",
+        "source_ids": [
+          "S-2026-07-07-203"
+        ],
+        "title": "United Kingdom Stock Market Index (GB100) - July 7, 2026 FTSE close and component table",
+        "url": "https://tradingeconomics.com/united-kingdom/stock-market"
+      },
+      {
+        "accessed_at_values": {
+          "S-2026-07-07-401": "2026-07-09T08:45:00Z"
+        },
+        "number": 14,
+        "published_at": "2026-07-07T21:34:00Z",
+        "publisher": "Reuters",
+        "selected_source_id": "S-2026-07-07-401",
+        "source_ids": [
+          "S-2026-07-07-401"
+        ],
+        "title": "Oil jumps after settlement as US revokes general license for Iran oil sales",
+        "url": "https://www.reuters.com/business/energy/oil-prices-gain-focus-shifts-supply-recovery-demand-2026-07-07/"
+      },
+      {
+        "accessed_at_values": {
+          "S-2026-07-07-404": "2026-07-09T08:39:00Z"
+        },
+        "number": 15,
+        "published_at": null,
+        "publisher": "Yahoo Finance",
+        "selected_source_id": "S-2026-07-07-404",
+        "source_ids": [
+          "S-2026-07-07-404"
+        ],
+        "title": "Futures and macro chart API daily rows - BZ=F, CL=F, GC=F, SI=F, HG=F, NG=F, DX-Y.NYB, BTC-USD",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/"
+      },
+      {
+        "accessed_at_values": {
+          "S-2026-07-07-106": "2026-07-08T09:07:00Z",
+          "S-2026-07-07-403": "2026-07-09T08:38:00Z"
+        },
+        "number": 16,
+        "published_at": null,
+        "publisher": "U.S. Department of the Treasury",
+        "selected_source_id": "S-2026-07-07-106",
+        "source_ids": [
+          "S-2026-07-07-106",
+          "S-2026-07-07-403"
+        ],
+        "title": "Daily Treasury Par Yield Curve Rates - 2026 daily CSV (rows 07/06/2026 and 07/07/2026)",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026"
+      },
+      {
+        "accessed_at_values": {
+          "S-2026-07-07-205": "2026-07-08T09:44:00Z"
+        },
+        "number": 17,
+        "published_at": null,
+        "publisher": "Investing.com",
+        "selected_source_id": "S-2026-07-07-205",
+        "source_ids": [
+          "S-2026-07-07-205"
+        ],
+        "title": "Germany 10-Year Bond Yield Historical Data (rows Jul 07 and Jul 06, 2026)",
+        "url": "https://www.investing.com/rates-bonds/germany-10-year-bond-yield-historical-data"
+      },
+      {
+        "accessed_at_values": {
+          "S-2026-07-07-206": "2026-07-08T09:55:00Z"
+        },
+        "number": 18,
+        "published_at": null,
+        "publisher": "TradingEconomics",
+        "selected_source_id": "S-2026-07-07-206",
+        "source_ids": [
+          "S-2026-07-07-206"
+        ],
+        "title": "Germany 10-Year Bond Yield - July 7, 2026 Bund-yield narrative",
+        "url": "https://tradingeconomics.com/germany/government-bond-yield"
+      },
+      {
+        "accessed_at_values": {
+          "S-2026-07-07-701": "2026-07-08T22:05:00Z"
+        },
+        "number": 19,
+        "published_at": "2026-07-08T00:59:00Z",
+        "publisher": "CNN Business",
+        "selected_source_id": "S-2026-07-07-701",
+        "source_ids": [
+          "S-2026-07-07-701"
+        ],
+        "title": "Fear & Greed Index - Investor Sentiment (previous-close reading for 2026-07-07 session)",
+        "url": "https://edition.cnn.com/markets/fear-and-greed"
+      },
+      {
+        "accessed_at_values": {
+          "S-2026-07-07-105": "2026-07-08T09:09:00Z",
+          "S-2026-07-07-702": "2026-07-08T22:10:00Z"
+        },
+        "number": 20,
+        "published_at": null,
+        "publisher": "Cboe Global Markets",
+        "selected_source_id": "S-2026-07-07-105",
+        "source_ids": [
+          "S-2026-07-07-105",
+          "S-2026-07-07-702"
+        ],
+        "title": "VIX Index Historical Data CSV (VIX_History.csv) - rows 07/06/2026 and 07/07/2026",
+        "url": "https://www.cboe.com/tradable-products/vix/vix-historical-data/"
+      },
+      {
+        "accessed_at_values": {
+          "S-2026-07-07-703": "2026-07-08T22:08:00Z"
+        },
+        "number": 21,
+        "published_at": null,
+        "publisher": "Cboe Global Markets",
+        "selected_source_id": "S-2026-07-07-703",
+        "source_ids": [
+          "S-2026-07-07-703"
+        ],
+        "title": "U.S. Options Daily Market Statistics - ratios table",
+        "url": "https://www.cboe.com/markets/us/options/market-statistics/daily/"
+      }
+    ],
+    "report_date": "2026-07-07",
+    "style": "numeric-full",
+    "title": "Market Intelligence Pulse - 2026-07-07",
+    "warnings": []
+  },
+  "report_date": "2026-07-07",
+  "status": "failed",
+  "style": "numeric-full"
+}

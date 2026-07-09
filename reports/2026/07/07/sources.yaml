@@ -1,0 +1,379 @@
+# Market Intelligence Pulse 2026-07-07 assembled source ledger.
+# Deduplicated from accepted segment source ledgers on main.
+- id: S-2026-07-07-101
+  publisher: Associated Press
+  title: "How major US stock indexes fared Tuesday 7/7/2026"
+  url: https://www.king5.com/article/syndication/associatedpress/how-major-us-stock-indexes-fared-tuesday-772026/616-062ec680-35ca-44d7-8cd8-f5046367d556
+  accessed_at: 2026-07-08T09:10:00Z
+  published_at: 2026-07-07T20:25:05Z
+  source_type: wire_market_table
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_wire
+- id: S-2026-07-07-102
+  publisher: Investopedia
+  title: "Markets News, July 7, 2026: Major Indexes Close Lower, Chip Stocks Drop; Oil Prices Jump"
+  url: https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-07072026-12013187
+  accessed_at: 2026-07-08T09:08:00Z
+  published_at: 2026-07-07T20:00:00Z
+  source_type: market_wrap
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_aggregator
+- id: S-2026-07-07-103
+  publisher: CNBC
+  title: "Stock market today: Live updates, July 7-8 2026"
+  url: https://www.cnbc.com/2026/07/07/stock-market-today-live-updates.html
+  accessed_at: 2026-07-08T09:08:00Z
+  published_at: 2026-07-08T08:00:00Z
+  source_type: live_market_wrap
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_aggregator
+- id: S-2026-07-07-104
+  publisher: Nasdaq OMX
+  title: "NASDAQ-100 (NDX) Index History - 2026-07-07 row"
+  url: https://indexes.nasdaqomx.com/Index/History/NDX
+  accessed_at: 2026-07-08T09:17:00Z
+  source_type: official_index_close
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: primary_official
+- id: S-2026-07-07-105
+  publisher: Cboe Global Markets
+  title: "VIX Index Historical Data CSV (VIX_History.csv) - rows 07/06/2026 and 07/07/2026"
+  url: https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv
+  canonical_url: https://www.cboe.com/tradable-products/vix/vix-historical-data/
+  accessed_at: 2026-07-08T09:09:00Z
+  source_type: official_close_series
+  retrieval_method: curl
+  mutable: true
+  paywall: false
+  reliability_tier: primary_official
+- id: S-2026-07-07-106
+  publisher: U.S. Department of the Treasury
+  title: "Daily Treasury Par Yield Curve Rates - 2026 daily CSV (rows 07/06/2026 and 07/07/2026)"
+  url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv
+  canonical_url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026
+  accessed_at: 2026-07-08T09:07:00Z
+  source_type: official_data
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: primary_official
+- id: S-2026-07-07-107
+  publisher: Yahoo Finance
+  title: "Russell 2000 Index (^RUT) Historical Data - rows 2026-07-06 and 2026-07-07"
+  url: https://finance.yahoo.com/quote/%5ERUT/history/
+  accessed_at: 2026-07-08T09:15:00Z
+  source_type: index_close_series
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_aggregator
+- id: S-2026-07-07-201
+  publisher: TradingEconomics
+  title: "Euro Area Stock Market Index (EU50) - July 7, 2026 AI trade reversal and STOXX/Euro STOXX close notes"
+  url: https://tradingeconomics.com/euro-area/stock-market
+  accessed_at: 2026-07-08T09:55:00Z
+  source_type: market_data_aggregator
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_aggregator
+- id: S-2026-07-07-202
+  publisher: TradingEconomics
+  title: "Germany Stock Market Index (DE40) - July 7, 2026 DAX close and component table"
+  url: https://tradingeconomics.com/germany/stock-market
+  accessed_at: 2026-07-08T09:42:00Z
+  source_type: market_data_aggregator
+  retrieval_method: firecrawl_search
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_aggregator
+- id: S-2026-07-07-203
+  publisher: TradingEconomics
+  title: "United Kingdom Stock Market Index (GB100) - July 7, 2026 FTSE close and component table"
+  url: https://tradingeconomics.com/united-kingdom/stock-market
+  accessed_at: 2026-07-08T09:49:00Z
+  source_type: market_data_aggregator
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_aggregator
+- id: S-2026-07-07-204
+  publisher: TradingEconomics
+  title: "France Stock Market Index (FR40) - July 7, 2026 CAC close and component table"
+  url: https://tradingeconomics.com/france/stock-market
+  accessed_at: 2026-07-08T09:49:00Z
+  source_type: market_data_aggregator
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_aggregator
+- id: S-2026-07-07-205
+  publisher: Investing.com
+  title: "Germany 10-Year Bond Yield Historical Data (rows Jul 07 and Jul 06, 2026)"
+  url: https://www.investing.com/rates-bonds/germany-10-year-bond-yield-historical-data
+  accessed_at: 2026-07-08T09:44:00Z
+  source_type: market_data_history
+  retrieval_method: firecrawl_search
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_aggregator
+- id: S-2026-07-07-206
+  publisher: TradingEconomics
+  title: "Germany 10-Year Bond Yield - July 7, 2026 Bund-yield narrative"
+  url: https://tradingeconomics.com/germany/government-bond-yield
+  accessed_at: 2026-07-08T09:55:00Z
+  source_type: market_data_aggregator
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_aggregator
+- id: S-2026-07-07-207
+  publisher: European Central Bank
+  title: "Key ECB interest rates (effective 17 Jun. 2026)"
+  url: https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html
+  canonical_url: https://data.ecb.europa.eu/data/data-categories/ecbeurosystem-policy-and-exchange-rates/official-interest-rates
+  accessed_at: 2026-07-08T09:55:00Z
+  source_type: official_data
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: primary_official
+- id: S-2026-07-07-208
+  publisher: TradingEconomics
+  title: "Euro US Dollar Exchange Rate - July 7, 2026 euro and ECB-pricing narrative"
+  url: https://tradingeconomics.com/euro-area/currency
+  accessed_at: 2026-07-08T09:49:00Z
+  source_type: market_data_aggregator
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_aggregator
+- id: S-2026-07-07-209
+  publisher: Reuters
+  title: "European shares flat as gains in consumer stocks offset tech weakness (2026-07-07)"
+  url: https://www.reuters.com/markets/europe/european-shares-flat-ai-caution-prevails-focus-defence-stocks-2026-07-07/
+  accessed_at: 2026-07-08T09:58:00Z
+  source_type: wire_market_wrap
+  retrieval_method: firecrawl_search
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_wire
+- id: S-2026-07-07-301
+  publisher: TradingEconomics
+  title: "Japan Stock Market Index (JP225) - July 7, 2026 Nikkei close note and component table"
+  url: https://tradingeconomics.com/japan/stock-market
+  accessed_at: 2026-07-08T12:15:00Z
+  source_type: market_data_aggregator
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_aggregator
+- id: S-2026-07-07-302
+  publisher: TradingEconomics
+  title: "China Shanghai Composite Stock Market Index - July 7, 2026 close note and component table"
+  url: https://tradingeconomics.com/china/stock-market
+  accessed_at: 2026-07-08T12:18:00Z
+  source_type: market_data_aggregator
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_aggregator
+- id: S-2026-07-07-303
+  publisher: TradingEconomics
+  title: "Hong Kong Stock Market Index (HK50) - July 7, 2026 Hang Seng close note"
+  url: https://tradingeconomics.com/hong-kong/stock-market
+  accessed_at: 2026-07-08T12:22:00Z
+  source_type: market_data_aggregator
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_aggregator
+- id: S-2026-07-07-304
+  publisher: TradingEconomics
+  title: "South Korea Stock Market (KOSPI) - July 8 close note with prior-session (July 7) derivation"
+  url: https://tradingeconomics.com/south-korea/stock-market
+  accessed_at: 2026-07-08T12:28:00Z
+  source_type: market_data_aggregator
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_aggregator
+- id: S-2026-07-07-305
+  publisher: The Star (Malaysia) / Reuters wire
+  title: "S.Korea's KOSPI tumbles 8%, triggering circuit breakers for sixth time this year"
+  url: https://www.thestar.com.my/business/business-news/2026/07/07/skorea039s-kospi-tumbles-8-triggering-circuit-breakers-for-sixth-time-this-year
+  accessed_at: 2026-07-08T12:30:00Z
+  published_at: 2026-07-07T05:46:00Z
+  source_type: wire_wrap
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_wire
+- id: S-2026-07-07-306
+  publisher: Reuters
+  title: "Tech stocks slide on AI valuation doubts; oil jumps after Middle East attacks"
+  url: https://www.reuters.com/world/china/global-markets-global-markets-2026-07-07/
+  accessed_at: 2026-07-08T12:32:00Z
+  published_at: 2026-07-08T07:05:00Z
+  source_type: wire_wrap
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_wire
+- id: S-2026-07-07-307
+  publisher: Reuters (via US News)
+  title: "Morning Bid: Samsung Boom, Market Gloom"
+  url: https://money.usnews.com/investing/news/articles/2026-07-07/morning-bid-samsung-boom-market-gloom
+  accessed_at: 2026-07-08T12:10:00Z
+  published_at: 2026-07-07T06:00:00Z
+  source_type: market_wrap
+  retrieval_method: firecrawl_search
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_wire
+- id: S-2026-07-07-308
+  publisher: MTFX Group
+  title: "USD to JPY Historical Exchange Rates - July 7, 2026"
+  url: https://www.mtfxgroup.com/tools/historical-currency-exchange-rates/usd-to-jpy-rate/
+  accessed_at: 2026-07-08T12:08:00Z
+  source_type: historical_price_series
+  retrieval_method: firecrawl_search
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_structured
+- id: S-2026-07-07-309
+  publisher: OFX
+  title: "USD to CNY Historical Exchange Rate - July 7, 2026"
+  url: https://www.ofx.com/en-us/forex-news/historical-exchange-rates/usd/cny/
+  accessed_at: 2026-07-08T12:09:00Z
+  source_type: historical_price_series
+  retrieval_method: firecrawl_search
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_structured
+- id: S-2026-07-07-310
+  publisher: BBC News
+  title: "Japan raises interest rate to highest for 31 years - BoJ policy rate to 1%"
+  url: https://www.bbc.com/news/articles/cjdgl213dpzo
+  accessed_at: 2026-07-08T12:35:00Z
+  source_type: central_bank_policy
+  retrieval_method: firecrawl_search
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_wire
+- id: S-2026-07-07-311
+  publisher: Reuters
+  title: "Some Bank of Japan members call for faster rate hikes, June summary shows"
+  url: https://www.reuters.com/world/asia-pacific/some-boj-called-further-rate-hikes-june-summary-shows-2026-06-24/
+  accessed_at: 2026-07-08T12:36:00Z
+  published_at: 2026-06-24T06:00:00Z
+  source_type: central_bank_policy
+  retrieval_method: firecrawl_search
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_wire
+- id: S-2026-07-07-401
+  publisher: Reuters
+  title: "Oil jumps after settlement as US revokes general license for Iran oil sales"
+  url: https://www.reuters.com/business/energy/oil-prices-gain-focus-shifts-supply-recovery-demand-2026-07-07/
+  accessed_at: 2026-07-09T08:45:00Z
+  published_at: 2026-07-07T21:34:00Z
+  source_type: wire_wrap
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_wire
+- id: S-2026-07-07-402
+  publisher: Investopedia
+  title: "Markets News, July 7, 2026: Major Indexes Close Lower, Chip Stocks Drop; Oil Prices Jump as US Revokes Iran's License to Sell Oil Following Attacks"
+  url: https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-07072026-12013187
+  accessed_at: 2026-07-09T08:40:00Z
+  published_at: 2026-07-07T21:00:00Z
+  source_type: market_wrap
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_aggregator
+- id: S-2026-07-07-403
+  publisher: U.S. Department of the Treasury
+  title: "Daily Treasury Par Yield Curve Rates - 2026 daily CSV (rows 07/06/2026 and 07/07/2026)"
+  url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv
+  canonical_url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026
+  accessed_at: 2026-07-09T08:38:00Z
+  source_type: official_data
+  retrieval_method: curl
+  mutable: true
+  paywall: false
+  reliability_tier: primary_official
+- id: S-2026-07-07-404
+  publisher: Yahoo Finance
+  title: "Futures and macro chart API daily rows - BZ=F, CL=F, GC=F, SI=F, HG=F, NG=F, DX-Y.NYB, BTC-USD"
+  url: https://query1.finance.yahoo.com/v8/finance/chart/
+  accessed_at: 2026-07-09T08:39:00Z
+  source_type: market_data_api
+  retrieval_method: curl
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_aggregator
+- id: S-2026-07-07-701
+  publisher: CNN Business
+  title: "Fear & Greed Index - Investor Sentiment (previous-close reading for 2026-07-07 session)"
+  url: https://www.cnn.com/markets/fear-and-greed
+  canonical_url: https://edition.cnn.com/markets/fear-and-greed
+  accessed_at: 2026-07-08T22:05:00Z
+  published_at: 2026-07-08T00:59:00Z
+  source_type: sentiment_index
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: sentiment_index
+- id: S-2026-07-07-702
+  publisher: Cboe Global Markets
+  title: "VIX Index Historical Data CSV (VIX_History.csv) - rows 07/06/2026 and 07/07/2026"
+  url: https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv
+  canonical_url: https://www.cboe.com/tradable-products/vix/vix-historical-data/
+  accessed_at: 2026-07-08T22:10:00Z
+  source_type: official_close_series
+  retrieval_method: curl
+  mutable: true
+  paywall: false
+  reliability_tier: primary_official
+- id: S-2026-07-07-703
+  publisher: Cboe Global Markets
+  title: "U.S. Options Daily Market Statistics - ratios table"
+  url: https://www.cboe.com/markets/us/options/market-statistics/daily/
+  accessed_at: 2026-07-08T22:08:00Z
+  source_type: official_market_statistics
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: primary_official
+- id: S-2026-07-07-704
+  publisher: American Association of Individual Investors (AAII)
+  title: "AAII Investor Sentiment Survey - week ending 2026-07-01, released 2026-07-02"
+  url: https://www.aaii.com/sentimentsurvey
+  accessed_at: 2026-07-08T22:07:00Z
+  published_at: 2026-07-02T11:00:00Z
+  source_type: survey
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: primary_official
+- id: S-2026-07-07-705
+  publisher: ETF.com
+  title: "ETF.com Daily ETF Flows section index - no dated 2026-07-07 per-ticker article available"
+  url: https://www.etf.com/sections/daily-etf-flows
+  accessed_at: 2026-07-08T22:09:00Z
+  source_type: fund_flows_search_surface
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_aggregator

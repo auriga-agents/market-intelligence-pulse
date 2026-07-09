@@ -681,17 +681,15 @@
         ]
       }
     },
-    "errors": [
-      "post JSON body is 8621 bytes, over hard limit 8191"
-    ],
-    "fits_hard_limit": false,
-    "fits_safe_limit": false,
-    "generated_at": "2026-07-09T13:59:46Z",
+    "errors": [],
+    "fits_hard_limit": true,
+    "fits_safe_limit": true,
+    "generated_at": "2026-07-09T17:35:12Z",
     "limits": {
       "hard_post_json_body_bytes": 8191,
       "safe_post_json_body_bytes": 7600
     },
-    "post_json_body_bytes": 8621,
+    "post_json_body_bytes": 7598,
     "reference_count": 21,
     "references": [
       {
@@ -1000,7 +998,7 @@
     "title": "Deep Dive - 2026-07-07: AI Concentration Meets an Oil Shock",
     "warnings": []
   },
-  "generated_at": "2026-07-09T13:59:46Z",
+  "generated_at": "2026-07-09T17:35:12Z",
   "overview": {
     "citation_group_count": 10,
     "claim_map": {
@@ -1494,7 +1492,7 @@
     "errors": [],
     "fits_hard_limit": true,
     "fits_safe_limit": true,
-    "generated_at": "2026-07-09T13:59:46Z",
+    "generated_at": "2026-07-09T17:35:12Z",
     "limits": {
       "hard_post_json_body_bytes": 8191,
       "safe_post_json_body_bytes": 7600
@@ -1809,6 +1807,6 @@
     "warnings": []
   },
   "report_date": "2026-07-07",
-  "status": "failed",
+  "status": "ok",
   "style": "numeric-full"
 }

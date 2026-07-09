@@ -1,0 +1,103 @@
+# Asia segment sources for Market Intelligence Pulse 2026-07-08.
+# Real, source-backed entries collected 2026-07-09 for the 2026-07-08
+# Asian trading session (Wednesday). Asia segment uses the 3xx id block.
+- id: S-2026-07-08-301
+  publisher: CNBC
+  title: "Stock Market Today: Live Updates — Asian session closes, Iran ceasefire collapse, KOSPI bear market, defense stocks"
+  url: https://www.cnbc.com/2026/07/07/stock-market-today-live-updates.html
+  accessed_at: 2026-07-09T04:35:00Z
+  source_type: market_wrap
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_wire
+- id: S-2026-07-08-302
+  publisher: Money & Banking Magazine (Thailand)
+  title: "Asian Markets Close July 8, 2026 — Nikkei, Shanghai, Hang Seng, KOSPI closing levels"
+  url: https://moneyandbanking.co.th/en/2026/255197/
+  accessed_at: 2026-07-09T04:35:00Z
+  source_type: market_data_aggregator
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_aggregator
+- id: S-2026-07-08-303
+  publisher: Investing.com
+  title: "Shenzhen Component Historical Data — July 8, 2026 close"
+  url: https://www.investing.com/indices/szse-component-historical-data
+  accessed_at: 2026-07-09T04:35:00Z
+  source_type: market_data_aggregator
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_aggregator
+- id: S-2026-07-08-304
+  publisher: Yahoo Finance
+  title: "Shenzhen Component Index (399001.SZ) Historical Data — July 8, 2026 OHLCV"
+  url: https://finance.yahoo.com/quote/399001.SZ/history/
+  accessed_at: 2026-07-09T04:35:00Z
+  source_type: market_data_aggregator
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_aggregator
+- id: S-2026-07-08-305
+  publisher: MTFX Group
+  title: "USD to JPY Historical Exchange Rates — July 8, 2026"
+  url: https://www.mtfxgroup.com/tools/historical-currency-exchange-rates/usd-to-jpy-rate/
+  accessed_at: 2026-07-09T04:35:00Z
+  source_type: historical_price_series
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_structured
+- id: S-2026-07-08-306
+  publisher: Wise
+  title: "USD to JPY Exchange Rate History — July 8, 2026 intraday"
+  url: https://wise.com/us/currency-converter/usd-to-jpy-rate/history
+  accessed_at: 2026-07-09T04:35:00Z
+  source_type: historical_price_series
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_structured
+- id: S-2026-07-08-307
+  publisher: TradingEconomics
+  title: "USD/CNY Exchange Rate — July 8, 2026"
+  url: https://tradingeconomics.com/china/currency
+  accessed_at: 2026-07-09T04:35:00Z
+  source_type: market_data_aggregator
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_aggregator
+- id: S-2026-07-08-308
+  publisher: TradingEconomics
+  title: "Japan Interest Rate — BoJ policy rate (1.00% since June 16, 2026)"
+  url: https://tradingeconomics.com/japan/interest-rate
+  accessed_at: 2026-07-09T04:35:00Z
+  source_type: central_bank_policy
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_aggregator
+- id: S-2026-07-08-309
+  publisher: Xinhua News Agency
+  title: "ChiNext Index closes lower on July 8, 2026"
+  url: https://english.news.cn/20260708/0426d19dfa8b43feb03252ad5b3b89a7/c.html
+  accessed_at: 2026-07-09T04:35:00Z
+  source_type: wire_wrap
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_wire
+- id: S-2026-07-08-310
+  publisher: Bank of Japan
+  title: "BOJ Monetary Policy Statement — June 16, 2026 (policy rate confirmation)"
+  url: https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k260616a.pdf
+  accessed_at: 2026-07-09T04:35:00Z
+  source_type: central_bank_policy
+  retrieval_method: firecrawl_scrape
+  mutable: false
+  paywall: false
+  reliability_tier: primary

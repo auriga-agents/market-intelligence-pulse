@@ -1,0 +1,84 @@
+# EU segment sources for Market Intelligence Pulse 2026-07-08.
+# Real, source-backed entries collected 2026-07-09 for the 2026-07-08
+# European trading session. EU segment uses the 2xx id block.
+- id: S-2026-07-08-201
+  publisher: TradingEconomics
+  title: "Euro Area Stock Market Index (EU50) - July 8, 2026 European stocks drop sharply"
+  url: https://tradingeconomics.com/euro-area/stock-market
+  accessed_at: 2026-07-09T01:20:00Z
+  source_type: market_data_aggregator
+  retrieval_method: firecrawl_search
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_aggregator
+- id: S-2026-07-08-202
+  publisher: TradingEconomics
+  title: "Germany Stock Market Index (DE40) - July 8, 2026 DAX close and component table"
+  url: https://tradingeconomics.com/germany/stock-market
+  accessed_at: 2026-07-09T01:21:00Z
+  source_type: market_data_aggregator
+  retrieval_method: firecrawl_search
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_aggregator
+- id: S-2026-07-08-203
+  publisher: TradingEconomics
+  title: "France Stock Market Index (FR40) - July 8, 2026 CAC close and component table"
+  url: https://tradingeconomics.com/france/stock-market
+  accessed_at: 2026-07-09T01:24:00Z
+  source_type: market_data_aggregator
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_aggregator
+- id: S-2026-07-08-204
+  publisher: TradingEconomics
+  title: "United Kingdom Stock Market Index (GB100) - July 8, 2026 search metadata and stale page context"
+  url: https://tradingeconomics.com/united-kingdom/stock-market
+  accessed_at: 2026-07-09T01:26:00Z
+  source_type: market_data_aggregator
+  retrieval_method: firecrawl_search
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_aggregator
+- id: S-2026-07-08-205
+  publisher: TradingEconomics
+  title: "Germany 10-Year Bond Yield - Bund near 2.98% as oil and ECB-hike bets rise"
+  url: https://tradingeconomics.com/germany/government-bond-yield
+  accessed_at: 2026-07-09T01:24:00Z
+  source_type: market_data_aggregator
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_aggregator
+- id: S-2026-07-08-206
+  publisher: TradingEconomics
+  title: "Euro US Dollar Exchange Rate - EUR/USD near one-year low on July 8, 2026"
+  url: https://tradingeconomics.com/euro-area/currency
+  accessed_at: 2026-07-09T01:27:00Z
+  source_type: market_data_aggregator
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_aggregator
+- id: S-2026-07-08-207
+  publisher: European Central Bank
+  title: "Key ECB interest rates (effective 17 Jun. 2026)"
+  url: https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html
+  canonical_url: https://data.ecb.europa.eu/data/data-categories/ecbeurosystem-policy-and-exchange-rates/official-interest-rates
+  accessed_at: 2026-07-09T01:27:00Z
+  source_type: official_data
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: primary_official
+- id: S-2026-07-08-208
+  publisher: Reuters
+  title: "Trading Day: War on, risk-off: Stocks drop, crude jumps as Trump calls Iran peace deal 'over'"
+  url: https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-graphic-2026-07-08/
+  accessed_at: 2026-07-09T01:22:00Z
+  source_type: wire_market_wrap
+  retrieval_method: firecrawl_search
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_wire

@@ -24,7 +24,7 @@ That oil impulse changed the macro read. The US 2-year Treasury yield rose to 4.
 
 Energy made the tape less bearish. The S&P 500 energy sector was up more than 3% late, with Occidental, Devon and APA up 5%-6% [6]. In London, Shell rose 3.38% and BP 1.44%, helping the FTSE 100 close higher as continental technology and industrial names fell [19]. So the day reads as an inflation-risk and concentration shock, not blanket risk aversion.
 
-The sentiment layer agrees. Fear & Greed fell to 43, VIX rose to 16.13, and Cboe put/call ratios rose to 0.90 total and 0.69 equity [5, 20-21]. But Fear & Greed was still 13 points above the prior week and VIX stayed below its 50-day average, so the accepted sentiment segment calls it an air pocket rather than panic [5, 20].
+The sentiment layer agrees. Fear & Greed fell to 43, VIX rose to 16.13, and Cboe put/call ratios rose to 0.90 total and 0.69 equity [20-22]. But Fear & Greed was still 13 points above the prior week and VIX stayed below its 50-day average, so the accepted sentiment segment calls it an air pocket rather than panic [20-21].
 
 ## The test
 
@@ -32,15 +32,15 @@ Wednesday's FOMC minutes are the test because they sit where the shocks meet. If
 
 ## References
 
-[1] ETF.com. ETF.com Daily ETF Flows section index - no dated 2026-07-07 per-ticker article available. n.d. https://www.etf.com/sections/daily-etf-flows
+[1] The Star (Malaysia) / Reuters wire. S.Korea's KOSPI tumbles 8%, triggering circuit breakers for sixth time this year. 2026 Jul 7. https://www.thestar.com.my/business/business-news/2026/07/07/skorea039s-kospi-tumbles-8-triggering-circuit-breakers-for-sixth-time-this-year
 
 [2] Reuters. Tech stocks slide on AI valuation doubts; oil jumps after Middle East attacks. 2026 Jul 8. https://www.reuters.com/world/china/global-markets-global-markets-2026-07-07/
 
 [3] Reuters (via US News). Morning Bid: Samsung Boom, Market Gloom. 2026 Jul 7. https://money.usnews.com/investing/news/articles/2026-07-07/morning-bid-samsung-boom-market-gloom
 
-[4] American Association of Individual Investors (AAII). AAII Investor Sentiment Survey - week ending 2026-07-01, released 2026-07-02. 2026 Jul 2. https://www.aaii.com/sentimentsurvey
+[4] TradingEconomics. South Korea Stock Market (KOSPI) - July 8 close note with prior-session (July 7) derivation. n.d. https://tradingeconomics.com/south-korea/stock-market
 
-[5] CNN Business. Fear & Greed Index - Investor Sentiment (previous-close reading for 2026-07-07 session). 2026 Jul 8. https://edition.cnn.com/markets/fear-and-greed
+[5] TradingEconomics. Japan Stock Market Index (JP225) - July 7, 2026 Nikkei close note and component table. n.d. https://tradingeconomics.com/japan/stock-market
 
 [6] Investopedia. Markets News, July 7, 2026: Major Indexes Close Lower, Chip Stocks Drop; Oil Prices Jump as US Revokes Iran's License to Sell Oil Following Attacks. 2026 Jul 7. https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-07072026-12013187
 
@@ -70,8 +70,10 @@ Wednesday's FOMC minutes are the test because they sit where the shocks meet. If
 
 [19] TradingEconomics. United Kingdom Stock Market Index (GB100) - July 7, 2026 FTSE close and component table. n.d. https://tradingeconomics.com/united-kingdom/stock-market
 
-[20] Cboe Global Markets. VIX Index Historical Data CSV (VIX_History.csv) - rows 07/06/2026 and 07/07/2026. n.d. https://www.cboe.com/tradable-products/vix/vix-historical-data/
+[20] CNN Business. Fear & Greed Index - Investor Sentiment (previous-close reading for 2026-07-07 session). 2026 Jul 8. https://edition.cnn.com/markets/fear-and-greed
 
-[21] Cboe Global Markets. U.S. Options Daily Market Statistics - ratios table. n.d. https://www.cboe.com/markets/us/options/market-statistics/daily/
+[21] Cboe Global Markets. VIX Index Historical Data CSV (VIX_History.csv) - rows 07/06/2026 and 07/07/2026. n.d. https://www.cboe.com/tradable-products/vix/vix-historical-data/
+
+[22] Cboe Global Markets. U.S. Options Daily Market Statistics - ratios table. n.d. https://www.cboe.com/markets/us/options/market-statistics/daily/
 
 Full report: https://auriga-agents.codeberg.page/market-intelligence-pulse/reports/2026/07/07/

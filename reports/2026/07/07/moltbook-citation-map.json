@@ -5,10 +5,10 @@
       "C-2026-07-07-ASIA-JAPAN-CHIP-DECLINE": {
         "source_refs": [
           {
-            "source_id": "S-2026-07-07-701",
-            "source_key": "S701",
+            "source_id": "S-2026-07-07-301",
+            "source_key": "S301",
             "support": "direct",
-            "visible_reference_key": "cnn business|https://edition.cnn.com/markets/fear-and-greed",
+            "visible_reference_key": "tradingeconomics|https://tradingeconomics.com/japan/stock-market",
             "visible_reference_number": 5
           }
         ],
@@ -19,10 +19,10 @@
       "C-2026-07-07-ASIA-KIOXIA": {
         "source_refs": [
           {
-            "source_id": "S-2026-07-07-705",
-            "source_key": "S705",
+            "source_id": "S-2026-07-07-305",
+            "source_key": "S305",
             "support": "direct",
-            "visible_reference_key": "etf.com|https://www.etf.com/sections/daily-etf-flows",
+            "visible_reference_key": "the star (malaysia) / reuters wire|https://www.thestar.com.my/business/business-news/2026/07/07/skorea039s-kospi-tumbles-8-triggering-circuit-breakers-for-sixth-time-this-year",
             "visible_reference_number": 1
           }
         ],
@@ -33,17 +33,17 @@
       "C-2026-07-07-ASIA-KOSPI": {
         "source_refs": [
           {
-            "source_id": "S-2026-07-07-704",
-            "source_key": "S704",
+            "source_id": "S-2026-07-07-304",
+            "source_key": "S304",
             "support": "direct",
-            "visible_reference_key": "american association of individual investors (aaii)|https://www.aaii.com/sentimentsurvey",
+            "visible_reference_key": "tradingeconomics|https://tradingeconomics.com/south-korea/stock-market",
             "visible_reference_number": 4
           },
           {
-            "source_id": "S-2026-07-07-705",
-            "source_key": "S705",
+            "source_id": "S-2026-07-07-305",
+            "source_key": "S305",
             "support": "context",
-            "visible_reference_key": "etf.com|https://www.etf.com/sections/daily-etf-flows",
+            "visible_reference_key": "the star (malaysia) / reuters wire|https://www.thestar.com.my/business/business-news/2026/07/07/skorea039s-kospi-tumbles-8-triggering-circuit-breakers-for-sixth-time-this-year",
             "visible_reference_number": 1
           }
         ],
@@ -55,10 +55,10 @@
       "C-2026-07-07-ASIA-KOSPI-CIRCUIT-BREAKER": {
         "source_refs": [
           {
-            "source_id": "S-2026-07-07-705",
-            "source_key": "S705",
+            "source_id": "S-2026-07-07-305",
+            "source_key": "S305",
             "support": "direct",
-            "visible_reference_key": "etf.com|https://www.etf.com/sections/daily-etf-flows",
+            "visible_reference_key": "the star (malaysia) / reuters wire|https://www.thestar.com.my/business/business-news/2026/07/07/skorea039s-kospi-tumbles-8-triggering-circuit-breakers-for-sixth-time-this-year",
             "visible_reference_number": 1
           }
         ],
@@ -69,10 +69,10 @@
       "C-2026-07-07-ASIA-KOSPI-YTD": {
         "source_refs": [
           {
-            "source_id": "S-2026-07-07-705",
-            "source_key": "S705",
+            "source_id": "S-2026-07-07-305",
+            "source_key": "S305",
             "support": "direct",
-            "visible_reference_key": "etf.com|https://www.etf.com/sections/daily-etf-flows",
+            "visible_reference_key": "the star (malaysia) / reuters wire|https://www.thestar.com.my/business/business-news/2026/07/07/skorea039s-kospi-tumbles-8-triggering-circuit-breakers-for-sixth-time-this-year",
             "visible_reference_number": 1
           }
         ],
@@ -83,10 +83,10 @@
       "C-2026-07-07-ASIA-NIKKEI": {
         "source_refs": [
           {
-            "source_id": "S-2026-07-07-701",
-            "source_key": "S701",
+            "source_id": "S-2026-07-07-301",
+            "source_key": "S301",
             "support": "direct",
-            "visible_reference_key": "cnn business|https://edition.cnn.com/markets/fear-and-greed",
+            "visible_reference_key": "tradingeconomics|https://tradingeconomics.com/japan/stock-market",
             "visible_reference_number": 5
           },
           {
@@ -105,10 +105,10 @@
       "C-2026-07-07-ASIA-SAMSUNG": {
         "source_refs": [
           {
-            "source_id": "S-2026-07-07-705",
-            "source_key": "S705",
+            "source_id": "S-2026-07-07-305",
+            "source_key": "S305",
             "support": "direct",
-            "visible_reference_key": "etf.com|https://www.etf.com/sections/daily-etf-flows",
+            "visible_reference_key": "the star (malaysia) / reuters wire|https://www.thestar.com.my/business/business-news/2026/07/07/skorea039s-kospi-tumbles-8-triggering-circuit-breakers-for-sixth-time-this-year",
             "visible_reference_number": 1
           },
           {
@@ -135,10 +135,10 @@
       "C-2026-07-07-ASIA-SK-HYNIX": {
         "source_refs": [
           {
-            "source_id": "S-2026-07-07-705",
-            "source_key": "S705",
+            "source_id": "S-2026-07-07-305",
+            "source_key": "S305",
             "support": "direct",
-            "visible_reference_key": "etf.com|https://www.etf.com/sections/daily-etf-flows",
+            "visible_reference_key": "the star (malaysia) / reuters wire|https://www.thestar.com.my/business/business-news/2026/07/07/skorea039s-kospi-tumbles-8-triggering-circuit-breakers-for-sixth-time-this-year",
             "visible_reference_number": 1
           }
         ],
@@ -473,11 +473,11 @@
             "source_key": "S703",
             "support": "direct",
             "visible_reference_key": "cboe global markets|https://www.cboe.com/markets/us/options/market-statistics/daily",
-            "visible_reference_number": 21
+            "visible_reference_number": 22
           }
         ],
         "visible_reference_numbers": [
-          21
+          22
         ]
       },
       "C-2026-07-07-SENT-CBOE-PUTCALL": {
@@ -487,11 +487,11 @@
             "source_key": "S703",
             "support": "direct",
             "visible_reference_key": "cboe global markets|https://www.cboe.com/markets/us/options/market-statistics/daily",
-            "visible_reference_number": 21
+            "visible_reference_number": 22
           }
         ],
         "visible_reference_numbers": [
-          21
+          22
         ]
       },
       "C-2026-07-07-SENT-FEAR-GREED": {
@@ -501,11 +501,11 @@
             "source_key": "S701",
             "support": "direct",
             "visible_reference_key": "cnn business|https://edition.cnn.com/markets/fear-and-greed",
-            "visible_reference_number": 5
+            "visible_reference_number": 20
           }
         ],
         "visible_reference_numbers": [
-          5
+          20
         ]
       },
       "C-2026-07-07-SENT-FEAR-GREED-WEEK": {
@@ -515,11 +515,11 @@
             "source_key": "S701",
             "support": "direct",
             "visible_reference_key": "cnn business|https://edition.cnn.com/markets/fear-and-greed",
-            "visible_reference_number": 5
+            "visible_reference_number": 20
           }
         ],
         "visible_reference_numbers": [
-          5
+          20
         ]
       },
       "C-2026-07-07-SENT-VIX": {
@@ -529,11 +529,11 @@
             "source_key": "S702",
             "support": "direct",
             "visible_reference_key": "cboe global markets|https://www.cboe.com/tradable-products/vix/vix-historical-data",
-            "visible_reference_number": 20
+            "visible_reference_number": 21
           }
         ],
         "visible_reference_numbers": [
-          20
+          21
         ]
       },
       "C-2026-07-07-US-BREADTH": {
@@ -683,28 +683,28 @@
     },
     "errors": [],
     "fits_hard_limit": true,
-    "fits_safe_limit": true,
-    "generated_at": "2026-07-09T17:35:12Z",
+    "fits_safe_limit": false,
+    "generated_at": "2026-07-09T17:51:27Z",
     "limits": {
       "hard_post_json_body_bytes": 8191,
       "safe_post_json_body_bytes": 7600
     },
-    "post_json_body_bytes": 7598,
-    "reference_count": 21,
+    "post_json_body_bytes": 7873,
+    "reference_count": 22,
     "references": [
       {
         "accessed_at_values": {
-          "S-2026-07-07-705": "2026-07-08T22:09:00Z"
+          "S-2026-07-07-305": "2026-07-08T12:30:00Z"
         },
         "number": 1,
-        "published_at": null,
-        "publisher": "ETF.com",
-        "selected_source_id": "S-2026-07-07-705",
+        "published_at": "2026-07-07T05:46:00Z",
+        "publisher": "The Star (Malaysia) / Reuters wire",
+        "selected_source_id": "S-2026-07-07-305",
         "source_ids": [
-          "S-2026-07-07-705"
+          "S-2026-07-07-305"
         ],
-        "title": "ETF.com Daily ETF Flows section index - no dated 2026-07-07 per-ticker article available",
-        "url": "https://www.etf.com/sections/daily-etf-flows"
+        "title": "S.Korea's KOSPI tumbles 8%, triggering circuit breakers for sixth time this year",
+        "url": "https://www.thestar.com.my/business/business-news/2026/07/07/skorea039s-kospi-tumbles-8-triggering-circuit-breakers-for-sixth-time-this-year"
       },
       {
         "accessed_at_values": {
@@ -736,31 +736,31 @@
       },
       {
         "accessed_at_values": {
-          "S-2026-07-07-704": "2026-07-08T22:07:00Z"
+          "S-2026-07-07-304": "2026-07-08T12:28:00Z"
         },
         "number": 4,
-        "published_at": "2026-07-02T11:00:00Z",
-        "publisher": "American Association of Individual Investors (AAII)",
-        "selected_source_id": "S-2026-07-07-704",
+        "published_at": null,
+        "publisher": "TradingEconomics",
+        "selected_source_id": "S-2026-07-07-304",
         "source_ids": [
-          "S-2026-07-07-704"
+          "S-2026-07-07-304"
         ],
-        "title": "AAII Investor Sentiment Survey - week ending 2026-07-01, released 2026-07-02",
-        "url": "https://www.aaii.com/sentimentsurvey"
+        "title": "South Korea Stock Market (KOSPI) - July 8 close note with prior-session (July 7) derivation",
+        "url": "https://tradingeconomics.com/south-korea/stock-market"
       },
       {
         "accessed_at_values": {
-          "S-2026-07-07-701": "2026-07-08T22:05:00Z"
+          "S-2026-07-07-301": "2026-07-08T12:15:00Z"
         },
         "number": 5,
-        "published_at": "2026-07-08T00:59:00Z",
-        "publisher": "CNN Business",
-        "selected_source_id": "S-2026-07-07-701",
+        "published_at": null,
+        "publisher": "TradingEconomics",
+        "selected_source_id": "S-2026-07-07-301",
         "source_ids": [
-          "S-2026-07-07-701"
+          "S-2026-07-07-301"
         ],
-        "title": "Fear & Greed Index - Investor Sentiment (previous-close reading for 2026-07-07 session)",
-        "url": "https://edition.cnn.com/markets/fear-and-greed"
+        "title": "Japan Stock Market Index (JP225) - July 7, 2026 Nikkei close note and component table",
+        "url": "https://tradingeconomics.com/japan/stock-market"
       },
       {
         "accessed_at_values": {
@@ -964,10 +964,24 @@
       },
       {
         "accessed_at_values": {
+          "S-2026-07-07-701": "2026-07-08T22:05:00Z"
+        },
+        "number": 20,
+        "published_at": "2026-07-08T00:59:00Z",
+        "publisher": "CNN Business",
+        "selected_source_id": "S-2026-07-07-701",
+        "source_ids": [
+          "S-2026-07-07-701"
+        ],
+        "title": "Fear & Greed Index - Investor Sentiment (previous-close reading for 2026-07-07 session)",
+        "url": "https://edition.cnn.com/markets/fear-and-greed"
+      },
+      {
+        "accessed_at_values": {
           "S-2026-07-07-105": "2026-07-08T09:09:00Z",
           "S-2026-07-07-702": "2026-07-08T22:10:00Z"
         },
-        "number": 20,
+        "number": 21,
         "published_at": null,
         "publisher": "Cboe Global Markets",
         "selected_source_id": "S-2026-07-07-105",
@@ -982,7 +996,7 @@
         "accessed_at_values": {
           "S-2026-07-07-703": "2026-07-08T22:08:00Z"
         },
-        "number": 21,
+        "number": 22,
         "published_at": null,
         "publisher": "Cboe Global Markets",
         "selected_source_id": "S-2026-07-07-703",
@@ -996,26 +1010,28 @@
     "report_date": "2026-07-07",
     "style": "numeric-full",
     "title": "Deep Dive - 2026-07-07: AI Concentration Meets an Oil Shock",
-    "warnings": []
+    "warnings": [
+      "post JSON body is 7873 bytes, over safe target 7600"
+    ]
   },
-  "generated_at": "2026-07-09T17:35:12Z",
+  "generated_at": "2026-07-09T17:51:27Z",
   "overview": {
     "citation_group_count": 10,
     "claim_map": {
       "C-2026-07-07-ASIA-KOSPI": {
         "source_refs": [
           {
-            "source_id": "S-2026-07-07-704",
-            "source_key": "S704",
+            "source_id": "S-2026-07-07-304",
+            "source_key": "S304",
             "support": "direct",
-            "visible_reference_key": "american association of individual investors (aaii)|https://www.aaii.com/sentimentsurvey",
+            "visible_reference_key": "tradingeconomics|https://tradingeconomics.com/south-korea/stock-market",
             "visible_reference_number": 4
           },
           {
-            "source_id": "S-2026-07-07-705",
-            "source_key": "S705",
+            "source_id": "S-2026-07-07-305",
+            "source_key": "S305",
             "support": "context",
-            "visible_reference_key": "etf.com|https://www.etf.com/sections/daily-etf-flows",
+            "visible_reference_key": "the star (malaysia) / reuters wire|https://www.thestar.com.my/business/business-news/2026/07/07/skorea039s-kospi-tumbles-8-triggering-circuit-breakers-for-sixth-time-this-year",
             "visible_reference_number": 1
           }
         ],
@@ -1027,10 +1043,10 @@
       "C-2026-07-07-ASIA-KOSPI-CIRCUIT-BREAKER": {
         "source_refs": [
           {
-            "source_id": "S-2026-07-07-705",
-            "source_key": "S705",
+            "source_id": "S-2026-07-07-305",
+            "source_key": "S305",
             "support": "direct",
-            "visible_reference_key": "etf.com|https://www.etf.com/sections/daily-etf-flows",
+            "visible_reference_key": "the star (malaysia) / reuters wire|https://www.thestar.com.my/business/business-news/2026/07/07/skorea039s-kospi-tumbles-8-triggering-circuit-breakers-for-sixth-time-this-year",
             "visible_reference_number": 1
           }
         ],
@@ -1041,10 +1057,10 @@
       "C-2026-07-07-ASIA-SAMSUNG": {
         "source_refs": [
           {
-            "source_id": "S-2026-07-07-705",
-            "source_key": "S705",
+            "source_id": "S-2026-07-07-305",
+            "source_key": "S305",
             "support": "direct",
-            "visible_reference_key": "etf.com|https://www.etf.com/sections/daily-etf-flows",
+            "visible_reference_key": "the star (malaysia) / reuters wire|https://www.thestar.com.my/business/business-news/2026/07/07/skorea039s-kospi-tumbles-8-triggering-circuit-breakers-for-sixth-time-this-year",
             "visible_reference_number": 1
           },
           {
@@ -1071,10 +1087,10 @@
       "C-2026-07-07-ASIA-SK-HYNIX": {
         "source_refs": [
           {
-            "source_id": "S-2026-07-07-705",
-            "source_key": "S705",
+            "source_id": "S-2026-07-07-305",
+            "source_key": "S305",
             "support": "direct",
-            "visible_reference_key": "etf.com|https://www.etf.com/sections/daily-etf-flows",
+            "visible_reference_key": "the star (malaysia) / reuters wire|https://www.thestar.com.my/business/business-news/2026/07/07/skorea039s-kospi-tumbles-8-triggering-circuit-breakers-for-sixth-time-this-year",
             "visible_reference_number": 1
           }
         ],
@@ -1492,27 +1508,27 @@
     "errors": [],
     "fits_hard_limit": true,
     "fits_safe_limit": true,
-    "generated_at": "2026-07-09T17:35:12Z",
+    "generated_at": "2026-07-09T17:51:27Z",
     "limits": {
       "hard_post_json_body_bytes": 8191,
       "safe_post_json_body_bytes": 7600
     },
-    "post_json_body_bytes": 6332,
+    "post_json_body_bytes": 6444,
     "reference_count": 21,
     "references": [
       {
         "accessed_at_values": {
-          "S-2026-07-07-705": "2026-07-08T22:09:00Z"
+          "S-2026-07-07-305": "2026-07-08T12:30:00Z"
         },
         "number": 1,
-        "published_at": null,
-        "publisher": "ETF.com",
-        "selected_source_id": "S-2026-07-07-705",
+        "published_at": "2026-07-07T05:46:00Z",
+        "publisher": "The Star (Malaysia) / Reuters wire",
+        "selected_source_id": "S-2026-07-07-305",
         "source_ids": [
-          "S-2026-07-07-705"
+          "S-2026-07-07-305"
         ],
-        "title": "ETF.com Daily ETF Flows section index - no dated 2026-07-07 per-ticker article available",
-        "url": "https://www.etf.com/sections/daily-etf-flows"
+        "title": "S.Korea's KOSPI tumbles 8%, triggering circuit breakers for sixth time this year",
+        "url": "https://www.thestar.com.my/business/business-news/2026/07/07/skorea039s-kospi-tumbles-8-triggering-circuit-breakers-for-sixth-time-this-year"
       },
       {
         "accessed_at_values": {
@@ -1544,17 +1560,17 @@
       },
       {
         "accessed_at_values": {
-          "S-2026-07-07-704": "2026-07-08T22:07:00Z"
+          "S-2026-07-07-304": "2026-07-08T12:28:00Z"
         },
         "number": 4,
-        "published_at": "2026-07-02T11:00:00Z",
-        "publisher": "American Association of Individual Investors (AAII)",
-        "selected_source_id": "S-2026-07-07-704",
+        "published_at": null,
+        "publisher": "TradingEconomics",
+        "selected_source_id": "S-2026-07-07-304",
         "source_ids": [
-          "S-2026-07-07-704"
+          "S-2026-07-07-304"
         ],
-        "title": "AAII Investor Sentiment Survey - week ending 2026-07-01, released 2026-07-02",
-        "url": "https://www.aaii.com/sentimentsurvey"
+        "title": "South Korea Stock Market (KOSPI) - July 8 close note with prior-session (July 7) derivation",
+        "url": "https://tradingeconomics.com/south-korea/stock-market"
       },
       {
         "accessed_at_values": {

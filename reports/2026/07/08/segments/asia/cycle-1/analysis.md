@@ -8,7 +8,7 @@ The defining macro driver of the session was geopolitical. President Donald Trum
 
 ## KOSPI: bear market confirmed, sidecar triggered
 
-The Korean market absorbed the heaviest blow. The **KOSPI plunged 5.35% to close at 7,246.79**, officially entering bear-market territory — down more than 20% from its June 19 record high [C-2026-07-08-ASIA-KOSPI]. The Korea Exchange briefly halted sell-side trading through its sidecar mechanism, a procedural curb designed to interrupt panic cascades [C-2026-07-08-ASIA-KOSPI-BEAR]. Samsung Electronics fell **nearly 6%** and SK Hynix dropped **2.45%**; together they account for more than 40% of the index's weighting [C-2026-07-08-ASIA-SAMSUNG, C-2026-07-08-ASIA-SK-HYNIX].
+The Korean market absorbed the heaviest blow. The **KOSPI plunged 5.35% to close at 7,246.79**, officially entering bear-market territory — down more than 20% from its June 22 record close of 9,114.55 [C-2026-07-08-ASIA-KOSPI]. The Korea Exchange briefly halted sell-side trading through its sidecar mechanism, a procedural curb designed to interrupt panic cascades [C-2026-07-08-ASIA-KOSPI-BEAR]. Samsung Electronics fell **6.3%** and SK Hynix lost **5.7%**; together they account for roughly half of the index's weighting [C-2026-07-08-ASIA-SAMSUNG, C-2026-07-08-ASIA-SK-HYNIX].
 
 The Korean defense sector compounded the damage. After Canada selected Germany's Thyssenkrupp Marine Systems (TKMS) over South Korean competitors for its submarine contract, **Hyundai Rotem plunged 9.23%, LIG Defense & Aerospace fell 10%, and Hanwha Aerospace declined more than 6%** — extending Hanwha Ocean's 24% crash from the prior session [C-2026-07-08-ASIA-DEFENSE-STOCKS].
 
@@ -44,8 +44,8 @@ Mainland China's benchmarks told a split story. The **Shanghai Composite slipped
 
 - KOSPI: **-5.35%** — Entered bear market; sidecar halt triggered; Samsung and SK Hynix drove the decline [C-2026-07-08-ASIA-KOSPI, C-2026-07-08-ASIA-KOSPI-BEAR].
 - Hang Seng: **+2.99%** — Defied the entire region on strong large-cap buying [C-2026-07-08-ASIA-HANG-SENG].
-- Samsung Electronics: **approx. -6%** — Continued chip-stock rout, second day of aggressive selling [C-2026-07-08-ASIA-SAMSUNG].
-- SK Hynix: **-2.45%** — Smaller decline than Samsung but still contributed to KOSPI bear-market confirmation [C-2026-07-08-ASIA-SK-HYNIX].
+- Samsung Electronics: **-6.3%** — Continued chip-stock rout after U.S. semiconductor stocks slumped overnight [C-2026-07-08-ASIA-SAMSUNG].
+- SK Hynix: **-5.7%** — Matched the Samsung-led chip rout and contributed to KOSPI bear-market confirmation [C-2026-07-08-ASIA-SK-HYNIX].
 - South Korean defense basket: **Hyundai Rotem -9.23%, LIG Defense -10%, Hanwha Aerospace -6%+** — Lost Canadian submarine contract to TKMS [C-2026-07-08-ASIA-DEFENSE-STOCKS].
 - ChiNext: **-1.70%** — Shenzhen growth board led China declines [C-2026-07-08-ASIA-CHINEXT].
 - Brent crude: **+5.43%** to ~$78.19 — Iran ceasefire collapse and oil sanctions waiver revocation [C-2026-07-08-ASIA-BRENT].
@@ -53,7 +53,7 @@ Mainland China's benchmarks told a split story. The **Shanghai Composite slipped
 ## Key Stories
 
 1. **Iran ceasefire declared "over"** — Trump announced the US-Iran ceasefire was over after strikes on Iran following Strait of Hormuz tanker attacks. Oil surged 5–6%, triggering risk-off across Asia (Source: CNBC).
-2. **KOSPI enters bear market** — The KOSPI fell 5.35% to 7,246.79, down more than 20% from its June 19 peak. A sidecar halt was triggered. Samsung fell ~6%, SK Hynix -2.45% (Source: CNBC, Money & Banking).
+2. **KOSPI enters bear market** — The KOSPI fell 5.35% to 7,246.79, down more than 20% from its June 22 record close of 9,114.55. A sidecar halt was triggered. Samsung fell 6.3%, SK Hynix lost 5.7% (Source: Reuters, CNBC, Money & Banking).
 3. **Hang Seng's contrarian +3% surge** — Hong Kong defied the regional selloff with a 2.99% rally to 24,199.46 on strong large-cap buying, the session's most notable divergence (Source: CNBC, Money & Banking).
 4. **Korean defense stocks plunge** — Hyundai Rotem -9.23%, LIG Defense -10%, Hanwha Aerospace -6%+ after Canada selected TKMS for its submarine contract over South Korean competitors (Source: CNBC).
 5. **Yen tests 40-year lows** — USD/JPY at 162.63 (intraday high 162.67), extending the yen's slide despite the BoJ's 1.00% policy rate (Source: MTFX, Wise, TradingEconomics).
@@ -61,7 +61,7 @@ Mainland China's benchmarks told a split story. The **Shanghai Composite slipped
 
 ## Data Gaps / Conflicts
 
-- **Samsung exact July 8 percentage:** CNBC reported "nearly 6%" without specifying an exact closing price. The claim is recorded as an approximate value (-6%) with medium confidence. The prior session's -9.75% figure (from July 7) was sourced from TheStar/Reuters wire and could not be independently re-verified from the July 8 sources found.
+- **KOSPI/chip-stock reconciliation:** The reviewer flagged CNBC-derived wording that described the KOSPI bear-market reference as a June 19 high and SK Hynix as -2.45%. Reuters resolves the July 8 session: KOSPI was down more than 20% from its June 22 record close of 9,114.55; Samsung fell 6.3%; SK Hynix lost 5.7%. The analysis and claims now use Reuters as the direct source for those figures.
 - **Shenzhen Component absent from primary wires:** CNBC and Money & Banking covered CSI 300 (-0.77% to 4,755.53) rather than the Shenzhen Component. The Shenzhen close (14,939.73, -1.87%) was confirmed via Investing.com historical data and corroborated by Yahoo Finance OHLCV.
 - **Weekly Δ unavailable:** Most indices lacked a directly sourced weekly change in the articles found. The Nikkei weekly change of approximately -4.2% is calculated from the July 3 close to July 8 close, but this is a derivation, not a sourced figure.
 - **YTD Δ unavailable:** Year-end 2025 baseline values were not available from the sources accessed for this session.

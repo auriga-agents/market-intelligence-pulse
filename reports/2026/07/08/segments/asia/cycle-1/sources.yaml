@@ -101,3 +101,33 @@
   mutable: false
   paywall: false
   reliability_tier: primary
+- id: S-2026-07-08-311
+  publisher: Reuters
+  title: "South Korea's KOSPI drops 20% from June record close as chipmakers drag — July 8, 2026"
+  url: https://www.reuters.com/world/asia-pacific/south-korean-shares-drop-20-peak-chipmaker-stock-volatility-sharpens-2026-07-08/
+  accessed_at: 2026-07-09T05:40:00Z
+  source_type: wire_wrap
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_wire
+- id: S-2026-07-08-312
+  publisher: Reuters
+  title: "S.Korea's KOSPI tumbles nearly 5% as chipmakers slump on AI worries — July 7, 2026 (June 22 record close of 9,114.55)"
+  url: https://www.reuters.com/world/asia-pacific/skoreas-kospi-tumbles-nearly-5-chipmakers-slump-ai-worries-2026-07-07/
+  accessed_at: 2026-07-09T05:40:00Z
+  source_type: wire_wrap
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_wire
+- id: S-2026-07-08-313
+  publisher: MarketWatch
+  title: "It was the world's hottest stock market. Now South Korea has entered bear territory. — July 8, 2026"
+  url: https://www.marketwatch.com/story/it-was-the-worlds-hottest-stock-market-now-south-koreas-stock-market-index-has-entered-bear-market-territory-95d70e3d
+  accessed_at: 2026-07-09T05:40:00Z
+  source_type: market_wrap
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_wire

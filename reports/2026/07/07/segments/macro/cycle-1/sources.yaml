@@ -1,0 +1,46 @@
+# Macro segment sources for Market Intelligence Pulse 2026-07-07.
+# Real, source-backed entries collected 2026-07-09 for the 2026-07-07
+# macro session. Macro segment uses the 4xx id block.
+- id: S-2026-07-07-401
+  publisher: Reuters
+  title: "Oil jumps after settlement as US revokes general license for Iran oil sales"
+  url: https://www.reuters.com/business/energy/oil-prices-gain-focus-shifts-supply-recovery-demand-2026-07-07/
+  accessed_at: 2026-07-09T08:45:00Z
+  published_at: 2026-07-07T21:34:00Z
+  source_type: wire_wrap
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_wire
+- id: S-2026-07-07-402
+  publisher: Investopedia
+  title: "Markets News, July 7, 2026: Major Indexes Close Lower, Chip Stocks Drop; Oil Prices Jump as US Revokes Iran's License to Sell Oil Following Attacks"
+  url: https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-07072026-12013187
+  accessed_at: 2026-07-09T08:40:00Z
+  published_at: 2026-07-07T21:00:00Z
+  source_type: market_wrap
+  retrieval_method: firecrawl_scrape
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_aggregator
+- id: S-2026-07-07-403
+  publisher: U.S. Department of the Treasury
+  title: "Daily Treasury Par Yield Curve Rates - 2026 daily CSV (rows 07/06/2026 and 07/07/2026)"
+  url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv
+  canonical_url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026
+  accessed_at: 2026-07-09T08:38:00Z
+  source_type: official_data
+  retrieval_method: curl
+  mutable: true
+  paywall: false
+  reliability_tier: primary_official
+- id: S-2026-07-07-404
+  publisher: Yahoo Finance
+  title: "Futures and macro chart API daily rows - BZ=F, CL=F, GC=F, SI=F, HG=F, NG=F, DX-Y.NYB, BTC-USD"
+  url: https://query1.finance.yahoo.com/v8/finance/chart/
+  accessed_at: 2026-07-09T08:39:00Z
+  source_type: market_data_api
+  retrieval_method: curl
+  mutable: true
+  paywall: false
+  reliability_tier: reliable_aggregator

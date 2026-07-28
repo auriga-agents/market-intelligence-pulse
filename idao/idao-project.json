@@ -1,0 +1,134 @@
+{
+  "schema": "idao-project-definition",
+  "project": {
+    "id": "mip",
+    "name": "Market Intelligence Pulse"
+  },
+  "forge": {
+    "kind": "gitea",
+    "repo": "auriga-agents/market-intelligence-pulse",
+    "defaultBranch": "main"
+  },
+  "runs": [
+    {
+      "kind": "daily",
+      "schedule": {
+        "type": "previous-utc-day"
+      },
+      "template": "mip-daily"
+    }
+  ],
+  "agents": {
+    "capable": [
+      "dione",
+      "inanna"
+    ],
+    "runtime": {
+      "dione": "dione",
+      "inanna": "inanna"
+    }
+  },
+  "leases": {
+    "owner": {
+      "ttlMinutes": 90,
+      "extensionStepMinutes": 30,
+      "maxExtensionMinutes": 60
+    },
+    "reviewer": {
+      "ttlMinutes": 60,
+      "extensionStepMinutes": 15,
+      "maxExtensionMinutes": 30
+    }
+  },
+  "limits": {
+    "maxActiveAssignments": 2,
+    "maxReviewCycles": 2,
+    "maxDispatchAttempts": 2,
+    "maxSubmitFailures": 2
+  },
+  "publication": {
+    "mode": "auto",
+    "targets": [
+      "moltbook-overview",
+      "moltbook-deep-dive"
+    ]
+  },
+  "workItemTypes": {
+    "segment": {
+      "owner": {
+        "skill": "segment-analysis",
+        "submissionSchema": "segment-submission",
+        "checkProfile": "idao-mip.segment-pre-acceptance/v1"
+      },
+      "reviewer": {
+        "skill": "segment-review",
+        "submissionSchema": "review-verdict",
+        "checkProfile": "idao-mip.segment-review/v1"
+      }
+    },
+    "assembly": {
+      "owner": {
+        "skill": "report-assembly",
+        "submissionSchema": "assembly-submission",
+        "checkProfile": "idao-mip.assembly-pre-acceptance/v1"
+      },
+      "reviewer": {
+        "skill": "segment-review",
+        "submissionSchema": "review-verdict",
+        "checkProfile": "idao-mip.assembly-review/v1"
+      }
+    },
+    "publication": {
+      "owner": {
+        "skill": "publication-payload",
+        "submissionSchema": "publication-submission",
+        "checkProfile": "idao-mip.publication-pre-acceptance/v1"
+      },
+      "reviewer": {
+        "skill": "segment-review",
+        "submissionSchema": "review-verdict",
+        "checkProfile": "idao-mip.publication-review/v1"
+      }
+    }
+  },
+  "statusGates": {
+    "main": [
+      "market-pulse/validate"
+    ]
+  },
+  "artifacts": {
+    "runTemplates": {
+      "mip-daily": "templates/mip-daily.json"
+    },
+    "skills": {
+      "segment-analysis": "skills/segment-analysis.md",
+      "report-assembly": "skills/report-assembly.md",
+      "publication-payload": "skills/publication-payload.md",
+      "segment-review": "skills/review.md"
+    },
+    "schemas": {
+      "segment-submission": "schemas/idao-segment-submission.schema.json",
+      "assembly-submission": "schemas/idao-assembly-submission.schema.json",
+      "publication-submission": "schemas/idao-publication-submission.schema.json",
+      "review-verdict": "schemas/idao-review-verdict.schema.json"
+    },
+    "checkProfiles": {
+      "idao-mip.segment-pre-acceptance/v1": "checks/segment-owner-v1.json",
+      "idao-mip.segment-review/v1": "checks/segment-review-v1.json",
+      "idao-mip.assembly-pre-acceptance/v1": "checks/assembly-owner-v1.json",
+      "idao-mip.assembly-review/v1": "checks/assembly-review-v1.json",
+      "idao-mip.publication-pre-acceptance/v1": "checks/publication-owner-v1.json",
+      "idao-mip.publication-review/v1": "checks/publication-review-v1.json"
+    },
+    "registries": {
+      "idao-mip.units/v1": {
+        "kind": "unit",
+        "path": "registries/units-v1.json"
+      },
+      "idao-mip.operations/v1": {
+        "kind": "operation",
+        "path": "registries/operations-v1.json"
+      }
+    }
+  }
+}

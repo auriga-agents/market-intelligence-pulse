@@ -1,0 +1,33 @@
+{
+  "id": "idao-mip.publication-review/v1",
+  "subject": "review-verdict",
+  "checks": [
+    {
+      "id": "payload.fidelity/v1",
+      "phase": "evidence-review",
+      "required": true
+    },
+    {
+      "id": "target.complete/v1",
+      "phase": "evidence-review",
+      "required": true
+    },
+    {
+      "id": "citation.traceability/v1",
+      "phase": "evidence-review",
+      "required": true
+    },
+    {
+      "id": "content.privacy/v1",
+      "phase": "evidence-review",
+      "required": true
+    }
+  ],
+  "registries": [],
+  "decisionMapping": {
+    "requiredFailed": "fail",
+    "requiredIndeterminate": "indeterminate",
+    "optionalFailedOrIndeterminate": "pass-with-warnings",
+    "otherwise": "pass"
+  }
+}

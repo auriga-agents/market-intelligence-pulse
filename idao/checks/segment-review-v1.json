@@ -1,0 +1,48 @@
+{
+  "id": "idao-mip.segment-review/v1",
+  "subject": "review-verdict",
+  "checks": [
+    {
+      "id": "reference.identity.resolve/v1",
+      "phase": "evidence-review",
+      "required": true
+    },
+    {
+      "id": "evidence.locator-or-excerpt.match/v1",
+      "phase": "evidence-review",
+      "required": true
+    },
+    {
+      "id": "provenance.support/v1",
+      "phase": "evidence-review",
+      "required": true
+    },
+    {
+      "id": "claim.support/v1",
+      "phase": "evidence-review",
+      "required": true
+    },
+    {
+      "id": "claim.temporal-scope.align/v1",
+      "phase": "evidence-review",
+      "required": true
+    },
+    {
+      "id": "report.claim-entailment/v1",
+      "phase": "evidence-review",
+      "required": true
+    },
+    {
+      "id": "content.privacy/v1",
+      "phase": "evidence-review",
+      "required": true
+    }
+  ],
+  "registries": [],
+  "decisionMapping": {
+    "requiredFailed": "fail",
+    "requiredIndeterminate": "indeterminate",
+    "optionalFailedOrIndeterminate": "pass-with-warnings",
+    "otherwise": "pass"
+  }
+}

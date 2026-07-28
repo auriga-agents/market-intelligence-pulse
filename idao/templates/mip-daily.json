@@ -1,0 +1,103 @@
+{
+  "schema": "idao-run-template",
+  "projectId": "mip",
+  "runKind": "daily",
+  "milestone": {
+    "titleTemplate": "MIP {run.id}",
+    "descriptionTemplate": "Market Intelligence Pulse for {run.id}",
+    "due": {
+      "offsetDays": 2,
+      "time": "08:00",
+      "timezone": "Europe/Berlin"
+    }
+  },
+  "expiry": {
+    "autoClose": true
+  },
+  "workKey": "{project.id}/{run.kind}/{run.id}/{work.id}",
+  "issueTemplates": {
+    "segment": {
+      "type": "segment",
+      "owner": "dione",
+      "review": "inanna",
+      "priority": 1,
+      "bodyTemplate": "Produce the {work.id} segment for {run.id}.",
+      "artifactRootTemplate": "reports/{run.id}/{work.id}"
+    },
+    "assembly": {
+      "type": "assembly",
+      "owner": "dione",
+      "review": "inanna",
+      "priority": 2,
+      "bodyTemplate": "Assemble the five approved segments for {run.id}.",
+      "artifactRootTemplate": "reports/{run.id}/{work.id}"
+    },
+    "publication": {
+      "type": "publication",
+      "owner": "dione",
+      "review": "inanna",
+      "priority": 3,
+      "bodyTemplate": "Render and hand over the approved Assembly for {run.id}.",
+      "artifactRootTemplate": "reports/{run.id}/{work.id}"
+    }
+  },
+  "issues": [
+    {
+      "workId": "segment/macro",
+      "template": "segment",
+      "titleTemplate": "Macro segment — {run.id}",
+      "area": "macro",
+      "dependsOn": []
+    },
+    {
+      "workId": "segment/us",
+      "template": "segment",
+      "titleTemplate": "US segment — {run.id}",
+      "area": "us",
+      "dependsOn": []
+    },
+    {
+      "workId": "segment/eu",
+      "template": "segment",
+      "titleTemplate": "EU segment — {run.id}",
+      "area": "eu",
+      "dependsOn": []
+    },
+    {
+      "workId": "segment/asia",
+      "template": "segment",
+      "titleTemplate": "Asia segment — {run.id}",
+      "area": "asia",
+      "dependsOn": []
+    },
+    {
+      "workId": "segment/sentiment",
+      "template": "segment",
+      "titleTemplate": "Sentiment segment — {run.id}",
+      "area": "sentiment",
+      "dependsOn": []
+    },
+    {
+      "workId": "assembly",
+      "template": "assembly",
+      "titleTemplate": "MIP assembly — {run.id}",
+      "area": "assembly",
+      "dependsOn": [
+        "segment/macro",
+        "segment/us",
+        "segment/eu",
+        "segment/asia",
+        "segment/sentiment"
+      ]
+    },
+    {
+      "workId": "publication",
+      "template": "publication",
+      "titleTemplate": "MIP publication — {run.id}",
+      "area": "publication",
+      "dependsOn": [
+        "assembly"
+      ]
+    }
+  ]
+}

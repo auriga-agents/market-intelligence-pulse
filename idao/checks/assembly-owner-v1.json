@@ -1,0 +1,38 @@
+{
+  "id": "idao-mip.assembly-pre-acceptance/v1",
+  "subject": "assembly-submission",
+  "checks": [
+    {
+      "id": "assembly.segment-coverage/v1",
+      "phase": "pre-acceptance",
+      "required": true
+    },
+    {
+      "id": "assembly.ledger-integrity/v1",
+      "phase": "pre-acceptance",
+      "required": true
+    },
+    {
+      "id": "assembly.provenance-preserved/v1",
+      "phase": "pre-acceptance",
+      "required": true
+    },
+    {
+      "id": "assembly.cross-artifact-consistency/v1",
+      "phase": "pre-acceptance",
+      "required": true
+    },
+    {
+      "id": "assembly.no-unsupported-claim/v1",
+      "phase": "pre-acceptance",
+      "required": true
+    }
+  ],
+  "registries": [],
+  "decisionMapping": {
+    "requiredFailed": "fail",
+    "requiredIndeterminate": "indeterminate",
+    "optionalFailedOrIndeterminate": "pass-with-warnings",
+    "otherwise": "pass"
+  }
+}

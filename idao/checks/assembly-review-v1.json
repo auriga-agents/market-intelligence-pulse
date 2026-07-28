@@ -1,0 +1,38 @@
+{
+  "id": "idao-mip.assembly-review/v1",
+  "subject": "review-verdict",
+  "checks": [
+    {
+      "id": "segment.coverage/v1",
+      "phase": "evidence-review",
+      "required": true
+    },
+    {
+      "id": "ledger.integrity/v1",
+      "phase": "evidence-review",
+      "required": true
+    },
+    {
+      "id": "provenance.preserved/v1",
+      "phase": "evidence-review",
+      "required": true
+    },
+    {
+      "id": "cross-artifact.consistency/v1",
+      "phase": "evidence-review",
+      "required": true
+    },
+    {
+      "id": "claim.no-unsupported/v1",
+      "phase": "evidence-review",
+      "required": true
+    }
+  ],
+  "registries": [],
+  "decisionMapping": {
+    "requiredFailed": "fail",
+    "requiredIndeterminate": "indeterminate",
+    "optionalFailedOrIndeterminate": "pass-with-warnings",
+    "otherwise": "pass"
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://auriga.agents/idao/idao-review-verdict.schema.json",
+  "title": "IDAO Review Verdict (MIP review)",
+  "description": "The closed coordinate-free business payload for an MIP review work item. Every finding names one stable versioned check id, a structured subject location, evidence, and the exact required change. The reviewer profile is resolved from pinned project configuration; approved permits no error finding, while changes-requested requires at least one error.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["reviewProfile", "decision", "findings"],
+  "properties": {
+    "reviewProfile": {
+      "enum": ["segment", "assembly", "publication"],
+      "description": "selects the review §8.4 criterion matrix"
+    },
+    "decision": {
+      "enum": ["approved", "changes-requested"],
+      "description": "approved exactly when every mandatory check passes (review §8.4)"
+    },
+    "findings": {
+      "type": "array",
+      "uniqueItems": true,
+      "description": "One closed finding per failed or warning-producing check; empty or warnings-only when approved.",
+      "items": { "$ref": "#/$defs/finding" }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "decision": { "const": "approved" }
+        },
+        "required": ["decision"]
+      },
+      "then": {
+        "properties": {
+          "findings": {
+            "not": {
+              "contains": {
+                "type": "object",
+                "required": ["severity"],
+                "properties": {
+                  "severity": { "const": "error" }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "decision": { "const": "changes-requested" }
+        },
+        "required": ["decision"]
+      },
+      "then": {
+        "properties": {
+          "findings": {
+            "contains": {
+              "type": "object",
+              "required": ["severity"],
+              "properties": {
+                "severity": { "const": "error" }
+              }
+            },
+            "minContains": 1
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "nonemptyString": {
+      "type": "string",
+      "minLength": 1
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$"
+    },
+    "checkId": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9.-]*(?:/[a-z0-9][a-z0-9.-]*)*/v[1-9][0-9]*$"
+    },
+    "jsonPointer": {
+      "type": "string",
+      "pattern": "^(?:|/(?:[^~/]|~[01])*)*$"
+    },
+    "finding": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "One review finding bound to a stable check and coordinate-free subject location.",
+      "required": [
+        "checkId",
+        "severity",
+        "location",
+        "evidence",
+        "requiredChange"
+      ],
+      "properties": {
+        "checkId": {
+          "$ref": "#/$defs/checkId"
+        },
+        "severity": {
+          "type": "string",
+          "enum": ["error", "warning"]
+        },
+        "location": {
+          "$ref": "#/$defs/findingLocation"
+        },
+        "evidence": {
+          "$ref": "#/$defs/nonemptyString"
+        },
+        "requiredChange": {
+          "$ref": "#/$defs/nonemptyString"
+        }
+      }
+    },
+    "findingLocation": {
+      "oneOf": [
+        { "$ref": "#/$defs/jsonPointerLocation" },
+        { "$ref": "#/$defs/entityLocation" },
+        { "$ref": "#/$defs/reportAssertionLocation" },
+        { "$ref": "#/$defs/sectionLocation" }
+      ]
+    },
+    "jsonPointerLocation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "pointer"
+      ],
+      "properties": {
+        "kind": { "const": "json-pointer" },
+        "pointer": { "$ref": "#/$defs/jsonPointer" }
+      }
+    },
+    "entityLocation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "entityKind",
+        "id"
+      ],
+      "properties": {
+        "kind": { "const": "entity" },
+        "entityKind": {
+          "type": "string",
+          "enum": [
+            "reference",
+            "provenance",
+            "claim",
+            "gap"
+          ]
+        },
+        "id": { "$ref": "#/$defs/id" }
+      }
+    },
+    "reportAssertionLocation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "claimId",
+        "astPath",
+        "startByte",
+        "endByte"
+      ],
+      "properties": {
+        "kind": { "const": "report-assertion" },
+        "claimId": { "$ref": "#/$defs/id" },
+        "astPath": { "$ref": "#/$defs/nonemptyString" },
+        "startByte": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "endByte": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "description": "The normalized CommonMark AST path and UTF-8 byte range of the attached assertion. A local check enforces endByte greater than startByte."
+    },
+    "sectionLocation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "sectionId"
+      ],
+      "properties": {
+        "kind": { "const": "section" },
+        "sectionId": { "$ref": "#/$defs/id" }
+      }
+    }
+  }
+}

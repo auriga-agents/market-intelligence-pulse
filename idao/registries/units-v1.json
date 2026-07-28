@@ -1,0 +1,8 @@
+{
+  "id": "idao-mip.units/v1",
+  "units": [
+    "idao-mip:currency-usd",
+    "ucum:1",
+    "ucum:%"
+  ]
+}

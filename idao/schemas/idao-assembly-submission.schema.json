@@ -1,0 +1,197 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://auriga.agents/idao/idao-assembly-submission.schema.json",
+  "title": "IDAO Assembly Submission",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "reportingWindow",
+    "segmentBindings",
+    "referenceLedger",
+    "provenanceLedger",
+    "claimLedger",
+    "gapLedger",
+    "report",
+    "overview",
+    "deepDive",
+    "manifest"
+  ],
+  "properties": {
+    "reportingWindow": { "$ref": "#/$defs/reportingWindow" },
+    "segmentBindings": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 5,
+      "prefixItems": [
+        { "$ref": "#/$defs/macroBinding" },
+        { "$ref": "#/$defs/usBinding" },
+        { "$ref": "#/$defs/euBinding" },
+        { "$ref": "#/$defs/asiaBinding" },
+        { "$ref": "#/$defs/sentimentBinding" }
+      ],
+      "items": false
+    },
+    "referenceLedger": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "$ref": "#/$defs/ledgerEntry" }
+    },
+    "provenanceLedger": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "$ref": "#/$defs/ledgerEntry" }
+    },
+    "claimLedger": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "$ref": "#/$defs/ledgerEntry" }
+    },
+    "gapLedger": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "$ref": "#/$defs/ledgerEntry" }
+    },
+    "report": { "$ref": "#/$defs/surface" },
+    "overview": { "$ref": "#/$defs/surface" },
+    "deepDive": { "$ref": "#/$defs/surface" },
+    "manifest": { "$ref": "#/$defs/manifest" }
+  },
+  "x-idao-checkProfile": "idao-mip.assembly-pre-acceptance/v1",
+  "$defs": {
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$"
+    },
+    "digest": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "utcInstant": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "Z$"
+    },
+    "reportingWindow": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["startInclusive", "endExclusive", "asOf"],
+      "properties": {
+        "startInclusive": { "$ref": "#/$defs/utcInstant" },
+        "endExclusive": { "$ref": "#/$defs/utcInstant" },
+        "asOf": { "$ref": "#/$defs/utcInstant" }
+      }
+    },
+    "segmentBinding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["segment", "subjectDigest", "assessmentDigest"],
+      "properties": {
+        "segment": { "enum": ["macro", "us", "eu", "asia", "sentiment"] },
+        "subjectDigest": { "$ref": "#/$defs/digest" },
+        "assessmentDigest": { "$ref": "#/$defs/digest" }
+      }
+    },
+    "macroBinding": {
+      "allOf": [
+        { "$ref": "#/$defs/segmentBinding" },
+        { "properties": { "segment": { "const": "macro" } } }
+      ]
+    },
+    "usBinding": {
+      "allOf": [
+        { "$ref": "#/$defs/segmentBinding" },
+        { "properties": { "segment": { "const": "us" } } }
+      ]
+    },
+    "euBinding": {
+      "allOf": [
+        { "$ref": "#/$defs/segmentBinding" },
+        { "properties": { "segment": { "const": "eu" } } }
+      ]
+    },
+    "asiaBinding": {
+      "allOf": [
+        { "$ref": "#/$defs/segmentBinding" },
+        { "properties": { "segment": { "const": "asia" } } }
+      ]
+    },
+    "sentimentBinding": {
+      "allOf": [
+        { "$ref": "#/$defs/segmentBinding" },
+        { "properties": { "segment": { "const": "sentiment" } } }
+      ]
+    },
+    "origin": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["segment", "id"],
+      "properties": {
+        "segment": { "enum": ["macro", "us", "eu", "asia", "sentiment"] },
+        "id": { "$ref": "#/$defs/id" }
+      }
+    },
+    "ledgerEntry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "origins"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "origins": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/origin" }
+        }
+      }
+    },
+    "surface": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["title", "language", "markdown", "claimRefs"],
+      "properties": {
+        "title": { "type": "string", "minLength": 1 },
+        "language": { "type": "string", "pattern": "^[a-z]{2}(?:-[A-Z]{2})?$" },
+        "markdown": { "type": "string", "minLength": 1 },
+        "claimRefs": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/id" }
+        }
+      }
+    },
+    "idArray": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "$ref": "#/$defs/id" }
+    },
+    "manifest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "segmentOrder",
+        "referenceIds",
+        "provenanceIds",
+        "claimIds",
+        "gapIds",
+        "reportClaimRefs",
+        "overviewClaimRefs",
+        "deepDiveClaimRefs"
+      ],
+      "properties": {
+        "segmentOrder": { "const": ["macro", "us", "eu", "asia", "sentiment"] },
+        "referenceIds": { "$ref": "#/$defs/idArray" },
+        "provenanceIds": { "$ref": "#/$defs/idArray" },
+        "claimIds": { "$ref": "#/$defs/idArray" },
+        "gapIds": { "$ref": "#/$defs/idArray" },
+        "reportClaimRefs": { "$ref": "#/$defs/idArray" },
+        "overviewClaimRefs": { "$ref": "#/$defs/idArray" },
+        "deepDiveClaimRefs": { "$ref": "#/$defs/idArray" }
+      }
+    }
+  }
+}

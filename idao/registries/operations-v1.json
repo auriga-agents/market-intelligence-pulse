@@ -1,0 +1,22 @@
+{
+  "id": "idao-mip.operations/v1",
+  "operations": [
+    {
+      "id": "idao-mip.identity/v1",
+      "implementation": "identity",
+      "inputNames": [
+        "current"
+      ],
+      "resultUnit": "same-as:current"
+    },
+    {
+      "id": "idao-mip.percent-change/v1",
+      "implementation": "percent-change",
+      "inputNames": [
+        "previous",
+        "current"
+      ],
+      "resultUnit": "ucum:%"
+    }
+  ]
+}

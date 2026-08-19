@@ -1,5 +1,0 @@
-Inert canary probe, placed 2026-08-20 before the first IDAO deployment of
-auriga-agents/market-intelligence-pulse. It carries no configuration meaning.
-Purpose: prove whether one deployment REPLACES the forge configuration directory
-completely (this file disappears) or merely overwrites the files it knows
-(this file survives). Delete it if it is still here after the canary.

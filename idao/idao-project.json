@@ -21,11 +21,13 @@
   "agents": {
     "capable": [
       "dione",
-      "inanna"
+      "inanna",
+      "nisaba"
     ],
     "runtime": {
       "dione": "dione",
-      "inanna": "inanna"
+      "inanna": "inanna",
+      "nisaba": "nisaba"
     }
   },
   "leases": {
@@ -101,10 +103,10 @@
       "mip-daily": "templates/mip-daily.json"
     },
     "skills": {
-      "segment-analysis": "skills/segment-analysis.md",
-      "report-assembly": "skills/report-assembly.md",
-      "publication-payload": "skills/publication-payload.md",
-      "segment-review": "skills/review.md"
+      "segment-analysis": "skills/mip/segment-analysis.md",
+      "report-assembly": "skills/mip/report-assembly.md",
+      "publication-payload": "skills/mip/publication-payload.md",
+      "segment-review": "skills/mip/review.md"
     },
     "schemas": {
       "segment-submission": "schemas/idao-segment-submission.schema.json",

@@ -1,109 +1,41 @@
-# US Equities — Thursday, 20 August 2026
+# US Equities — Thursday, 2026-08-20
 
-## Summary
+## Session summary
 
-U.S. stocks fell broadly in a fully completed regular session on Thursday, 20 August 2026, giving back the previous day's bond-market relief.
+US stocks closed broadly lower on Thursday in what the Associated Press described as the market's worst loss in three weeks. {{claim:us:clm-worst-three-weeks}}
 
-The Dow Jones Industrial Average led the decline, falling 1.32% and marking the steepest drop among the three main U.S. indexes. {{claim:us:clm-dji-pct}}
+Three pressures acted together rather than an undifferentiated risk-off shock: long-end Treasury yields resumed rising despite the previous day's buyback announcement, Walmart's comparable-sales miss re-priced the consumer complex, and rising crude both lifted the energy sector and reinforced the inflation concern behind the move in yields. {{claim:us:clm-driver}}
 
-The S&P 500 fell 0.87% on the session. {{claim:us:clm-spx-pct}}
+## Index closes
 
-The Nasdaq Composite fell 1.00%. {{claim:us:clm-ixic-pct}}
+The S&P 500 settled at 7,641.16. {{claim:us:clm-spx-close}} The Dow Jones Industrial Average settled at 52,759.21. {{claim:us:clm-dji-close}} The Nasdaq composite settled at 26,067.17. {{claim:us:clm-ixic-close}} The Russell 2000 settled at 2,992.43. {{claim:us:clm-rut-close}}
 
-The Associated Press characterises the day as the U.S. stock market's worst loss in three weeks. {{claim:us:clm-worst-three-weeks}}
+The Dow's 703.84-point fall was the largest one-day point decline of the week through Thursday, against -272.63, -116.38 and +119.65 points in the week's other three sessions. {{claim:us:clm-dji-points}} Measured from the previous session's closes, the S&P 500 fell 0.87%. {{claim:us:clm-spx-pct}} The Dow fell 1.32%. {{claim:us:clm-dji-pct}} The Nasdaq composite fell 1.00%. {{claim:us:clm-ixic-pct}}
 
-Three forces did the work: rising Treasury yields dented risk appetite, a disappointing Walmart result soured sentiment on the consumer, and rallying oil prices revived inflation worries. {{claim:us:clm-drivers}}
+## Week and year to date
 
-## Index performance
+Through Thursday's close the S&P 500 was down 144.60 points or 1.9% on the week, the Dow down 973.20 points or 1.8%, the Nasdaq down 662 points or 2.5%, and the Russell 2000 down 75.98 points or 2.5%. {{claim:us:clm-week-to-date}} For the year to date the S&P 500 remained up 795.66 points or 11.6%, the Dow up 4,695.92 points or 9.8%, the Nasdaq up 2,825.18 points or 12.2%, and the Russell 2000 up 510.53 points or 20.6%. {{claim:us:clm-ytd}}
 
-The S&P 500 closed at 7,641.16. {{claim:us:clm-spx-close}}
+The S&P 500 ended about 2% below its most recent record close, set the previous week, and the Nasdaq more than 3% below its 2 June record finish. {{claim:us:clm-drawdown}}
 
-In point terms the index gave up 66.82 points. {{claim:us:clm-spx-points}}
+## Rates
 
-The Dow Jones Industrial Average closed at 52,759.21. {{claim:us:clm-dji-close}}
+The 10-year US Treasury par yield was 4.69% for the day on the official daily par-yield curve. {{claim:us:clm-10y-level}} The 30-year par yield was 5.23%. {{claim:us:clm-30y-level}} Both maturities rose 4 basis points from Wednesday's 4.65% and 5.19%, and both remained below their 2026-08-18 levels of 4.71% and 5.28% — the last curve published before the Treasury's buyback announcement — so the session reversed part but not all of the post-announcement decline. {{claim:us:clm-yield-reversal}}
 
-The Dow's 703.84-point fall was its largest point decline of the week. {{claim:us:clm-dji-points}}
+## Sectors and single stocks
 
-The Nasdaq Composite closed at 26,067.17. {{claim:us:clm-ixic-close}}
+Walmart fell 9.2% after missing Wall Street expectations for quarterly comparable sales. {{claim:us:clm-walmart}} Consumer staples was the weakest S&P 500 sector at 1.93% lower, with healthcare also down 1.93% and consumer discretionary down 1.8%, while energy at plus 0.4% and real estate at plus 0.15% were the only sector gainers. {{claim:us:clm-sectors}} Among individual names, Advance Auto Parts fell 24.5%, Moderna finished down 23.5%, Coty fell 9.2%, Deere closed up 6.9%, and the crypto-linked Strategy and Coinbase Global rose more than 7%. {{claim:us:clm-movers}}
 
-Small caps were not spared, with the Russell 2000 closing at 2,992.43, down 40.51 points. {{claim:us:clm-rut-close}}
+## Commodities
 
-On the same prior-close base that is a fall of 1.34%, which the Associated Press reports at one decimal place as 1.3%. {{claim:us:clm-rut-pct}}
+Brent crude rose 2.4%, extending a run the final Reuters wrap records as a fifth consecutive session of gains on stalled US-Iran talks and Middle East supply disruptions. {{claim:us:clm-oil-brent}}
 
-Two verification notes belong with these levels rather than beneath them. The figures first published on the wire immediately after the bell were preliminary and slightly higher than the settled closes, and the settled values are carried here because the final Reuters report and the independent Associated Press tabulation agree on them to the cent. {{claim:us:clm-prelim-final}}
+US crude rose above $87, which the same wrap links to concerns about the health of the US consumer. {{claim:us:clm-crude-87}}
 
-Each reported percentage move also reproduces from independently sourced prior-session closes, and the reported point changes reconstruct those prior closes exactly, so the headline moves are internally consistent rather than merely repeated. {{claim:us:clm-pct-reproduction}}
+## Breadth and volume
 
-Set against longer horizons the damage is a dent rather than a reversal. Measured at Thursday's close, the S&P 500 was down 144.60 points, or 1.9%, for the week to date. {{claim:us:clm-spx-week}}
+Decliners outnumbered advancers by 1.94-to-1 on the NYSE and by 1.92-to-1 on the Nasdaq, and about 9.61 billion shares changed hands on US exchanges against a 16.64 billion average for the previous 20 sessions. {{claim:us:clm-breadth}}
 
-Measured at that same close, the index remained up 795.66 points, or 11.6%, for the year to date. {{claim:us:clm-spx-ytd}}
+## Evidence note: preliminary versus settled closes
 
-It ended about 2% below its most recent record close, set the previous week, while the Nasdaq finished more than 3% below its 2 June record. {{claim:us:clm-record-distance}}
-
-## What drove the session
-
-The proximate driver was the bond market. The 10-year Treasury yield ended above 4.70%, higher than before the previous day's buyback announcement, and the 30-year yield rose 5 basis points. {{claim:us:clm-yields}}
-
-Energy prices reinforced the inflation channel, with Brent crude rising 2.4% in a fifth consecutive session of gains. {{claim:us:clm-oil-brent}}
-
-U.S. crude rose above $87 a barrel, which Reuters cites as compounding concerns about the health of the U.S. consumer. {{claim:us:clm-crude-level}}
-
-## Sector performance
-
-Sector breadth was decisively negative, with nine of the eleven S&P 500 sectors falling and two rising. {{claim:us:clm-sector-count}}
-
-Consumer staples was the weakest sector, down 1.93%. {{claim:us:clm-staples}}
-
-Healthcare fell 1.93% as well, reported as the next-largest decline despite carrying the identical rounded figure. {{claim:us:clm-healthcare}}
-
-Consumer discretionary sank 1.8%, with Amazon among its largest index-point drags. {{claim:us:clm-discretionary}}
-
-The two gainers were precisely the inflation-levered ones: energy rose 0.4%, the strongest sector, as oil gained for a fifth straight session. {{claim:us:clm-energy}}
-
-Real estate added 0.15% and was the only other sector to advance. {{claim:us:clm-realestate}}
-
-## Movers
-
-Walmart fell 9.2% and was the single largest drag on the consumer complex. {{claim:us:clm-walmart-move}}
-
-The stock fell as much as 10% intraday to a nine-month low of $102.85 before ending more than 9% lower, shedding over $80 billion in market value in its biggest single-day drop since May 2022. {{claim:us:clm-walmart-detail}}
-
-The trigger was the quarterly print, in which comparable sales grew 2.6%, the slowest quarterly pace in six years. {{claim:us:clm-walmart-comps}}
-
-How large the miss looks depends on the consensus baseline: Reuters cites LSEG-compiled expectations of 3.8% growth while CNBC cites a FactSet poll at 3.5%, against an identical reported actual. {{claim:us:clm-consensus-divergence}}
-
-Elsewhere in the single-stock tape, Moderna finished down 23.5% as the largest decliner in healthcare. {{claim:us:clm-moderna}}
-
-Advance Auto Parts tumbled 24.5% after issuing a weaker annual sales forecast. {{claim:us:clm-aap}}
-
-Deere closed up 6.9% after raising its full-year net income forecast. {{claim:us:clm-deere}}
-
-Cryptocurrency-linked equities bucked the decline, with Strategy and Coinbase Global each rallying more than 7%. {{claim:us:clm-crypto}}
-
-## Breadth and participation
-
-The decline was broad rather than concentrated, with declining issues outnumbering advancers by 1.94 to 1 on the New York Stock Exchange. {{claim:us:clm-nyse-breadth}}
-
-On the Nasdaq 1,672 stocks rose and 3,217 fell, a 1.92-to-1 ratio of decliners to advancers. {{claim:us:clm-nasdaq-breadth}}
-
-New-high and new-low counts nonetheless stayed mixed rather than washed out, as the S&P 500 posted 16 new 52-week highs against 3 new lows while the NYSE recorded 156 new highs and 132 new lows. {{claim:us:clm-new-highs}}
-
-Participation was thin for the size of the move, with about 9.61 billion shares changing hands on U.S. exchanges against a 16.64 billion average over the previous 20 sessions. {{claim:us:clm-volume}}
-
-## Context outside the reporting window
-
-The following two items fall outside the 20 August 2026 window and are recorded as context only, never as window values.
-
-On Wednesday 19 August 2026 the U.S. Treasury said it would spend more than double the expected amount buying back bonds, a move that lifted Wall Street that day but whose relief did not survive into Thursday's session. {{claim:us:clm-oow-buyback}}
-
-Reuters' Trading Day column read the latest Federal Reserve minutes as leaving a September rate increase on the table, against roughly a 35% market-implied probability. {{claim:us:clm-oow-fed}}
-
-## Evidence notes and gaps
-
-Three gaps are recorded explicitly rather than filled by estimate.
-
-- **Sector coverage is partial.** Percentage moves were obtained for only five of the eleven S&P 500 sectors; no value is asserted for the remaining six.
-- **The two weakest sectors cannot be ranked.** Consumer staples and healthcare are both published at 1.93%, so their ordering is indeterminate at the available precision and is left undecided.
-- **No volatility gauge was retrieved.** The risk-appetite reading rests on cash-index, breadth and yield evidence, and asserts no volatility level.
-
-One source-handling note is material to reproduction. The Reuters wrap cited here is a continuously updated wire story, and an earlier version at the same address carried an intraday 09:44 a.m. ET snapshot rather than the close; all closing values in this report were taken from the final post-close version and cross-checked against the independent Associated Press tabulation.
+The preliminary index levels distributed on the wire immediately after the bell sat above the settled closes on all three major benchmarks — S&P 500 7,642.69 against 7,641.16, Dow 52,781.43 against 52,759.21, Nasdaq 26,067.81 against 26,067.17 — so the higher preliminary figures were superseded by the lower settled values, which the AP tabulation and the final Reuters wrap carry identically. {{claim:us:clm-prelim-final}} Every index level in this report is the settled close.

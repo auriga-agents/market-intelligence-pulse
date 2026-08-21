@@ -1,53 +1,69 @@
-# European Equities — Session Report, 2026-08-20
+# European Equities — Session Report for 2026-08-20
 
-Scope: the Thursday 2026-08-20 European cash session. Every index level below is a session close read from a dated daily history series and reconciled against a dated close report for the same session. The reporting window runs from the start of the reporting day through report time so that the as-of instant falls inside it; assertions themselves are scoped to the 2026-08-20 session.
+This report covers the European equities session of Thursday 2026-08-20 and the five benchmarks the segment tracks: the STOXX Europe 600, the EURO STOXX 50, the DAX 40, the CAC 40 and the FTSE 100. All levels are session closes. Percentages are session changes against the preceding close unless stated otherwise. Page timestamps are recorded with the timezone the serving page itself states, because index pages of this kind can render a viewer-dependent local clock.
 
 ## Benchmark closes
 
-The STOXX Europe 600 closed the 2026-08-20 European cash session at 650.35 index points. {{claim:eu:c-sxxp-close}}
+The STOXX Europe 600 closed at 650.35 index points. {{claim:eu:claim.sxxp-close}}
 
-That is a decline of 0.12 percent from the 2026-08-19 close of 651.16 index points. {{claim:eu:c-sxxp-pct}}
+That was 0.12 percent below the preceding close. {{claim:eu:claim.sxxp-pct}}
 
-The EURO STOXX 50 closed the same session at 6422.06 index points. {{claim:eu:c-sx5e-close}}
+It was the index's seventh consecutive lower close and its longest losing streak since September 2023. {{claim:eu:claim.sxxp-streak}}
 
-That is a decline of 0.35 percent from the 2026-08-19 close of 6444.46 index points. {{claim:eu:c-sx5e-pct}}
+The EURO STOXX 50 closed at 6,422.06 index points on the index administrator's own series. {{claim:eu:claim.sx5e-close}}
 
-The DAX 40 closed at 25983.04 index points on Xetra. {{claim:eu:c-dax-close}}
+The derived vendor series for the same index puts the session change at -0.37 percent, from 6,444.46 to 6,420.75. {{claim:eu:claim.sx5e-pct}}
 
-That is a decline of 0.42 percent from the 2026-08-19 close of 26091.33 index points. {{claim:eu:c-dax-pct}}
+The two series disagree on the level while agreeing on the direction, and this report takes the administrator's level as the anchor and the vendor series only as a directional cross-check. {{claim:eu:claim.sx5e-divergence}}
 
-The CAC 40 closed at 8456.26 index points. {{claim:eu:c-cac-close}}
+The DAX 40 closed at 25,983.04 index points. {{claim:eu:claim.dax-close}}
 
-That is a decline of 0.55 percent from the 2026-08-19 close of 8503.29 index points. {{claim:eu:c-cac-pct}}
+That was 0.42 percent below the preceding close. {{claim:eu:claim.dax-pct}}
 
-The FTSE 100 closed at 10740.36 index points. {{claim:eu:c-ftse-close}}
+It was the German benchmark's fourth consecutive lower close, the last higher close having been on 2026-08-14. {{claim:eu:claim.dax-streak}}
 
-That is a decline of 0.11 percent from the 2026-08-19 close of 10752.1 index points. {{claim:eu:c-ftse-pct}}
+The CAC 40 closed at 8,453.09 index points. {{claim:eu:claim.cac-close}}
+
+That was 0.57 percent below the preceding close. {{claim:eu:claim.cac-pct}}
+
+The FTSE 100 closed at 10,748.16 index points. {{claim:eu:claim.ftse-close}}
+
+That was 0.04 percent above the preceding close, a rise of 4.81 points from the 2026-08-19 close of 10,743.35. {{claim:eu:claim.ftse-pct}}
 
 ## Breadth
 
-The session was broadly negative: all five benchmarks covered here closed below their previous close. {{claim:eu:c-breadth}}
+Four of the five benchmarks closed lower than on the preceding session — the STOXX Europe 600, the EURO STOXX 50, the DAX 40 and the CAC 40 — while the FTSE 100 closed marginally higher. {{claim:eu:claim.breadth}}
 
-The German market carried the widest loss of the five, and its close was the lowest since 31 July 2026 at the end of a fourth consecutive down session. {{claim:eu:c-dax-streak}}
+The widest decline of the five was the CAC 40's, which Reuters describes as underperforming its regional peers. {{claim:eu:claim.cac-widest}}
 
-## Drivers
+## Session drivers
 
-Higher oil prices tied to the Iran war and a renewed rise in bond yields were the pressures named for German equity sentiment on the day. {{claim:eu:c-drivers}}
+Energy shares rose and travel and leisure shares fell through the session as Brent crude futures climbed. {{claim:eu:claim.sectors-oil}}
 
-Luxury and high-end retail led the European decline, with LVMH and Adidas down 3 percent and Hermes down 2 percent. {{claim:eu:c-luxury}}
+Brent for October delivery traded at 93.53 US dollars a barrel at the London equities close, up from 92.40 dollars late the previous day. {{claim:eu:claim.brent}}
 
-Industrial large caps followed, with Airbus, Safran and Rheinmetall each down around 2 percent. {{claim:eu:c-industrials}}
+Euro zone bond yields steadied from multi-year highs after the U.S. Treasury moved the previous day to boost liquidity support for long-term debt. {{claim:eu:claim.bond-yields}}
 
-Inside the DAX the same retail weakness dominated, Adidas losing 2.7 percent and Puma 1.8 percent, against an outperforming Qiagen up 3.1 percent. {{claim:eu:c-de-movers}}
+Luxury names led the Paris decline, with Kering and LVMH among the notable fallers. {{claim:eu:claim.luxury}}
 
-The one clearly positive idiosyncratic move was Italian bank consolidation, Intesa Sanpaolo gaining 0.4 percent on the Monte dei Paschi bids for Banco BPM and Banca Generali. {{claim:eu:c-banks-ma}}
+## Movers
 
-## Reconciliation
+JD Sports was the weakest performer in the STOXX 600, down 14.3 percent after cutting its profit outlook on a steeper-than-expected drop in second-quarter underlying sales in North America. {{claim:eu:claim.jd-sports}}
 
-The DAX value in this report is the settled Xetra close of 25983.04 index points, and it is used because the dated venue history row and an independent dated close report for the same session agree on it. {{claim:eu:c-dax-anchor}}
+Novonesis was the strongest performer in the index, up 9.7 percent after better-than-expected second-quarter results, raised full-year guidance and a share buyback. {{claim:eu:claim.novonesis}}
 
-The rounded levels of 6,432 and 651 that appear in the dated euro-area close report are pre-settlement snapshots taken ahead of the closing auctions and are deliberately not used as the session closes. {{claim:eu:c-snapshot-divergence}}
+## Macro and policy
 
-## Gaps
+German producer prices for July, published during the session, rose at their fastest pace in over three years on higher intermediate-goods and energy costs. {{claim:eu:claim.german-ppi}}
 
-Five gaps are recorded with this segment: the preferred wire wrap and both administrator archives were unreachable from this environment, the CAC 40 and FTSE 100 series carry a vendor-indication venue label rather than an official close record, the euro-area close report conflicts with the settled index levels, and no dated sector-index closing record was reachable. Each is listed in the submission's gap records with the sources and provenance nodes it affects.
+The Riksbank left its key interest rate unchanged at 1.75 percent and signalled readiness to tighten if price pressures accelerate. {{claim:eu:claim.riksbank}}
+
+The euro stood at 1.1678 US dollars at the London equities close, up from 1.1662 at the previous close. {{claim:eu:claim.euro-fx}}
+
+## Sources, anchors and deviations
+
+The exchange-served pages for the German and French benchmarks returned no index value to this environment; the DAX was therefore anchored on its index administrator's own page instead, while the CAC 40 level rests on a dated exchange-sourced vendor row corroborated by two independent wire reports. {{claim:eu:claim.anchor-deviation}}
+
+## Known gaps
+
+Two gaps are recorded with this report: the unreachable administrator anchor for the CAC 40, and the absence of an administrator-served preceding close for the EURO STOXX 50, which leaves that index's session percentage attributed to the vendor series alone.

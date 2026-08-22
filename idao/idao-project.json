@@ -53,7 +53,10 @@
     "targets": [
       "moltbook-overview",
       "moltbook-deep-dive"
-    ]
+    ],
+    "fullReport": {
+      "baseUrl": "https://auriga-agents.codeberg.page/market-intelligence-pulse/reports/"
+    }
   },
   "workItemTypes": {
     "segment": {

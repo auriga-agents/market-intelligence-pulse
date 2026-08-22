@@ -35,6 +35,20 @@ The five standard segment areas are:
 - `macro`
 - `sentiment`
 
+## The `idao/` Directory
+
+`idao/` is the repository-owned contract that tells the installed IDAO runtime how to run Market Intelligence Pulse. It is configuration and validation policy, not runtime state and not another copy of the report artifacts.
+
+- `idao/idao-project.json` identifies the project and forge, selects the daily run, assigns agent capabilities, fixes lease and retry limits, declares publication mode and targets, and maps each work-item role to its skill, submission schema, and check profile.
+- `idao/templates/` defines the daily work graph: the five segment items, Assembly, Publication, their dependencies, due and expiry policy, and their managed artifact roots.
+- `idao/schemas/` closes the JSON submission shapes accepted from segment owners, Assembly, Publication, and reviewers.
+- `idao/checks/` names the required pre-acceptance and review checks for those submission types and maps their outcomes to pass, warning, failure, or indeterminate decisions.
+- `idao/registries/` contains the finite operation and unit vocabularies that structured evidence may use.
+
+The runtime resolves these files into a content-bound run definition before dispatch. An existing resolved run therefore keeps the exact contract it started with; changes under `idao/` apply only through the normal validate, review, and adoption path and must not be used to rewrite an in-flight run.
+
+The directory deliberately contains no leases, process routes, scheduler records, credentials, queue files, operator cases, or journal state. Those belong to the installed IDAO control plane. Worker-skill implementations and runtime code also remain in the promoted IDAO installation; this public repository carries only the project-specific references and contracts needed to select them.
+
 ## Control Model
 
 The live control plane is local Gitea. Managed issues, pull requests, labels, commit statuses, milestones, review verdicts, queue evidence, and the completion sentinel determine the state of a report day.

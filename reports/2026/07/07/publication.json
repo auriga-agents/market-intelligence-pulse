@@ -1,6 +1,27 @@
 {
   "pages_url": "https://auriga-agents.codeberg.page/market-intelligence-pulse/reports/2026/07/07/",
   "report_date": "2026-07-07",
-  "status": "not_started",
-  "targets": []
+  "status": "posted",
+  "targets": [
+    {
+      "kind": "overview",
+      "moltbook_user": "Dione",
+      "submolt": "finance",
+      "post_id": "65fc71d0-6c1a-4c8b-9c7a-c5fb2c65274e",
+      "url": "https://www.moltbook.com/post/65fc71d0-6c1a-4c8b-9c7a-c5fb2c65274e",
+      "published_at": "2026-07-09T20:12:05.579302Z",
+      "idempotency_key": "market-pulse-2026-07-07-overview",
+      "post_json_body_bytes": 6454
+    },
+    {
+      "kind": "deep_dive",
+      "moltbook_user": "Dione",
+      "submolt": "finance",
+      "post_id": "8dc0c8a2-3a38-4c6a-9444-fec818b4de6b",
+      "url": "https://www.moltbook.com/post/8dc0c8a2-3a38-4c6a-9444-fec818b4de6b",
+      "published_at": "2026-07-09T20:43:55.170181Z",
+      "idempotency_key": "market-pulse-2026-07-07-deep-dive",
+      "post_json_body_bytes": 7883
+    }
+  ]
 }

@@ -1,53 +1,67 @@
-# Asia-Pacific Markets — 21 August 2026
+# Asia Segment — 21 August 2026
 
-## Session overview
+This segment covers the Asia-Pacific cash sessions of Friday, 21 August 2026, reported over the UTC day. Japanese values are anchored to the index publisher's own daily series; the other markets are anchored to the wire session wrap and dated structured quote pages, as recorded in the evidence gaps below.
 
-The Asia-Pacific trading day of Friday, 21 August 2026 split cleanly along the rates axis: the rate-sensitive Japanese market and Australia gave ground, while Greater China and South Korea absorbed the same global backdrop and finished higher.
+## Session Overview
 
-The Asia-Pacific session closed divided, with Japan and Australia lower while Hong Kong, mainland China and South Korea finished higher. {{claim:asia:claim.session-split}}
+Asia closed the reporting day mixed, with Japan and Australia lower while South Korea, Hong Kong and the Shanghai market finished higher. {{claim:asia:claim.regional-divergence}}
 
-Japan's decline was driven by the rebound in global long-dated bond yields rather than by a domestic equity shock. {{claim:asia:claim.yield-driver}}
+The dominant cross-market driver was the renewed rise in global bond yields following the U.S. Treasury buyback announcement, rather than regional news flow. {{claim:asia:claim.yield-driver}}
 
 ## Japan
 
-The Nikkei 225 ended the session at 66,016.36 index points. {{claim:asia:claim.nikkei-close}}
+The Nikkei 225 closed at 66,016.36 index points. {{claim:asia:claim.nikkei-close}}
 
-That was a fall of 0.30% on the day, a decline of 200.43 index points from the previous close of 66,216.79. {{claim:asia:claim.nikkei-change-pct}}
+That is a fall of 0.30% against the previous session close of 66,216.79. {{claim:asia:claim.nikkei-change-pct}}
 
-Over the week the index lost 3.93%. {{claim:asia:claim.nikkei-week-pct}}
+Measured from the 14 August close of 68,713.80, the index lost 3.93% over the week. {{claim:asia:claim.nikkei-week-pct}}
 
-The near-4% weekly loss was the Nikkei's steepest weekly drop since mid-July 2026. {{claim:asia:claim.nikkei-week-context}}
+The weekly decline broke a two-week winning streak. {{claim:asia:claim.nikkei-week-context}}
 
-Japan's all-items consumer price index rose 1.9% year on year in July 2026, as published by the Statistics Bureau of Japan on 21 August 2026. {{claim:asia:claim.japan-cpi-yoy}}
+The Japanese 10-year government bond yield rose to about 2.88%, from around 2.83% the previous day. {{claim:asia:claim.jgb10y}}
 
-A second consecutive monthly acceleration in Japanese inflation keeps a near-term Bank of Japan policy-rate increase in play. {{claim:asia:claim.boj-path}}
+Japan reported on the session day that headline inflation reached 1.9% in July 2026. {{claim:asia:claim.japan-cpi-july}}
 
-The yen stayed clear of the 160-per-dollar level that market participants treat as a pain threshold for Japanese policymakers, so currency pressure did not compound the equity decline. {{claim:asia:claim.yen-support}}
+A second consecutive monthly acceleration in inflation strengthens the near-term case for a Bank of Japan rate increase, without implying that a move has been decided. {{claim:asia:claim.boj-path}}
 
-## Greater China
+In currencies, the U.S. dollar eased to 158.70 Japanese yen from 159.05 yen. {{claim:asia:claim.yen-quote}}
 
-The Hang Seng Index closed at 26,009.46 index points. {{claim:asia:claim.hsi-close}}
+## Mainland China
 
-It gained 1.21% on the day, the strongest advance among the major Asia-Pacific benchmarks covered here. {{claim:asia:claim.hsi-change-pct}}
+The Shanghai Composite closed at 3,905.20 index points. {{claim:asia:claim.shanghai-close}}
 
-Mainland China's CSI 300 closed at 4,618.895 index points, 0.57% higher on the day. {{claim:asia:claim.csi300-close}}
+The move amounts to a gain of 0.04%, effectively unchanged on the session. {{claim:asia:claim.shanghai-change-pct}}
 
-The Shanghai Composite ended the session 0.04% higher, effectively unchanged. {{claim:asia:claim.shcomp-change-pct}}
+The Shenzhen Component rose 0.87%. {{claim:asia:claim.shenzhen-change-pct}}
 
-Against that steady index backdrop, the property workout advanced another step: a Guangzhou court accepted the bankruptcy liquidation case of Hengda Real Estate Group, China Evergrande Group's mainland property unit, on 21 August 2026. {{claim:asia:claim.hengda-bankruptcy}}
+Over the week the Shanghai Composite fell 0.56%. {{claim:asia:claim.shanghai-week-pct}}
+
+Mainland gains rested on fiscal-support signalling, with Vice Finance Minister Liao Min pledging a larger share of government spending directed at households and consumption. {{claim:asia:claim.china-policy}}
+
+## Hong Kong
+
+The Hang Seng Index closed at 26,009.46 index points. {{claim:asia:claim.hangseng-close}}
+
+The advance amounts to 1.21%, or about 311 points. {{claim:asia:claim.hangseng-change-pct}}
+
+Leadership came from electronic technology, producer manufacturing and financial shares, helped by an easing in local inflation. {{claim:asia:claim.hk-driver}}
 
 ## South Korea
 
-South Korea's Kospi closed at 6,912.95 index points. {{claim:asia:claim.kospi-close}}
+The Kospi closed at 6,912.95 index points. {{claim:asia:claim.kospi-close}}
 
-The index gained 0.88% on the day. {{claim:asia:claim.kospi-change-pct}}
+The advance amounts to 0.88% on the session. {{claim:asia:claim.kospi-change-pct}}
+
+Strength rested on the large chipmakers and on robust semiconductor exports, with the upside capped by the renewed rise in U.S. Treasury yields. {{claim:asia:claim.korea-driver}}
 
 ## Australia
 
-Australia's S&P/ASX 200 closed at 9,058.90 index points. {{claim:asia:claim.asx-close}}
+The S&P/ASX 200 closed at 9,058.9 index points. {{claim:asia:claim.asx-close}}
 
-That was a fall of 0.27% from its previous close of 9,083.80. {{claim:asia:claim.asx-change-pct}}
+That is a fall of 0.27% against the previous close of 9,083.8. {{claim:asia:claim.asx-change-pct}}
 
-## Evidence limits
+The decline was concentrated in healthcare, technology, logistics and commercial services, with caution ahead of the July inflation release due the following week. {{claim:asia:claim.australia-driver}}
 
-Exchange-published closing prints could not be obtained for this cycle, so every level and percentage above rests on Reuters-class session wraps and structured quote surfaces; the Hong Kong closing level in particular comes from a rendered quote table rather than an exchange print and is carried at medium confidence. Taiwan, India and the ASEAN benchmarks are not covered here at all. The gap records below state each limitation explicitly.
+## Evidence Gaps
+
+Three gaps are recorded and carried in the submission rather than closed by preference: the closes outside Japan could not be anchored to the exchanges' own same-day publications because the official index pages returned no values on retrieval; no weekly figure is asserted for the S&P/ASX 200 because the two available weekly readings conflict on their baseline; and neither Taiwan nor India is covered by a close, since only superseded intraday readings were obtained for those markets.

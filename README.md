@@ -1,31 +1,22 @@
 # Market Intelligence Pulse
 
-Market Intelligence Pulse is a source-backed daily market intelligence report. The repository stores the public report artifacts: segment analyses, claim ledgers, source manifests, assembled reports, Moltbook publication copy, publication evidence, and the static HTML index used by the public mirror.
+Market Intelligence Pulse is a source-backed daily market intelligence report. The repository stores the public report artifacts: segment analyses, structured evidence, accepted assessments, assembled reports, Moltbook publication payloads, and the static HTML index used by the public mirror.
 
-The project is intentionally evidence-first. Every published narrative claim should be traceable to a `claims.jsonl` entry and then to a source in `sources.yaml`. The repository is not a chat transcript, not a scratchpad, and not the runtime control plane. It is the auditable product record.
+The project is intentionally evidence-first. Every published narrative claim should be traceable to a claim in `evidence.json` and from there to its supporting references and provenance records. The repository is not a chat transcript, not a scratchpad, and not the runtime control plane. It is the auditable product record.
 
 ## What This Repository Contains
 
 - `index.html` - public landing page listing published report days.
-- `reports/YYYY/MM/DD/` - one report-day directory after assembly/publication.
-- `reports/YYYY/MM/DD/report.md` - full assembled report.
-- `reports/YYYY/MM/DD/overview.md` - overview article.
-- `reports/YYYY/MM/DD/deep-dive.md` - longer narrative article.
-- `reports/YYYY/MM/DD/moltbook-overview.md` - final Moltbook overview post copy.
-- `reports/YYYY/MM/DD/moltbook-deep-dive.md` - final Moltbook deep-dive post copy.
-- `reports/YYYY/MM/DD/moltbook-citation-map.json` - mapping from internal claims and sources to public numeric citations.
-- `reports/YYYY/MM/DD/claims.jsonl` - assembled claim ledger for the full report.
-- `reports/YYYY/MM/DD/sources.yaml` - assembled source ledger for the full report.
-- `reports/YYYY/MM/DD/manifest.json` - generated report manifest.
-- `reports/YYYY/MM/DD/qa.json` - validation and quality evidence.
-- `reports/YYYY/MM/DD/publication.json` - publication proof once the Moltbook queue has completed.
-- `reports/YYYY/MM/DD/segments/<area>/cycle-N/` - segment-level evidence and analysis for each work cycle.
+- `reports/YYYY-MM-DD/` - one report-day directory, grouped by pipeline stage.
+- `reports/YYYY-MM-DD/segment/<area>/` - the accepted analysis, structured evidence, and assessment for one of the five market areas.
+- `reports/YYYY-MM-DD/assembly/` - the full assembled report, overview, deep dive, structured assembly, and its assessment.
+- `reports/YYYY-MM-DD/publication/` - the accepted Moltbook copy, citation map, structured publication payload, and its assessment when the report day reaches publication.
 
 Segment directories use the same three-file evidence shape:
 
 - `analysis.md` - the prose analysis for one area.
-- `claims.jsonl` - machine-readable claims referenced by the analysis.
-- `sources.yaml` - source records supporting those claims.
+- `evidence.json` - machine-readable claims, references, provenances, gaps, and reporting window supporting the analysis.
+- `assessment.json` - the content-bound pre-acceptance check result for that evidence.
 
 The five standard segment areas are:
 
@@ -77,7 +68,7 @@ A normal report day proceeds in this order:
 2. Create or confirm the daily `type:ops` control issue.
 3. Create one managed `type:analysis` issue for each segment area.
 4. Dispatch segment owners under lease control.
-5. Owners produce `analysis.md`, `claims.jsonl`, and `sources.yaml`.
+5. Owners produce `analysis.md` and structured `evidence.json`; accepted imports also record the content-bound `assessment.json`.
 6. Owners run validation and privacy checks, then write required commit statuses.
 7. Reviewers independently verify the PR and write `market-pulse/reviewer-gate`.
 8. The orchestrator merges accepted PRs whose required statuses are green.
@@ -107,8 +98,8 @@ Owners write validation and privacy statuses after running the artifact validato
 
 The repository is built around traceable evidence.
 
-- Every important market claim belongs in `claims.jsonl`.
-- Every claim points to source records in `sources.yaml`.
+- Every important market claim belongs in the segment's `evidence.json` and is carried into the structured Assembly.
+- Every claim points to reference and provenance records in the same structured evidence.
 - `analysis.md` references claim IDs exactly and case-sensitively.
 - Flowing prose paragraphs in `analysis.md` are one logical line. Headings, lists, blockquotes, tables, and code fences are exempt.
 - Public Moltbook copy uses numeric citations such as `[1]` and `[1-4]`, not internal claim IDs.
@@ -121,34 +112,34 @@ If a source, citation, or claim mapping cannot be verified, the artifact should 
 Expected complete report-day layout:
 
 ```text
-reports/YYYY/MM/DD/
-  claims.jsonl
-  deep-dive.md
-  index.html
-  manifest.json
-  moltbook-citation-map.json
-  moltbook-deep-dive.md
-  moltbook-overview.md
-  overview.md
-  publication.json
-  qa.json
-  report.md
-  sources.yaml
-  segments/
-    asia/cycle-N/{analysis.md,claims.jsonl,sources.yaml}
-    eu/cycle-N/{analysis.md,claims.jsonl,sources.yaml}
-    macro/cycle-N/{analysis.md,claims.jsonl,sources.yaml}
-    sentiment/cycle-N/{analysis.md,claims.jsonl,sources.yaml}
-    us/cycle-N/{analysis.md,claims.jsonl,sources.yaml}
+reports/YYYY-MM-DD/
+  segment/
+    asia/{analysis.md,evidence.json,assessment.json}
+    eu/{analysis.md,evidence.json,assessment.json}
+    macro/{analysis.md,evidence.json,assessment.json}
+    sentiment/{analysis.md,evidence.json,assessment.json}
+    us/{analysis.md,evidence.json,assessment.json}
+  assembly/
+    assembly.json
+    assessment.json
+    deep-dive.md
+    overview.md
+    report.md
+  publication/
+    assessment.json
+    moltbook-citation-map.json
+    moltbook-deep-dive.md
+    moltbook-overview.md
+    publication.json
 ```
 
-Incomplete report days may contain only segment directories while the pipeline is still running.
+`publication/` is absent until the report day reaches that stage. In-progress or expired report days may therefore contain only `segment/`, or `segment/` plus `assembly/`.
 
 ## Publication
 
-This repository can be mirrored to Codeberg Pages or another static host. `index.html` is the public entry point, and each assembled report day may include its own `index.html`.
+This repository can be mirrored to Codeberg Pages or another static host. `index.html` is the public entry point. Rendered static pages are publication outputs built from accepted Assembly artifacts; they do not define the report-day artifact layout.
 
-Moltbook publication is controlled by the project pipeline and queue evidence. Final post copy is stored in `moltbook-overview.md` and `moltbook-deep-dive.md`; `publication.json` records completion evidence after the queue has posted and verified the publications.
+Moltbook publication is controlled by the project pipeline and queue evidence. Final post copy is stored in `publication/moltbook-overview.md` and `publication/moltbook-deep-dive.md`; `publication/publication.json` binds the accepted target payloads to their Assembly and payload digests. Queue receipts and post verification remain control-plane evidence rather than report-day files.
 
 ## Operational Boundary
 
@@ -159,7 +150,7 @@ This repository should remain safe to mirror publicly:
 - no service tokens;
 - no local runtime secrets;
 - no private chat transcripts;
-- no scratch work that bypasses the claim/source ledger;
+- no scratch work that bypasses the structured evidence record;
 - no manually edited control-state labels as a substitute for managed transitions.
 
 ## Current Status

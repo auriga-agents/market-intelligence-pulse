@@ -1,0 +1,325 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://auriga.agents/idao/idao-security-post-submission.schema.json",
+  "title": "IDAO Security Post Submission",
+  "description": "The coordinate-free MIP security-post candidate derived from one exact approved security analysis. It carries exactly one target because one security-publication work item produces exactly one Moltbook post. Visible bodies use numeric-full citations and never expose internal claim ids. The adjacent assertion and citation maps preserve exact assertion-to-claim-to-source traceability. Environment-owned queue kind and idempotency keys are deliberately absent.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "analysis",
+    "targets"
+  ],
+  "properties": {
+    "analysis": {
+      "$ref": "#/$defs/analysisBinding"
+    },
+    "targets": {
+      "type": "array",
+      "maxItems": 1,
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/targetPayload"
+      },
+      "description": "The single publication target payload. maxItems 1 is a product bound, not a transport ceiling: one security-publication work item publishes one security analysis as one Moltbook post, so a second payload would have no approved analysis behind it. The transport would admit far more; this slot states the product's bound. The admitted target id itself is narrowed elsewhere: the installed publication evaluator refuses any target its bound variant does not declare."
+    }
+  },
+  "$defs": {
+    "nonemptyString": {
+      "$comment": "Deliberately open: free text bounded by the enclosing document's transport maximum, not by this slot.",
+      "type": "string",
+      "minLength": 1
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$",
+      "maxLength": 523740,
+      "description": "The identifier of a record in the publication submission graph. maxLength 523,740 is the transport ceiling: the 524,288-byte git-import transport (GitDaemonProtocol.MAX_IMPORT_BYTES) minus this document's 549-byte structural minimum encoding, plus this slot's own minLength 1, at one UTF-8 byte per code point. The pattern bounds the alphabet, not the length. A finiteness ceiling, not a fit guarantee: an escaped code point can cost up to six bytes."
+    },
+    "digest": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "maxLength": 71
+    },
+    "referenceNumber": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "byteRange": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "startByte",
+        "endByte"
+      ],
+      "properties": {
+        "startByte": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 8191
+        },
+        "endByte": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 8191
+        }
+      },
+      "description": "A UTF-8 byte range inside the target payload body of this same document. The offset maximum 8,191 is read from this document's own #/$defs/citationMap/properties/hardLimitBytes const (and the equal maximum of postJsonBodyBytes): postJsonBodyBytes measures the canonical downstream post JSON that carries the body as an escaped string, so the body's own UTF-8 length stays strictly below it and an offset cannot reach 8,191. The neighbouring body maxLength 8191 is not the derivation: maxLength counts code points, and 8,191 code points can occupy up to 32,764 UTF-8 bytes; hardLimitBytes is the only byte-valued bound this document states."
+    },
+    "analysisBinding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "projectionDigest",
+        "assessmentDigest"
+      ],
+      "properties": {
+        "projectionDigest": {
+          "$ref": "#/$defs/digest"
+        },
+        "assessmentDigest": {
+          "$ref": "#/$defs/digest"
+        }
+      }
+    },
+    "assertionSource": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "astPath",
+        "startByte",
+        "endByte"
+      ],
+      "properties": {
+        "astPath": {
+          "$comment": "Deliberately open: free text bounded by the enclosing document's transport maximum, not by this slot.",
+          "type": "string",
+          "pattern": "^/(?:[0-9]+(?:/[0-9]+)*)?$"
+        },
+        "startByte": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 524288
+        },
+        "endByte": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 524288
+        }
+      },
+      "description": "A UTF-8 byte range inside the approved analysis report markdown (idao-segment-submission.schema.json #/$defs/report/properties/markdown). That markdown states no maxLength of its own, so the offset bound derives from the transport that delivers the report: GitDaemonProtocol fixes both paths at 524,288 bytes (MAX_IMPORT_BYTES for a report arriving as a submission import, MAX_BLOB_BYTES for one read back out of git). This bounds the offsets, not the artifact they index."
+    },
+    "assertion": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "source",
+        "body",
+        "claimRefs",
+        "citationNumbers"
+      ],
+      "properties": {
+        "id": {
+          "$comment": "Deliberately open: free text bounded by the enclosing document's transport maximum, not by this slot.",
+          "type": "string",
+          "pattern": "^assertion-[0-9]+-[0-9]+$"
+        },
+        "source": {
+          "$ref": "#/$defs/assertionSource"
+        },
+        "body": {
+          "$ref": "#/$defs/byteRange"
+        },
+        "claimRefs": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 131072,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "description": "The ids of the claims this assertion carries. maxItems 131,072 is the transport ceiling: this document rides the 524,288-byte git-import transport (GitDaemonProtocol.MAX_IMPORT_BYTES), and the smallest UTF-8 JSON encoding an item admits is 3 bytes, so each item costs at least 4 encoded bytes and no more than 524,288 / 4 = 131,072 can ride. An upper bound on the count, not a fit guarantee."
+        },
+        "citationNumbers": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 262144,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/referenceNumber"
+          },
+          "description": "The visible reference numbers this assertion cites. maxItems 262,144 is the transport ceiling: this document rides the 524,288-byte git-import transport (GitDaemonProtocol.MAX_IMPORT_BYTES), and the smallest UTF-8 JSON encoding an item admits is 1 bytes, so each item costs at least 2 encoded bytes and no more than 524,288 / 2 = 262,144 can ride. An upper bound on the count, not a fit guarantee."
+        }
+      }
+    },
+    "claimCitation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "claimId",
+        "referenceIds",
+        "visibleReferenceNumbers"
+      ],
+      "properties": {
+        "claimId": {
+          "$ref": "#/$defs/id"
+        },
+        "referenceIds": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 131072,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "description": "The ids of the source references this claim cites. maxItems 131,072 is the transport ceiling: this document rides the 524,288-byte git-import transport (GitDaemonProtocol.MAX_IMPORT_BYTES), and the smallest UTF-8 JSON encoding an item admits is 3 bytes, so each item costs at least 4 encoded bytes and no more than 524,288 / 4 = 131,072 can ride. An upper bound on the count, not a fit guarantee."
+        },
+        "visibleReferenceNumbers": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 262144,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/referenceNumber"
+          },
+          "description": "The visible reference numbers rendered for this claim. maxItems 262,144 is the transport ceiling: this document rides the 524,288-byte git-import transport (GitDaemonProtocol.MAX_IMPORT_BYTES), and the smallest UTF-8 JSON encoding an item admits is 1 bytes, so each item costs at least 2 encoded bytes and no more than 524,288 / 2 = 262,144 can ride. An upper bound on the count, not a fit guarantee."
+        }
+      }
+    },
+    "visibleReference": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "number",
+        "referenceIds",
+        "publisher",
+        "title",
+        "url"
+      ],
+      "properties": {
+        "number": {
+          "$ref": "#/$defs/referenceNumber"
+        },
+        "referenceIds": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 131072,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "description": "The ids of the source references this visible reference renders. maxItems 131,072 is the transport ceiling: this document rides the 524,288-byte git-import transport (GitDaemonProtocol.MAX_IMPORT_BYTES), and the smallest UTF-8 JSON encoding an item admits is 3 bytes, so each item costs at least 4 encoded bytes and no more than 524,288 / 4 = 131,072 can ride. An upper bound on the count, not a fit guarantee."
+        },
+        "publisher": {
+          "$ref": "#/$defs/nonemptyString"
+        },
+        "title": {
+          "$ref": "#/$defs/nonemptyString"
+        },
+        "published": {
+          "$ref": "#/$defs/nonemptyString"
+        },
+        "url": {
+          "$comment": "Deliberately open: free text bounded by the enclosing document's transport maximum, not by this slot.",
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        }
+      }
+    },
+    "citationMap": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "style",
+        "claimMap",
+        "references",
+        "postJsonBodyBytes",
+        "hardLimitBytes",
+        "safeTargetBytes"
+      ],
+      "properties": {
+        "style": {
+          "const": "numeric-full"
+        },
+        "claimMap": {
+          "type": "array",
+          "maxItems": 7825,
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/claimCitation"
+          },
+          "description": "One claim-citation record per cited claim. maxItems 7,825 is the transport ceiling: this document rides the 524,288-byte git-import transport (GitDaemonProtocol.MAX_IMPORT_BYTES), and the smallest UTF-8 JSON encoding a #/$defs/claimCitation admits is 66 bytes, so each item costs at least 67 encoded bytes and no more than 524,288 / 67 = 7,825 can ride. An upper bound on the count, not a fit guarantee."
+        },
+        "references": {
+          "type": "array",
+          "maxItems": 7384,
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/visibleReference"
+          },
+          "description": "The rendered visible references of this citation map. maxItems 7,384 is the transport ceiling: this document rides the 524,288-byte git-import transport (GitDaemonProtocol.MAX_IMPORT_BYTES), and the smallest UTF-8 JSON encoding a #/$defs/visibleReference admits is 70 bytes, so each item costs at least 71 encoded bytes and no more than 524,288 / 71 = 7,384 can ride. An upper bound on the count, not a fit guarantee."
+        },
+        "postJsonBodyBytes": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 8191
+        },
+        "hardLimitBytes": {
+          "const": 8191
+        },
+        "safeTargetBytes": {
+          "const": 7600
+        }
+      }
+    },
+    "targetPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "target",
+        "title",
+        "body",
+        "assertions",
+        "citationMap",
+        "payloadDigest"
+      ],
+      "properties": {
+        "target": {
+          "$comment": "Deliberately open: free text bounded by the enclosing document's transport maximum, not by this slot.",
+          "type": "string",
+          "minLength": 1
+        },
+        "title": {
+          "$ref": "#/$defs/nonemptyString"
+        },
+        "body": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8191,
+          "contentMediaType": "text/markdown"
+        },
+        "assertions": {
+          "type": "array",
+          "maxItems": 3883,
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/assertion"
+          },
+          "description": "The assertions carried by this target payload. maxItems 3,883 is the transport ceiling: this document rides the 524,288-byte git-import transport (GitDaemonProtocol.MAX_IMPORT_BYTES), and the smallest UTF-8 JSON encoding a #/$defs/assertion admits is 134 bytes, so each item costs at least 135 encoded bytes and no more than 524,288 / 135 = 3,883 can ride. An upper bound on the count, not a fit guarantee."
+        },
+        "citationMap": {
+          "$ref": "#/$defs/citationMap"
+        },
+        "payloadDigest": {
+          "$ref": "#/$defs/digest"
+        }
+      }
+    }
+  }
+}

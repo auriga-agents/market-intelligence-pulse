@@ -1,0 +1,104 @@
+{
+  "id": "idao-mip.security-screening-pre-acceptance/v1",
+  "subject": "security-screening-submission",
+  "checks": [
+    {
+      "id": "window.order/v1",
+      "phase": "pre-acceptance",
+      "required": true
+    },
+    {
+      "id": "graph.ids.unique/v1",
+      "phase": "pre-acceptance",
+      "required": true
+    },
+    {
+      "id": "graph.ids.work-scoped/v1",
+      "phase": "pre-acceptance",
+      "required": true
+    },
+    {
+      "id": "graph.evidence-reference-refs.resolve/v1",
+      "phase": "pre-acceptance",
+      "required": true
+    },
+    {
+      "id": "graph.provenance-derived-refs.resolve/v1",
+      "phase": "pre-acceptance",
+      "required": true
+    },
+    {
+      "id": "graph.provenance.acyclic/v1",
+      "phase": "pre-acceptance",
+      "required": true
+    },
+    {
+      "id": "graph.claim-provenance-refs.resolve/v1",
+      "phase": "pre-acceptance",
+      "required": true
+    },
+    {
+      "id": "graph.claims.source-rooted/v1",
+      "phase": "pre-acceptance",
+      "required": true
+    },
+    {
+      "id": "report.claim-attachment/v1",
+      "phase": "pre-acceptance",
+      "required": true
+    },
+    {
+      "id": "report.claim-markers.resolve/v1",
+      "phase": "pre-acceptance",
+      "required": true
+    },
+    {
+      "id": "report.claims.covered/v1",
+      "phase": "pre-acceptance",
+      "required": true
+    },
+    {
+      "id": "graph.nodes.reachable-or-gapped/v1",
+      "phase": "pre-acceptance",
+      "required": true
+    },
+    {
+      "id": "quantity.unit.registered/v1",
+      "phase": "pre-acceptance",
+      "required": true
+    },
+    {
+      "id": "calculation.operation.registered/v1",
+      "phase": "pre-acceptance",
+      "required": true
+    },
+    {
+      "id": "calculation.inputs.resolve/v1",
+      "phase": "pre-acceptance",
+      "required": true
+    },
+    {
+      "id": "quantity.reproduction/v1",
+      "phase": "pre-acceptance",
+      "required": true
+    }
+  ],
+  "registries": [
+    {
+      "kind": "unit",
+      "id": "idao-mip.units/v1",
+      "digest": "sha256:fa89d66723cf7bdba4b14ede3f7a7c0cc85fe4140f060d14763db0c2881ab938"
+    },
+    {
+      "kind": "operation",
+      "id": "idao-mip.operations/v1",
+      "digest": "sha256:928191e9df8eb6fda6b454fd95823bc0f05565b0dc95fbbd8187c8f00b10b070"
+    }
+  ],
+  "decisionMapping": {
+    "requiredFailed": "fail",
+    "requiredIndeterminate": "indeterminate",
+    "optionalFailedOrIndeterminate": "pass-with-warnings",
+    "otherwise": "pass"
+  }
+}

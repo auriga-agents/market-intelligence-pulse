@@ -1,0 +1,93 @@
+{
+  "schema": "idao-run-template",
+  "projectId": "mip",
+  "runKind": "security-risk",
+  "milestone": {
+    "titleTemplate": "MIP security risk {run.id}",
+    "descriptionTemplate": "Three independent evidence-bound security repricing-risk analyses for {run.id}",
+    "due": {
+      "offsetDays": 1,
+      "time": "14:00",
+      "timezone": "UTC"
+    }
+  },
+  "expiry": { "autoClose": true },
+  "workKey": "{project.id}/{run.kind}/{run.id}/{work.id}",
+  "issueTemplates": {
+    "screening": {
+      "type": "security-screening",
+      "owner": "dione",
+      "review": "inanna",
+      "priority": 1,
+      "bodyTemplate": "Screen the global stock, bond, and crypto universe and select exactly three distinct securities with unusually large short- or medium-term repricing probability for {run.id}.",
+      "artifactRootTemplate": "reports/security-risk/{run.id}/{work.id}"
+    },
+    "analysis": {
+      "type": "security-analysis",
+      "owner": "dione",
+      "review": "inanna",
+      "priority": 2,
+      "bodyTemplate": "Produce the calibrated, evidence-bound repricing-risk analysis for the security assigned to {work.id} by the approved screening.",
+      "artifactRootTemplate": "reports/security-risk/{run.id}/{work.id}"
+    },
+    "publication": {
+      "type": "security-publication",
+      "owner": "dione",
+      "review": "inanna",
+      "priority": 3,
+      "bodyTemplate": "Render and hand over the approved {work.id} analysis as one Moltbook post immediately after acceptance and no later than 14:00 UTC.",
+      "artifactRootTemplate": "reports/security-risk/{run.id}/{work.id}"
+    }
+  },
+  "issues": [
+    {
+      "workId": "screening",
+      "template": "screening",
+      "titleTemplate": "Security-risk screening — {run.id}",
+      "area": "security",
+      "dependsOn": []
+    },
+    {
+      "workId": "analysis-1",
+      "template": "analysis",
+      "titleTemplate": "Security-risk analysis 1 — {run.id}",
+      "area": "security",
+      "dependsOn": ["screening"]
+    },
+    {
+      "workId": "analysis-2",
+      "template": "analysis",
+      "titleTemplate": "Security-risk analysis 2 — {run.id}",
+      "area": "security",
+      "dependsOn": ["screening"]
+    },
+    {
+      "workId": "analysis-3",
+      "template": "analysis",
+      "titleTemplate": "Security-risk analysis 3 — {run.id}",
+      "area": "security",
+      "dependsOn": ["screening"]
+    },
+    {
+      "workId": "post-1",
+      "template": "publication",
+      "titleTemplate": "Security-risk post 1 — {run.id}",
+      "area": "security",
+      "dependsOn": ["analysis-1"]
+    },
+    {
+      "workId": "post-2",
+      "template": "publication",
+      "titleTemplate": "Security-risk post 2 — {run.id}",
+      "area": "security",
+      "dependsOn": ["analysis-2"]
+    },
+    {
+      "workId": "post-3",
+      "template": "publication",
+      "titleTemplate": "Security-risk post 3 — {run.id}",
+      "area": "security",
+      "dependsOn": ["analysis-3"]
+    }
+  ]
+}

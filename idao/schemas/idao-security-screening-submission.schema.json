@@ -31,7 +31,7 @@
       "additionalProperties": false,
       "required": ["canonicalId", "assetClass", "name", "quoteCurrency", "identifiers"],
       "properties": {
-        "canonicalId": { "type": "string", "pattern": "^(?:stock:(?:isin:[A-Z]{2}[A-Z0-9]{9}[0-9]|ticker:[A-Z0-9._-]{1,80}:[A-Z0-9._-]{1,40})|bond:isin:[A-Z]{2}[A-Z0-9]{9}[0-9]|crypto:id:[a-z0-9][a-z0-9._-]{0,159})$", "maxLength": 247 },
+        "canonicalId": { "type": "string", "pattern": "^(?:stock:(?:isin:[A-Z]{2}[A-Z0-9]{9}[0-9]|ticker:[A-Z0-9._-]{1,80}:[A-Z0-9._-]{1,40})|bond:isin:[A-Z]{2}[A-Z0-9]{9}[0-9]|crypto:id:[a-z0-9][a-z0-9._-]{0,159})$", "maxLength": 170 },
         "assetClass": { "enum": ["stock", "bond", "crypto"] },
         "name": { "type": "string", "minLength": 1, "maxLength": 300 },
         "quoteCurrency": { "type": "string", "pattern": "^[A-Z]{3,8}$", "maxLength": 8 },
@@ -81,6 +81,23 @@
       "properties": { "startInclusive": { "$ref": "#/$defs/utcInstant" }, "endExclusive": { "$ref": "#/$defs/utcInstant" } }
     },
     "claimRef": { "type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$", "maxLength": 512 },
+    "resolvedObservations": {
+      "description": "The resolved observation corpus that the declared calibration is recomputed from. The semantic boundary refuses any declared score, benchmark score, or sample size that does not reproduce over exactly these cases.",
+      "type": "array",
+      "minItems": 30,
+      "maxItems": 100000,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "forecastProbability", "outcome", "resolvedAt"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1, "maxLength": 200 },
+          "forecastProbability": { "type": "number", "minimum": 0, "maximum": 1 },
+          "outcome": { "type": "integer", "enum": [0, 1] },
+          "resolvedAt": { "$ref": "#/$defs/utcInstant" }
+        }
+      }
+    },
     "selection": {
       "type": "object",
       "additionalProperties": false,
@@ -149,13 +166,15 @@
             },
             "calibration": {
               "type": "object", "additionalProperties": false,
-              "required": ["metric", "score", "benchmarkScore", "sampleSize", "outcomeDefinition"],
+              "required": ["metric", "score", "benchmarkScore", "baseRate", "sampleSize", "outcomeDefinition", "resolvedObservations"],
               "properties": {
                 "metric": { "const": "brier-score" },
                 "score": { "type": "number", "minimum": 0, "maximum": 1 },
                 "benchmarkScore": { "type": "number", "exclusiveMinimum": 0, "maximum": 1 },
+                "baseRate": { "$ref": "#/$defs/probability", "description": "The climatology base rate scored against the same resolved observations to obtain benchmarkScore; it must equal the outcome mean of those observations." },
                 "sampleSize": { "type": "integer", "minimum": 30, "maximum": 1000000000 },
-                "outcomeDefinition": { "type": "string", "minLength": 1, "maxLength": 3000 }
+                "outcomeDefinition": { "type": "string", "minLength": 1, "maxLength": 3000 },
+                "resolvedObservations": { "$ref": "#/$defs/resolvedObservations" }
               }
             },
             "baseRateDefinition": { "type": "string", "minLength": 1, "maxLength": 2000 }

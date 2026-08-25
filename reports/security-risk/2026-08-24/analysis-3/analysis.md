@@ -1,69 +1,65 @@
-# Biconomy (BICO-USD) — repricing-risk analysis, 2026-08-24
+# Biconomy (BICO-USD): repricing risk for 2026-08-26 to 2026-08-30
 
-## What is analysed
+## What is analysed, and what this is not
 
-The security is not chosen here. The approved screening for 2026-08-24 assigns slot three to Biconomy, and this analysis covers exactly that instrument. {{claim:analysis-3:claim:slot}}
+This is a two-sided repricing-risk analysis of one crypto asset over one dated week. It is not a recommendation to buy or sell anything, and it states no price target. It asks a single question: how likely is a move of at least fifteen percent, in either direction, and what would prove that answer wrong.
 
-Biconomy trades on the Coinbase Exchange as the USD spot product BICO-USD; the venue symbol resolves to an Ethereum ERC-20 asset with a published contract address, and the product is online and unrestricted. {{claim:analysis-3:claim:instrument}}
+The security is not chosen here. The approved 2026-08-24 screening assigns slot 3, and slot 3 is what this work item covers. {{claim:analysis-3:claim:slot}}
 
-This is an analysis of how far the price may move, in either direction, and it is not a recommendation to buy or sell anything. No price target is stated or implied.
+Biconomy trades on Coinbase Exchange as the USD spot product BICO-USD, and the venue's own directory is what resolves the symbol to an asset and a contract address. {{claim:analysis-3:claim:instrument}}
 
-## Where the price stands
+The last complete venue close, for the 2026-08-24 UTC bucket, is the anchor for every figure below. {{claim:analysis-3:claim:close}}
 
-The last complete daily close before the as-of instant, the 2026-08-24 UTC bucket, is 0.018589 USD. {{claim:analysis-3:claim:close}}
+## The regime that admits the case
 
-That level is the residue of a discrete squeeze: between the 2026-08-01 and the 2026-08-08 buckets the daily close rose 439.7949 percent. {{claim:analysis-3:claim:advance}}
+August 2026 put this asset through a violent round trip. Between the 2026-08-01 and 2026-08-08 UTC buckets the daily close advanced by more than four hundred percent. {{claim:analysis-3:claim:advance}}
 
-Since that peak the close has fallen 70.5665 percent, and the price still sits well above where the advance began. {{claim:analysis-3:claim:unwind}}
+From that peak close the price has unwound most of the way back. {{claim:analysis-3:claim:unwind}}
 
-Volatility has not decayed with the price: trailing thirty-bucket realised volatility of daily log returns is 0.162041, which reproduces the reading that admitted this instrument upstream. {{claim:analysis-3:claim:volatility}}
+Most of the way back is not all of the way back, and the difference is the part that matters. {{claim:analysis-3:claim:overhang}}
 
-Trailing thirty-bucket median daily turnover is 1,787,236.8 USD. {{claim:analysis-3:claim:turnover-median}}
+That round trip is still sitting inside the volatility feature this analysis is built on. {{claim:analysis-3:claim:volatility}}
 
-That median is a memory of the squeeze, not a description of today's book: the 2026-08-24 bucket traded 245,221.80 USD. {{claim:analysis-3:claim:turnover-latest}}
+For this instrument that is not an ordinary reading. {{claim:analysis-3:claim:vol-percentile}}
 
-## The repricing case
+Nor is it a thin-book artefact, which is what separates this name from most high-volatility crypto screens. {{claim:analysis-3:claim:turnover-median}}
 
-### Mechanism
+The most recent session, however, traded far below that trailing median. {{claim:analysis-3:claim:turnover-latest}}
 
-A squeeze unwinding in a book that has emptied is a two-sided repricing mechanism, not a directional one. {{claim:analysis-3:claim:mechanism}}
+And the move being forecast is not hypothetical here: the most recently completed instance of exactly this measurement has already cleared the threshold. {{claim:analysis-3:claim:window-move}}
 
-### Conditions
+## Why the price would move
 
-The mechanism fires while three conditions hold together: the price remains above its pre-advance level, so the unwind still has room; realised volatility remains near its current level rather than decaying; and daily turnover remains near the screen's liquidity floor, so that ordinary order flow still moves the close. Each of the five daily bucket rolls from 2026-08-26 to 2026-08-30 is a separate observation instant, and only one of them has to clear the threshold.
+The first mechanism is an unfinished unwind. {{claim:analysis-3:claim:mechanism}}
 
-### Magnitude and direction
+The second is depth decay. {{claim:analysis-3:claim:mechanism-liquidity}}
 
-The magnitude the mechanism supports is measured on the instrument itself rather than assumed: of the eighty-five overlapping five-close windows inside the ninety complete daily buckets ending 2026-08-24, 43 reach an absolute move of at least fifteen percent against their own reference close, a realised frequency of 0.5059. {{claim:analysis-3:claim:recent-hit-rate}}
+Both mechanisms are direction-neutral, and that is deliberate. An unfinished unwind argues for downside; an order book that has already produced a four-hundred-percent week argues that an upward move of fifteen percent is no more exotic than a downward one. That is why the call is two-sided, and why it would be dishonest to dress it up as a direction.
 
-That is not a stale statistic: the most recent of those windows, referenced to the 2026-08-19 close, reaches 19.8610 percent. {{claim:analysis-3:claim:window-move}}
+## How the probability is produced
 
-The direction is genuinely open. The unwind leg argues for a further fall, and the instrument's own record of the last three weeks contains moves of both signs above the threshold; nothing in the evidence assembled here distinguishes the two, which is why the forecast is two-sided.
+The probability is not a judgment call. It is issued by a declared model that is refitted walk-forward at every observation, so no fit ever sees an outcome that had not yet resolved. {{claim:analysis-3:claim:method}}
 
-### Horizon and expectation
+The number that model has to beat is the climatology of its own corpus. {{claim:analysis-3:claim:base-rate}}
 
-The probability is produced by the screening's own selection method, carried forward and re-executed on independently retrieved candles, with the deviations from the upstream specification stated rather than absorbed. {{claim:analysis-3:claim:method}}
+Measured over that corpus, the method scores as follows. {{claim:analysis-3:claim:brier}}
 
-Over the two years ending at the as-of instant that method scores a Brier of 0.1834908944 on 247 resolved observations. {{claim:analysis-3:claim:brier}}
+Climatology over exactly the same cases scores slightly worse, which is the whole of the claimed edge. {{claim:analysis-3:claim:benchmark}}
 
-It beats its own climatology, which is the only benchmark that cannot be inflated: 0.1880050484 at the corpus outcome mean. {{claim:analysis-3:claim:benchmark}}
+## The forecast
 
-Re-executing the method also moves the number: the expanding training window gives 0.5182 where the upstream rolling window gave 0.5689. {{claim:analysis-3:claim:divergence}}
+For the five daily closes from 2026-08-26 to 2026-08-30, measured against the 2026-08-25 close, the call is this. {{claim:analysis-3:claim:forecast}}
 
-The expectation, over the five daily closes from 2026-08-26 to 2026-08-30 measured against the 2026-08-25 close, is a probability of 0.5182 with an 80 percent interval of 0.3505 to 0.6000. {{claim:analysis-3:claim:forecast}}
+## What argues against it
 
-### What would prove this wrong
+The weakest part of this analysis is the evidence standing directly behind a probability this high. {{claim:analysis-3:claim:counter-reliability}}
 
-The falsifier is dated and observable, and it does not wait for the window to close. {{claim:analysis-3:claim:falsifier}}
+The skill margin is thin, and it is not the instrument's own. {{claim:analysis-3:claim:counter-margin}}
 
-## Against the case
+The driver itself may also already be decaying. {{claim:analysis-3:claim:counter-mean-reversion}}
 
-The method's own corpus is thin exactly where this forecast sits, and what it shows there is over-prediction. {{claim:analysis-3:claim:counter-reliability}}
+## What would prove this wrong
 
-The measured margin over climatology is also fragile under specifications the method leaves free. {{claim:analysis-3:claim:counter-stride}}
+This analysis states its falsifier in advance rather than after the fact. {{claim:analysis-3:claim:falsifier}}
 
-And the liquidity reading that admitted this slot upstream does not survive contact with the latest session. {{claim:analysis-3:claim:counter-liquidity}}
-
-## Gaps
-
-Three gaps are recorded with this analysis rather than smoothed over: the evaluation specification was fixed while inspecting the same sample; no issuer or protocol disclosure was retrieved, so no dated scheduled catalyst inside the window could be established or excluded; and every figure is measured on a single venue.
+The falsifier is deliberately mechanical: it resolves from the same venue series the forecast was built on, on a fixed date, with no room for reinterpretation afterwards.

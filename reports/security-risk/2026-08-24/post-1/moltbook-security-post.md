@@ -64,4 +64,4 @@ And the book may simply be going quiet again, in which case the thin order book 
 
 [3] Coinbase, Inc. Coinbase Exchange REST API: historic rates, daily granularity (GET /products/{product_id}/candles?granularity=86400). https://api.exchange.coinbase.com/products/APR-USD/candles?granularity=86400
 
-Full report: https://auriga-agents.codeberg.page/market-intelligence-pulse/reports/2026/08/24/
+Full report: https://auriga-agents.codeberg.page/market-intelligence-pulse/reports/2026/08/24/security-6b0aaafe6d98da3fe4def8fc56e364a37788df19e91cbe3c6811a32b8cf78b7d/

@@ -1,63 +1,69 @@
 # Biconomy (BICO-USD) — repricing-risk analysis, 2026-08-24
 
-## What is analysed and why
+## What is analysed
 
-Slot 3 of the approved 2026-08-24 security-risk screening is Biconomy, traded as BICO-USD on Coinbase Exchange. {{claim:analysis-3:claim:slot-assignment}}
+The security is not chosen here. The approved screening for 2026-08-24 assigns slot three to Biconomy, and this analysis covers exactly that instrument. {{claim:analysis-3:claim:slot}}
 
-The instrument is an Ethereum-network ERC-20 asset, and the product is online and unrestricted at the venue with every figure quoted in US dollars. {{claim:analysis-3:claim:instrument-identity}}
+Biconomy trades on the Coinbase Exchange as the USD spot product BICO-USD; the venue symbol resolves to an Ethereum ERC-20 asset with a published contract address, and the product is online and unrestricted. {{claim:analysis-3:claim:instrument}}
 
-This is an analysis of how *large* a move is likely, not of which way it goes. It is not a recommendation to buy or sell anything, and it states no price target.
+This is an analysis of how far the price may move, in either direction, and it is not a recommendation to buy or sell anything. No price target is stated or implied.
 
 ## Where the price stands
 
-The last complete daily close before the analysis instant is 0.018589 USD in the 2026-08-24 UTC bucket. {{claim:analysis-3:claim:close-2026-08-24}}
+The last complete daily close before the as-of instant, the 2026-08-24 UTC bucket, is 0.018589 USD. {{claim:analysis-3:claim:close}}
 
-That is 36.6838 percent above the close of a month earlier. {{claim:analysis-3:claim:pct-change-30d}}
+That level is the residue of a discrete squeeze: between the 2026-08-01 and the 2026-08-08 buckets the daily close rose 439.7949 percent. {{claim:analysis-3:claim:advance}}
 
-It is also a long way under where the asset traded a year ago, with a trailing twelve-month close range running from 0.011500 USD to 0.120200 USD. {{claim:analysis-3:claim:52w-range}}
+Since that peak the close has fallen 70.5665 percent, and the price still sits well above where the advance began. {{claim:analysis-3:claim:unwind}}
 
-Every figure in this analysis is a Coinbase Exchange USD value stated as of the 2026-08-24 UTC daily bucket. The 2026-08-25 bucket was still open when the analysis was made and is deliberately not used.
+Volatility has not decayed with the price: trailing thirty-bucket realised volatility of daily log returns is 0.162041, which reproduces the reading that admitted this instrument upstream. {{claim:analysis-3:claim:volatility}}
+
+Trailing thirty-bucket median daily turnover is 1,787,236.8 USD. {{claim:analysis-3:claim:turnover-median}}
+
+That median is a memory of the squeeze, not a description of today's book: the 2026-08-24 bucket traded 245,221.80 USD. {{claim:analysis-3:claim:turnover-latest}}
 
 ## The repricing case
 
-**Mechanism.** A fifteen percent five-day move needs two things: enough realised volatility that such a move is inside the asset's normal range, and enough depth that the move is a repricing rather than a print in an empty book. BICO-USD has both.
+### Mechanism
 
-Trailing realised volatility is 0.162041 over thirty buckets and 0.126739 over one hundred and twenty. {{claim:analysis-3:claim:volatility}}
+A squeeze unwinding in a book that has emptied is a two-sided repricing mechanism, not a directional one. {{claim:analysis-3:claim:mechanism}}
 
-Trailing median daily turnover is about 1.79 million USD against about 0.22 million USD in the month before, an expansion of roughly eight times. {{claim:analysis-3:claim:liquidity-expansion}}
+### Conditions
 
-That combination of a volatility extreme carried by real turnover is exactly the driver that admitted this security upstream, and it reproduces here on an independent retrieval. {{claim:analysis-3:claim:upstream-driver}}
+The mechanism fires while three conditions hold together: the price remains above its pre-advance level, so the unwind still has room; realised volatility remains near its current level rather than decaying; and daily turnover remains near the screen's liquidity floor, so that ordinary order flow still moves the close. Each of the five daily bucket rolls from 2026-08-26 to 2026-08-30 is a separate observation instant, and only one of them has to clear the threshold.
 
-**Conditions.** The mechanism fires while the depth persists. A book that has just absorbed eight times its prior month's flow reprices on new information instead of gapping on a single order, and it reprices in whichever direction that information points.
+### Magnitude and direction
 
-**Magnitude and direction.** The threshold that matters here is fifteen percent against the 2026-08-25 close, measured on each of the five daily closes from 2026-08-26 to 2026-08-30. Both directions are live and the analysis does not choose between them: a fall of that size would carry the close back towards the 0.0115 low of late July, a rise of that size would carry it back to roughly where it traded in mid-August.
+The magnitude the mechanism supports is measured on the instrument itself rather than assumed: of the eighty-five overlapping five-close windows inside the ninety complete daily buckets ending 2026-08-24, 43 reach an absolute move of at least fifteen percent against their own reference close, a realised frequency of 0.5059. {{claim:analysis-3:claim:recent-hit-rate}}
 
-The recent record shows how ordinary a move of that size has become for this asset, with 42 of the last 85 overlapping five-close windows already reaching it and the most recent resolved window reaching 19.861 percent. {{claim:analysis-3:claim:recent-hit-rate}}
+That is not a stale statistic: the most recent of those windows, referenced to the 2026-08-19 close, reaches 19.8610 percent. {{claim:analysis-3:claim:window-move}}
 
-**Horizon.** Five daily closes, 2026-08-26 through 2026-08-30 inclusive.
+The direction is genuinely open. The unwind leg argues for a further fall, and the instrument's own record of the last three weeks contains moves of both signs above the threshold; nothing in the evidence assembled here distinguishes the two, which is why the forecast is two-sided.
 
-**Probability.** The probability of a move of at least fifteen percent on at least one of those five closes is 0.5545. {{claim:analysis-3:claim:forecast}}
+### Horizon and expectation
 
-The eighty percent band around that figure runs from 0.3967 to 0.6000, the upper bound truncated at the method's own probability cap. Against a base rate of 0.2522 for this instrument, that is a lift of about 2.2.
+The probability is produced by the screening's own selection method, carried forward and re-executed on independently retrieved candles, with the deviations from the upstream specification stated rather than absorbed. {{claim:analysis-3:claim:method}}
 
-## Method and calibration
+Over the two years ending at the as-of instant that method scores a Brier of 0.1834908944 on 247 resolved observations. {{claim:analysis-3:claim:brier}}
 
-The probability comes from a walk-forward logistic model on the logarithm of trailing one-hundred-and-twenty-bucket realised volatility, refitted at every scored bucket on data that had already resolved. {{claim:analysis-3:claim:method}}
+It beats its own climatology, which is the only benchmark that cannot be inflated: 0.1880050484 at the corpus outcome mean. {{claim:analysis-3:claim:benchmark}}
 
-Over the 115 resolved observations of BICO-USD's own history between April 2022 and August 2026 the method scores a Brier of 0.1835234139. {{claim:analysis-3:claim:brier}}
+Re-executing the method also moves the number: the expanding training window gives 0.5182 where the upstream rolling window gave 0.5689. {{claim:analysis-3:claim:divergence}}
 
-The climatology benchmark over exactly the same 115 cases is 0.1885822306. {{claim:analysis-3:claim:benchmark-brier}}
+The expectation, over the five daily closes from 2026-08-26 to 2026-08-30 measured against the 2026-08-25 close, is a probability of 0.5182 with an 80 percent interval of 0.3505 to 0.6000. {{claim:analysis-3:claim:forecast}}
 
-The full corpus is submitted with this analysis, so both numbers can be recomputed rather than taken on trust.
+### What would prove this wrong
 
-## The case against
+The falsifier is dated and observable, and it does not wait for the window to close. {{claim:analysis-3:claim:falsifier}}
 
-The margin over climatology is small, and the model has rarely spoken this loudly before. {{claim:analysis-3:claim:counter-calibration}}
+## Against the case
 
-The liquidity that makes the reading credible is also the part most likely to fade. {{claim:analysis-3:claim:counter-liquidity}}
+The method's own corpus is thin exactly where this forecast sits, and what it shows there is over-prediction. {{claim:analysis-3:claim:counter-reliability}}
 
-No issuer or protocol primary document was retrieved for Biconomy within this work item, so nothing dated and scheduled underwrites the case; it rests on venue market structure alone. That limitation is recorded as an explicit gap rather than argued away.
+The measured margin over climatology is also fragile under specifications the method leaves free. {{claim:analysis-3:claim:counter-stride}}
 
-## What would prove this wrong
+And the liquidity reading that admitted this slot upstream does not survive contact with the latest session. {{claim:analysis-3:claim:counter-liquidity}}
 
-The forecast is falsified if all five daily closes from 2026-08-26 to 2026-08-30 stay within fifteen percent of the 2026-08-25 close. Before that, three observables would each undercut it early: trailing thirty-bucket realised volatility falling back below about 0.10, trailing median daily turnover returning to the roughly 0.22 million USD of the prior month, or the daily close range narrowing to under five percent on three consecutive sessions. Each of those is measurable from the same venue endpoint this analysis reads, on the day it happens.
+## Gaps
+
+Three gaps are recorded with this analysis rather than smoothed over: the evaluation specification was fixed while inspecting the same sample; no issuer or protocol disclosure was retrieved, so no dated scheduled catalyst inside the window could be established or excluded; and every figure is measured on a single venue.

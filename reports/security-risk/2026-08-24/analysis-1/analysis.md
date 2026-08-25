@@ -1,83 +1,57 @@
 # Security-risk analysis — aPriori (APR-USD), 2026-08-24
 
-## What this is
+## What is being analysed
 
-This is a two-sided repricing-risk analysis of one security, produced for the slot the approved 2026-08-24 screening opened, and it carries that slot's measurement definition forward without altering it. {{claim:analysis-1:claim:slot}}
+This is the calibrated repricing-risk analysis for slot one of the approved 2026-08-24 security-risk screening, and the security in that slot is aPriori, traded as APR-USD on the Coinbase Exchange spot venue and quoted in US dollars. {{claim:analysis-1:claim:instrument}}
 
-The security is aPriori, traded as APR-USD on Coinbase Exchange and quoted in US dollars. {{claim:analysis-1:claim:instrument}}
+The security was not chosen here. It was admitted by the approved screening on a measured volatility and turnover extreme, and re-running the screening's own rules against independently retrieved venue data reproduces that driver figure for figure. {{claim:analysis-1:claim:upstream-driver}}
 
-Nothing below is a recommendation to buy or sell, and no price target is stated or implied. The question is only how likely a move of a given size is, in either direction.
+The question is narrow and two-sided. It asks how likely it is that the daily close moves at least 15 percent away from the 2026-08-25 close on at least one of the five daily closes from 2026-08-26 to 2026-08-30, in either direction. It is not a recommendation to buy or sell anything, and no price target is stated or implied.
 
-## Where the price stands
+## Where the instrument stands
 
-At the last daily bucket that was complete when this analysis was struck, the price was 0.2082 USD. {{claim:analysis-1:claim:close-0824}}
+The last daily bucket completed before the decision instant closed at 0.2082 USD. {{claim:analysis-1:claim:close}}
 
-Ten days earlier it had closed at 0.5098 USD. {{claim:analysis-1:claim:close-0814}}
+Trailing thirty-bucket realised volatility of APR-USD daily logarithmic returns, measured as of that same bucket, is 0.2987308674. {{claim:analysis-1:claim:vol30}}
 
-The next session closed at 0.1599 USD. {{claim:analysis-1:claim:close-0815}}
+That reading is carried by one four-session dislocation. The close first rose 179.3404 percent in a single bucket. {{claim:analysis-1:claim:spike}}
 
-That single session took 68.6348 percent off the price. {{claim:analysis-1:claim:shock}}
+Three sessions later it fell 68.6348 percent in a single bucket. {{claim:analysis-1:claim:collapse}}
 
-The price has since recovered part of the fall but still stands 59.1605 percent below the pre-shock close. {{claim:analysis-1:claim:drawdown}}
+The ordering matters, because the fall is the largest single-bucket decline in this instrument's venue history but not the largest single-bucket move in it, and the event to reason about is the whole 2026-08-11 to 2026-08-15 sequence rather than the 2026-08-15 session alone. {{claim:analysis-1:claim:decline-rank}}
 
-The volatility left behind by that session reads 0.2987308674 in trailing thirty-bucket daily logarithmic returns. {{claim:analysis-1:claim:volatility}}
-
-The book underneath it is thin, carrying a trailing median daily turnover of 254,926.21 USD. {{claim:analysis-1:claim:medturn}}
-
-Turnover has collapsed by 92.8571 percent since the day of the shock. {{claim:analysis-1:claim:turndrop}}
+Turnover tells the same story from the other side, rising by more than two orders of magnitude into the dislocation and falling back afterwards to roughly a quarter of a million dollars a day. {{claim:analysis-1:claim:liquidity}}
 
 ## The repricing case
 
-The mechanism is impact amplification: volatility has stayed high while the depth that used to absorb it has largely gone, so a given imbalance now travels further before it is filled. {{claim:analysis-1:claim:mechanism}}
+The mechanism is inventory repair in a book that was violently repriced and is now thin, so residual position adjustment resolves through price rather than through volume. {{claim:analysis-1:claim:mechanism}}
 
-The magnitude this supports is the slot's own 15 percent five-close threshold, and the evidence puts a move of that size a little below an even chance rather than above it. {{claim:analysis-1:claim:magnitude}}
+Both directions are live, and the instrument has already delivered both signs inside four sessions, so this is a case about the size of a move and not about its sign. {{claim:analysis-1:claim:direction}}
 
-The horizon is fixed and dated: the five UTC daily closes from 2026-08-26 to 2026-08-30 inclusive, measured against the 2026-08-25 close.
+The analysis states in advance what would prove it wrong, and the informative falsifier is volatility decaying below the analogue threshold while turnover holds at its trailing median. {{claim:analysis-1:claim:falsifier}}
 
-The conclusion is a probability of 0.4446 for a move of at least 15 percent in either direction over that window. {{claim:analysis-1:claim:forecast}}
+## How the probability is measured
 
-## How that number was measured
+The estimator does not extrapolate from this instrument alone. It builds a comparison panel of the 42 screened candidates that carry at least a thousand complete daily buckets, mixing low-volatility majors with high-volatility alternatives on purpose. {{claim:analysis-1:claim:panel}}
 
-Every frequency here is computed under one stated eligibility rule, and that rule stops at the last bucket complete at the as-of instant, so nothing in this analysis reads a price that was still moving when it was written. {{claim:analysis-1:claim:observation-rule}}
+Pooling every eligible observation of that panel back to 2018-08-25 gives the unconditional reference frequency: a 15 percent five-close move happens, across the whole panel and the whole period, just under one time in five. {{claim:analysis-1:claim:poolbase}}
 
-The reference population is a panel of 42 Coinbase USD spot products with long continuous history, pooled into 66,716 resolved observations. {{claim:analysis-1:claim:panel}}
+Conditioning on the top one percent of the volatility feature — the analogue set the subject actually belongs to — raises that frequency to 0.4550. {{claim:analysis-1:claim:analogue}}
 
-Across that panel, a 15 percent five-close move happens unconditionally about sixteen times in a hundred. {{claim:analysis-1:claim:poolbase}}
+The issued probability that APR-USD moves at least 15 percent in absolute terms away from its 2026-08-25 close on at least one of the five daily closes from 2026-08-26 to 2026-08-30 inclusive is therefore 0.4550. {{claim:analysis-1:claim:forecast}}
 
-Conditioning on volatility changes that picture sharply: the analogue set is every pooled observation whose realised volatility reaches the panel's 99th percentile of 0.1158905353. {{claim:analysis-1:claim:threshold}}
+The declared 80 percent band runs from 0.4317 to 0.5094, the union of two Wilson score intervals rather than the sampling error of either one, because the dominant uncertainty is which reference population this instrument belongs to. {{claim:analysis-1:claim:uncertainty}}
 
-Among those 668 analogues the strong-move frequency is 0.4446107784, which is the issued probability. {{claim:analysis-1:claim:analogue}}
+## How that number was measured to be worth issuing
 
-A second, entirely independent estimate comes from the security's own venue history, where 127 of 270 eligible windows resolved as strong moves. {{claim:analysis-1:claim:ownfreq}}
+A conditional frequency is only worth issuing if the feature it conditions on carries forward information, so the feature is calibrated walk-forward on the same panel, refitting at every grid bucket on observations resolved at or before it. Over 546 resolved observations from 2024-09-10 to 2026-08-24 that walk-forward method scores a Brier of 0.1622771124. {{claim:analysis-1:claim:brier}}
 
-That frequency is not an artefact of the distant past, because 16 of the 30 most recent eligible windows also resolved as strong moves. {{claim:analysis-1:claim:ownrecent}}
+Its own climatology over exactly the same 546 cases scores 0.1714768748, so the feature beats the base rate it is measured against by about 0.0092. {{claim:analysis-1:claim:benchmark}}
 
-The declared uncertainty spans both estimates rather than the sampling noise of either one alone. {{claim:analysis-1:claim:uncertainty}}
+## What argues against this
 
-## Calibration
+The margin is small, and it depends on a stated design choice in how the observation grid is laid out. {{claim:analysis-1:claim:counter-stride}}
 
-The method is calibrated walk-forward, so no scored probability ever saw its own outcome, and its Brier score over the submitted corpus is 0.1490738299. {{claim:analysis-1:claim:brier}}
+The screening's own counter-evidence carries straight into this analysis, because a volatility reading built on one dislocation usually mean-reverts. {{claim:analysis-1:claim:counter-meanrevert}}
 
-The climatology of that same corpus scores 0.1673174201, so the method beats its own benchmark. {{claim:analysis-1:claim:benchmark}}
-
-The sign of that margin does not depend on the observation stride that was chosen, which is the failure mode this kind of evaluation is most prone to, although its size does — it ranges from 0.0049 to 0.0182 across the four strides tested. {{claim:analysis-1:claim:calibration}}
-
-## Against the case
-
-The volatility that admits this security rests on one session, and volatility after an isolated shock usually mean-reverts, which would make the trailing feature an overstatement. {{claim:analysis-1:claim:counter-meanreversion}}
-
-A book this thin can also simply drift on tiny volume rather than gap, damping the very moves the mechanism predicts. {{claim:analysis-1:claim:counter-thin-book}}
-
-And the calibration, while it passes, evidences the method across a panel rather than this security in particular. {{claim:analysis-1:claim:counter-corpus}}
-
-Pulling the other way, the analysed volatility is higher than anything the panel has ever realised, so the analogue frequency is an extension beyond observed support and more likely to understate than to overstate. {{claim:analysis-1:claim:extrapolation}}
-
-The panel's own record makes that gap concrete: its most extreme reading ever is 0.2165611068, well short of the 0.2987308674 measured here. {{claim:analysis-1:claim:maxfeat}}
-
-## What would prove this wrong
-
-The forecast is wrong on its own terms if none of the five closes from 2026-08-26 to 2026-08-30 moves 15 percent or more away from the 2026-08-25 close, and the mechanism behind it is falsified earlier if realised volatility drops back below the panel's 99th percentile while the book stays as thin as it is now. {{claim:analysis-1:claim:falsifier}}
-
-## Gaps
-
-No issuer or protocol primary document for aPriori was retrieved, so no dated scheduled event supports this window and the driver rests entirely on venue market-data structure. The reference close the metric measures against — the 2026-08-25 daily close — had not formed when this analysis was struck, and no value from that in-progress bucket was used anywhere. The analogue pool uses daily-stride observations whose outcome windows overlap, so its effective sample is smaller than its nominal 66,716 cases, and the evaluation stride and panel-length cut-off were fixed by judgment rather than out-of-sample selection.
+And the book may simply be going quiet again, in which case the thin order book damps realised moves instead of amplifying them. {{claim:analysis-1:claim:counter-liquidity}}

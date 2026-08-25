@@ -8,6 +8,11 @@
       "required": true
     },
     {
+      "id": "publication.full-report-url/v1",
+      "phase": "pre-acceptance",
+      "required": true
+    },
+    {
       "id": "publication.declared-targets/v1",
       "phase": "pre-acceptance",
       "required": true

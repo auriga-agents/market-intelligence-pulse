@@ -8,6 +8,11 @@
       "required": true
     },
     {
+      "id": "full-report.url-agreement/v1",
+      "phase": "evidence-review",
+      "required": true
+    },
+    {
       "id": "target.complete/v1",
       "phase": "evidence-review",
       "required": true

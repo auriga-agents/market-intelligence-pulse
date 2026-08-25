@@ -51,7 +51,7 @@
   },
   "limits": {
     "maxActiveAssignments": 5,
-    "maxReviewCycles": 2,
+    "maxReviewCycles": 5,
     "maxDispatchAttempts": 2,
     "maxSubmitFailures": 2
   },

@@ -43,6 +43,11 @@
       "required": true
     },
     {
+      "id": "graph.claims.addressable-source/v1",
+      "phase": "pre-acceptance",
+      "required": true
+    },
+    {
       "id": "report.claim-attachment/v1",
       "phase": "pre-acceptance",
       "required": true

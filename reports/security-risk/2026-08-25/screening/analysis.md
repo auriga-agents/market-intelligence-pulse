@@ -1,96 +1,133 @@
-# Security-risk screening for 2026-08-25
+## Where the repricing risk sits
 
-This screen selects the three instruments that currently carry an unusually large probability of a strong repricing over a short horizon. It is not a recommendation, it states no price target, and the direction of every selection is two-sided.
+Three crypto assets quoted on Coinbase Exchange carry the largest measured repricing risk in the screened universe for 25 August 2026: APR-USD, HFT-USD and BICO-USD. Each is given a two-sided probability of 0.200000 that its price moves by at least 15 percent, in either direction, away from its close for the 2026-08-26 daily bucket, on any daily close from 2026-08-27T00:00:00Z up to but not including 2026-09-01T00:00:00Z. {{claim:screening:cl.fc1}}
 
-## Population
+The same probability and the same dated horizon apply to HFT-USD, whose last observed close before the decision was 0.0061 US dollars for the daily bucket dated 2026-08-24. {{claim:screening:cl.fc2}}
 
-The screened population is the venue-complete set of dollar-quoted crypto pairs listed as online and unrestricted on Coinbase Exchange, narrowed in four stages from 835 listed pairs to 80 candidates. {{claim:screening:cl.population}}
+They apply equally to BICO-USD, whose last observed close before the decision was 0.018589 US dollars for the same dated bucket. {{claim:screening:cl.fc3}}
 
-The population is venue-limited rather than global: no equity and no bond instrument entered this screen, and that limitation is recorded as a gap below.
+None of the three is a directional call. The direction is two-sided in every case, the threshold is a 15 percent absolute move, and the reference point is the first close after the decision instant; the last observed close for APR-USD before that reference was 0.2082 US dollars on the daily bucket dated 2026-08-24, which settled at 2026-08-25T00:00:00Z. {{claim:screening:cl.px1}}
 
-A candidate is admitted only on a citable repricing driver. For all three selections the admitting driver class is a structural condition, an extreme in realised volatility measured on the venue's own daily candle series.
+The corresponding dated close for HFT-USD is 0.0061 US dollars. {{claim:screening:cl.px2}}
 
-## Method and calibration
+The corresponding dated close for BICO-USD is 0.018589 US dollars. {{claim:screening:cl.px3}}
 
-Candidates are ranked by trailing 30-bucket realised volatility, and the probability attached to a selection is the realised outcome frequency of the highest-cutoff reliability bin of the resolved calibration corpus that still holds at least 30 resolved cases. {{claim:screening:cl.method}}
+## What was screened
 
-Two admission bars separate a presented candidate from a near miss: a presented candidate must sit at or above the 95th percentile of the screened population by the ranking statistic, and it must carry an issued probability of at least 1.25 times the calibration base rate.
+The screen covered all three commissioned asset classes in one comparable pass and admitted 190 instruments: 80 crypto assets, 102 equities and 8 government bond tenors. The crypto leg began from the complete 835-product Coinbase Exchange listing, narrowed to 391 USD-quoted products free of every trading restriction, then to 389 after removing USD-pegged stablecoins and wrapped Bitcoin or Ether, and finally to 80 that carry at least 200 contiguous complete daily buckets ending with the bucket dated 2026-08-24 and a trailing thirty-bucket median turnover of at least 250,000 US dollars. The equity leg used the Nasdaq-100 membership published for 25 August 2026 with venue-official daily history through that session. The bond leg used the eight nominal coupon tenors of the official U.S. Treasury par yield curve, from one year to thirty years, priced as rolling par bonds from the published daily rates. {{claim:screening:cl.population}}
 
-A case counts as a strong repricing when the largest absolute deviation of any daily close in the outcome window from the reference close reaches 15 percent, and the calibration base rate is the outcome mean of the resolved corpus itself, 0.163339382940. {{claim:screening:cl.q.base}}
+The equity population is deliberately narrower than the listed universe, and this is a bound of the screen rather than a property of the market. A wider pass over 6,752 U.S.-listed symbols was run and then discarded because the only consolidated daily series reachable at that breadth carried unreconciled corporate-action discontinuities that would have put spurious names at the top of the ranking. {{claim:screening:cl.broad}}
 
-Over the 551 resolved cases of the declared corpus the issued probabilities score a Brier score of 0.133997632918. {{claim:screening:cl.q.score}}
+## How the three were chosen
 
-The climatology of that same corpus scores a benchmark Brier score of 0.136659628921, so the method beats its own climatology by 0.002662. {{claim:screening:cl.q.bench}}
+One metric ranks every admitted instrument, whatever its asset class: the sample standard deviation, with an n minus one denominator, of its last thirty daily logarithmic closing returns, taken at the last daily bucket completed at or before the selection instant. The merged list is sorted once, in descending order, and the three highest values are taken. Each selection must stand at or above the 95th percentile of the combined universe, must carry a probability of at least 1.25 times the calibration base rate, and must rest on a citable driver from the admissible classes, which here is the structural condition of an extreme in realised volatility sustained on turnover above the liquidity floor. {{claim:screening:cl.method}}
 
-Of the 31 corpus cases issued 0.35 or more, only 11 resolved positive, which is the frequency that is issued as the selections' probability and is well below the unclipped model output. {{claim:screening:cl.q.reliability}}
+The probability itself is not the raw model output. A walk-forward logistic model in the natural logarithm of the metric is fitted only on cases already resolved within the preceding 730 days, and the probability issued for each selection is the realised frequency of the model's top reliability band rather than its point estimate, which keeps the issued number inside the frequency actually observed for forecasts of that strength. That band holds 30 resolved cases, 6 of which realised a strong move, a frequency of 0.200000. {{claim:screening:cl.bin}}
 
-The 95 percent Wilson interval on that reliability frequency has a lower bound of 0.211167. {{claim:screening:cl.q.wlo}}
+The 95 percent Wilson interval around that frequency starts at 0.095051. {{claim:screening:cl.ulo}}
 
-Its upper bound is 0.530520, and that interval is what the selections carry as their uncertainty. {{claim:screening:cl.q.whi}}
+It reaches up to 0.373057, so the band is informative about the order of magnitude of the risk rather than about its exact level. {{claim:screening:cl.uhi}}
 
-## Selections
+Across the calibration window the method scores a Brier value of 0.045436758075. {{claim:screening:cl.calib}}
 
-Table 1. Slot assignment for 2026-08-25. Every event interval runs from 2026-08-27T00:00:00Z to 2026-09-01T00:00:00Z and every direction is two-sided.
+The climatology benchmark computed over exactly the same resolved cases scores 0.046134067952, so the method beats the benchmark it is measured against, though by a narrow margin. {{claim:screening:cl.bench}}
 
-| Slot | Instrument | Canonical id | Asset class | Percentile | Ranking statistic | Issued probability | Driver |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | APR-USD | crypto:id:apr | crypto | 100.00 | 1.636216346853 | 0.354838709677 | Realised-volatility extreme, highest of the screened population |
-| 2 | HFT-USD | crypto:id:hft | crypto | 98.75 | 1.184297630565 | 0.354838709677 | Realised-volatility extreme, second highest |
-| 3 | BICO-USD | crypto:id:bico | crypto | 97.50 | 0.887533929247 | 0.354838709677 | Realised-volatility extreme, third highest |
+The base rate against which every selection's lift is measured is 0.048484848485, the share of resolved cases that realised a strong move. At an issued probability of 0.200000 each selection carries a lift of about 4.1 times that base rate. {{claim:screening:cl.baserate}}
 
-Slot 1 is APR-USD, which carried the highest trailing 30-bucket realised volatility of the whole screened population at 1.636216346853. {{claim:screening:cl.q.vol1}}
+## The three selections
 
-That places APR-USD at the 100.00th percentile of the 80-pair candidate population. {{claim:screening:cl.q.pct1}}
+Table 1 sets out the three selections with their rank, percentile, metric value and dated horizon. The leading instrument is APR-USD, whose realised volatility of 0.298731 is the highest value anywhere in the combined universe. {{claim:screening:cl.vol1}}
 
-Slot 2 is HFT-USD at a trailing 30-bucket realised volatility of 1.184297630565. {{claim:screening:cl.q.vol2}}
+The second is HFT-USD at 0.216222. {{claim:screening:cl.vol2}}
 
-HFT-USD sits at the 98.75th percentile of the candidate population. {{claim:screening:cl.q.pct2}}
+The third is BICO-USD at 0.162041. {{claim:screening:cl.vol3}}
 
-Slot 3 is BICO-USD at a trailing 30-bucket realised volatility of 0.887533929247. {{claim:screening:cl.q.vol3}}
+Read against Table 1, the percentile column is what enforces the selection bar: APR-USD stands at the 99.473684th percentile of 190 instruments. {{claim:screening:cl.pct1}}
 
-BICO-USD sits at the 97.50th percentile of the candidate population. {{claim:screening:cl.q.pct3}}
+HFT-USD stands at the 98.947368th percentile. {{claim:screening:cl.pct2}}
 
-Each slot carries the same issued probability of a strong repricing over the stated interval, because the reliability bin is the finest resolution the corpus supports at the top of the ranking. For slot 1 that forecast is stated for APR-USD. {{claim:screening:cl.fc1}}
+BICO-USD stands at the 98.421053rd percentile. {{claim:screening:cl.pct3}}
 
-The same forecast is stated for slot 2, HFT-USD. {{claim:screening:cl.fc2}}
 
-The same forecast is stated for slot 3, BICO-USD. {{claim:screening:cl.fc3}}
 
-## Counter-evidence and near misses
+| Rank | Instrument | Asset class | Direction | Metric | Percentile | Probability | Threshold | Event window |
 
-The probability model itself does not separate the first two slots, because the unclipped logistic value for both sat at the declared clip ceiling of 0.60. {{claim:screening:cl.f.clip}}
+| ---: | --- | --- | --- | ---: | ---: | ---: | ---: | --- |
 
-APR-USD is also the thinnest of the three by traded value, at a trailing 30-bucket median turnover of 254926.21098 dollars, only about 1.02 times the admission floor. {{claim:screening:cl.q.turn1}}
+| 1 | APR-USD | crypto | two-sided | 0.298731 | 99.473684 | 0.200000 | 15% | 2026-08-27T00:00:00Z to 2026-09-01T00:00:00Z |
 
-Table 2. Near misses and their disposition.
+| 2 | HFT-USD | crypto | two-sided | 0.216222 | 98.947368 | 0.200000 | 15% | 2026-08-27T00:00:00Z to 2026-09-01T00:00:00Z |
 
-| Rank | Pair | Percentile | Ranking statistic | Unclipped model output | Disposition |
-| --- | --- | --- | --- | --- | --- |
-| 4 | COTI-USD | 96.25 | 0.825540321206 | 0.549393108871 | Above the 95th-percentile bar but outside the three available slots |
-| 5 | TROLL-USD | 95.00 | 0.552842156894 | 0.399977176020 | At the 95th-percentile bar but outside the three available slots |
-| 6 | KAITO-USD | 93.75 | 0.511214767149 | 0.372048345580 | Below the 95th-percentile admission bar |
-| 7 | EUL-USD | 92.50 | 0.476920795950 | 0.347963709592 | Below the 95th-percentile admission bar |
+| 3 | BICO-USD | crypto | two-sided | 0.162041 | 98.421053 | 0.200000 | 15% | 2026-08-27T00:00:00Z to 2026-09-01T00:00:00Z |
 
-The slot-3 boundary is narrow: only 0.026821 of unclipped model output separates BICO-USD from the first rejected candidate. {{claim:screening:cl.f.nearmiss}}
 
-## Sensitivity
 
-Table 3. Stride sensitivity of the calibration, with model, panel, window and outcome definition held fixed.
+Table 1. The three selected securities, their rank in the combined 190-instrument screen and their dated horizon.
 
-| Stride (buckets) | Resolved cases | Brier score | Benchmark Brier score | Margin |
-| --- | --- | --- | --- | --- |
-| 14 | 2732 | 0.137116 | 0.143397 | +0.006281 |
-| 21 | 1824 | 0.139445 | 0.143590 | +0.004144 |
-| 28 | 1369 | 0.141195 | 0.145523 | +0.004328 |
-| 35 | 1096 | 0.139540 | 0.143305 | +0.003765 |
-| 42 | 922 | 0.132431 | 0.136952 | +0.004521 |
-| 56 | 692 | 0.131791 | 0.137601 | +0.005809 |
-| 70 (declared) | 551 | 0.133998 | 0.136660 | +0.002662 |
+## What argues against each
 
-The margin over climatology stays positive at all seven steps, and the declared step of 70 buckets is the least favourable of them. {{claim:screening:cl.sweep}}
+The liquidity of the leading name is the weakest part of the case. APR-USD clears the turnover floor by roughly two percent, with a trailing thirty-bucket median daily turnover of 254926.21 US dollars, so a move of the stated size may not be reachable in size and part of the volatility that ranks it first may be a thin-book artefact. {{claim:screening:cl.ce1}}
 
-Removing the per-member grid offset at stride 35 gives 1111 cases and a margin of +0.007291, so the staggered grid is not what produces the measured skill on this corpus. {{claim:screening:cl.stagger}}
+Turnover is more comfortable further down the list: HFT-USD median daily turnover is 463003.87 US dollars. {{claim:screening:cl.turn2}}
 
-## Gaps
+BICO-USD is the most liquid of the three at 1787236.76 US dollars. {{claim:screening:cl.turn3}}
 
-Three gaps are recorded below: the venue-limited population, the absence of equity and bond coverage, and the thin support of the reliability bin that issues the selections' probability.
+The APR-USD figure is the one at the floor. {{claim:screening:cl.turn1}}
+
+Against all three, the driver is structural rather than dated: none carries a scheduled event inside the horizon, and a volatility condition can decay without any repricing at all. {{claim:screening:cl.ce2}}
+
+The estimate is also weakly identified. The reliability band behind the issued probability holds only 30 resolved cases, its interval spans nearly a factor of four, and the whole corpus contains just 16 realised strong moves. {{claim:screening:cl.ce3}}
+
+## What was rejected just below the line
+
+Table 2 records the nearest misses. COTI-USD at rank four, the Nasdaq-100 equity NBIS at rank five and TROLL-USD at rank six were each rejected for one reason only, that three higher metric values existed; the highest-ranked bond, the thirty-year Treasury tenor, reached 0.006739 at rank 183, three orders of magnitude below the leader, which is the honest measure of how far the government bond curve sits from the repricing risk carried by the crypto names. {{claim:screening:cl.nearmiss}}
+
+
+
+| Rank | Instrument | Asset class | Metric | Reason for rejection |
+
+| ---: | --- | --- | ---: | --- |
+
+| 4 | COTI-USD | crypto | 0.150722 | Three higher metric values |
+
+| 5 | NBIS | stock | 0.105587 | Three higher metric values |
+
+| 6 | TROLL-USD | crypto | 0.100935 | Three higher metric values |
+
+| 183 | U.S. Treasury 30-year tenor | bond | 0.006739 | Far below the selection bar |
+
+
+
+Table 2. Near misses and the highest-ranked bond in the combined screen.
+
+## Sensitivity of the calibration
+
+The spacing of the calibration grid is the one free parameter of the evaluation, and Table 3 discloses the whole sweep rather than the chosen cell alone. Every spacing tested leaves the method ahead of its benchmark; the declared spacing of 480 buckets is the second least favourable of the seven and was fixed before the scores were read, while the most favourable, a spacing of 280 buckets, would have shown a margin roughly seventeen times larger. The declared corpus is therefore not the flattering one.
+
+
+
+| Grid spacing (buckets) | Resolved cases | Brier score | Benchmark | Margin |
+
+| ---: | ---: | ---: | ---: | ---: |
+
+| 200 | 790 | 0.036038 | 0.036533 | +0.000495 |
+
+| 240 | 660 | 0.053885 | 0.063533 | +0.009648 |
+
+| 280 | 571 | 0.053320 | 0.065145 | +0.011825 |
+
+| 320 | 504 | 0.057278 | 0.064622 | +0.007344 |
+
+| 365 | 427 | 0.048046 | 0.050963 | +0.002916 |
+
+| 420 | 393 | 0.059461 | 0.068346 | +0.008885 |
+
+| 480 | 330 | 0.045437 | 0.046134 | +0.000697 |
+
+
+
+Table 3. Calibration margin at every grid spacing tested; the declared configuration is the 480-bucket row.
+
+## What this is not
+
+Nothing here is a recommendation to buy or sell, and no price target is stated or implied. The result is a two-sided probability that a large move occurs, in either direction, over a dated window.

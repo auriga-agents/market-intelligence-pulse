@@ -1,123 +1,140 @@
-# aPriori (APR-USD): a two-sided 15 percent repricing risk into 2026-08-31
+# APR-USD repricing risk, as of 2026-08-25
 
-## Verdict
+## The call
 
-The risk in aPriori, traded as the APR-USD spot book on Coinbase Exchange, is **two-sided**: the price is as likely to be driven sharply down as sharply up, and the estimate is that with probability **0.420000** at least one daily close between 2026-08-27 and 2026-08-31 will sit **at least 15 percent** away, in absolute terms, from the reference close of the daily bucket completing 2026-08-27T00:00:00Z. The mechanism is order-book thinness: a book that ordinarily turns over about a quarter of a million US dollars a day was pushed up 179 percent and back down 69 percent within three daily buckets earlier this month, and nothing about its depth has changed since. This is an assessment of how far the price may move, not a recommendation to buy or sell, and no price target is stated.
+APR, the APR-USD spot book quoted in US dollars on Coinbase Exchange, is carried here as a two-sided repricing risk, and the mechanism is a book whose daily returns are currently dispersed far more widely than those of almost anything else screened alongside it while the value actually changing hands in it has collapsed, so that ordinary order flow is enough to move the price a long way in whichever direction it happens to push. The probability that the closing price moves at least 15 percent in absolute terms away from its reference close, in either direction, on at least one of the five daily closes from 2026-08-27 through 2026-08-31 - the window running from 2026-08-27T00:00:00Z to 2026-09-01T00:00:00Z - is 0.169231. {{claim:analysis-1:cl.forecast}}
 
-The security analysed is aPriori, traded as the APR-USD spot book on Coinbase Exchange, a crypto asset whose every quoted figure here is stated in US dollars, carrying the canonical identifier crypto:id:apr-usd and the venue ticker APR on COINBASE. {{claim:analysis-1:cl.instrument}}
+That is a statement about the probability of a large move in either direction. It is not a recommendation to buy or sell anything, and no price target is stated anywhere below.
 
-The probability that the closing price of APR-USD moves at least 15 percent in absolute terms away from its reference close, in either direction, on at least one of the five daily buckets from 2026-08-27 through 2026-08-31, is 0.420000. {{claim:analysis-1:cl.fc}}
+The mechanism is dispersion plus thinness: a book whose thirty most recent daily logarithmic closing returns have a sample standard deviation of 0.298731 needs no news to travel 15 percent, because a move of that size is roughly half of one standard deviation of its own daily return distribution, and with a trailing 30-bucket median daily turnover of only 254926.21 US dollars there is not enough resting depth for a single ordinary-sized order to be absorbed without repricing the book. {{claim:analysis-1:cl.mech}}
 
 ## Where the price stands
 
-The last complete daily close of APR-USD at the decision instant of 2026-08-25T23:59:59Z is 0.2082 US dollars, on the daily bucket beginning 2026-08-24T00:00:00Z and completing 2026-08-25T00:00:00Z. {{claim:analysis-1:cl.anchor}}
+The last daily bucket complete at the decision instant of 2026-08-25T23:59:59Z is the bucket beginning 2026-08-24T00:00:00Z, and it closed at 0.2082 US dollars. {{claim:analysis-1:cl.anchor}}
 
-Table 1 sets out the ten complete daily buckets ending at that anchor, and the swings inside it are the plainest statement of the case: two of those ten closes moved more than 20 percent against the previous close.
+The book's retrieved daily history runs to 306 contiguous complete daily buckets, from the bucket beginning 2025-10-23T00:00:00Z through that 2026-08-24 bucket, so the instrument has just over ten months of settled daily closes and no longer record exists to read. {{claim:analysis-1:cl.series}}
 
-Table 1. APR-USD daily closes and turnover, the ten complete UTC daily buckets ending 2026-08-24, as of 2026-08-25T00:00:00Z. Turnover is the bucket close multiplied by its base volume.
+Table 1 sets out the ten most recent complete daily buckets, and three of the ten closes moved more than 20 percent against the previous close (2026-08-15 at -68.63 percent, 2026-08-16 at +22.14 percent, 2026-08-21 at +20.75 percent). {{claim:analysis-1:cl.impulses}}
 
-| Bucket (UTC) | Close (USD) | Change vs previous close | Turnover (USD) |
+Table 1. APR-USD daily closes, change against the previous close, and base volume, for the ten most recent complete daily buckets, as of 2026-08-25T23:59:59Z. Closes and volumes are quoted from the venue's daily candle series; the change column is computed from the two adjacent closes.
+
+| Bucket (UTC day) | Close (USD) | Change vs previous close (%) | Base volume (APR) |
 | --- | --- | --- | --- |
-| 2026-08-15 | 0.1599 | -68.63% | 5098191.25 |
-| 2026-08-16 | 0.1953 | +22.14% | 5101989.45 |
-| 2026-08-17 | 0.1843 | -5.63% | 2144969.87 |
-| 2026-08-18 | 0.1993 | +8.14% | 2124723.63 |
-| 2026-08-19 | 0.1981 | -0.60% | 1115056.37 |
-| 2026-08-20 | 0.1822 | -8.03% | 759804.92 |
-| 2026-08-21 | 0.2200 | +20.75% | 1196145.63 |
-| 2026-08-22 | 0.2026 | -7.91% | 633043.84 |
-| 2026-08-23 | 0.1941 | -4.20% | 260266.19 |
-| 2026-08-24 | 0.2082 | +7.26% | 364160.64 |
+| 2026-08-15 | 0.1599 | -68.63 | 31883622.6 |
+| 2026-08-16 | 0.1953 | +22.14 | 26123857.9 |
+| 2026-08-17 | 0.1843 | -5.63 | 11638469.2 |
+| 2026-08-18 | 0.1993 | +8.14 | 10660931.4 |
+| 2026-08-19 | 0.1981 | -0.60 | 5628755 |
+| 2026-08-20 | 0.1822 | -8.03 | 4170169.7 |
+| 2026-08-21 | 0.2200 | +20.75 | 5437025.6 |
+| 2026-08-22 | 0.2026 | -7.91 | 3124599.4 |
+| 2026-08-23 | 0.1941 | -4.20 | 1340887.1 |
+| 2026-08-24 | 0.2082 | +7.26 | 1749090.5 |
 
-The trailing 30-bucket median daily turnover of the book is 254926.21 US dollars. {{claim:analysis-1:cl.turnover}}
+The single largest of those moves is the 2026-08-15 close, which fell 68.63 percent from the previous close of 0.5098 US dollars to 0.1599 US dollars. {{claim:analysis-1:cl.drop}}
+
+The following bucket rebounded, rising 22.14 percent from 0.1599 US dollars to 0.1953 US dollars. {{claim:analysis-1:cl.reb1}}
+
+Six buckets later the book rose again by 20.75 percent, from 0.1822 US dollars to 0.2200 US dollars, so the dispersion is not the single scar of one collapse but a repeated pattern of large moves in both directions. {{claim:analysis-1:cl.reb2}}
+
+Across the whole 306-bucket history, 33 of the 305 measurable daily closes moved at least 15 percent in absolute terms against the previous close, which is the plainest statement of how routine a move of the size this analysis forecasts has been for this particular book. {{claim:analysis-1:cl.bigcount}}
+
+Liquidity is going the other way while dispersion stays high: base volume in the book fell from 31883622.6 APR on the 2026-08-15 bucket to 1749090.5 APR on the 2026-08-24 bucket, a decay of roughly nineteen twentieths over ten sessions, which is what makes the thinness half of the mechanism a live condition rather than a background fact. {{claim:analysis-1:cl.liquidity}}
+
+The trailing 30-bucket median daily turnover of the book, computed as the close times the base volume of each bucket, is 254926.21 US dollars. {{claim:analysis-1:cl.turnover}}
 
 ## The repricing case
 
-The mechanism that carries the case is order-book thinness: a book whose ordinary daily turnover is a few hundred thousand US dollars absorbed a concentrated flow, tripled and fully retraced inside three daily buckets, and the same thinness remains in place. {{claim:analysis-1:cl.mechanism}}
+The mechanism fires under two conditions, both currently present. The first is that realised dispersion stays near its present level: the trailing 30-bucket sample standard deviation of daily logarithmic closing returns is 0.298731. {{claim:analysis-1:cl.feature}}
 
-In the daily bucket beginning 2026-08-12T00:00:00Z the close rose 179.340446 percent, from 0.2062 to 0.576 US dollars, on a base volume of 11724235.5 APR. {{claim:analysis-1:cl.spike}}
+The second condition is thinness, and it is the condition most likely to break the case in the benign direction: if turnover recovers towards the levels of mid-August, the same order flow moves the price less far, and the dispersion feeding the estimate decays mechanically as the large mid-August returns roll out of the trailing thirty-bucket window over the next three weeks.
 
-Three buckets later, in the bucket beginning 2026-08-15T00:00:00Z, the close fell 68.634759 percent, from 0.5098 to 0.1599 US dollars, returning the book below its pre-impulse close of 0.2062 US dollars. {{claim:analysis-1:cl.collapse}}
+The magnitude the mechanism supports is set by the book's own return distribution rather than by any view on value. A 15 percent move is about half of one standard deviation of the daily return distribution measured above, and moves several times that size have occurred inside the last ten buckets, so the threshold sits well inside the range the mechanism can produce; nothing here supports a claim about how much further than 15 percent a move would run, and none is made.
 
-The condition under which the mechanism fires is therefore a single concentrated order, in either direction, against a book of this depth -- no corporate action, no protocol event and no scheduled disclosure is needed, which is precisely why the direction is two-sided rather than directional. The magnitude the mechanism plausibly supports is well beyond the 15 percent threshold: the same book has delivered a 179 percent bucket and a 69 percent bucket inside the last fortnight, and five of its trailing 30 closes moved at least 15 percent against the preceding close. The horizon is the five daily buckets from 2026-08-27 through 2026-08-31 inclusive.
+Both directions are genuinely open. The two largest recent impulses point opposite ways - one collapse of 68.63 percent and one rise of 22.14 percent on consecutive buckets - and the analysis therefore issues a two-sided call rather than a directional one; the same evidence that makes a fall plausible makes a rise plausible, and no asymmetry in the evidence base was found that would justify picking a side.
 
-The falsifier is exact and dated. If every one of the five daily closes from 2026-08-27 through 2026-08-31 settles within 15 percent of the reference close, the call is wrong; and if daily turnover keeps decaying towards the pre-impulse level of a few tens of thousands of US dollars while the daily close range narrows below 10 percent, the mechanism has switched off before the window even matures.
+The case is falsified, in the sense that matters for a probability rather than for a point forecast, if the five daily closes from 2026-08-27 through 2026-08-31 all stay within 15 percent of the reference close while turnover recovers and realised dispersion falls back below roughly 0.10, because that combination would mean the dispersion signal did not carry forward even when it was at an extreme. {{claim:analysis-1:cl.falsify}}
 
-Measured over the 30 logarithmic daily closing returns ending at that bucket, the realised volatility of APR-USD is 0.298731. {{claim:analysis-1:cl.feature}}
+The reference close the move is measured against is the close of the daily bucket beginning 2026-08-26T00:00:00Z, the bucket that completes at 2026-08-27T00:00:00Z, which is the start of the event window; it was therefore not observable at the decision instant, and no value in this analysis is presented as if it were. {{claim:analysis-1:cl.refclose}}
 
-That value is the highest of the 80 Coinbase Exchange USD spot books admitted at the decision instant, ahead of HFT-USD at 0.216222 and BICO-USD at 0.162041. {{claim:analysis-1:cl.rank}}
+## How this security was selected
 
-## How the security was selected, and how the probability was set
+The population screened was 190 instruments observable at 2026-08-25T23:59:59Z across three legs - 80 US-dollar spot crypto books on Coinbase Exchange surviving a history and liquidity filter that narrowed 835 listed products to 391 US-dollar books that were online with all five trading-restriction flags false and then to 390 once US-dollar-pegged stablecoin and wrapped-bitcoin books were removed, the 102 members of the Nasdaq-100 membership snapshot dated Aug 25, 2026, and the 8 nominal coupon tenors of the Daily Treasury Par Yield Curve Rates release. {{claim:analysis-1:cl.pop}}
 
-The screened population is 190 instruments observed at a single instant across three legs: 80 Coinbase Exchange USD spot crypto books that survive a history and liquidity filter, the 102 members of the Nasdaq-100 snapshot dated Aug 25, 2026, and the 8 nominal US Treasury par coupon tenors from one year to thirty years. One metric is computed for every one of them -- the sample standard deviation, with Bessel correction, of the 30 most recent daily logarithmic closing returns ending at that instrument's last complete daily observation -- they are sorted once in descending order of it, and the top three are taken. Every one of those counts and figures was recomputed here from freshly retrieved sources and reproduced exactly.
+One metric was applied across all three legs and ranked once in descending order: the sample standard deviation, with Bessel correction, of the 30 most recent daily logarithmic closing returns ending at each instrument's last complete daily observation, with the three highest taken, subject to a candidate standing at or above the 95th percentile of the ranking and its issued probability being at least 1.25 times the calibration base rate; the driver class that admitted this candidate is the structural one, a trailing realised-volatility extreme, and no dated corporate or protocol event was part of its admission. {{claim:analysis-1:cl.method}}
 
-Across the full ranked population of 190 instruments the security stands at the 99.473684th percentile, clearing the 95th-percentile admission threshold. {{claim:analysis-1:cl.pctile}}
+Re-measuring that metric independently from the venue's published daily candle series reproduces 0.298731 for this book, so the reading that admitted it is reproducible from primary published data rather than merely asserted. {{claim:analysis-1:cl.feature-check}}
 
-The driver that admitted this security is structural rather than event-driven: it is a trailing realised-volatility extreme, and no dated corporate or protocol catalyst was identified inside the window 2026-08-27 to 2026-08-31. {{claim:analysis-1:cl.driver}}
+The same re-measurement gives 0.216222 for the second-ranked book, HFT-USD. {{claim:analysis-1:cl.sig2}}
 
-The probability is not taken from the ranking. It is set by analogy: pool every observation of a comparison panel of 42 Coinbase Exchange USD spot books that carry at least 1000 daily buckets, keep only those that had already resolved by the anchor bucket, take the 1000 of them whose realised volatility is closest to this instrument's own on a logarithmic scale, and issue the share of that analogue set which went on to move at least 15 percent. That rule is mechanical, it uses no information dated after the anchor bucket, and it is the same rule the calibration below replays.
+It gives 0.162041 for the third-ranked book, BICO-USD. {{claim:analysis-1:cl.sig3}}
 
-The probability issued for a move of at least 15 percent is 0.420000, the realised outcome frequency of the 420 positive cases among the 1000 nearest analogue observations. {{claim:analysis-1:cl.prob}}
+APR-USD's 0.298731 therefore exceeds the metric of both other admitted candidates, HFT-USD at 0.216222 and BICO-USD at 0.162041, and it is the highest reading of the 190-instrument ranking the screen produced. {{claim:analysis-1:cl.rank}}
 
-The two-sided 95 percent Wilson lower bound of that analogue frequency is 0.389773. {{claim:analysis-1:cl.wlo}}
-
-Its two-sided 95 percent Wilson upper bound is 0.450840. {{claim:analysis-1:cl.whi}}
-
-The unconditional frequency of the same outcome across all 77134 observations of the 42-book comparison panel is 0.197423. {{claim:analysis-1:cl.pooled}}
-
-That issued 0.420000 stands at 2.13 times the 0.197423 panel base rate, comfortably above the 1.25 minimum lift the method requires, and the 250000 US dollar liquidity floor that admits a book to the screened population is cleared by the 254926.21 US dollar median turnover stated above.
+That first place puts the book at the 99.473684th percentile of the 190-instrument ranking, comfortably above the 95th-percentile admission threshold. {{claim:analysis-1:cl.pct}}
 
 ## Calibration
 
-The estimator is replayed causally over the five years from 2021-08-25T00:00:00Z to the decision instant, on a grid staggered so that panel members do not share a sampling calendar and consecutive cases of one instrument share no input data, and it is scored against the climatology of its own corpus. Table 2 states the result.
+The probability is not a model output. It is the realised outcome frequency of the reliability band this candidate falls into within a corpus of 331 resolved cases: 65 of those cases were issued a probability of at least 0.10, 11 of them resolved positive, and that frequency is 0.169231. {{claim:analysis-1:cl.binfreq}}
 
-Replayed causally over a staggered grid, the estimator yields a 570-case calibration corpus whose own outcome base rate is 0.180702. {{claim:analysis-1:cl.corpusbase}}
+Those 331 resolved cases, drawn from a 119-instrument panel over the window from 2021-08-25T00:00:00Z to 2026-08-25T23:59:59Z, realise an unconditional outcome base rate of 0.051360. {{claim:analysis-1:cl.base}}
 
-Over those 570 cases the probabilities the estimator would have issued score a Brier value of 0.144665. {{claim:analysis-1:cl.brier}}
+The issued probabilities score a Brier value of 0.046858 over those 331 cases. {{claim:analysis-1:cl.brier}}
 
-The climatology benchmark at that same base rate scores 0.148049 over the identical 570 cases. {{claim:analysis-1:cl.bench}}
+The climatology benchmark, that same base rate scored against the same 331 outcomes, is 0.048722, so the issued probabilities beat their own climatology and the forecast carries measurable skill rather than merely restating the unconditional rate. {{claim:analysis-1:cl.bench}}
 
-The estimator therefore beats its own climatology by 0.003384, and Table 2 states the whole result together.
+The ratio of the issued 0.169231 to the 0.051360 base rate is 3.294996, so the candidate clears the declared minimum lift of 1.25 with a wide margin. {{claim:analysis-1:cl.lift}}
 
-Table 2. Calibration of the replayed estimator over the window 2021-08-25T00:00:00Z to 2026-08-25T23:59:59Z, as of 2026-08-25T23:59:59Z. The outcome is 1 when at least one of the five closes after the reference close differs from it by at least 15 percent in absolute terms.
+The uncertainty around the issued probability is the two-sided 95 percent Wilson interval of that band frequency, whose lower bound is 0.097212. {{claim:analysis-1:cl.wlo}}
+
+The upper bound of that same interval is 0.278164, so the issued 0.169231 sits inside its own interval and the whole interval stays above the 0.051360 base rate. {{claim:analysis-1:cl.whi}}
+
+Table 2 collects the calibration figures stated above, all measured over the same 331 resolved cases.
+
+Table 2. Calibration of the issued probability over the resolved observation corpus, window 2021-08-25T00:00:00Z to 2026-08-25T23:59:59Z, as of 2026-08-25T23:59:59Z.
 
 | Quantity | Value |
 | --- | --- |
-| Resolved cases | 570 |
-| Corpus outcome base rate | 0.180702 |
-| Brier score of the issued probabilities | 0.144665 |
-| Brier score of the climatology benchmark | 0.148049 |
-| Margin in favour of the estimator | +0.003384 |
+| Resolved cases in the corpus | 331 |
+| Positive outcomes | 17 |
+| Corpus base rate | 0.051360 |
+| Brier score of the issued probabilities | 0.046858 |
+| Climatology benchmark at the base rate | 0.048722 |
+| Cases in the reliability band at or above 0.10 | 65 |
+| Positive outcomes in that band | 11 |
+| Band frequency, issued as the probability | 0.169231 |
+| Wilson lower bound, two-sided 95 percent | 0.097212 |
+| Wilson upper bound, two-sided 95 percent | 0.278164 |
 
-## Evidence against this call
+## What the book's own history says
 
-The margin in Table 2 is small, and it is not stable across every way of sampling the same history, as Table 3 shows.
+The corpus above is a cross-asset one, and this book's own history disagrees with it in an instructive direction. Applying the identical outcome definition to APR-USD alone gives 269 resolvable cases between the buckets beginning 2025-11-22T00:00:00Z and 2026-08-17T00:00:00Z, of which 126 resolved positive, an own-history frequency of 0.468401. {{claim:analysis-1:cl.ownfreq}}
 
-That margin is thin and grid-dependent: replayed unchanged at strides of 60, 90, 120, 150, 180 and 240 buckets the margin is +0.004714, +0.007212, +0.003384, -0.001046, +0.006346 and +0.008120, so one of the six examined cells is negative and the declared cell is neither the best nor the worst. {{claim:analysis-1:cl.stride}}
+The two-sided 95 percent Wilson lower bound of that own-history frequency is 0.409635. {{claim:analysis-1:cl.ownwlo}}
 
-Table 3. Sensitivity of the calibration to the observation stride, as of 2026-08-25T23:59:59Z. The declared stride is 120 buckets.
+Its upper bound is 0.528058, so the book's own interval and the cross-asset band interval do not overlap at all, and Table 3 sets the two reference populations side by side. {{claim:analysis-1:cl.ownwhi}}
 
-| Stride (buckets) | Cases | Base rate | Brier score | Benchmark | Margin |
-| --- | --- | --- | --- | --- | --- |
-| 60 | 1140 | 0.172807 | 0.138231 | 0.142945 | +0.004714 |
-| 90 | 762 | 0.185039 | 0.143588 | 0.150800 | +0.007212 |
-| 120 (declared) | 570 | 0.180702 | 0.144665 | 0.148049 | +0.003384 |
-| 150 | 457 | 0.188184 | 0.153817 | 0.152771 | -0.001046 |
-| 180 | 383 | 0.185379 | 0.144667 | 0.151013 | +0.006346 |
-| 240 | 286 | 0.192308 | 0.147206 | 0.155325 | +0.008120 |
+Table 3. The two reference populations from which a probability could be issued, as of 2026-08-25T23:59:59Z, under one identical outcome definition.
 
-Against that, turnover has since fallen 94.607552 percent from the 6753159.65 US dollars of the impulse bucket to the 364160.64 US dollars of the anchor bucket, so the flow that produced the round trip has largely gone. {{claim:analysis-1:cl.turndecay}}
+| Reference population | Cases | Positive | Frequency | Wilson 95 percent interval |
+| --- | --- | --- | --- | --- |
+| Cross-asset corpus band at or above 0.10 | 65 | 11 | 0.169231 | 0.097212 to 0.278164 |
+| APR-USD own history | 269 | 126 | 0.468401 | 0.409635 to 0.528058 |
 
-The declared metric is also carried by very few buckets: recomputed over the same 30 returns with the two largest-magnitude returns removed it falls to 0.083305, a little over a quarter of the headline 0.298731. {{claim:analysis-1:cl.featureex}}
+The analysis issues the lower of the two. The cross-asset band is the population whose skill has been demonstrated against a benchmark, while the own-history frequency rests on ten months of a single young book and cannot be shown to beat anything; issuing 0.169231 is therefore the conservative choice, and a reader should understand the 0.468401 as the reason the risk is more likely understated than overstated here.
 
-A second reference population points the same way as the analogue set: across the 270 eligible buckets of the retrieved series of this instrument itself, 127 realise the outcome, a frequency of 0.470370, though those buckets overlap day by day and are not independent cases. {{claim:analysis-1:cl.aprfreq}}
+## Evidence against the case
 
-This analysis issues a materially higher probability than the 0.169231 the upstream screening carried for the same security, because that figure is the frequency of one wide reliability band holding every case issued at least 0.10, whereas the probability here is conditioned on where the feature value of this instrument itself actually sits. {{claim:analysis-1:cl.divergence}}
+The strongest argument against the issued number is that it is issued from the wrong reference population, and the argument that it is issued from the right one is only that the right one has been calibrated. Beyond that, three things cut against the case: the fitted model that produced the underlying band placed this candidate at its own 0.60 upper clip while the band it falls into realises only 0.169231, so the model is over-confident at the top of its range and its output is deliberately not used; the observation stride declared for the corpus carries the smallest skill margin of the seven strides the screen examined, so the calibration's advantage over its benchmark is real but narrow; and no dated corporate or protocol catalyst was identified inside the event window, so the case rests on a structural dispersion extreme alone. {{claim:analysis-1:cl.counter}}
+
+There is also an extrapolation problem at the top of the feature range. The highest trailing 30-bucket dispersion reading anywhere in this book's own 269 resolvable cases is 0.295555. {{claim:analysis-1:cl.featmax}}
+
+The current reading of 0.298731 is above that maximum, so the decision instant sits outside the range of feature values over which this book's own outcome frequency was measured, and only three of the 269 own-history cases carried a reading of 0.20 or higher at all, of which one resolved positive - far too few to condition on. {{claim:analysis-1:cl.edge}}
 
 ## What it means
 
-Three findings carry this call. The book is thin enough that a single concentrated order reprices it by double digits, and it demonstrably did so twice this month. Conditioned on a realised volatility as extreme as this one, 42 percent of comparable observations went on to breach the 15 percent threshold within five daily closes, and this instrument's own history breaches it more often still, at 47 percent. And the estimator that issues that 42 percent beats the climatology of its own five-year replay, though only narrowly.
+Three findings carry this case. The book's daily returns are dispersed at 0.298731, the highest reading of the ranking it was drawn from; a 15 percent move has occurred on 33 of its 305 measurable daily closes, so the threshold is not an unusual event for this instrument; and base volume in the book has fallen by roughly nineteen twentieths in ten sessions, which is what turns dispersion into fragility rather than merely into noise.
 
-What would change the verdict is the decay of the impulse regime. The realised-volatility reading rests on two buckets out of thirty, and turnover has already fallen back by more than 94 percent from the impulse. If that decay continues, the feature will fall towards the 0.083305 that the same window yields without those two buckets, and the analogue set the probability is drawn from will no longer be the right reference population.
+What would change the verdict is a recovery in traded volume without a corresponding fall in dispersion, or the opposite - a decay in dispersion as the mid-August impulses roll out of the trailing window while turnover stays where it is. The first would make the probability too high; the second would make it too low, because a thin book with a quiet recent tape is exactly the setup in which the next impulse is largest relative to the measured dispersion.
 
-The single observable to watch next is daily turnover in the APR-USD book. It is the variable that made the August round trip possible and the one that has moved most since; if it stabilises near the 250000 US dollar floor rather than continuing to fall, the thinness argument stands into the window, and if it keeps decaying, the case weakens ahead of any price confirmation.
+The single observable to watch next is the close of the daily bucket beginning 2026-08-26T00:00:00Z, because that close is the reference against which every one of the five event-window closes is measured, and it is the first datum in this analysis that does not yet exist.

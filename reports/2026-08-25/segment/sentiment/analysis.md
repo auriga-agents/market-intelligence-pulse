@@ -1,57 +1,53 @@
-# Sentiment - 2026-08-25
+## Scope
 
-Scope: market-derived and survey-based sentiment gauges for the US trading session of Monday 2026-08-25, measured over the UTC day. Volatility levels are official Cboe index settlements; the composite gauge and the retail survey are publisher readings and are labelled as such. Three items are gapped rather than estimated and are listed at the end.
+This segment covers investor-sentiment gauges for Tuesday, 2026-08-25, over the UTC reporting window from 2026-08-25T00:00:00Z to 2026-08-26T00:00:00Z. Each reading is stated as of the instant at which its own publisher's evidence shows it existing, and where a gauge published no in-window value that absence is recorded as a gap rather than filled.
 
-## Composite gauge
+## CNN Fear & Greed Index
 
-The CNN Fear & Greed Index closed the session at a composite score of 58.8 index points. {{claim:sentiment:claim.fgi-score}}
+CNN's Fear & Greed Index carried a score of 58.8 index points at 2026-08-25T23:59:53Z, the value CNN's own index page renders as the whole number 59. {{claim:sentiment:claim.fng-score}}
 
-CNN labelled that reading greed, the band above neutral and below extreme greed. {{claim:sentiment:claim.fgi-rating}}
+CNN classified that 58.8 reading as "greed" on its own fear-to-greed scale. {{claim:sentiment:claim.fng-rating}}
 
-Underneath the headline the seven inputs were junk bond demand at 88.4 rated extreme greed, safe haven demand at 74.6 rated greed, put and call options at 72.8 rated greed, stock price breadth at 60.2 rated greed, market volatility at 50 rated neutral, market momentum at 38.6 rated fear, and stock price strength at 27 rated fear. {{claim:sentiment:claim.fgi-components}}
+The seven Fear & Greed components stood at market momentum 38.6 (fear), stock price strength 27 (fear), stock price breadth 60.2 (greed), put and call options 72.8 (greed), market volatility 50 (neutral), safe haven demand 74.6 (greed) and junk bond demand 88.4 (extreme greed). {{claim:sentiment:claim.fng-components}}
 
-That split matters more than the headline: the greed reading was carried by the credit, options and safe-haven components while the two price-based components sat in fear, describing a market paying up for risk assets rather than one whose price trend and breadth of strength are confirming. {{claim:sentiment:claim.divergence}}
+Because CNN gives each of the seven indicators equal weighting, the seven component scores average to 58.8, reproducing the published headline exactly and confirming that no component carries more than one seventh of the index. {{claim:sentiment:claim.fng-equalweight-mean}}
 
-No day-over-day move in the composite is reported, because the same payload states the prior session two ways, as a previous_close of 55.0285714285714 in the headline object and as 56.0857142857143 in its own historical series for 2026-08-24. {{claim:sentiment:claim.fgi-prevclose-conflict}}
+Under CNN's published equal weighting of the seven indicators, the 2026-08-25 greed reading is carried by junk bond demand at 88.4, safe haven demand at 74.6 and put and call options at 72.8, each above the 58.8 equal-weight mean, while stock price strength at 27 and market momentum at 38.6 pull hardest against it, with stock price breadth at 60.2 marginally above the mean and market volatility at 50 marginally below it. {{claim:sentiment:claim.fng-divergence}}
 
-## Implied volatility
+No day-over-day move in the Fear & Greed Index is reportable for 2026-08-25, because one and the same CNN snapshot gives the prior session two different values: 55.0285714285714 in the previous_close field against 56.0857142857143 in the index's own historical series for 2026-08-24. {{claim:sentiment:claim.fng-prevclose-conflict}}
 
-The Cboe Volatility Index settled at 15.45, down from 15.85 on the previous session. {{claim:sentiment:claim.vix-close}}
+## Market-implied volatility
 
-That is a decline of 2.52 percent against the previous official close. {{claim:sentiment:claim.vix-change}}
+The Cboe Volatility Index closed at 15.45 on 2026-08-25, down from its official 15.85 close the previous session. {{claim:sentiment:claim.vix-close}}
 
-The 9-day index VIX9D settled at 13.45, down from 14.07. {{claim:sentiment:claim.vix9d-close}}
+CNN's market volatility component independently carried 15.45 as its latest VIX observation for 2026-08-25, matching the official Cboe close exactly, and scored that component 50 with the rating "neutral". {{claim:sentiment:claim.vix-corroboration}}
 
-The 3-month index VIX3M settled at 18.21, down from 18.56. {{claim:sentiment:claim.vix3m-close}}
+## AAII Investor Sentiment Survey
 
-With the 9-day tenor below the one-month and the one-month below the three-month, the curve stood in ordinary contango and priced no near-dated event premium into the following weeks. {{claim:sentiment:claim.term-structure}}
+The AAII Investor Sentiment Survey reading in force on Tuesday 2026-08-25 was the release for the survey week ending 2026-08-19, since AAII runs voting from Thursday through Wednesday and publishes each Thursday. {{claim:sentiment:claim.aaii-week}}
 
-VVIX, the volatility of VIX itself, settled at 85.67, below its 88.64 reading of the previous session. {{claim:sentiment:claim.vvix-close}}
+Bullish sentiment in that survey week stood at 35.5 percent, up from 34.7 percent the previous week. {{claim:sentiment:claim.aaii-bullish}}
 
-The volatility anchor is independently corroborated: CNN's volatility component took 15.45 as its input at 20:15:01 UTC, reproducing the official Cboe close exactly. {{claim:sentiment:claim.vix-corroboration}}
+Neutral sentiment stood at 24.6 percent, down from 27.4 percent the previous week. {{claim:sentiment:claim.aaii-neutral}}
 
-## Retail survey
+Bearish sentiment stood at 39.9 percent, up from 37.9 percent the previous week. {{claim:sentiment:claim.aaii-bearish}}
 
-The retail reading in force on the reporting day is the AAII survey for the week ending 2026-08-19, polled from Thursday 12:01 a.m. to Wednesday 11:59 p.m. and published the following Thursday morning. {{claim:sentiment:claim.aaii-week}}
+The published bull-bear spread was negative at -4.4 percentage points, a wider net-bearish reading than the -3.2 point spread implied by the previous week's 34.7 percent bullish and 37.9 percent bearish shares. {{claim:sentiment:claim.aaii-spread}}
 
-Bullish responses in that survey week were 35.5 percent, up from 34.7 percent the week before. {{claim:sentiment:claim.aaii-bullish}}
+Individual investors were more pessimistic than their own history: bearishness at 39.9 percent ran 8.4 percentage points above its 31.5 percent long-run average while bullishness at 35.5 percent ran 2.0 percentage points below its 37.5 percent average. {{claim:sentiment:claim.aaii-vs-average}}
 
-Neutral responses were 24.6 percent, down from 27.4 percent the week before. {{claim:sentiment:claim.aaii-neutral}}
+## Active-manager positioning
 
-Bearish responses were 39.9 percent, up from 37.9 percent the week before. {{claim:sentiment:claim.aaii-bearish}}
+NAAIM's move to subscription-based access on 2026-08-01 results in no current public or free NAAIM reading being available for 2026-08-25, since subscribers receive access to the current weekly Index value while the value displayed on the public page runs on a three-month delay, whose most recent row is a NAAIM Number of 82.02 for the week of 2026-05-20. {{claim:sentiment:claim.naaim-access}}
 
-The bull-bear spread was therefore -4.4 percentage points, a wider net bearish tilt than the -3.2 points of the prior week. {{claim:sentiment:claim.aaii-spread}}
+## Options positioning
 
-Against the survey's own long-run averages, bearishness stood above its 31.5 percent norm while bullishness stood below its 37.5 percent norm. {{claim:sentiment:claim.aaii-vs-average}}
+No exchange-official put/call statistic was obtained for 2026-08-25; the only reading available was CNN's own aggregator-published index component, a five-day average put/call ratio of 0.687774297619385 stamped 2026-08-25T20:14:59Z, which is a cross-check rather than a primary anchor. {{claim:sentiment:claim.putcall-primary-absent}}
 
-## Cross-gauge read
+## Cross-gauge reading
 
-Retail and market-derived sentiment diverged on the reporting day, with surveyed individual investors net bearish while the composite gauge sat firmly in greed. {{claim:sentiment:claim.retail-vs-index}}
-
-## Positioning
-
-No active-manager positioning reading is available for the reporting day, because NAAIM moved its Exposure Index to subscription access effective 2026-08-01 and now publishes the public value on a three-month delay. {{claim:sentiment:claim.naaim-access}}
+The day's gauges split by constituency: priced and credit-based measures sat in greed while the individual-investor survey in force was net bearish, and the trend-following components inside the index itself were its weakest readings. {{claim:sentiment:claim.cross-gauge-tone}}
 
 ## Gaps
 
-Three items are marked rather than estimated: the NAAIM active-manager exposure reading is unavailable behind the publisher's new subscription model; the options-positioning line rests on an aggregator component score because no machine-readable primary put/call statistic was obtainable for the day; and the composite gauge's day-over-day change is withheld because the publisher's own payload contradicts itself on the prior session's value.
+Three gaps stand against this segment and are recorded rather than filled: no current public or free NAAIM Exposure Index reading exists for the reporting day; the Fear & Greed day-over-day move is blocked by a contradiction inside the publisher's own snapshot; and no exchange-official put/call statistic was obtained.

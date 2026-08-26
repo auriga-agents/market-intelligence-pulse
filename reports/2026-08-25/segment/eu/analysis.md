@@ -1,69 +1,57 @@
-# European Markets - 25 August 2026
+# European Equities: Session Report for 25 August 2026
 
-Reporting window: 25 August 2026, 00:00 to 26 August 2026, 00:00 UTC. All index levels are cash closes taken from the index administrator or the listing exchange where one was reachable, and every sector or single-stock percentage is carried as reported by the Reuters European close wrap rather than as an independently reproducible value.
+## Session summary
+
+European equity benchmarks closed the 25 August 2026 session mostly higher, with the pan-European STOXX Europe 600 settling at 656.48 index points. {{claim:eu:claim.sxxp-close}}
+
+The broad benchmark gained 0.35% on the day. {{claim:eu:claim.sxxp-change}}
+
+Reuters placed that close just 0.6% below the record high the index reached earlier in August. {{claim:eu:claim.sxxp-record-distance}}
+
+The advance was not uniform across the region: the pan-European benchmark and Germany's DAX both rose, the eurozone blue-chip EURO STOXX 50 lagged them, and France's CAC 40 fell. {{claim:eu:claim.breadth-uneven}}
 
 ## Benchmarks
 
-The STOXX Europe 600 closed at 656.48 index points. {{claim:eu:claim.sxxp-close}}
+The EURO STOXX 50 closed at 6455.63 index points. {{claim:eu:claim.sx5e-close}}
 
-That is a gain of 0.35% on the session. {{claim:eu:claim.sxxp-change}}
+It added 0.12% on the day. {{claim:eu:claim.sx5e-change}}
 
-The close left the benchmark just 0.6% below the record high it set earlier in the month. {{claim:eu:claim.record-distance}}
+Germany's DAX closed at 26266.14 index points. {{claim:eu:claim.dax-close}}
 
-The EURO STOXX 50 finished at 6,455.63 index points. {{claim:eu:claim.sx5e-close}}
+The German benchmark rose 0.61%. {{claim:eu:claim.dax-change}}
 
-The eurozone blue-chip gauge added 0.12%, less than a third of the broader benchmark's advance. {{claim:eu:claim.sx5e-change}}
+The FTSE 100 closed at 10886.16 index points. {{claim:eu:claim.ftse-close}}
 
-Frankfurt led: the DAX closed at 26,266.14 index points. {{claim:eu:claim.dax-close}}
+That is a rise of 0.29% from the previous close of 10854.32. {{claim:eu:claim.ftse-change}}
 
-The German benchmark rose 0.61%, the strongest of the five indices covered here. {{claim:eu:claim.dax-change}}
+France's CAC 40 closed at 8439.20 index points. {{claim:eu:claim.cac-close}}
 
-London followed, with the FTSE 100 closing at 10,886.16 index points. {{claim:eu:claim.ftse-close}}
+The Paris benchmark lost 0.16% against its 24 August close of 8453.01. {{claim:eu:claim.cac-change}}
 
-Against the exchange-reported previous close of 10,854.32, that is a rise of 0.29%. {{claim:eu:claim.ftse-change}}
+## Sectors and movers
 
-Paris was the exception, with the CAC 40 closing at 8,439.20 index points. {{claim:eu:claim.cac-close}}
+Healthcare led the STOXX Europe 600 sectors with a 1.2% rise, and industrials advanced 1.1% in their largest gain in three weeks. {{claim:eu:claim.sector-leaders}}
 
-The French benchmark shed 0.16%, the only decline of the five. {{claim:eu:claim.cac-change}}
+Gains were capped by luxury, which fell 1.2% as Kering slipped 3.3%, and by a technology sector that added only 0.2% ahead of Nvidia's quarterly results. {{claim:eu:claim.sector-drags}}
 
-## What moved the session
+Among single names, Novo Nordisk rose 2.9% after a JPMorgan price-target increase, peer Zealand Pharma climbed 5.6%, and Melrose Industries gained 10.4% after setting out a timeline for resuming full production at GKN Aerospace. {{claim:eu:claim.movers}}
 
-The advance was attributed to a softer-than-feared United States sanctions package on Iran and to falling oil prices, with heavyweight industrials and healthcare lifting the benchmark. {{claim:eu:claim.session-driver}}
+## Drivers
 
-Crude fell 3.5% as traders saw little immediate threat to global supply from the new measures. {{claim:eu:claim.crude-drop}}
+Reuters attributed the session's gains to a softer-than-feared U.S. sanctions package on Iran and to falling oil prices, with crude down 3.5%. {{claim:eu:claim.driver-sanctions}}
 
-Healthcare led the sector table with a reported rise of 1.2%. {{claim:eu:claim.healthcare-lead}}
+## Germany: fiscal and sentiment data
 
-Within it, Novo Nordisk gained a reported 2.9% on a JPMorgan target increase and Zealand Pharma a reported 5.6%. {{claim:eu:claim.pharma-movers}}
+Destatis reported that general government net borrowing reached 71.3 billion euros in the first half of 2026, 36.6 billion euros more than a year earlier, with central government accounting for 48.1 billion euros of that deficit after a 29.0 billion euro year-on-year increase. {{claim:eu:claim.de-deficit-level}}
 
-Industrials posted their best session in three weeks at a reported 1.1%, carried by a reported 10.4% jump in Melrose Industries after it set out a restart timeline for GKN Aerospace. {{claim:eu:claim.industrials-melrose}}
+Measured against GDP at current prices, that put the half-year deficit ratio at 3.1%, above the 3% Maastricht reference value. {{claim:eu:claim.de-deficit-ratio}}
 
-On the other side, luxury fell a reported 1.2% with Kering down a reported 3.3%, which the Paris constituent table shows as a 3.34% decline. {{claim:eu:claim.luxury-drag}}
+The ifo Business Climate Index rose to 88.8 points in August, up from 86.7 points in July. {{claim:eu:claim.ifo-august}}
 
-Technology managed only a reported 0.2% ahead of Nvidia's results. {{claim:eu:claim.tech-nvidia}}
+Read together with second-quarter GDP growth that beat expectations, ING treated the improvement as promising but not yet a self-sustained recovery. {{claim:eu:claim.de-turnaround}}
 
-## Macro and policy
+## Evidence gaps
 
-German gross domestic product grew 0.3% in the second quarter against the first, price, seasonally and calendar adjusted. {{claim:eu:claim.de-gdp-q2}}
+The CAC 40 has no reachable administrator or exchange anchor. The Euronext product page for FR0003500008 answered with navigation chrome and served no index value, so the Paris close is carried on a dated vendor row corroborated by the exchange's closing-auction print panel, and both CAC 40 claims are marked at medium author confidence.
 
-The figure is an upward revision of 0.1 percentage points against the 30 July first release, driven chiefly by exports. {{claim:eu:claim.gdp-revision}}
-
-The ifo Business Climate Index read 88.8 points for August. {{claim:eu:claim.ifo-climate}}
-
-It rose from 86.7 in July, with better current-situation assessments, significantly improved expectations and declining uncertainty. {{claim:eu:claim.ifo-detail}}
-
-Against that improving activity picture, the German general government deficit ratio reached 3.1% of gross domestic product in the first half of 2026, above the 3% Maastricht reference value. {{claim:eu:claim.de-deficit-ratio}}
-
-In absolute terms net borrowing was 71.3 billion euros, 36.6 billion more than a year earlier, with central government accounting for 48.1 billion. {{claim:eu:claim.de-deficit-level}}
-
-The policy backdrop was unchanged, with the ECB deposit facility rate at 2.25% since 17 June 2026. {{claim:eu:claim.ecb-deposit-rate}}
-
-## Reading
-
-Paris looks like a composition effect rather than regional weakness, because the decline sits with luxury names that weigh more in the French benchmark than in the regional ones. {{claim:eu:claim.paris-divergence}}
-
-German outperformance coincided with a one-sidedly better domestic data flow, but a single session's 26 basis point spread against the regional benchmark does not establish a causal link. {{claim:eu:claim.german-data-support}}
-
-## Gaps
-
-Four gaps are recorded with this report: no index-administrator anchor was obtainable for the CAC 40, no reachable primary anchor was found for euro-area sovereign yields, the pinned unit registry cannot express a euro-denominated level, and the sector and single-stock moves are wire-reported rather than primary-official. They are listed in full in the submission's gap records.
+No primary-official anchor for euro-area benchmark sovereign yields was reachable at report time, so this segment carries no rates level rather than an unanchored one.

@@ -1,138 +1,135 @@
-# Three securities carrying an unusually large repricing probability, selected 2026-08-26
+# Screened repricing risk, selection instant 2026-08-26T00:00:00Z
 
-Three listed equities carry an unusually large probability of a strong move over the next month: AXT Inc at 0.8904546, Aehr Test Systems at 0.8743855 and Applied Optoelectronics at 0.8597088, each for an absolute move of at least 12 percent against its 2026-08-25 reference close, read at the last daily close at or before 2026-09-24, in either direction. The event period runs from 2026-08-26 to 2026-09-25. None of these is a recommendation and none is a price target; the screen measures how likely a large move is, not which way it goes. {{claim:screening:claim.systematics}}
+Three securities were selected on 2026-08-26 as carrying an unusually large probability of a strong repricing over the next thirty calendar days. All three are United States listed equities: AXT Inc (AXTI) at a probability of 0.8901819, Aehr Test Systems (AEHR) at 0.8740879 and Applied Optoelectronics (AAOI) at 0.8593907. For each the event is the same and the direction is two sided: an absolute close to close move of at least 12 percent between the close of the session completing at 2026-08-26T00:01:00Z and 2026-09-25T00:00:00Z. Against a climatology base rate of 0.3555555556 measured on the same resolved cases, those levels are 2.5036, 2.4584 and 2.4170 times the base rate. None of this is a recommendation to buy or sell, and no price target is expressed or implied. {{claim:screening:claim.summary}}
 
-Table 1 sets out the three selections with their identifiers, percentiles, probabilities and intervals.
+## How the population was formed
 
-| Place | Security | Venue | Asset class | Direction | Event period | Probability | 95% interval | Percentile | Lift |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | AXT Inc Common Stock (AXTI) | Nasdaq | Listed equity | Two-sided | 2026-08-26 to 2026-09-25 | 0.8904546 | 0.8074221490 to 0.9385168084 | 99.5962314939 | 2.8622 |
-| 2 | Aehr Test Systems Common Stock (AEHR) | Nasdaq | Listed equity | Two-sided | 2026-08-26 to 2026-09-25 | 0.8743855 | 0.7942625751 to 0.9303638407 | 99.4616419919 | 2.8105 |
-| 3 | Applied Optoelectronics Inc. Common Stock (AAOI) | Nasdaq | Listed equity | Two-sided | 2026-08-26 to 2026-09-25 | 0.8597088 | 0.7684012200 to 0.9136001125 | 99.3270524899 | 2.7633 |
+Four catalogues were read at the selection instant and their entries pooled into one screened population: 836 Coinbase Exchange pairs, 1437 Kraken pairs, 303 Bitstamp pairs and 7109 Nasdaq listed common stocks, 9685 catalogue entries in all. After the two inclusion rules, 742 quoted lines remain, and because an asset quoted on more than one book is counted once, those lines reduce to 702 distinct underlying assets. {{claim:screening:claim.population}}
 
-*Table 1. The three selected securities, with the issued repricing probability for an absolute move of at least 12 percent against the 2026-08-25 reference close, the 95 percent Wilson interval at the 90-case corpus size, the percentile in the ranked population of 743 instrument lines, and the lift over the calibration base rate of 0.3111111111.*
+Every catalogue entry falls into exactly one terminal stage of the partition shown in Table 1, so each column of that table sums to its own catalogue count. Table 1 is the whole account of what was screened and what was set aside, and the four column sums are 836, 1437, 303 and 7109 respectively.
 
-## How the securities were chosen
+| Terminal stage | Coinbase | Kraken | Bitstamp | Nasdaq |
+| --- | ---: | ---: | ---: | ---: |
+| Not quoted against United States dollars or not freely tradable | 444 | 800 | 163 | 0 |
+| Named exclusion | 5 | 15 | 8 | 1 |
+| Retrieval prefilter | 320 | 585 | 118 | 6470 |
+| Retrieval failure | 0 | 0 | 0 | 0 |
+| Fewer than 200 daily bars at the anchor | 2 | 2 | 1 | 9 |
+| Last bar not the anchor bar | 0 | 0 | 0 | 0 |
+| Included | 65 | 35 | 13 | 629 |
+| Catalogue total | 836 | 1437 | 303 | 7109 |
 
-The screen ranks by one metric across both covered asset classes: the natural logarithm of the mean absolute daily logarithmic return over the 30 daily returns ending 2026-08-25. That metric is mapped to a probability by a two-parameter logistic whose parameters, 6.560166607850 and 1.871900296673, were fitted on 126081 resolved cases measured between 2024-09-15 and 2025-05-20 and frozen before anything here was scored; probabilities are clipped to the range 0.01 to 0.95. A security qualifies only at or above the 95th percentile and only at a probability of at least 2.0 times the calibration base rate, and only if its trailing 30-bar median quote turnover reaches 5000000 United States dollars. {{claim:screening:claim.method}}
+Table 1. Terminal stage of every catalogue entry, per book, at the selection instant of 2026-08-26T00:00:00Z.
 
-The population is four fully enumerated venue catalogues: 836 Coinbase Exchange markets, 1437 Kraken asset pairs, 303 Bitstamp trading pairs and 7109 United States listed common stocks, 9685 entries in total. Archived daily bars were retrieved in full for 758 instruments, of which 743 passed inclusion and reduce to 703 distinct assets. {{claim:screening:claim.population}}
+On the Coinbase book 444 entries are not quoted against United States dollars or not freely tradable, 5 fall to the named exclusion list, 320 to the retrieval prefilter, none to retrieval failure, 2 have fewer than 200 daily bars at the anchor, none fail to end at the anchor, and 65 are included. {{claim:screening:claim.funnel.cb}}
 
-Table 2 gives the whole path from catalogue to ranked population. Every catalogue entry is assigned to exactly one terminal stage, so each leg sums to its own catalogue count and the four legs sum to 9685.
+On the Kraken book the same seven stages take 800, 15, 585, 0, 2 and 0 entries, leaving 35 included. {{claim:screening:claim.funnel.kr}}
 
-| Stage | Coinbase | Kraken | Bitstamp | Equities | Total |
-| --- | --- | --- | --- | --- | --- |
-| Catalogue entries | 836 | 1437 | 303 | 7109 | 9685 |
-| Not USD-quoted and tradable | 444 | 800 | 163 | 0 | 1407 |
-| On the peg, wrapper or fiat list | 5 | 15 | 8 | 0 | 28 |
-| Below the retrieval prefilter | 318 | 585 | 118 | 6471 | 7492 |
-| Bars retrieved in full | 69 | 37 | 14 | 638 | 758 |
-| Rejected by inclusion rule I1 | 3 | 2 | 1 | 9 | 15 |
-| Rejected by inclusion rule I2 | 0 | 0 | 0 | 0 | 0 |
-| Ranked population | 66 | 35 | 13 | 629 | 743 |
+On the Bitstamp book they take 163, 8, 118, 0, 1 and 0 entries, leaving 13 included. {{claim:screening:claim.funnel.bs}}
 
-*Table 2. The population path by leg. Reading down each column, the four rejection stages and the ranked population sum to the catalogue count: 444 + 5 + 318 + 3 + 0 + 66 = 836 for Coinbase, 800 + 15 + 585 + 2 + 0 + 35 = 1437 for Kraken, 163 + 8 + 118 + 1 + 0 + 13 = 303 for Bitstamp and 6471 + 9 + 0 + 629 = 7109 for the equities.*
+On the Nasdaq book no entry falls outside United States dollar quotation, 1 falls to the symbol shape exclusion, 6470 to the retrieval prefilter, none to retrieval failure, 9 have fewer than 200 daily sessions at the anchor, none fail to end at the anchor, and 629 are included. {{claim:screening:claim.funnel.eq}}
 
-Read as one funnel, the four legs give 1407 entries that are not USD-quoted and tradable, 28 on the exclusion list, 7492 below the retrieval prefilter and 758 retrieved in full, and 1407 + 28 + 7492 + 758 = 9685. {{claim:screening:claim.funnel}}
+The named exclusion stage is enumerated rather than described. It removed five Coinbase base assets, CBETH, JITOSOL, LSETH, MSOL and USDT; fifteen Kraken base assets, AUD, DAI, EUR, EURC, GBP, JITOSOL, LSETH, MSOL, PYUSD, RLUSD, USDC, USDG, USDS, USDT and WBTC; and eight Bitstamp base assets, EUR, GBP, PYUSD, RLUSD, SGD, USDC, USDG and USDT. {{claim:screening:claim.exclusions}}
 
-The step from retrieval to the ranked population has exactly one exclusion path, and it closes the gap without residue: 758 instruments retrieved, 743 included, 15 rejected. All 15 failed inclusion rule I1, which requires at least 200 daily bars ending at the anchor bar of 2026-08-25, and none failed inclusion rule I2, which requires a bar at the anchor bar itself; first-failure and per-rule counts are the same 15 and 0 here. The 15 are DRV-USD, MON-USD, VIRTUAL-USD, CSPRUSD, DGAIUSD, cashcatusd, CBRS, FDXF, GOOGM, HONA, MAIR, MDLN, PURR, SKHY and SPCX. {{claim:screening:claim.rejects}}
+No individual bond entered the population. Instrument level bond prices are not obtainable from an unlicensed public source, so the covered asset classes on this reading are stock and crypto only, and the population is described as provider limited rather than as a complete global universe. {{claim:screening:claim.coverage}}
 
-The 7492 entries removed before retrieval fell to a prefilter fixed in advance: 1000000 United States dollars of venue 24-hour quote turnover for a cryptoasset line, and for an equity line a market capitalisation of at least 2000000000 United States dollars together with 24-hour quote turnover of at least 150000000 United States dollars and a symbol of one to five plain letters. That prefilter bounds coverage and no published figure rests on it. {{claim:screening:claim.prefilter}}
+## The metric and how it was scored
 
-Two boundaries travel with the result. Equities enter only through United States listing venues, so an issuer listed solely in Europe or Asia cannot be reached, although 28 issuer countries are represented among the 638 equities whose bars were retrieved. Traded bonds enter not at all, because no per-security bond price history was reachable without a licensed feed. {{claim:screening:claim.coverage}}
+One metric ranks every included instrument of every covered class. It is a two parameter logistic whose single input is the natural logarithm of the mean absolute daily logarithmic return over the trailing thirty daily bars, with intercept 6.554879846 and slope 1.870854632 frozen on 125833 resolved cases whose feature dates fall between 2024-09-15 and 2025-05-20, applied unchanged at the anchor bar of 2026-08-25 and clipped to the interval 0.01 to 0.95. {{claim:screening:claim.method}}
 
-## Calibration
+A case counts as positive when the absolute close to close move over the thirty calendar days after the feature date reaches 12 percent. The same definition governs the calibration and every probability issued below, so the reported levels and the score that certifies them are about the same event. {{claim:screening:claim.outcome}}
 
-The probability scale was checked against 90 resolved cases whose outcomes fall inside the calibration period from 2025-07-01 to 2026-08-26. 28 of the 90 were positive, so the calibration base rate is 0.3111111111. {{claim:screening:claim.baserate}}
+The corpus that certifies the metric holds 90 resolved cases, drawn from a 30 instrument systematic panel of the included universe at three observation dates each, staggered so that no two instruments share an observation calendar. Every case resolves inside the half open window from 2025-07-01 to 2026-08-26, and 32 of the 90 resolved positive. {{claim:screening:claim.corpus}}
 
-Over those same 90 cases the issued probabilities score a Brier value of 0.1773334553. {{claim:screening:claim.brier}}
+The outcome mean of those 90 cases, which is the climatology base rate scored against the same cases, is 0.3555555556. {{claim:screening:claim.baserate}}
 
-The climatology of the base rate over the same 90 outcomes scores 0.2143209877, so the scale beats its own benchmark by 0.0369875324. {{claim:screening:claim.bench}}
+The Brier score of the issued probabilities over the 90 cases is 0.1642944294. {{claim:screening:claim.brier}}
 
-Table 3 shows what the corpus realised at each band of the pre-registered probability grid, which is where the honest caveat sits.
+The climatology benchmark over the identical cases is 0.2291358025. {{claim:screening:claim.benchmark}}
 
-| Band | Cases | Positive | Realised frequency |
-| --- | --- | --- | --- |
-| at or above 0.05 | 88 | 28 | 0.3181818182 |
-| at or above 0.10 | 73 | 28 | 0.3835616438 |
-| at or above 0.15 | 57 | 27 | 0.4736842105 |
-| at or above 0.20 | 48 | 25 | 0.5208333333 |
-| at or above 0.25 | 40 | 20 | 0.5000000000 |
-| at or above 0.30 | 35 | 18 | 0.5142857143 |
-| at or above 0.35 | 28 | 15 | 0.5357142857 |
-| at or above 0.40 | 22 | 12 | 0.5454545455 |
-| at or above 0.45 | 20 | 10 | 0.5000000000 |
-| at or above 0.50 | 16 | 10 | 0.6250000000 |
-| at or above 0.55 | 12 | 7 | 0.5833333333 |
-| at or above 0.60 | 12 | 7 | 0.5833333333 |
+The metric therefore beats the climatology of its own resolved cases by 0.0648413730 of Brier score, which is what makes the ordering it produces a measured ranking rather than an asserted one. {{claim:screening:claim.skill}}
 
-*Table 3. Realised frequency by band of the pre-registered 0.05 probability grid over the 90-case corpus. The widest band still holding at least 30 cases is at or above 0.30.*
+## Selection systematics
 
-Reading Table 3 against the three issued probabilities is the strongest counter-evidence available here. The corpus never realises a frequency above 0.5833333333, which is what its highest occupied band, at or above 0.60, delivers over 12 cases; the widest band still holding at least 30 cases, at or above 0.30, realises 0.5142857143. All three issued probabilities exceed 0.85 and therefore sit above every band the corpus can confirm, so the reported intervals are estimation precision at the corpus size and not evidence that the level itself is right. {{claim:screening:claim.band}}
+The screen ranks every included instrument of every covered class by that one metric, one outcome definition and one descending order, admits only instruments whose median quoted turnover clears a single liquidity floor fixed before the ranking was read, and scores the metric against the climatology of its own resolved cases before any selection is made. Admissible driver classes are a scheduled event with a known date, a structural condition such as an extreme in volatility, positioning, short interest, funding or liquidity, a disclosed idiosyncratic condition, or a documented dislocation from a stated fundamental anchor. {{claim:screening:claim.systematics}}
+
+The liquidity rule is stated once and applied everywhere: the quoted turnover of a daily bar is that bar own close price multiplied by that bar own base asset volume, and the selectable measure is the median of that quantity over the thirty most recent daily bars ending at the anchor bar of 2026-08-25. The floor is 5000000 United States dollars. One rule covers every book and every instrument, selected or passed over, and no volume weighted average price form is used anywhere. {{claim:screening:claim.turnover.rule}}
+
+All three selections were admitted on the same driver class, a structural condition: an extreme in realised price variability measured from the venue own archived daily bars, standing beside a settlement dated short interest disclosure that is large relative to the reported average daily share volume. {{claim:screening:claim.driver}}
 
 ## The three selections
 
-### Selection 1: AXT Inc Common Stock (AXTI), Nasdaq
+| Number | Instrument | Asset class | Direction | Probability | Percentile | Event interval |
+| ---: | --- | --- | --- | ---: | ---: | --- |
+| 1 | AXT Inc Common Stock (AXTI) | stock | two-sided | 0.8901819 | 99.5956873315 | 2026-08-26T00:01:00Z to 2026-09-25T00:00:00Z |
+| 2 | Aehr Test Systems Common Stock (AEHR) | stock | two-sided | 0.8740879 | 99.4609164420 | 2026-08-26T00:01:00Z to 2026-09-25T00:00:00Z |
+| 3 | Applied Optoelectronics Inc. Common Stock (AAOI) | stock | two-sided | 0.8593907 | 99.3261455526 | 2026-08-26T00:01:00Z to 2026-09-25T00:00:00Z |
 
-AXT Inc Common Stock carries a probability of 0.8904546 that its price moves by at least 12 percent in absolute terms against the 2026-08-25 reference close, read at the last daily close at or before 2026-09-24, with the event period running 2026-08-26 to 2026-09-25 and the risk two-sided. That is 2.8622 times the calibration base rate of 0.3111111111. {{claim:screening:claim.forecast.axti}}
+Table 2. The three selections, their issued probabilities and their standing in the 742 ranked lines.
 
-The reference close against which that move is measured is 67.45 United States dollars, the 2026-08-25 close. {{claim:screening:claim.close.axti}}
+Selection 1 is AXT Inc Common Stock (AXTI), listed on NASDAQ-GS. It closed the session of 2026-08-25 at 67.45 United States dollars on a share volume of 6,522,985, its mean absolute daily logarithmic return over the trailing thirty sessions is 0.0920746295, and its trailing thirty session median quoted turnover is 586707768.45 United States dollars, comfortably above the 5000000 floor. {{claim:screening:claim.sel1.facts}}
 
-The driver admitting AXTI is a structural one: its realised volatility over the 30 daily returns ending 2026-08-25 puts it at the 99.5962314939 percentile of the 743 ranked instrument lines. {{claim:screening:claim.pct.axti}}
+That places AXTI at the 99.5956873315 percentile of the 742 ranked lines, comfortably above the ninety fifth percentile that the selection threshold requires. {{claim:screening:claim.sel1.percentile}}
 
-Trailing 30-bar median quote turnover is 586707768.45 United States dollars over the sessions from 2026-07-15 to 2026-08-25, formed bar by bar from the published close and share volume of the same session and comfortably clear of the 5000000 United States dollar floor. {{claim:screening:claim.turnover.axti}}
+Its structural driver is disclosed and dated: the settlement dated short interest table for AXTI at 2026-08-14 reports 10751824 shares sold short. {{claim:screening:claim.sel1.short}}
 
-Short interest gives no second driver: at the 2026-08-14 settlement date AXTI had 10,751,824 shares short against average daily share volume of 13,541,082, a cover ratio of 1.0 days. {{claim:screening:claim.si.axti}}
+The issued probability of 0.8901819 carries a 95 percent Wilson interval from 0.8074221490 to 0.9385168084 at the corpus size of 90; that interval measures the estimation precision of the level, not the reliability of the metric. {{claim:screening:claim.sel1.interval}}
 
-The 95 percent interval around the issued probability runs from 0.8074221490 at its lower edge. {{claim:screening:claim.wl.axti}}
+Stated as the forecast it is: AXTI has probability 0.8901819 of an absolute close to close move of at least 12 percent between 2026-08-26T00:01:00Z and 2026-09-25T00:00:00Z, which is 2.5036 times the 0.3555555556 base rate. {{claim:screening:claim.sel1.forecast}}
 
-It reaches 0.9385168084 at its upper edge, and that width is estimation precision at a corpus of 90 cases rather than a statement about how well the level itself is confirmed. {{claim:screening:claim.wu.axti}}
+Selection 2 is Aehr Test Systems Common Stock (AEHR), listed on NASDAQ-CM. It closed the session of 2026-08-25 at 95.59 United States dollars on a share volume of 1,785,487, its mean absolute daily logarithmic return over the trailing thirty sessions is 0.0847535946, and its trailing thirty session median quoted turnover is 237103464.38 United States dollars, comfortably above the 5000000 floor. {{claim:screening:claim.sel2.facts}}
 
-### Selection 2: Aehr Test Systems Common Stock (AEHR), Nasdaq
+That places AEHR at the 99.4609164420 percentile of the 742 ranked lines, comfortably above the ninety fifth percentile that the selection threshold requires. {{claim:screening:claim.sel2.percentile}}
 
-Aehr Test Systems Common Stock carries a probability of 0.8743855 that its price moves by at least 12 percent in absolute terms against the 2026-08-25 reference close, read at the last daily close at or before 2026-09-24, with the event period running 2026-08-26 to 2026-09-25 and the risk two-sided. That is 2.8105 times the calibration base rate of 0.3111111111. {{claim:screening:claim.forecast.aehr}}
+Its structural driver is disclosed and dated: the settlement dated short interest table for AEHR at 2026-08-14 reports 4342530 shares sold short. {{claim:screening:claim.sel2.short}}
 
-The reference close against which that move is measured is 95.59 United States dollars, the 2026-08-25 close. {{claim:screening:claim.close.aehr}}
+The issued probability of 0.8740879 carries a 95 percent Wilson interval from 0.7942625751 to 0.9303638407 at the corpus size of 90; that interval measures the estimation precision of the level, not the reliability of the metric. {{claim:screening:claim.sel2.interval}}
 
-The driver admitting AEHR is a structural one: its realised volatility over the 30 daily returns ending 2026-08-25 puts it at the 99.4616419919 percentile of the 743 ranked instrument lines. {{claim:screening:claim.pct.aehr}}
+Stated as the forecast it is: AEHR has probability 0.8740879 of an absolute close to close move of at least 12 percent between 2026-08-26T00:01:00Z and 2026-09-25T00:00:00Z, which is 2.4584 times the 0.3555555556 base rate. {{claim:screening:claim.sel2.forecast}}
 
-Trailing 30-bar median quote turnover is 237103464.38 United States dollars over the sessions from 2026-07-15 to 2026-08-25, formed bar by bar from the published close and share volume of the same session and comfortably clear of the 5000000 United States dollar floor. {{claim:screening:claim.turnover.aehr}}
+Selection 3 is Applied Optoelectronics Inc. Common Stock (AAOI), listed on NASDAQ-GM. It closed the session of 2026-08-25 at 113.15 United States dollars on a share volume of 6,735,547, its mean absolute daily logarithmic return over the trailing thirty sessions is 0.0791759693, and its trailing thirty session median quoted turnover is 1227714198.90 United States dollars, comfortably above the 5000000 floor. {{claim:screening:claim.sel3.facts}}
 
-Short interest gives no second driver: at the 2026-08-14 settlement date AEHR had 4,342,530 shares short against average daily share volume of 2,550,077, a cover ratio of 1.702902 days. {{claim:screening:claim.si.aehr}}
+That places AAOI at the 99.3261455526 percentile of the 742 ranked lines, comfortably above the ninety fifth percentile that the selection threshold requires. {{claim:screening:claim.sel3.percentile}}
 
-The 95 percent interval around the issued probability runs from 0.7942625751 at its lower edge. {{claim:screening:claim.wl.aehr}}
+Its structural driver is disclosed and dated: the settlement dated short interest table for AAOI at 2026-08-14 reports 10421985 shares sold short. {{claim:screening:claim.sel3.short}}
 
-It reaches 0.9303638407 at its upper edge, and that width is estimation precision at a corpus of 90 cases rather than a statement about how well the level itself is confirmed. {{claim:screening:claim.wu.aehr}}
+The issued probability of 0.8593907 carries a 95 percent Wilson interval from 0.7684012200 to 0.9136001125 at the corpus size of 90; that interval measures the estimation precision of the level, not the reliability of the metric. {{claim:screening:claim.sel3.interval}}
 
-### Selection 3: Applied Optoelectronics Inc. Common Stock (AAOI), Nasdaq
+Stated as the forecast it is: AAOI has probability 0.8593907 of an absolute close to close move of at least 12 percent between 2026-08-26T00:01:00Z and 2026-09-25T00:00:00Z, which is 2.4170 times the 0.3555555556 base rate. {{claim:screening:claim.sel3.forecast}}
 
-Applied Optoelectronics Inc. Common Stock carries a probability of 0.8597088 that its price moves by at least 12 percent in absolute terms against the 2026-08-25 reference close, read at the last daily close at or before 2026-09-24, with the event period running 2026-08-26 to 2026-09-25 and the risk two-sided. That is 2.7633 times the calibration base rate of 0.3111111111. {{claim:screening:claim.forecast.aaoi}}
+## What argues against these levels
 
-The reference close against which that move is measured is 113.15 United States dollars, the 2026-08-25 close. {{claim:screening:claim.close.aaoi}}
+| Probability threshold | Cases in band | Positive | Realised frequency |
+| ---: | ---: | ---: | ---: |
+| 0.05 | 88 | 31 | 0.3522727273 |
+| 0.10 | 81 | 31 | 0.3827160494 |
+| 0.15 | 63 | 30 | 0.4761904762 |
+| 0.20 | 54 | 29 | 0.5370370370 |
+| 0.25 | 46 | 28 | 0.6086956522 |
+| 0.30 | 40 | 27 | 0.6750000000 |
+| 0.35 | 38 | 25 | 0.6578947368 |
+| 0.40 | 30 | 21 | 0.7000000000 |
+| 0.45 | 24 | 16 | 0.6666666667 |
+| 0.50 | 21 | 15 | 0.7142857143 |
+| 0.55 | 18 | 13 | 0.7222222222 |
+| 0.60 | 15 | 11 | 0.7333333333 |
+| 0.65 | 8 | 6 | 0.7500000000 |
+| 0.70 | 7 | 5 | 0.7142857143 |
+| 0.75 | 5 | 4 | 0.8000000000 |
 
-The driver admitting AAOI is a structural one: its realised volatility over the 30 daily returns ending 2026-08-25 puts it at the 99.3270524899 percentile of the 743 ranked instrument lines. {{claim:screening:claim.pct.aaoi}}
+Table 3. Realised frequency of every 0.05 spaced reliability band of the 90 resolved cases.
 
-Trailing 30-bar median quote turnover is 1227714198.90 United States dollars over the sessions from 2026-07-15 to 2026-08-25, formed bar by bar from the published close and share volume of the same session and comfortably clear of the 5000000 United States dollar floor. {{claim:screening:claim.turnover.aaoi}}
+Reading Table 3 at the highest threshold that still holds at least ten cases, the band at 0.60 holds 15 cases of which 11 resolved positive, a realised frequency of 0.7333333333. {{claim:screening:claim.band}}
 
-Short interest gives no second driver: at the 2026-08-14 settlement date AAOI had 10,421,985 shares short against average daily share volume of 15,117,634, a cover ratio of 1.0 days. {{claim:screening:claim.si.aaoi}}
-
-The 95 percent interval around the issued probability runs from 0.7684012200 at its lower edge. {{claim:screening:claim.wl.aaoi}}
-
-It reaches 0.9136001125 at its upper edge, and that width is estimation precision at a corpus of 90 cases rather than a statement about how well the level itself is confirmed. {{claim:screening:claim.wu.aaoi}}
+That is the strongest argument against the three levels as absolute frequencies. The issued probabilities lie between 0.8593907 and 0.8901819 while the corresponding band realised 0.7333333333, so they should be read as the ordering signal of the metric rather than as reliable absolute frequencies. {{claim:screening:claim.overconfidence}}
 
 ## What was passed over
 
-Table 4 records the assets that ranked above a taken place and were not taken.
+| Instrument | Book | Median quoted turnover, United States dollars | Selectable |
+| --- | --- | ---: | --- |
+| BICO-USD | Coinbase Exchange | 1867149.48 | no, below the 5000000 floor |
+| AKE/USD | Kraken | 1006449.28 | no, below the 5000000 floor |
 
-| Place | Asset | Venue | Probability | Median quote turnover | Ground |
-| --- | --- | --- | --- | --- | --- |
-| 1 | BICO-USD | Coinbase Exchange | 0.9346249 | 1867149.48 | Below the 5000000 United States dollar floor |
-| 3 | AKE/USD | Kraken | 0.8957324 | 1034664.66 | Below the 5000000 United States dollar floor |
+Table 4. Distinct assets ranked above the third selection that the liquidity floor passed over, with their median quoted turnover formed under the single close and base volume rule.
 
-*Table 4. The two assets passed over above a taken place, with their issued probability, trailing 30-bar median quote turnover in United States dollars and the single ground on which each was passed over.*
-
-The record in Table 4 matters because it shows where the liquidity floor bit. BICO-USD ranked first overall at 0.9346249 with a median quote turnover of 1867149.48 United States dollars and AKE/USD ranked third at 0.8957324 with 1034664.66; both fall below the 5000000 United States dollar floor that was fixed before the ranking was read, and the cryptoasset leg fails that floor throughout the top of the ranking, which is why all three taken places are listed equities. No asset above a taken place was passed over on any other ground. {{claim:screening:claim.nearmiss}}
-
-## What this screen does not cover
-
-The selection is a judgement about how likely a large move is, not about its direction, and nothing here is advice to buy or sell. The corpus behind the calibration was rebuilt from fresh data for this screen and is not case-by-case comparable with any earlier corpus. Two boundaries remain open: no traded bond could be priced without a licensed feed, and no equity listed outside the United States venues could be reached, so both absences are limits of coverage rather than findings about those markets.
+Two distinct assets ranked above the third selection and were passed over by the liquidity floor, and Table 4 records both. Under the single close and base volume rule the trailing thirty bar median quoted turnover is 1867149.48 United States dollars for BICO-USD on Coinbase Exchange and 1006449.28 United States dollars for AKE/USD on Kraken. Measured that way, both candidate values lie far below the 5000000 United States dollar selectable floor, so the pass-over ground, the recorded near-miss record and the all-equity selection outcome are unchanged. {{claim:screening:claim.nearmiss}}

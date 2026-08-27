@@ -1,140 +1,128 @@
-# Aehr Test Systems: a 12 percent move is about one day's amplitude
+# Aehr Test Systems: a two-sided repricing case to 2026-09-24
 
-The expectation for Aehr Test Systems Common Stock (AEHR, NASDAQ-CM) is two-sided: a move of at least 12 percent in absolute terms, up or down, between the 2026-08-25 close of 95.59 United States dollars and the last daily close on or before 2026-09-24, with probability 0.8307111 over the interval from 2026-08-26 to 2026-09-25. The one mechanism that carries the case is the persistence of an unusually wide daily amplitude: over the 30 sessions ending at that close the mean absolute daily logarithmic return was 0.0847535946, so the threshold is roughly a single day's ordinary movement and is reached without any new information arriving. This is a statement about the size of the move, not about its direction. {{claim:analysis-2:claim.forecast}}
+Aehr Test Systems is expected to reprice sharply in one direction or the other rather than drift, and the direction is two-sided: the probability that its closing price changes by at least 12 percent in absolute terms between the 2026-08-25 close of 95.59 United States dollars and its last daily close on or before 2026-09-24 is 0.8307111. {{claim:analysis-2:claim.forecast}}
 
-## The instrument and the reference close
+The mechanism that carries the case is the persistence of a repricing regime already under way rather than a scheduled event: the stock advanced 122.6452599388 percent from its 2026-07-29 close of 65.40 dollars to its 2026-08-17 close of 145.61 dollars, retraced -34.3520362612 percent to 95.59 dollars by 2026-08-25, changed by at least 5 percent on 18 of the 30 sessions in between, and carries a disclosed short position of 4,342,530 shares at 1.702902 published days to cover, so an unwind in either direction clears the 12 percent threshold; the case fires while the realised daily amplitude stays near its current level and is falsified by a window in which no close-to-close change reaches 5 percent. {{claim:analysis-2:claim.mechanism}}
 
-The security is Aehr Test Systems Common Stock, a common stock trading under the ticker AEHR on the NASDAQ-CM venue, and every figure below is quoted in United States dollars. {{claim:analysis-2:claim.identity}}
+The security is Aehr Test Systems Common Stock, ticker AEHR on the listing venue NASDAQ-CM, a common stock quoted in United States dollars, and no International Securities Identification Number is published by the sources retrieved here. {{claim:analysis-2:claim.identity}}
 
-The reference close from which the move is measured is 95.59 United States dollars, the close of the 2026-08-25 session, which is the last session complete at the 2026-08-26T00:00:00Z as-of instant of this analysis. {{claim:analysis-2:claim.anchor}}
+Nothing here is a recommendation to buy or sell, and no price target is stated or implied: the quantity forecast is the absolute size of a move, not its direction.
 
-The daily table retrieved for this analysis already carried a 2026-08-26 session row closing at 91.12 United States dollars. That session postdates the 2026-08-26T00:00:00Z as-of instant, so the series was truncated at 2026-08-25 before any figure was formed and the later close is used nowhere in this analysis. {{claim:analysis-2:claim.session}}
+## Where the price stands
 
-## Why a 12 percent move is a small move here
+The reference level from which the whole case is measured is the AEHR close of 95.59 United States dollars on the 2026-08-25 session. {{claim:analysis-2:claim.anchor}}
 
-Over the 30 sessions from 2026-07-15 to 2026-08-25 the mean absolute daily logarithmic close-to-close return is 0.0847535946, which is the scale of an ordinary day for this security at present. {{claim:analysis-2:claim.volatility}}
+That level sits inside an exceptionally wide month. Over the 31 consecutive sessions 2026-07-14 to 2026-08-25, 18 of the 30 close-to-close changes were at least 5 percent in absolute terms, the highest close was 145.61 dollars on 2026-08-17 and the lowest 65.40 dollars on 2026-07-29, and the largest single-session change was 27.8567735264 percent on 2026-07-21, from 77.36 to 98.91 dollars. Table 1 sets out the closing path of the last twelve of those sessions. {{claim:analysis-2:claim.path}}
 
-In 8 of those 30 sessions, a share of 0.2666666667, the whole 12 percent threshold was covered within one session. Table 1 lists those eight sessions with the closes that bracket them. {{claim:analysis-2:claim.bigdays}}
+Table 1. AEHR daily closing price in United States dollars and share volume, sessions 2026-08-10 to 2026-08-25, as of the 2026-08-25 close.
 
-Table 1. The sessions between 2026-07-15 and 2026-08-25 whose own close-to-close change reached 12 percent in absolute terms, as of 2026-08-25.
-
-| Session | Previous close (USD) | Close (USD) | Change (percent) |
-| --- | --- | --- | --- |
-| 2026-07-15 | 72.01 | 87.79 | 21.91 |
-| 2026-07-21 | 77.36 | 98.91 | 27.86 |
-| 2026-07-24 | 88.51 | 76.32 | -13.77 |
-| 2026-07-30 | 65.40 | 76.87 | 17.54 |
-| 2026-08-03 | 79.98 | 91.71 | 14.67 |
-| 2026-08-04 | 91.71 | 109.89 | 19.82 |
-| 2026-08-18 | 145.61 | 123.25 | -15.36 |
-| 2026-08-19 | 123.25 | 107.96 | -12.41 |
-
-The same window contains a rise of 122.6453 percent, from the 2026-07-29 close of 65.40 United States dollars to the 2026-08-17 close of 145.61 United States dollars. {{claim:analysis-2:claim.rally}}
-
-It then contains a fall of 34.3520 percent, from that 2026-08-17 close of 145.61 United States dollars back to the reference close of 95.59 United States dollars eight sessions later. Table 2 sets out the four landmark closes of the window. {{claim:analysis-2:claim.drawdown}}
-
-Table 2. Landmark daily closes of the 30-session window from 2026-07-15 to 2026-08-25, as of 2026-08-25.
-
-| Session | Close (USD) | Role in the window |
+| Session | Close (USD) | Share volume |
 | --- | --- | --- |
-| 2026-07-15 | 87.79 | first session of the window |
-| 2026-07-29 | 65.40 | lowest close of the window |
-| 2026-08-17 | 145.61 | highest close of the window |
-| 2026-08-25 | 95.59 | reference close |
+| 2026-08-10 | 106.20 | 3,091,333 |
+| 2026-08-11 | 117.18 | 2,528,399 |
+| 2026-08-12 | 129.23 | 3,149,382 |
+| 2026-08-13 | 123.30 | 3,043,379 |
+| 2026-08-14 | 134.06 | 3,314,996 |
+| 2026-08-17 | 145.61 | 2,508,367 |
+| 2026-08-18 | 123.25 | 3,238,191 |
+| 2026-08-19 | 107.96 | 2,974,794 |
+| 2026-08-20 | 105.97 | 1,851,107 |
+| 2026-08-21 | 101.73 | 1,934,757 |
+| 2026-08-24 | 96.43 | 1,810,801 |
+| 2026-08-25 | 95.59 | 1,785,487 |
 
-The mechanism is therefore not a story about a catalyst. It is the persistence of realised volatility: while daily amplitude stays near 0.0847535946, the 12 percent threshold is reached by the ordinary continuation of the same trading, and a single session of the kind that occurred eight times in the reference window is enough on its own. {{claim:analysis-2:claim.mechanism}}
+Read from the low to the high of that window, the stock changed by 122.6452599388 percent, more than doubling from 65.40 to 145.61 dollars in fourteen sessions. {{claim:analysis-2:claim.runup}}
 
-## What could fire it, and what is not due
+Read from that high to the anchor close, it changed by -34.3520362612 percent, a fall of 34.35 percent from 145.61 to 95.59 dollars in six sessions. {{claim:analysis-2:claim.drawdown}}
 
-No scheduled results announcement is due inside the interval. The five announcements preceding 2026-07-14 were filed on 2026-04-07, 2026-01-08, 2025-10-06, 2025-07-08 and 2025-04-08, and the announcement following the quarter that ends in late August has fallen in the first half of October in each observed year, which is after 2026-09-25. The case therefore does not rest on an event. {{claim:analysis-2:claim.nextresults}}
+Averaged over the 30 daily returns ending 2026-08-25, the absolute daily logarithmic close-to-close return is 0.0847535946, that is 8.4753594583 percent per session. {{claim:analysis-2:claim.vol}}
 
-What has already been disclosed arrived in a cluster: the most recent results announcement of any quarter was filed on 2026-07-14 and the annual report for the year ended 2026-05-29 was filed on 2026-07-27. Table 3 lists the filings that bracket the reference window. {{claim:analysis-2:claim.releases}}
+Positioning corroborates the amplitude rather than the direction: AEHR carried 4,342,530 shares sold short at the 2026-08-14 settlement date against a reported average daily share volume of 2,550,077 shares, a ratio of 1.7029, with published days to cover of 1.702902 for that settlement date. {{claim:analysis-2:claim.si}}
 
-Table 3. Disclosure filings of Aehr Test Systems that bracket the 30-session reference window, read from the public filing index for Central Index Key 0001040470, as of 2026-08-26T00:00:00Z.
+## How the candidate was selected
 
-| Filed | Form | Period or subject |
-| --- | --- | --- |
-| 2026-07-14 | 8-K, items 2.02 and 9.01 | results of operations and financial condition |
-| 2026-07-27 | 10-K | annual report for the year ended 2026-05-29 |
-| 2026-07-27 | S-3ASR | automatic shelf registration statement |
+The candidate was reached by a systematic screen and not by hand: a catalogue of United States dollar quoted crypto pairs on three venues together with the 7109 Nasdaq-listed common-stock lines of the screener download was ranked in descending order on one metric, the natural logarithm of the mean absolute daily logarithmic close-to-close return over the 30 returns ending 2026-08-25; a candidate had to carry 200 daily buckets ending at that bucket, a trailing 30-bucket median quote turnover of at least 5000000 United States dollars, a standing at or above the 95th percentile of the ranked lines and an issued probability of at least twice the calibration base rate, and had to be admitted on a citable driver, AEHR being admitted on a structural condition and its issued probability of 0.8307111 standing at 2.9906 times the 0.2777777778 calibration base rate. {{claim:analysis-2:claim.selection}}
 
-An automatic shelf registration statement was filed on 2026-07-27, the same day as the annual report, so a registered offering can be brought without a further effectiveness step; the filing index discloses no offering under it, and none is assumed here. {{claim:analysis-2:claim.shelf}}
+## The method the probability comes from
 
-Insider activity over the same stretch is dense: between 2026-07-14 and 2026-08-18 the index records 47 filings, of which 27 are statements of changes in beneficial ownership and 14 are notices of proposed sale. {{claim:analysis-2:claim.insider}}
+The probability is issued by a two-parameter logistic in that same volatility metric, fitted once on an independently drawn panel of listed common stocks and then frozen. The panel is drawn from the screener download, of whose 7109 listed common-stock lines 6712 carry a symbol field that is a plain one-to-five-letter ticker and 2242 of those a published market capitalisation of at least 2000000000 United States dollars. {{claim:analysis-2:claim.population}}
 
-Positioning is disclosed only with a lag: at the 2026-08-14 settlement date, twelve days before the as-of instant, 4,342,530 shares were sold short against a reported average daily share volume of 2,550,077 shares, and the disclosure publishes days to cover of 1.702902. That is a real short position but not a crowded one, and it is not a current reading. {{claim:analysis-2:claim.si}}
+From those 2242 lines, sorted ascending by symbol, every 74th line is taken beginning at the first, which yields 31 lines; three of them fail a 400-bar floor over the retrieval window 2023-06-01 to 2026-08-26 and are dropped, BXDC with 72 daily bars, MCHB with 248 and PS with 83, and one further line is excluded on security type, YMM, Full Truck Alliance Co. Ltd. American Depositary Shares (each representing 20 Class A Ordinary Shares), which carries 812 daily bars and clears the floor but is the only drawn line whose published security description states a depositary ratio over an underlying ordinary share, while the two American Depositary Shares lines whose descriptions state no such ratio, SONY and TAL, are retained, leaving the executed panel of 27 instruments set out in Table 2. {{claim:analysis-2:claim.panel}}
 
-The reported business is smaller than the price action suggests: revenue from contracts with customers was 50001000 United States dollars for the year ended 2026-05-29 against 58968000 United States dollars for the year ended 2025-05-30. {{claim:analysis-2:claim.revenue}}
+Table 2. The panel draw, from the screener download to the executed 27-instrument panel, as of the 2026-08-26 retrieval.
 
-That is a fall of 15.2066 percent year on year, which matters here only as context: a security whose reported revenue is contracting while its price traded from 65.40 to 145.61 and back to 95.59 inside six weeks is being priced on expectations that are themselves volatile. {{claim:analysis-2:claim.revchange}}
-
-The conditions under which the mechanism fires are therefore standing rather than scheduled: wide daily amplitude, a disclosed short position that must be maintained or covered, an effective shelf registration that leaves supply available, and dense insider filing activity. None of these needs a calendar event, and none is due inside the interval. {{claim:analysis-2:claim.conditions}}
-
-## How this candidate was selected
-
-The candidate was not picked by hand. It comes from a screen that ranked 744 instrument lines drawn from a 9685-line catalogue of United States dollar quoted crypto pairs on three venues and Nasdaq-listed common stocks, which collapses to 703 distinct underlying assets. {{claim:analysis-2:claim.population}}
-
-The ranking metric is the natural logarithm of the mean absolute daily logarithmic close-to-close return over the 30 daily buckets ending 2026-08-25, and the probability is issued by a two-parameter logistic in that one metric, fitted for this analysis on 11104 resolved cases with feature dates between 2023-09-01 and 2025-04-30 drawn from an independently selected 27-instrument panel of Nasdaq-listed common stocks, held fixed thereafter and clipped to the interval 0.01 to 0.95. The metric is carried from that screen unchanged; the probability is not carried but issued by this refitted model and then tested against this security own record. {{claim:analysis-2:claim.method}}
-
-On that metric this security stands at the 99.4623655914 percentile of the 744 ranked lines, which is line 740 of 744. {{claim:analysis-2:claim.percentile}}
-
-It is selectable on liquidity by a wide margin: the median quote turnover of the same 30 sessions is 237103464.38 United States dollars, formed as the mean of the two central sessions by turnover, 2026-08-03 at 218063727.63 dollars and 2026-07-22 at 256143201.12 dollars, against a floor of 5000000 dollars fixed before the ranking was read. {{claim:analysis-2:claim.turnover}}
-
-The driver class that admitted it is a structural condition rather than a scheduled event: an extreme in realised volatility standing at or above the 99th percentile of the ranked lines, corroborated by the settlement-dated short interest disclosure for 2026-08-14. {{claim:analysis-2:claim.driver}}
-
-The rules the candidate had to clear were fixed in advance: at or above the 95th percentile of the ranked lines, a probability of at least twice the calibration base rate, a trailing median quote turnover of at least 5000000 United States dollars, and a citable driver. A reader can check each of those against the figures above without holding anything else. {{claim:analysis-2:claim.rules}}
-
-## What the probability is worth
-
-The model that issues this probability was scored out of sample on 108 resolved panel cases that all resolved between 2025-07-01 and 2026-08-26, of which 17 realised a 12 percent absolute move. Its mean squared error over those cases is 0.1206792012 against a climatology score of 0.1326303155, a margin of 0.0119511143 in its favour, and both numbers were recomputed from exactly those 108 cases before either was used. Table 4 states the calibration result in full. {{claim:analysis-2:claim.calibration}}
-
-Table 4. Calibration of the frozen probability model over the 108 resolved panel cases of the window from 2025-07-01 to 2026-08-26, as of 2026-08-26T00:00:00Z.
-
-| Quantity | Value |
+| Step | Lines |
 | --- | --- |
-| Resolved cases scored | 108 |
-| Cases realising the outcome | 17 |
-| Calibration base rate | 0.1574074074 |
-| Brier score of the issued probabilities | 0.1206792012 |
-| Climatology benchmark over the same cases | 0.1326303155 |
-| Margin in favour of the model | 0.0119511143 |
+| Screener listed common-stock rows | 7109 |
+| Plain one-to-five-letter symbol | 6712 |
+| Market capitalisation at least 2000000000 USD | 2242 |
+| Every 74th line from the first | 31 |
+| Dropped on the 400-bar floor: BXDC 72 bars, MCHB 248, PS 83 | 3 |
+| Excluded on security type: YMM, 812 bars | 1 |
+| Executed panel | 27 |
 
-The base rate against which the probability is judged is the outcome mean of those same 108 cases, 17 divided by 108, which is 0.1574074074. The benchmark is the corpus own climatology and cannot be set to flatter the model. {{claim:analysis-2:claim.baserate}}
+Each panel series is truncated at the 2026-08-25 anchor bucket before any figure is formed, and the 27 series together yield 20331 resolved cases with feature sessions running from 2023-07-17 to 2026-07-24. {{claim:analysis-2:claim.cases}}
 
-At 0.8307111 the issued probability is 5.2775 times that 0.1574074074 base rate, comfortably above the required minimum of twice the base rate. {{claim:analysis-2:claim.lift}}
+Restricted to feature sessions in the half-open fit window 2023-09-01 to 2025-05-01, the panel yields 11104 resolved cases of which 2832 realised the outcome, and the logistic fitted once on exactly those cases has intercept 5.7511558362 and slope 1.6857651056, held fixed thereafter. {{claim:analysis-2:claim.fit}}
 
-The sampling uncertainty around the figure is wide: at the corpus size of 108 cases, the 95 percent Wilson interval around 0.8307111 runs from 0.7518731494 to 0.8918952770. {{claim:analysis-2:claim.band}}
+The realised-outcome share of those 11104 fit cases is 0.2550432277. {{claim:analysis-2:claim.outcomeshare}}
 
-## Testing the probability against this instrument's own record
+## What the calibration shows
 
-The probability can be checked against this security's own record. Applying the same outcome definition to its archived daily series alone yields 571 resolved cases, each a session with 31 preceding closes whose 30 calendar day forward window ends on or before 2026-08-25, and 379 of them realised a 12 percent absolute move. {{claim:analysis-2:claim.ownhistory}}
+The frozen model was then scored out of sample on 108 resolved cases, four per panel instrument on an instrument-staggered grid, every one of them resolving inside the half-open window 2025-05-01 to 2026-08-26; 30 of the 108 realised the outcome, the mean squared error of the issued probabilities is 0.1485578566 and the climatology score of the corpus outcome mean over the same cases is 0.2006172840, so the model beats its own climatology by 0.0520594274. Table 3 collects these figures. {{claim:analysis-2:claim.calibration}}
 
-Unconditionally, that is a realised frequency of 0.6637478109, far above the 0.1574074074 base rate of the mixed calibration corpus, which is the first sign that this security is not an ordinary member of that corpus. {{claim:analysis-2:claim.uncond}}
+The calibration base rate, being the outcome mean of those 108 cases, is 0.2777777778. {{claim:analysis-2:claim.baserate}}
 
-Restricting to cases that resemble the present one, 65 of the 571 carry a volatility reading within 0.25 natural logarithmic units of the 2026-08-25 reading, the earliest dated 2025-08-29 and the latest 2026-07-24, and 51 of those 65 realised the move. {{claim:analysis-2:claim.bandcases}}
+Table 3. Fit and calibration figures, as of the 2026-08-26 as-of instant. The outcome is one when the absolute close-to-close change from the feature close to the last daily close within 30 calendar days reaches 12 percent.
 
-That is a realised frequency of 0.7846153846 in comparable conditions. Table 5 sets the two own-record frequencies beside the issued probability. {{claim:analysis-2:claim.bandfreq}}
+| Figure | Value |
+| --- | --- |
+| Fit cases | 11104 |
+| Fit cases realising the outcome | 2832 |
+| Fit outcome share | 0.2550432277 |
+| Logistic intercept | 5.7511558362 |
+| Logistic slope | 1.6857651056 |
+| Scored calibration cases | 108 |
+| Calibration cases realising the outcome | 30 |
+| Calibration base rate | 0.2777777778 |
+| Brier score | 0.1485578566 |
+| Climatology benchmark | 0.2006172840 |
+| Issued probability for AEHR | 0.8307111 |
+| Multiple of the base rate | 2.9906 |
 
-Table 5. Realised outcome frequencies of Aehr Test Systems Common Stock under the same outcome definition, against the issued probability, as of 2026-08-25.
+## Where the probability is thin
 
-| Reading | Cases | Realising the move | Frequency |
-| --- | --- | --- | --- |
-| All resolved cases | 571 | 379 | 0.6637478109 |
-| Comparable volatility, within 0.25 log units | 65 | 51 | 0.7846153846 |
-| Issued probability for the interval | - | - | 0.8307111 |
+The reading the probability is issued at is outside anything the instrument itself has resolved: AEHR's own retrieved history over 2023-06-01 to 2026-08-25 yields 759 resolved cases whose highest feature reading is -2.5351374795, below the anchor reading of -2.4680071197. {{claim:analysis-2:claim.extreme}}
 
-The 95 percent Wilson interval around that 0.7846153846 frequency runs from 0.6703343966 to 0.8671324236. {{claim:analysis-2:claim.bandinterval}}
+The nearest thing to a precedent is a neighbourhood of comparable readings, being those resolved cases whose mean absolute daily logarithmic return is at least exp(-0.25), some 77.88 percent, of the anchor reading: 65 of the 759 cases qualify and 51 of them realised an absolute close-to-close change of at least 12 percent within 30 calendar days, as Table 4 records. {{claim:analysis-2:claim.neighbourhood}}
 
-There is a further complication that cuts both ways. No case in that 571-case history carries a volatility reading as high as the reading at the 2026-08-25 session, so the present condition is more extreme than anything for which this security has a resolved outcome. {{claim:analysis-2:claim.extreme}}
+That gives a realised comparable-volatility frequency of 0.7846153846. {{claim:analysis-2:claim.freq}}
 
-The issued 0.8307111 therefore sits above the 0.7846153846 realised in comparable conditions and above the 0.8671324236 upper bound of the interval around it. The probability is an extrapolation beyond this security's own resolved record, not a reading taken from it, and that is the strongest argument against the figure as stated. It is carried unchanged because the condition that would justify a higher figure, an amplitude above every resolved precedent, is the condition actually observed. {{claim:analysis-2:claim.extrapolation}}
+The 95 percent Wilson interval around that frequency has a lower bound of 0.6703343966. {{claim:analysis-2:claim.wlo}}
 
-## What would prove this wrong
+Its upper bound is 0.8671324236. {{claim:analysis-2:claim.whi}}
 
-The expectation says nothing about direction. The metric behind it is a realised-volatility reading, and the outcome is symmetric in the sign of the move: a fall of 12 percent satisfies it exactly as a rise of 12 percent does. Nothing here suggests the price is more likely to end higher than lower. {{claim:analysis-2:claim.directionless}}
+Table 4. The comparable-volatility neighbourhood of AEHR's own resolved history, feature sessions 2025-08-29 to 2026-07-24, as of the 2026-08-25 anchor session.
 
-The falsifier is exact. If the last daily close on or before 2026-09-24 sits within 12 percent of 95.59 United States dollars in either direction, the call is wrong. The leading sign that it is going wrong is a run of sessions whose absolute close-to-close changes fall well below the 0.0847535946 mean of the reference window, because the whole case rests on that amplitude persisting. {{claim:analysis-2:claim.falsifier}}
+| Figure | Value |
+| --- | --- |
+| Resolved cases in own history | 759 |
+| Highest own feature reading | -2.5351374795 |
+| Anchor feature reading | -2.4680071197 |
+| Cases in the comparable neighbourhood | 65 |
+| Of those, realising a 12 percent move | 51 |
+| Realised frequency | 0.7846153846 |
+| Wilson lower bound at 95 percent | 0.6703343966 |
+| Wilson upper bound at 95 percent | 0.8671324236 |
+
+The issued probability of 0.8307111 exceeds the realised comparable-volatility frequency of 0.7846153846 but lies below the 0.8671324236 upper bound of the 95 percent Wilson interval around that frequency and above its 0.6703343966 lower bound, so it is contained in that interval; it nonetheless remains an extrapolation, because no resolved case in the instrument's own history stands at or above the anchor feature reading of -2.4680071197. {{claim:analysis-2:claim.extrapolation}}
+
+Four things stand against the case: the published days to cover of 1.702902 is not a large disclosed position relative to the reported average daily share volume of 2,550,077 shares, the metric reads realised volatility and carries no view on direction, the issued probability of 0.8307111 stands well above both the 0.2777777778 calibration base rate and the realised comparable-volatility frequency of 0.7846153846, and there is no resolved precedent at the anchor reading. {{claim:analysis-2:claim.counter}}
 
 ## What it means
 
-Three findings carry the case. The 12 percent threshold is about one day's amplitude at a mean absolute daily return of 0.0847535946; this security's own record realises that threshold in 51 of 65 comparable-volatility cases, a frequency of 0.7846153846; and no scheduled results announcement falls inside the interval, so nothing needs to happen for the threshold to be reached. What would change the verdict is a contraction of daily amplitude toward the levels that prevailed before 2026-07-15. The single observable to watch next is the realised absolute daily close-to-close change, session by session. {{claim:analysis-2:claim.verdict}}
+Three findings carry the case. The realised daily amplitude of 8.4753594583 percent per session over the 30 returns ending 2026-08-25 is the whole of the signal, and it is a two-sided one. The comparable-volatility neighbourhood of the instrument's own history realised a 12 percent move in 51 of 65 cases, which supports the size of the expectation without supporting its direction. And the frozen model beats its own climatology on 108 out-of-sample cases, 0.1485578566 against 0.2006172840, which is what licenses issuing a probability at all rather than a description.
+
+What would change the verdict is a collapse in realised amplitude: if the daily absolute logarithmic return over the trailing 30 sessions falls back towards the -2.5351374795 reading that bounds the instrument's own resolved history, the feature moves back inside the range where the model interpolates and the issued probability falls with it. A single quiet week is not enough; a full window without a 5 percent session would refute the mechanism outright.
+
+The single observable to watch next is the trailing 30-session mean absolute daily logarithmic close-to-close return, read at each close against its 0.0847535946 value at 2026-08-25.

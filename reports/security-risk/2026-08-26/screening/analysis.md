@@ -1,168 +1,208 @@
-# Security-risk screening - 2026-08-26
+# Security screening for 26 August 2026: three securities with an unusually large repricing probability
 
-## Verdict
+Three securities came out of this screen: Biconomy quoted against the United States dollar on Coinbase Exchange first, AXT Inc second and Aehr Test Systems third. Each is at or above the 95th percentile of the screened population on one probability measure, each clears a minimum lift of 2.0 over the calibration base rate, and each rests on a driver that can be cited to a venue or exchange record rather than to a view. {{claim:screening:claim.ranking}}
 
-The screen selects three crypto assets - APR-USD in slot 1, HFT-USD in slot 2 and BICO-USD in slot 3 - and issues each a two-sided repricing probability of 0.186047 over the event window 2026-08-28T00:00:00Z to 2026-09-02T00:00:00Z, where a strong repricing means an absolute move of at least 15 percent of the reference close at any of the five daily closes in that window. That probability carries a 95 percent Wilson interval of 0.097418 to 0.326170 against a calibration base rate of 0.055851, a lift of 3.3311. {{claim:screening:claim.summary}}
+This is a statement about the size of the move, not its direction, and it is not a recommendation to buy or sell anything.
 
-Table 1 sets out the three slot assignments with their metric, percentile and issued probability.
+## What was screened
 
-| Slot | Instrument | Asset class | Direction | Event window | sigma30 | Percentile | Probability |
-| ---: | --- | --- | --- | --- | ---: | ---: | ---: |
-| 1 | APR (APR-USD) on Coinbase Exchange | crypto | two-sided | 2026-08-28T00:00:00Z to 2026-09-02T00:00:00Z | 0.299275 | 99.470899 | 0.186047 |
-| 2 | Hashflow (HFT-USD) on Coinbase Exchange | crypto | two-sided | 2026-08-28T00:00:00Z to 2026-09-02T00:00:00Z | 0.216214 | 98.941799 | 0.186047 |
-| 3 | Biconomy (BICO-USD) on Coinbase Exchange | crypto | two-sided | 2026-08-28T00:00:00Z to 2026-09-02T00:00:00Z | 0.162257 | 98.412698 | 0.186047 |
+The screened population at the selection instant of 2026-08-26T22:00:00Z is 704 separately quoted instruments: 633 equities admitted to trading on the Nasdaq Stock Market, the New York Stock Exchange and NYSE American whose issuers are domiciled in 27 jurisdictions, and 71 United States dollar crypto pairs, 40 on Coinbase Exchange, 23 on Kraken and 8 on Bitstamp. {{claim:screening:claim.population}}
 
-Table 1. Slot assignments at the selection instant 2026-08-26T23:59:59Z. The event window is identical for all three slots and the issued probability is the same reliability-band frequency in each case.
+Every one of those instruments was enumerated from a venue's own published listing and priced from that venue's own daily bar record; no aggregator print is used as an anchor anywhere in this screen. {{claim:screening:claim.venues}}
 
-Slot 1 is APR-USD at sigma30 0.299275 and percentile 99.470899, slot 2 is HFT-USD at sigma30 0.216214 and percentile 98.941799, and slot 3 is BICO-USD at sigma30 0.162257 and percentile 98.412698; all three are crypto assets quoted in USD and all three carry a two-sided direction over the event window 2026-08-28T00:00:00Z to 2026-09-02T00:00:00Z. {{claim:screening:claim.f.slots}}
+An equity entered the population if the exchange's own screener showed a market capitalisation of at least 2 billion United States dollars and a session turnover of at least 150 million dollars; a crypto pair entered if the venue's own 24-hour statistics showed turnover of at least 2 million dollars, and a crypto pair had to clear 5 million dollars to be selectable. Every instrument also had to carry at least 31 consecutive daily bars ending on the reference date of 25 August 2026 and at least 70 bars in total.
 
-## Population and universe
+The complete instrument manifest follows. Each name resolves through its venue's own per-instrument daily bar endpoint: `https://api.nasdaq.com/api/quote/<SYMBOL>/historical?assetclass=stocks`, `https://api.exchange.coinbase.com/products/<PRODUCT>/candles?granularity=86400`, `https://api.kraken.com/0/public/OHLC?pair=<PAIR>&interval=1440` and `https://www.bitstamp.net/api/v2/ohlc/<PAIR>/?step=86400&limit=1000`.
 
-The screened population is 189 ranked instruments across three asset classes. The crypto leg starts from 836 Coinbase Exchange products, of which 392 are USD-quoted, online and unrestricted, 387 remain after removing five USD-pegged, wrapped or liquid-staked ids, 339 hold all 200 consecutive daily buckets ending at the anchor bucket and 81 also clear a trailing 30-bucket median turnover of 250000 USD. The equity leg is the 102-member Nasdaq-100 listing effective Aug 26, 2026, of which 100 hold at least 200 daily sessions ending at the anchor session. The bond leg is the eight nominal tenors of the Daily Treasury Par Yield Curve Rates. {{claim:screening:claim.population}}
+```
+Nasdaq/NYSE (633): A, AA, AAL, AAOI, AAPL, ABBV, ABNB, ABT, ACN, ADBE, ADI, ADM, ADP, ADSK, AEHR, AEM, AEP, AES, AFL, AFRM, AIG, AJG, AKAM, ALAB, ALB, ALL, ALLE, ALNY, AMAT, AMD, AME, AMGN, AMKR, AMP, AMT, AMZN, ANET, ANF, AON, APA, APD, APGE, APH, APLD, APO, APP, APTV, ARES, ARGX, ARM, AS, ASML, ASTS, ATI, AU, AVGO, AWK, AXON, AXP, AXTI, AZN, AZO, B, BA, BABA, BAC, BBWI, BBY, BDX, BE, BG, BHP, BHVN, BJ, BKNG, BKR, BLK, BMNR, BMO, BMY, BNS, BNY, BOX, BP, BR, BROS, BSX, BTI, BTSG, BURL, BWXT, BX, BZ, C, CACI, CAH, CAKE, CARR, CASY, CAT, CB, CBOE, CBRS, CCJ, CCL, CDE, CDNS, CDW, CEG, CELH, CF, CG, CHD, CHRW, CHTR, CHWY, CHYM, CI, CIEN, CIFR, CL, CLS, CLSK, CLX, CM, CMCSA, CME, CMG, CMI, CMS, CNC, CNP, CNQ, COF, COHR, COIN, COP, COR, COST, CP, CPAY, CPRT, CRCL, CRDO, CRH, CRL, CRM, CRS, CRWD, CRWV, CSCO, CSGP, CSX, CTAS, CTSH, CTVA, CVE, CVNA, CVS, CVX, CW, D, DAL, DASH, DDOG, DE, DECK, DELL, DEO, DG, DGX, DHI, DHR, DINO, DIS, DKNG, DKS, DLR, DLTR, DOCU, DOV, DOW, DPZ, DT, DTE, DTM, DUK, DVN, DXCM, DY, EAT, EBAY, ECHO, ECL, ED, EHC, EIX, EL, ELF, ELV, EME, EMR, ENB, ENPH, ENTG, EOG, EQH, EQIX, EQT, EQX, ERIC, ESS, ET, ETN, ETSY, EW, EXC, EXE, EXPE, F, FANG, FAST, FCFS, FCX, FDS, FDX, FE, FERG, FFIV, FICO, FIG, FIGR, FIS, FISV, FITB, FIVE, FIX, FLEX, FLUT, FN, FNV, FORM, FOXA, FSLR, FTAI, FTNT, FUTU, FWONK, GAP, GD, GDDY, GE, GEN, GEV, GFI, GFS, GGG, GH, GILD, GIS, GLW, GM, GOOG, GOOGL, GPC, GPN, GRMN, GS, GWRE, GWW, HAL, HALO, HBAN, HCA, HD, HDB, HEI, HIG, HIMS, HL, HLT, HNGE, HON, HOOD, HPE, HPQ, HRL, HST, HUBB, HUBS, HUM, HUT, HWM, IBKR, IBM, IBN, ICE, IDXX, ILMN, INSM, INTC, INTU, IONQ, IQV, IR, IREN, IRM, ISRG, IT, ITUB, ITW, JAZZ, JBL, JCI, JNJ, JPM, KDP, KEYS, KGC, KHC, KKR, KLAC, KMB, KMI, KO, KR, KSS, KVUE, LECO, LEU, LH, LHX, LII, LIN, LITE, LLY, LMT, LNG, LOW, LPLA, LRCX, LSCC, LULU, LUV, LVS, LYB, LYFT, LYV, MA, MAIR, MAR, MARA, MCD, MCHP, MCK, MCO, MDB, MDGL, MDLN, MDLZ, MDT, MELI, MET, META, MKC, MKSI, MLM, MMM, MNST, MO, MOD, MOS, MP, MPC, MPWR, MRK, MRNA, MRSH, MRVL, MS, MSCI, MSFT, MSI, MSTR, MTSI, MTZ, MU, NBIS, NBIX, NCLH, NDAQ, NEE, NEM, NET, NFLX, NI, NKE, NOC, NOK, NOW, NRG, NSC, NTAP, NTNX, NTR, NTRA, NTRS, NU, NUE, NVDA, NVO, NVR, NVS, NVT, NVTS, NXPI, O, ODFL, OKE, OKLO, OKTA, OMC, ON, ONDS, ONON, ONTO, ORCL, ORLY, OWL, OXY, P, PAAS, PANW, PATH, PBF, PBR, PCAR, PCG, PCOR, PDD, PEN, PEP, PFE, PFGC, PG, PGR, PH, PINS, PLD, PLTR, PLUG, PM, PNC, PNR, PODD, PPL, PR, PRAX, PRU, PSA, PSX, PTC, PURR, PWR, PYPL, Q, QBTS, QCOM, RACE, RBA, RBLX, RBRK, RCL, RDDT, REGN, RF, RGLD, RGTI, RIO, RIOT, RIVN, RJF, RKLB, RKT, RL, RMD, ROIV, ROK, ROKU, ROL, ROP, ROST, RRX, RSG, RTX, RVMD, RY, SAIA, SAN, SANM, SAP, SBUX, SCCO, SCHW, SE, SEDG, SGI, SHEL, SHOP, SHW, SIMO, SJM, SLB, SLF, SMCI, SMMT, SMR, SMTC, SN, SNAP, SNDK, SNOW, SNPS, SO, SOFI, SOUN, SPG, SPGI, SPOT, SRE, STLD, STM, STRL, STT, STX, SU, SUI, SUNB, SW, SWKS, SYF, SYK, SYRE, SYY, T, TD, TDG, TDY, TEAM, TECK, TEL, TEM, TER, TEVA, TFC, TGT, TJX, TLN, TME, TMO, TMUS, TOST, TPR, TRGP, TRU, TRV, TSCO, TSEM, TSLA, TSM, TT, TTD, TTMI, TTWO, TWLO, TWST, TXG, TXN, TYL, U, UAL, UBER, UL, ULTA, UNH, UNP, UPS, URBN, URI, USAR, USB, V, VALE, VEEV, VG, VICI, VIK, VLO, VMC, VMRK, VRSN, VRT, VRTX, VSH, VST, VTR, VZ, W, WAB, WAT, WBD, WDAY, WDC, WEC, WELL, WFC, WM, WMB, WMT, WPM, WSM, WST, WULF, WWD, XEL, XOM, XYL, XYZ, YUM, ZBRA, ZM, ZS, ZTS
 
-The anchor bucket is 2026-08-25, the last daily bucket complete in all three legs at the selection instant 2026-08-26T23:59:59Z; the crypto leg binds it because its 2026-08-26 bucket does not complete until 2026-08-27T00:00:00Z. The reference close is the close of the 2026-08-27 bucket, which completes at 2026-08-28T00:00:00Z and is therefore not observable at the selection instant. {{claim:screening:claim.anchor}}
+Coinbase (40): AAVE-USD, AERO-USD, AVAX-USD, BCH-USD, BICO-USD, BOBBOB-USD, BTC-USD, DOGE-USD, ENA-USD, ETH-USD, FARTCOIN-USD, FET-USD, FIL-USD, HBAR-USD, HYPE-USD, LIGHTER-USD, LINK-USD, LTC-USD, MDT-USD, MON-USD, NEAR-USD, ONDO-USD, PENGU-USD, PEPE-USD, POL-USD, PUMP-USD, SOL-USD, STX-USD, SUI-USD, TAO-USD, TRUMP-USD, UNI-USD, USDS-USD, USDT-USD, VVV-USD, WLD-USD, XLM-USD, XRP-USD, ZEC-USD, ZRO-USD
 
-## Method
+Kraken (23): ADAUSD, AKEUSD, BTRUSD, ENAUSD, ETHUSD, EURUSD, FARTCOINUSD, GBPUSD, HYPEUSD, LINKUSD, PENGUUSD, PUMPUSD, SOLUSD, SPXUSD, SUIUSD, TAOUSD, USDCUSD, USDTUSD, XBTUSD, XDGUSD, XMRUSD, XRPUSD, ZECUSD
 
-Every instrument is ranked by sigma30, the Bessel-corrected sample standard deviation of its 30 most recent daily logarithmic closing returns ending at the anchor bucket 2026-08-25, in one descending sort across all three asset classes; ranks 1, 2 and 3 take slots 1, 2 and 3. A repricing counts as realised when the absolute percentage move of a daily close against the reference close - the close of the bucket completing at 2026-08-28T00:00:00Z - reaches 15 percent at any of the five daily closes in the event window. {{claim:screening:claim.method}}
+Bitstamp (8): btcusd, dogeusd, ethusd, hypeusd, solusd, usdcusd, usdtusd, xrpusd
 
-The declared calibration corpus holds 376 resolved cases drawn from a 118-instrument panel of 19 crypto pairs, 91 Nasdaq-100 equities and 8 Treasury tenors, each with a history starting on or before 2021-07-15 and at least 1200 observations. Every case resolves inside the calibration window 2021-08-26T00:00:00Z to 2026-08-26T00:00:00Z, the earliest on 2021-08-30 and the latest on 2026-08-21, and 21 of the 376 realised the outcome. {{claim:screening:claim.corpus}}
+```
 
-The Brier score of the declared 376-case corpus is 0.050017. {{claim:screening:claim.q.brier}}
+## How the ranking is made
 
-The benchmark Brier score, the climatology of the declared base rate over the same 376 outcomes, is 0.052732. The method is therefore admitted: 0.050017 beats 0.052732 by 0.002715 on the same 376 outcomes. {{claim:screening:claim.q.bench}}
+The screen ranks by one number: the modelled probability that an instrument's last daily close changes by at least 12 percent in absolute terms over the following 30 calendar days. The model is a two-parameter logistic driven by a single feature, the natural logarithm of the mean absolute daily logarithmic return over the trailing 30 available daily bars, and its parameters were estimated on a training panel whose feature dates all fall before the calibration interval, so nothing in the reported calibration is in sample. {{claim:screening:claim.method}}
 
-The calibration base rate, the outcome mean of the declared 376-case corpus, is 0.055851. {{claim:screening:claim.q.baserate}}
+Stated once and in full: this screen ranks a liquidity-filtered, venue-enumerated population of United States listed equities and dollar-quoted crypto pairs by a single probability, that of a 12 percent or larger absolute move in the last daily close over 30 calendar days; it admits only candidates at or above the 95th percentile of that population whose probability is at least 2.0 times the base rate and which rest on a citable structural, scheduled, disclosed or dislocation driver; it takes the first three such candidates walking the ranking downwards, one per underlying asset; and it reports its accuracy as the Brier score of out-of-sample cases against the climatology of those same cases rather than against any external benchmark. {{claim:screening:claim.systematics}}
 
-The stride sweep behind that corpus is set out in Table 4, and the reliability-band grid that fixes the issued probability is set out in Table 2.
+## Calibration
 
-The observation-grid stride was swept over the pre-registered set 200, 240, 280, 320, 365, 420 and 480 buckets, giving benchmark-minus-Brier margins of +0.010599, +0.010186, +0.007719, +0.003095, +0.002717, +0.002715 and +0.003656. All seven cells are positive, and the pre-registered declaration rule takes the positive cell with the smallest margin, which is stride 420 at 376 cases and a margin of +0.002715. {{claim:screening:claim.f.sweep}}
+The calibration rests on 90 resolved out-of-sample cases, three for each of 30 panel instruments drawn systematically from the same population, each identifying its instrument and feature date and each resolving inside the calibration interval that runs from 1 July 2025 to 26 August 2026. {{claim:screening:claim.corpus}}
 
-| Stride (buckets) | Cases | Brier | Benchmark Brier | Margin |
-| ---: | ---: | ---: | ---: | ---: |
-| 200 | 796 | 0.053722 | 0.064321 | +0.010599 |
-| 240 | 666 | 0.060527 | 0.070713 | +0.010186 |
-| 280 | 577 | 0.055303 | 0.063022 | +0.007719 |
-| 320 | 490 | 0.059716 | 0.062811 | +0.003095 |
-| 365 | 442 | 0.056619 | 0.059335 | +0.002717 |
-| 420 | 376 | 0.050017 | 0.052732 | +0.002715 |
-| 480 | 342 | 0.053977 | 0.057633 | +0.003656 |
+Across those cases the realised move reached 12 percent in 29 of 90, a base rate of 0.3222222. {{claim:screening:claim.baserate}}
 
-Table 4. Observation-grid stride sweep over the pre-registered stride set. The declared cell is stride 420, the positive cell with the smallest margin.
+Scored against those same outcomes the issued probabilities give a Brier score of 0.2083306. {{claim:screening:claim.brier}}
 
-## The issued probability
+The climatology of the corpus, that is the base rate scored against the same outcomes, gives a benchmark Brier score of 0.2183951, so the model beats its own climatology. {{claim:screening:claim.bench}}
 
-The issued probability is the realised frequency of a reliability band, and the band threshold is taken from a grid of 0.05-spaced values 0.05, 0.10, 0.15, 0.20, 0.25, 0.30, 0.35, 0.40, 0.45, 0.50, 0.55 and 0.60 that was fixed before any score was read: the governing threshold is the highest grid value whose band still holds at least 30 resolved cases. Over the declared 376-case corpus those twelve grid bands hold 126, 68, 43, 28, 18, 14, 11, 6, 2, 1, 1 and 1 cases, so the grid value 0.20 already fails the 30-case floor with 28 cases and every higher grid value fails it as well. The highest eligible grid value is therefore 0.15, whose band holds 43 cases of which 8 realised the outcome. {{claim:screening:claim.f.band}}
+It does not beat it by much, and that is the first thing a reader should hold against the three selections. {{claim:screening:claim.ce.margin}}
 
-| Grid threshold | Cases in band | Realised outcomes | Band frequency | Eligible at the 30-case floor |
-| ---: | ---: | ---: | ---: | --- |
-| 0.05 | 126 | 15 | 0.119048 | yes |
-| 0.10 | 68 | 11 | 0.161765 | yes |
-| 0.15 | 43 | 8 | 0.186047 | yes (governing) |
-| 0.20 | 28 | 7 | 0.250000 | no |
-| 0.25 | 18 | 5 | 0.277778 | no |
-| 0.30 | 14 | 4 | 0.285714 | no |
-| 0.35 | 11 | 3 | 0.272727 | no |
-| 0.40 | 6 | 1 | 0.166667 | no |
-| 0.45 | 2 | 0 | 0.000000 | no |
-| 0.50 | 1 | 0 | 0.000000 | no |
-| 0.55 | 1 | 0 | 0.000000 | no |
-| 0.60 | 1 | 0 | 0.000000 | no |
+The bin the three selections fall into is thinner still: six of the 90 cases were issued a probability of at least 0.70, four of the six resolved to a move of at least 12 percent, and the 95 percent Wilson interval for the realised frequency in that bin runs from 0.2999933 to 0.9032286. {{claim:screening:claim.ce.bin}}
 
-Table 2. The pre-registered 0.05-spaced reliability-band grid over the declared 376-case corpus. Eligibility is the 30-case floor; the governing threshold is the highest eligible grid value, 0.15.
+The interval reported alongside each probability is a narrower thing than that bin: it is the 95 percent Wilson interval for a frequency of that magnitude at the corpus sample size, 0.8480614 to 0.9618152 for the first security, 0.7942626 to 0.9303638 for the second and 0.7812607 to 0.9220532 for the third. It measures how precisely a rate like that can be pinned down on 90 cases, not how well the model behaves in that range. {{claim:screening:claim.uncertainty}}
 
-The realised frequency of the governing reliability band, 8 outcomes in 43 cases, is 0.186047. {{claim:screening:claim.q.bandfreq}}
+Table 1 is the complete resolved observation corpus, case by case.
 
-The lower bound of the two-sided 95 percent Wilson interval on the band frequency is 0.097418. {{claim:screening:claim.q.wlo}}
+| # | Instrument | Venue | Feature date | Issued probability | Resolved | Outcome |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | btcusd | Bitstamp | 2025-07-01 | 0.1552 | 2025-07-31 | 0 |
+| 2 | GOOG | Nasdaq/NYSE | 2025-07-02 | 0.1847 | 2025-08-01 | 0 |
+| 3 | TOST | Nasdaq/NYSE | 2025-07-03 | 0.2698 | 2025-08-01 | 0 |
+| 4 | ECHO | Nasdaq/NYSE | 2025-07-11 | 0.7585 | 2025-08-08 | 1 |
+| 5 | RSG | Nasdaq/NYSE | 2025-07-14 | 0.0788 | 2025-08-13 | 0 |
+| 6 | CLX | Nasdaq/NYSE | 2025-07-21 | 0.1347 | 2025-08-20 | 0 |
+| 7 | ONDS | Nasdaq/NYSE | 2025-07-21 | 0.7198 | 2025-08-20 | 1 |
+| 8 | ASTS | Nasdaq/NYSE | 2025-07-29 | 0.6244 | 2025-08-28 | 0 |
+| 9 | MCK | Nasdaq/NYSE | 2025-07-30 | 0.0836 | 2025-08-29 | 0 |
+| 10 | HPQ | Nasdaq/NYSE | 2025-08-08 | 0.1776 | 2025-09-05 | 1 |
+| 11 | ONDO-USD | Coinbase | 2025-08-07 | 0.5512 | 2025-09-06 | 0 |
+| 12 | UNH | Nasdaq/NYSE | 2025-08-11 | 0.3722 | 2025-09-10 | 1 |
+| 13 | ETSY | Nasdaq/NYSE | 2025-08-18 | 0.4471 | 2025-09-17 | 0 |
+| 14 | SMR | Nasdaq/NYSE | 2025-08-18 | 0.6357 | 2025-09-17 | 0 |
+| 15 | CRS | Nasdaq/NYSE | 2025-08-26 | 0.2738 | 2025-09-25 | 0 |
+| 16 | PH | Nasdaq/NYSE | 2025-08-27 | 0.1637 | 2025-09-26 | 0 |
+| 17 | BKR | Nasdaq/NYSE | 2025-09-04 | 0.1268 | 2025-10-03 | 0 |
+| 18 | MRVL | Nasdaq/NYSE | 2025-09-05 | 0.4437 | 2025-10-03 | 1 |
+| 19 | ABT | Nasdaq/NYSE | 2025-09-15 | 0.0963 | 2025-10-15 | 0 |
+| 20 | IT | Nasdaq/NYSE | 2025-09-15 | 0.4692 | 2025-10-15 | 0 |
+| 21 | VZ | Nasdaq/NYSE | 2025-09-15 | 0.0670 | 2025-10-15 | 0 |
+| 22 | FN | Nasdaq/NYSE | 2025-09-23 | 0.5099 | 2025-10-23 | 0 |
+| 23 | SW | Nasdaq/NYSE | 2025-09-24 | 0.2059 | 2025-10-24 | 0 |
+| 24 | DG | Nasdaq/NYSE | 2025-10-02 | 0.1785 | 2025-10-31 | 0 |
+| 25 | RBLX | Nasdaq/NYSE | 2025-10-03 | 0.3377 | 2025-10-31 | 0 |
+| 26 | CASY | Nasdaq/NYSE | 2025-10-13 | 0.1307 | 2025-11-12 | 0 |
+| 27 | NSC | Nasdaq/NYSE | 2025-10-13 | 0.0607 | 2025-11-12 | 0 |
+| 28 | AMD | Nasdaq/NYSE | 2025-10-20 | 0.4795 | 2025-11-19 | 0 |
+| 29 | LHX | Nasdaq/NYSE | 2025-10-21 | 0.1830 | 2025-11-20 | 0 |
+| 30 | ZBRA | Nasdaq/NYSE | 2025-10-22 | 0.2760 | 2025-11-21 | 1 |
+| 31 | btcusd | Bitstamp | 2025-11-05 | 0.3078 | 2025-12-05 | 1 |
+| 32 | GOOG | Nasdaq/NYSE | 2025-11-06 | 0.1772 | 2025-12-05 | 1 |
+| 33 | TOST | Nasdaq/NYSE | 2025-11-07 | 0.3837 | 2025-12-05 | 0 |
+| 34 | ECHO | Nasdaq/NYSE | 2025-11-17 | 0.2354 | 2025-12-17 | 1 |
+| 35 | RSG | Nasdaq/NYSE | 2025-11-18 | 0.1206 | 2025-12-18 | 0 |
+| 36 | CLX | Nasdaq/NYSE | 2025-11-25 | 0.1824 | 2025-12-24 | 0 |
+| 37 | ONDS | Nasdaq/NYSE | 2025-11-25 | 0.8509 | 2025-12-24 | 0 |
+| 38 | ASTS | Nasdaq/NYSE | 2025-12-03 | 0.6566 | 2026-01-02 | 1 |
+| 39 | MCK | Nasdaq/NYSE | 2025-12-04 | 0.1673 | 2026-01-02 | 0 |
+| 40 | ONDO-USD | Coinbase | 2025-12-12 | 0.5680 | 2026-01-11 | 1 |
+| 41 | HPQ | Nasdaq/NYSE | 2025-12-15 | 0.3031 | 2026-01-14 | 1 |
+| 42 | UNH | Nasdaq/NYSE | 2025-12-16 | 0.2287 | 2026-01-15 | 0 |
+| 43 | ETSY | Nasdaq/NYSE | 2025-12-23 | 0.3335 | 2026-01-22 | 1 |
+| 44 | SMR | Nasdaq/NYSE | 2025-12-23 | 0.7217 | 2026-01-22 | 1 |
+| 45 | CRS | Nasdaq/NYSE | 2025-12-31 | 0.2320 | 2026-01-30 | 0 |
+| 46 | PH | Nasdaq/NYSE | 2026-01-02 | 0.0897 | 2026-01-30 | 0 |
+| 47 | BKR | Nasdaq/NYSE | 2026-01-09 | 0.1926 | 2026-02-06 | 1 |
+| 48 | MRVL | Nasdaq/NYSE | 2026-01-12 | 0.3878 | 2026-02-11 | 0 |
+| 49 | ABT | Nasdaq/NYSE | 2026-01-20 | 0.0869 | 2026-02-19 | 0 |
+| 50 | IT | Nasdaq/NYSE | 2026-01-20 | 0.1898 | 2026-02-19 | 1 |
+| 51 | VZ | Nasdaq/NYSE | 2026-01-20 | 0.0900 | 2026-02-19 | 1 |
+| 52 | FN | Nasdaq/NYSE | 2026-01-28 | 0.4666 | 2026-02-27 | 0 |
+| 53 | SW | Nasdaq/NYSE | 2026-01-29 | 0.2097 | 2026-02-27 | 0 |
+| 54 | DG | Nasdaq/NYSE | 2026-02-06 | 0.2392 | 2026-03-06 | 0 |
+| 55 | RBLX | Nasdaq/NYSE | 2026-02-09 | 0.5715 | 2026-03-11 | 1 |
+| 56 | CASY | Nasdaq/NYSE | 2026-02-17 | 0.1494 | 2026-03-19 | 0 |
+| 57 | NSC | Nasdaq/NYSE | 2026-02-17 | 0.1296 | 2026-03-19 | 0 |
+| 58 | AMD | Nasdaq/NYSE | 2026-02-24 | 0.5288 | 2026-03-26 | 0 |
+| 59 | LHX | Nasdaq/NYSE | 2026-02-25 | 0.1835 | 2026-03-27 | 0 |
+| 60 | ZBRA | Nasdaq/NYSE | 2026-02-26 | 0.4256 | 2026-03-27 | 1 |
+| 61 | GOOG | Nasdaq/NYSE | 2026-03-13 | 0.1508 | 2026-04-10 | 0 |
+| 62 | btcusd | Bitstamp | 2026-03-12 | 0.3384 | 2026-04-11 | 0 |
+| 63 | TOST | Nasdaq/NYSE | 2026-03-16 | 0.4823 | 2026-04-15 | 0 |
+| 64 | ECHO | Nasdaq/NYSE | 2026-03-24 | 0.3592 | 2026-04-23 | 0 |
+| 65 | RSG | Nasdaq/NYSE | 2026-03-25 | 0.1061 | 2026-04-24 | 0 |
+| 66 | CLX | Nasdaq/NYSE | 2026-04-01 | 0.2183 | 2026-05-01 | 1 |
+| 67 | ONDS | Nasdaq/NYSE | 2026-04-01 | 0.6632 | 2026-05-01 | 1 |
+| 68 | ASTS | Nasdaq/NYSE | 2026-04-09 | 0.7370 | 2026-05-08 | 1 |
+| 69 | MCK | Nasdaq/NYSE | 2026-04-10 | 0.1536 | 2026-05-08 | 1 |
+| 70 | ONDO-USD | Coinbase | 2026-04-18 | 0.4052 | 2026-05-18 | 1 |
+| 71 | HPQ | Nasdaq/NYSE | 2026-04-21 | 0.2968 | 2026-05-21 | 0 |
+| 72 | UNH | Nasdaq/NYSE | 2026-04-22 | 0.2851 | 2026-05-22 | 0 |
+| 73 | ETSY | Nasdaq/NYSE | 2026-04-29 | 0.4390 | 2026-05-29 | 0 |
+| 74 | SMR | Nasdaq/NYSE | 2026-04-29 | 0.7263 | 2026-05-29 | 0 |
+| 75 | CRS | Nasdaq/NYSE | 2026-05-07 | 0.3970 | 2026-06-05 | 0 |
+| 76 | PH | Nasdaq/NYSE | 2026-05-11 | 0.2671 | 2026-06-10 | 0 |
+| 77 | BKR | Nasdaq/NYSE | 2026-05-18 | 0.2553 | 2026-06-17 | 0 |
+| 78 | MRVL | Nasdaq/NYSE | 2026-05-19 | 0.5605 | 2026-06-18 | 1 |
+| 79 | ABT | Nasdaq/NYSE | 2026-05-27 | 0.2276 | 2026-06-26 | 0 |
+| 80 | IT | Nasdaq/NYSE | 2026-05-27 | 0.3139 | 2026-06-26 | 1 |
+| 81 | VZ | Nasdaq/NYSE | 2026-05-27 | 0.1181 | 2026-06-26 | 0 |
+| 82 | FN | Nasdaq/NYSE | 2026-06-04 | 0.6218 | 2026-07-02 | 1 |
+| 83 | SW | Nasdaq/NYSE | 2026-06-05 | 0.3253 | 2026-07-02 | 0 |
+| 84 | DG | Nasdaq/NYSE | 2026-06-15 | 0.3016 | 2026-07-15 | 0 |
+| 85 | RBLX | Nasdaq/NYSE | 2026-06-16 | 0.5141 | 2026-07-16 | 0 |
+| 86 | CASY | Nasdaq/NYSE | 2026-06-24 | 0.3320 | 2026-07-24 | 0 |
+| 87 | NSC | Nasdaq/NYSE | 2026-06-24 | 0.1463 | 2026-07-24 | 1 |
+| 88 | AMD | Nasdaq/NYSE | 2026-07-01 | 0.6432 | 2026-07-31 | 0 |
+| 89 | LHX | Nasdaq/NYSE | 2026-07-02 | 0.2378 | 2026-07-31 | 0 |
+| 90 | ZBRA | Nasdaq/NYSE | 2026-07-06 | 0.3914 | 2026-08-05 | 1 |
 
-The upper bound of the two-sided 95 percent Wilson interval on the band frequency is 0.326170. {{claim:screening:claim.q.whi}}
+Table 1. The 90 resolved calibration cases, in resolution order: instrument, venue, feature date, the probability the frozen model issued on that date, the date the case resolved, and the realised binary outcome.
 
-Dividing the issued band frequency 0.186047 by the calibration base rate 0.055851 gives a lift of 3.3311 over the base rate, above the declared minimum lift of 2.00. {{claim:screening:claim.f.lift}}
+## The three securities
 
-## Slot 1: APR-USD
+### Biconomy against the United States dollar
 
-Slot 1: APR-USD carries a probability of 0.186047 of an absolute move of at least 15 percent against the reference close at some daily close in the window 2026-08-28T00:00:00Z to 2026-09-02T00:00:00Z, two-sided, with a 95 percent Wilson interval of 0.097418 to 0.326170 against a base rate of 0.055851. {{claim:screening:claim.fc.apr}}
+Biconomy (BICO) quoted against the United States dollar on Coinbase Exchange is the first-ranked security of this screen and sits at the 100.0000 percentile of the screened population by issued probability. {{claim:screening:claim.pctl.1}}
 
-sigma30 of APR-USD at the anchor bucket 2026-08-25 is 0.299275. {{claim:screening:claim.q.sigma.apr}}
+Its reference close, the last completed daily close at or before 2026-08-26T00:00:00Z, is 0.019697 United States dollars. {{claim:screening:claim.close.1}}
 
-APR-USD stands at percentile 99.470899 of the 189-instrument ranked universe. {{claim:screening:claim.q.pct.apr}}
+The screen puts the probability that this close changes by at least 12 percent in absolute terms by 2026-09-25T22:00:00Z at 0.9267713, against a base rate of 0.3222222 for the same event across the calibration cases. {{claim:screening:claim.fc.1}}
 
-The anchor-bucket close of APR-USD on 2026-08-25 is 0.2302 USD. That close is the last observation of the 30 daily logarithmic returns behind the metric; it is not the reference close against which the outcome is measured. {{claim:screening:claim.q.close.apr}}
+The condition that admitted it is structural rather than scheduled: the highest trailing realised volatility anywhere in the screened population, combined with a 24-hour turnover on its own venue of about 8.06 million United States dollars, roughly two orders of magnitude thinner than the turnover floor the equity leg has to clear. {{claim:screening:claim.driver.1}}
 
-The trailing 30-bucket median turnover of APR-USD at the anchor bucket 2026-08-25 is 260560.24 USD. {{claim:screening:claim.q.turn.apr}}
+Against it: that same turnover is the thinnest of the three by a wide margin, so part of the measured volatility is the price of a thin book rather than a repricing of the asset itself. {{claim:screening:claim.ce.1}}
 
-APR-USD holds only 308 daily buckets from its first bucket on 2025-10-23, so it is outside the 118-instrument calibration panel, which requires a history starting on or before 2021-07-15 and at least 1200 observations. Its rank therefore rests on a metric measured over a short listing history, and its trailing 30-bucket median turnover of 260560.24 USD clears the 250000 USD liquidity floor by only 4.2 percent, the thinnest margin of the three selections. {{claim:screening:claim.ce.apr}}
+### AXT Inc
 
-## Slot 2: HFT-USD
+AXT Inc common stock is the second-ranked security of this screen and sits at the 99.7159 percentile of the screened population by issued probability. {{claim:screening:claim.pctl.2}}
 
-Slot 2: HFT-USD carries a probability of 0.186047 of an absolute move of at least 15 percent against the reference close at some daily close in the window 2026-08-28T00:00:00Z to 2026-09-02T00:00:00Z, two-sided, with a 95 percent Wilson interval of 0.097418 to 0.326170 against a base rate of 0.055851. {{claim:screening:claim.fc.hft}}
+Its reference close, the last completed daily close at or before 2026-08-26T00:00:00Z, is 67.45 United States dollars. {{claim:screening:claim.close.2}}
 
-sigma30 of HFT-USD at the anchor bucket 2026-08-25 is 0.216214. {{claim:screening:claim.q.sigma.hft}}
+The screen puts the probability that this close changes by at least 12 percent in absolute terms by 2026-09-25T22:00:00Z at 0.8802009, against a base rate of 0.3222222 for the same event across the calibration cases. {{claim:screening:claim.fc.2}}
 
-HFT-USD stands at percentile 98.941799 of the 189-instrument ranked universe. {{claim:screening:claim.q.pct.hft}}
+The condition that admitted it is a disclosed structural position: the exchange's latest published short interest at the selection instant is the 14 August 2026 settlement figure of 10,751,824 shares, up from 10,058,207 shares two weeks earlier. {{claim:screening:claim.driver.2}}
 
-The anchor-bucket close of HFT-USD on 2026-08-25 is 0.00593 USD. That close is the last observation of the 30 daily logarithmic returns behind the metric; it is not the reference close against which the outcome is measured. {{claim:screening:claim.q.close.hft}}
+Against it: the published days-to-cover at that settlement is 1.0, so the short position is small relative to the security's own trading volume and carries little mechanical squeeze pressure. {{claim:screening:claim.ce.2}}
 
-The trailing 30-bucket median turnover of HFT-USD at the anchor bucket 2026-08-25 is 463003.87 USD. {{claim:screening:claim.q.turn.hft}}
+### Aehr Test Systems
 
-HFT-USD is a direction-free volatility selection: an elevated sigma30 of 0.216214 can decay without any repricing at all, and 35 of the 43 cases in the governing reliability band did not realise the outcome. Its trailing 30-bucket median turnover of 463003.87 USD is the second thinnest of the three and roughly a quarter of the third selection's. {{claim:screening:claim.ce.hft}}
+Aehr Test Systems common stock is the third-ranked security of this screen and sits at the 99.5739 percentile of the screened population by issued probability. {{claim:screening:claim.pctl.3}}
 
-## Slot 3: BICO-USD
+Its reference close, the last completed daily close at or before 2026-08-26T00:00:00Z, is 95.59 United States dollars. {{claim:screening:claim.close.3}}
 
-Slot 3: BICO-USD carries a probability of 0.186047 of an absolute move of at least 15 percent against the reference close at some daily close in the window 2026-08-28T00:00:00Z to 2026-09-02T00:00:00Z, two-sided, with a 95 percent Wilson interval of 0.097418 to 0.326170 against a base rate of 0.055851. {{claim:screening:claim.fc.bico}}
+The screen puts the probability that this close changes by at least 12 percent in absolute terms by 2026-09-25T22:00:00Z at 0.8635348, against a base rate of 0.3222222 for the same event across the calibration cases. {{claim:screening:claim.fc.3}}
 
-sigma30 of BICO-USD at the anchor bucket 2026-08-25 is 0.162257. {{claim:screening:claim.q.sigma.bico}}
+The condition that admitted it is a disclosed structural position: the exchange's latest published short interest at the selection instant is the 14 August 2026 settlement figure of 4,342,530 shares on an average daily share volume of 2,550,077, a published days-to-cover of 1.702902 against 1.387626 two weeks earlier. {{claim:screening:claim.driver.3}}
 
-BICO-USD stands at percentile 98.412698 of the 189-instrument ranked universe. {{claim:screening:claim.q.pct.bico}}
+Against it: the position of 4,342,530 shares is the smaller of the two equity short positions in absolute terms, and a days-to-cover of 1.702902 is well below the level at which covering flow would dominate the security's own turnover. {{claim:screening:claim.ce.3}}
 
-The anchor-bucket close of BICO-USD on 2026-08-25 is 0.019697 USD. That close is the last observation of the 30 daily logarithmic returns behind the metric; it is not the reference close against which the outcome is measured. {{claim:screening:claim.q.close.bico}}
+## What was passed over
 
-The trailing 30-bucket median turnover of BICO-USD at the anchor bucket 2026-08-25 is 1867149.48 USD. {{claim:screening:claim.q.turn.bico}}
+Exactly one instrument ranked above the three selections was passed over, and it was passed over by a rule stated before the ranking rather than by judgement after it; the six instruments immediately below the third selection are near misses that lost only to the limit of three. {{claim:screening:claim.nearmiss}}
 
-BICO-USD carries the lowest sigma30 of the three selections at 0.162257 and the highest turnover at 1867149.48 USD, and it sits only 0.010789 of sigma30 above the first rejected candidate COTI-USD at 0.151468. Because all three slots are issued the same band frequency of 0.186047, the issued probability does not discriminate between the slots and in particular does not assert that BICO-USD is as likely to reprice as APR-USD. {{claim:screening:claim.ce.bico}}
+Table 2 records the top of the ranking and the disposition of every name in it.
 
-## What was rejected
+| Rank | Security | Venue | Issued probability | Disposition |
+| --- | --- | --- | --- | --- |
+| 1 | BICO-USD | Coinbase | 0.9268 | Selected, ranked first |
+| 2 | AKE/USD | Kraken | 0.8857 | Passed over: 24-hour turnover of about 2.10 million dollars is below the 5 million dollar selectable floor |
+| 3 | AXTI | Nasdaq/NYSE | 0.8802 | Selected, ranked second |
+| 4 | AEHR | Nasdaq/NYSE | 0.8635 | Selected, ranked third |
+| 5 | AAOI | Nasdaq/NYSE | 0.8484 | Near miss: ranks below the third selection and the screen admits three securities |
+| 6 | CIFR | Nasdaq/NYSE | 0.8404 | Near miss: ranks below the third selection and the screen admits three securities |
+| 7 | MRNA | Nasdaq/NYSE | 0.8390 | Near miss: ranks below the third selection and the screen admits three securities |
+| 8 | NBIS | Nasdaq/NYSE | 0.8325 | Near miss: ranks below the third selection and the screen admits three securities |
+| 9 | SNDK | Nasdaq/NYSE | 0.8199 | Near miss: ranks below the third selection and the screen admits three securities |
+| 10 | MDT-USD | Coinbase | 0.8069 | Near miss: ranks below the third selection and the screen admits three securities |
 
-Table 3 records places 4 to 9 of the same descending sort, the near misses that the three-slot cap excluded.
+Table 2. The ten highest-ranked instruments at the selection instant, with the issued probability and the disposition of each.
 
-The instruments immediately below the three selections in the single descending sigma30 sort are COTI-USD at 0.151468 in place 4, NBIS at 0.105587 in place 5, SNDK at 0.088758 in place 6, KAITO-USD at 0.085966 in place 7, USELESS-USD at 0.084656 in place 8 and TROLL-USD at 0.081472 in place 9. Places 4 to 9 are rejected purely on rank: the screen admits exactly three slots and these carry a strictly lower metric than BICO-USD at 0.162257. {{claim:screening:claim.f.nearmiss}}
+## Coverage boundaries
 
-| Place | Instrument | Asset class | sigma30 |
-| ---: | --- | --- | ---: |
-| 4 | COTI-USD | crypto | 0.151468 |
-| 5 | NBIS | stock | 0.105587 |
-| 6 | SNDK | stock | 0.088758 |
-| 7 | KAITO-USD | crypto | 0.085966 |
-| 8 | USELESS-USD | crypto | 0.084656 |
-| 9 | TROLL-USD | crypto | 0.081472 |
-
-Table 3. Near misses: places 4 to 9 of the single descending sigma30 sort at the anchor bucket 2026-08-25.
-
-The best-placed equity is NBIS at 0.105587 in place 5 of 189, followed by SNDK at 0.088758 in place 6; no Nasdaq-100 member reaches the top three, and the highest-ranked equity sits 0.056670 of sigma30 below the third selection BICO-USD at 0.162257. {{claim:screening:claim.f.equity}}
-
-Table 5 gives the whole bond leg, which is monotone in maturity and finishes last in the universe.
-
-Par-bond volatility is monotone increasing in maturity across the eight nominal tenors, from 0.000291 at 1 year to 0.006739 at 30 years. The best-placed bond is therefore the 30-year par bond at 0.006739 in place 182 of 189, and the 1-year par bond at 0.000291 is the lowest-ranked instrument in the whole universe at place 189. No government bond comes close to the 95th-percentile cut. {{claim:screening:claim.f.bond}}
-
-| Tenor | sigma30 | Place of 189 |
-| --- | ---: | ---: |
-| 30 years | 0.006739 | 182 |
-| 20 years | 0.005545 | 183 |
-| 10 years | 0.003550 | 184 |
-| 7 years | 0.002649 | 185 |
-| 5 years | 0.001900 | 186 |
-| 3 years | 0.001136 | 187 |
-| 2 years | 0.000787 | 188 |
-| 1 year | 0.000291 | 189 |
-
-Table 5. The eight nominal Treasury par-bond tenors, their sigma30 at the anchor session 2026-08-25 and their place in the 189-instrument sort.
-
-## Uncertainty and counter-evidence
-
-The governing reliability band holds 43 of the 376 corpus cases with 8 realised outcomes, so the two-sided 95 percent Wilson interval runs from 0.097418 to 0.326170, a factor of 3.35 from end to end. At the lower bound the lift over the calibration base rate of 0.055851 is 1.7443, which is below the declared minimum lift of 2.00: the point estimate clears the bar but the interval does not exclude a probability that would fail it. The declared Brier score of 0.050017 beats its benchmark of 0.052732 by only 0.002715, so the calibrated skill of this method is real but small. {{claim:screening:claim.ce.shared}}
-
-## Selection systematics
-
-The screen ranks a 189-instrument universe spanning crypto pairs quoted in USD on one exchange, the members of a large-cap equity index, and the nominal tenors of a sovereign par yield curve, by one metric: the standard deviation of the last thirty daily logarithmic closing returns before a common anchor date. One descending sort decides all three slots, and only instruments at or above the 95th percentile of that sort are eligible. Each selection must also clear a minimum lift of 2.00 over the base rate at which the universe reprices. The probability attached to a selection is not a model output but the frequency with which comparable past cases actually repriced: past cases are grouped into a reliability band whose threshold is the highest value of a grid fixed in advance that still holds at least thirty resolved cases, and the band's realised frequency is issued with its 95 percent confidence interval. The method is admitted only where it beats its own climatology on a five-year record of resolved cases. Admissible drivers are a scheduled event with a known date, a structural condition such as an extreme in volatility, positioning or liquidity, a disclosed idiosyncratic condition, or a documented dislocation from a stated fundamental anchor; the driver behind all three of these selections is a structural one, an extreme in realised volatility combined with a minimum traded turnover. {{claim:screening:claim.f.systematics}}
-
-This screen is a measurement of repricing probability, not advice. Nothing here is a recommendation to buy or sell any instrument, and no price target is stated or implied.
+This screen does not cover the world. It covers no equity venue outside the United States, no traded sovereign or corporate bond, and only three crypto venues, so what it produces is the top of that population and not the top of the global investable universe. {{claim:screening:claim.ce.coverage}}

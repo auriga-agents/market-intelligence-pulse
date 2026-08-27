@@ -1,136 +1,149 @@
-# US Segment: Wednesday 26 August 2026
+# US Equities - Segment Report for 2026-08-26
 
-## Session summary
+## Scope and method
 
-A hotter-than-expected July inflation print set the session's direction in rates and policy pricing while leaving the equity indexes within a fraction of a percent of unchanged, with the day's largest single-name event falling after the closing bell. {{claim:us:claim.session-tone}}
+This segment covers the regular United States cash equity session of Wednesday 2026-08-26; the reporting window runs from 2026-08-26T00:00:00Z to 2026-08-27T00:00:00Z. The regular session had ended before this report's as-of instant, so every equity value below is a completed close and not an intraday print.
 
-The Associated Press characterised the day as a quiet stretch of drifting trade that followed a report showing inflation a touch worse than economists expected. {{claim:us:claim.session-character}}
+Closing levels and point moves are anchored on the Associated Press index table, two-decimal percentage moves on the Reuters close report's summary bullet, and the Nvidia close-to-close move on the listing venue's own historical quote record.
 
-The S&P 500, the Dow Jones Industrial Average, the Nasdaq Composite and the Russell 2000 all ended the session lower. {{claim:us:claim.indexes-down}}
+The Reuters close report corroborates the Dow, S&P 500 and Nasdaq closing levels and point moves; the Associated Press index table is the sole submitted anchor for the Russell 2000 figures. {{claim:us:claim.source-scope}}
 
-Even so, the Associated Press placed the S&P 500 near the all-time high it set earlier in August. {{claim:us:claim.near-high}}
+## Session outcome
 
-## Index closes
+The United States cash session of 2026-08-26 was a quiet one that ended slightly lower after a hotter-than-expected inflation reading, with many investors holding back ahead of Nvidia's results. {{claim:us:claim.session-tone}}
 
-Closing levels and point moves below are anchored on the Associated Press index table and corroborated by the Reuters close report's body prose, which gives identical levels and point moves; the two-decimal percentages come from the Reuters close report's summary bullet.
+All four index gauges carried in this segment - the S&P 500, the Dow Jones Industrial Average, the Nasdaq composite and the Russell 2000 - closed lower on 2026-08-26. {{claim:us:claim.all-four-lower}}
 
-The S&P 500 closed the U.S. cash session at 7,675.70. {{claim:us:claim.spx-level}}
+## Closing levels
 
-That was a decline of 1.58 points over the session. {{claim:us:claim.spx-points}}
+The S&P 500 closed at 7,675.70. {{claim:us:claim.spx-level}}
 
-In percentage terms the index closed down 0.02%. {{claim:us:claim.spx-pct}}
+The Dow Jones Industrial Average closed at 53,463.88. {{claim:us:claim.dow-level}}
 
-The Dow Jones Industrial Average closed at 53,463.88. {{claim:us:claim.dji-level}}
+The Nasdaq composite closed at 26,130.20. {{claim:us:claim.ndx-level}}
 
-The Dow's session decline was 113.52 points. {{claim:us:claim.dji-points}}
+The Russell 2000 closed at 3,005.90. {{claim:us:claim.rut-level}}
 
-The Dow closed down 0.21%. {{claim:us:claim.dji-pct}}
+## Point moves
 
-The Nasdaq Composite closed at 26,130.20. {{claim:us:claim.ixic-level}}
+The S&P 500 lost 1.58 points. {{claim:us:claim.spx-points}}
 
-The Nasdaq Composite's session decline was 21.10 points. {{claim:us:claim.ixic-points}}
+The Dow Jones Industrial Average fell 113.52 points. {{claim:us:claim.dow-points}}
 
-The Nasdaq Composite closed down 0.08%. {{claim:us:claim.ixic-pct}}
+The Nasdaq composite lost 21.10 points. {{claim:us:claim.ndx-points}}
 
-Among smaller companies, the Russell 2000 closed at 3,005.90. {{claim:us:claim.rut-level}}
+The Russell 2000 fell 4.12 points. {{claim:us:claim.rut-points}}
 
-The Russell 2000's session decline was 4.12 points. {{claim:us:claim.rut-points}}
+## Percentage moves
+
+The Dow Jones Industrial Average closed down 0.21%. {{claim:us:claim.dow-pct}}
+
+The S&P 500 closed down 0.02%. {{claim:us:claim.spx-pct}}
+
+The Nasdaq closed down 0.08%. {{claim:us:claim.ndx-pct}}
+
+The Russell 2000 closed down 0.1%, as rounded in the Associated Press index table. {{claim:us:claim.rut-pct}}
+
+The Associated Press index table rounds the same four percentage moves to one decimal place, giving 0.2% for the Dow, less than 0.1% for the S&P 500, 0.1% for the Nasdaq composite and 0.1% for the Russell 2000. {{claim:us:claim.pct-precision}}
 
 ## Market internals
 
-Declining issues outnumbered advancing issues on the New York Stock Exchange by a ratio of 1.16 to 1. {{claim:us:claim.nyse-ad}}
+Declining issues outnumbered advancing issues on the NYSE by a ratio of 1.16 to 1. {{claim:us:claim.nyse-ratio}}
 
-The New York Stock Exchange recorded 144 new highs against 66 new lows. {{claim:us:claim.nyse-highs-lows}}
+There were 144 new highs and 66 new lows on the NYSE. {{claim:us:claim.nyse-extremes}}
 
-Declining issues outnumbered advancing issues on the Nasdaq by a ratio of 1.38 to 1. {{claim:us:claim.nasdaq-ad}}
+Declining issues outnumbered advancing issues on the Nasdaq by a ratio of 1.38 to 1. {{claim:us:claim.nasdaq-ratio}}
 
-On the Nasdaq 1,983 stocks rose and 2,745 fell. {{claim:us:claim.nasdaq-counts}}
+On the Nasdaq, 1,983 stocks rose and 2,745 fell. {{claim:us:claim.nasdaq-counts}}
 
-The S&P 500 posted 11 new 52-week highs against 3 new lows, while the Nasdaq Composite recorded 68 new highs against 75 new lows. {{claim:us:claim.52-week}}
+The S&P 500 posted 11 new 52-week highs and 3 new lows while the Nasdaq Composite recorded 68 new highs and 75 new lows. {{claim:us:claim.52week}}
 
-Volume on U.S. exchanges was 14.2 billion shares against a 16.2 billion average for the full session over the previous 20 trading days. {{claim:us:claim.volume}}
+Volume on United States exchanges was 14.2 billion shares, against a 16.2 billion average for the full session over the previous 20 trading days. {{claim:us:claim.volume}}
 
-## Sectors and movers
+Decliners outnumbered advancers on both the NYSE and the Nasdaq on 2026-08-26, while the 52-week extremes diverged: the S&P 500 posted more new highs than new lows and the Nasdaq Composite posted more new lows than new highs. {{claim:us:claim.internals}}
 
-Seven S&P 500 sectors fell and four rose. {{claim:us:claim.sectors}}
+## Sectors
 
-Healthcare was the weakest sector, ending down 1%. {{claim:us:claim.healthcare}}
+Seven sectors on the S&P 500 fell and four rose. {{claim:us:claim.sector-split}}
 
-Industrials rose 1% as reported in the Reuters Trading Day column. {{claim:us:claim.industrials}}
+Healthcare was the biggest laggard among S&P 500 sectors, down 1%. {{claim:us:claim.health-pct}}
 
-That column named Moderna at -5%, Eli Lilly at -4% and Honeywell at +2.3% among the session's notable single-stock moves. {{claim:us:claim.td-named-movers}}
+Industrials rose 1%. {{claim:us:claim.indu-pct}}
 
-Moderna fell 5.8% on the Reuters close report's own figure, which this report anchors. {{claim:us:claim.moderna}}
+The submitted sources quantify two of the eleven S&P 500 sectors for 2026-08-26, healthcare at -1% and industrials at +1%, and give only a seven-against-four count for the remaining nine. {{claim:us:claim.sector-coverage}}
 
-Intuit fell 3.2%. {{claim:us:claim.intuit}}
+## Single-stock movers
 
-J.M. Smucker gained 4.3%. {{claim:us:claim.smucker}}
+Moderna fell 5.8% after strong gains the previous day. {{claim:us:claim.moderna}}
 
-Meta led gains among megacaps, rising almost 1.1%. {{claim:us:claim.meta}}
+Eli Lilly fell 4%. {{claim:us:claim.lilly}}
 
-Nvidia itself stood 1.6% lower ahead of its quarterly update, a reading taken during the session rather than at the close. {{claim:us:claim.nvda-session}}
+Honeywell rose 2.3%. {{claim:us:claim.honeywell}}
 
-## Inflation data and policy
+Meta rose almost 1.1% and was leading gains among megacaps. {{claim:us:claim.meta}}
 
-U.S. inflation as measured by the July PCE index rose 3.7% over the twelve months through July. {{claim:us:claim.pce}}
+Apple gained 1.1%. {{claim:us:claim.apple}}
 
-That was above the 3.6% economists had estimated, with the monthly headline increase of 0.2% above the 0.1% forecast. {{claim:us:claim.pce-vs-estimate}}
+Intuit fell 3.2% after the TurboTax maker forecast annual revenue below Wall Street expectations. {{claim:us:claim.intuit}}
 
-The unrounded monthly increase in core PCE was 0.246%, close to 0.3%. {{claim:us:claim.core-pce}}
+J.M. Smucker gained 4.3% after forecasting a smaller-than-expected decline in annual sales. {{claim:us:claim.smucker}}
 
-The second reading of the national accounts put second-quarter U.S. growth at 1.5%. {{claim:us:claim.gdp}}
+The Reuters close report described CrowdStrike shares as up 2% ahead of second-quarter results due out after the closing bell, without giving an observation timestamp. {{claim:us:claim.crowdstrike}}
 
-The CME FedWatch tool put the probability of a Federal Reserve rate hike at the September meeting at 38.1%. {{claim:us:claim.fed-odds}}
+## Nvidia into the close
 
-Investors' next scheduled policy focus is Federal Reserve Chair Kevin Warsh's Jackson Hole speech on Friday. {{claim:us:claim.warsh}}
+Nvidia closed the regular session at $209.66. {{claim:us:claim.nvda-close}}
 
-## Treasury market
+Nvidia's preceding regular-session close, on 2026-08-25, was $213.05. {{claim:us:claim.nvda-prev}}
 
-The Associated Press reported Treasury yields ticking higher after the inflation update, with traders still mostly betting the Federal Reserve will raise the federal funds rate by the end of this year. {{claim:us:claim.ap-yields}}
+Nvidia fell 1.6% at the regular-session close on 2026-08-26, from $213.05 on 2026-08-25 to $209.66. {{claim:us:claim.nvda-pct}}
 
-The Reuters Trading Day column reported U.S. Treasury yields rising 1 to 3 basis points on the session. {{claim:us:claim.td-yield-move}}
+The 1.6% decline the Reuters close report attributes to Nvidia shares is the regular-session close-to-close move and not an intraday observation, because the two Nasdaq closes reproduce it to one decimal place. {{claim:us:claim.nvda-reconcile}}
 
-On the U.S. Treasury daily par-yield curve, the official anchor used here, the 2-year point was 4.19%. {{claim:us:claim.ust-2y}}
+## After the closing bell
 
-The 30-year point on the same curve was 5.18%. {{claim:us:claim.ust-30y}}
+Nvidia released its quarterly results after the closing bell. {{claim:us:claim.nvda-timing}}
 
-On that par-yield anchor the 2-year/30-year curve did not close at its flattest since the late-July Federal Reserve meeting, because the 2026-08-06 close pairs a 4.25% 2-year par yield with a 5.22% 30-year par yield, a narrower gap between the two points than the 4.19% and 5.18% printed on this session. {{claim:us:claim.curve-basis}}
+Nvidia's second-quarter revenue more than doubled to $96.22 billion against estimates of $92.17 billion, and adjusted profit was $2.22 per share against estimates of $2.10. {{claim:us:claim.nvda-q2}}
 
-The Trading Day column described the 5-year Treasury note auction as reasonable, with a bid-to-cover ratio of 2.37 that it called the highest this year. {{claim:us:claim.auction}}
+Nvidia forecast third-quarter revenue of $108 billion, plus or minus 2%, against an average analyst estimate of $104.19 billion compiled by LSEG. {{claim:us:claim.nvda-q3}}
 
-## After the close: Nvidia
+Nvidia forecast a 70% jump in revenue in its next fiscal year while warning that memory-component shortages would continue to curb how quickly it can expand. {{claim:us:claim.nvda-fy28}}
 
-The events in this section fall after the closing bell. The share moves reported here are post-close readings rather than closes, and they remain mutable until the next regular session settles them.
+Nvidia's finance chief said margins would bottom in the fourth quarter at roughly 71% to 72%, down from about 74% in the third quarter. {{claim:us:claim.nvda-margin}}
 
-Nvidia reported second-quarter revenue and earnings that beat estimates and gave a third-quarter revenue outlook brighter than the analyst consensus. {{claim:us:claim.nvda-results}}
+Nvidia shares rose nearly 5% in extended trading after having dipped over 1% initially. {{claim:us:claim.nvda-extended}}
 
-Second-quarter data centre revenue rose 117% from a year earlier to $89 billion, and the company said third-quarter revenue should reach about $108 billion. {{claim:us:claim.nvda-revenue}}
+The Nvidia share moves reported after the closing bell on 2026-08-26 are extended-hours readings at unstated instants, and none of them is a regular-session close. {{claim:us:claim.nvda-after-close}}
 
-Guidance put the gross margin dipping to 74% in the third quarter from 75% in the second. {{claim:us:claim.nvda-margin}}
+## Inflation and growth data
 
-The Reuters Trading Day column reported that shares fell in post-market trading by as much as 3% on that gross-margin guidance. {{claim:us:claim.nvda-initial-dip}}
+The Personal Consumption Expenditures Price Index rose 3.7% in the 12 months through July 2026. {{claim:us:claim.pce-annual}}
 
-The Reuters follow-up article reports that the shares opened the after-hours session lower and were little changed in late trading in the 40 minutes following the report. {{claim:us:claim.nvda-40min}}
+The month-over-month Personal Consumption Expenditures Price Index reading was 0.2% in July 2026, higher than economists had expected. {{claim:us:claim.pce-month}}
 
-On the conference call, chief executive Jensen Huang and other executives said the firm expects revenue in fiscal 2028 to rise 70%, elaborating on his statement that AI had reached an inflection point. {{claim:us:claim.nvda-call}}
+Core Personal Consumption Expenditures inflation held steady at 3.3% on the year in July 2026. {{claim:us:claim.core-pce}}
 
-Nvidia rose 4.2% in after-hours trading of more than 50 million shares around the conference call, an after-hours reading rather than a close. {{claim:us:claim.nvda-bounce}}
+The Bureau of Economic Analysis left its estimate of annualized second-quarter gross domestic product growth unchanged at 1.5% in the second reading of the United States national accounts released on 2026-08-26. {{claim:us:claim.gdp}}
 
-Taken together the post-close trade ran in three reported stages: an initial drop put at as much as 3% on the gross-margin outlook, roughly 40 minutes in which the shares were little changed, and a 4.2% advance on more than 50 million shares around the conference call. {{claim:us:claim.nvda-sequence}}
+Second-quarter consumer spending growth was revised up to 3.4% from the originally reported 3.2%. {{claim:us:claim.spend}}
 
-## Next session
+The personal savings rate rose to 3.0% in the second quarter from 2.6%. {{claim:us:claim.savings}}
 
-The Reuters Trading Day column listed a $44 billion U.S. 7-year note auction among the events flagged for the next session. {{claim:us:claim.next-session}}
+Corporate profits jumped by $400.9 billion in the second quarter of 2026 after climbing by $74.4 billion in the first quarter. {{claim:us:claim.profits}}
 
-## Evidence notes and gaps
+The second reading of the United States national accounts showed corporate profits as a share of GDP at new record highs in the second quarter, with one measure putting after-tax income at 12.1% of GDP. {{claim:us:claim.profit-share}}
 
-Eight gaps are submitted with this report and are summarised here.
+## Rates and Fed expectations
 
-- The two Reuters items disagree on Moderna's move, at -5.8% in the close report against -5% in the Trading Day column.
-- The column's flattest-2s/30s-close-since-the-July-Fed-meeting characterisation does not reproduce on the official par-yield anchor, and the two rest on different yield bases.
-- The column's 1-to-3-basis-point rise does not cover every tenor on that same anchor.
-- The two Reuters items describe the first stage of Nvidia's after-hours trade differently, and neither states a common measurement instant.
-- The Nvidia follow-up article is revised in place at a stable URL; every excerpt bound to it comes from the uncached retrieval of 2026-08-27T00:33Z, and a cached earlier version with different wording was being served until that re-fetch was forced.
-- No settled closing value exists for any of the Nvidia after-hours readings inside this window.
-- September rate-hike pricing is given as 38.1% on the named CME FedWatch tool in one Reuters item and as a 60-40 probability in the other.
-- The Reuters live U.S. markets board was deliberately not consulted for any value, because a live board reading is mutable and cannot be reproduced at review time.
+Odds of a Federal Reserve interest rate hike at the September meeting stood at 38.1% at the close, according to the CME FedWatch tool. {{claim:us:claim.hike-odds}}
+
+The Federal Reserve's benchmark interest rate has been unchanged in the 3.50%-3.75% range since December. {{claim:us:claim.fed-range}}
+
+The Reuters Trading Day column reported United States yields rising 1 to 3 basis points on 2026-08-26 and characterised the 2s/30s curve as recording its flattest close since the July Federal Reserve meeting. {{claim:us:claim.yields}}
+
+Investors were focused on Federal Reserve Chair Kevin Warsh's Jackson Hole speech on Friday. {{claim:us:claim.jackson}}
+
+## Evidence gaps
+
+Ten gaps are recorded with this segment. Four are conflicting-evidence records: the direction of the annual PCE reading, three disagreeing September rate-hike probabilities, two Moderna figures, and two irreconcilable descriptions of Nvidia shares after the bell. Two record values that could not be established: no timestamped intraday Nvidia observation, and no independently reproduced Treasury curve reading behind the Trading Day bond bullet. One records a missing source for nine of the eleven S&P 500 sector moves. Three are method records: the live markets board was deliberately excluded, the Reuters articles are revised in place at their URLs, and the Associated Press text is cited through a syndicating carrier.

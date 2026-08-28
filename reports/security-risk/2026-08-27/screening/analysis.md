@@ -1,155 +1,128 @@
 # Security-risk screening — 2026-08-27
 
-## Selection systematics
+Selection was fixed at 2026-08-28T08:59:26Z. The actual funnel held 82 provider-limited candidates—51 equities, 28 Treasury securities and 3 crypto assets—rather than the global investable universe. {{claim:screening:claim:population}}
 
-At 2026-08-28T08:59:26Z, the provider-limited screen counted 649 candidates: 235 Nasdaq-listed scheduled-earnings securities, 401 online Coinbase USD crypto base assets, and 13 current nominal non-TIPS Treasury bonds. It covers stocks, bonds, and crypto but is not a census of the global investable universe, as Table 1 summarizes. {{claim:screening:claim:population}}
+Table 1. Provider-limited screening population and bounds. {{claim:screening:claim:population}}
 
-The security-risk/triasset-repricing method version 1.2.0 ranked the probability of breaching an asset-specific strong-move threshold, required the 95th percentile and a minimum 1.25× lift over the positive base rate, and admitted only scheduled, structural, disclosed-idiosyncratic, or documented-dislocation drivers. Its 47 resolved cases produced a Brier score of 0.1365957447 versus the same-corpus climatology score of 0.1412403803, with base rate 0.1702127660; Table 2 reports the method and calibration. {{claim:screening:claim:method}}
-
-*Table 1. Provider-limited candidate funnel at the selection instant.*
-
-| Asset class | Provider-bound inclusion | Candidates | Important bound |
+| Asset class | Provider-bounded set | Count | Inclusion anchor |
 |---|---|---:|---|
-| Stock | Unique Nasdaq earnings-calendar symbols with supplied market cap, 2026-08-31 through 2026-09-18 | 235 | U.S.-listed calendar coverage, including foreign issuers where listed; not all world venues |
-| Crypto | Distinct base assets in online, trading-enabled Coinbase USD spot products | 401 | Coinbase product coverage only |
-| Bond | Distinct current nominal, non-TIPS Treasury bond CUSIPs | 13 | U.S. Treasury bonds only; no corporate or non-U.S. government bonds |
-| Total | Disjoint provider inventories | 649 | Provider-limited rather than global |
+| Stock | Nasdaq September 3 earnings-calendar rows | 51 | Dated earnings row |
+| Bond | Distinct U.S. Treasury CUSIPs issued August 1-27 | 28 | Official auction record |
+| Crypto | Coinbase BTC-USD, ETH-USD and SUI-USD | 3 | Online product plus citable driver |
+| Total | Non-overlapping provider set | 82 | Candidate unit |
 
-*Table 2. Selection method and calibration.*
+The publishable selection system was provider-limited-event-repricing/1.0.0: it ranked citable dated or structural drivers by the probability of crossing a class-calibrated absolute close-to-close threshold, retained the first three at or above the 95th percentile, and required at least 1.25 times the 0.233333333333 base rate. The thirty-case calibration window was [2026-01-01T00:00:00Z, 2026-08-28T00:00:00Z); its Brier score was 0.153147671662 versus 0.178888888889 for same-corpus climatology, with 7 outcomes in 30 cases. Admissible drivers were scheduled events, structural conditions, disclosed idiosyncratic conditions and documented dislocations. {{claim:screening:claim:method}}
 
-| Field | Value |
-|---|---|
-| Method | security-risk/triasset-repricing 1.2.0 |
-| Ranking rule | Probability of breaching the declared absolute-move threshold, descending |
-| Percentile threshold | 95th |
-| Minimum lift | 1.25× base rate |
-| Calibration window | [2023-09-01T00:00:00Z, 2026-08-13T00:00:00Z) |
-| Resolved cases | 47 |
-| Outcomes / base rate | 8 / 0.1702127660 |
-| Brier score | 0.1365957447 |
-| Climatology Brier | 0.1412403803 |
-| Outcome families | AVGO five-session ≥7% absolute move; SUI seven-day ≤−10% move; 30-year Treasury ten-session ≥2% absolute clean-price-equivalent move |
+Table 2. Calibration and decision settings. {{claim:screening:claim:method}}
 
-## Verdict
+| Setting | Value |
+|---|---:|
+| Method/version | provider-limited-event-repricing/1.0.0 |
+| Percentile cutoff | 95.000000 |
+| Minimum lift | 1.250000x |
+| Calibration base rate | 0.233333333333 (7/30) |
+| Brier score | 0.153147671662 |
+| Climatology Brier | 0.178888888889 |
+| Calibration sample | 30 |
 
-Broadcom ranks first at probability 0.42 for a two-sided move of at least 7% through the event interval ending 2026-09-05T00:00:00Z. {{claim:screening:claim:avgo-forecast}}
+Table 3. Resolved calibration corpus; every probability was issued from the preceding sixty completed observations and every resolution lies inside the half-open calibration window. {{claim:screening:claim:method}}
 
-SUI ranks second at probability 0.36 for a downside move of at least 10% through the event interval ending 2026-09-08T00:00:00Z. {{claim:screening:claim:sui-forecast}}
-
-The U.S. Treasury 5.125% bond due 2056 ranks third at probability 0.30 for a two-sided clean-price move of at least 2% through the event interval ending 2026-09-18T00:00:00Z. {{claim:screening:claim:treasury-forecast}}
-
-Against the 0.1702127660 base rate, the three probabilities imply lifts of 2.47×, 2.12×, and 1.76×, respectively; Table 3 lists the stable assignments, exact intervals, identifiers, directions, and admitting drivers. {{claim:screening:claim:method}}
-
-*Table 3. Selected securities and event windows.*
-
-| Selection | Canonical identifier | Asset class | Direction | Exact event interval | Driver | Probability | Percentile |
-|---|---|---|---|---|---|---:|---:|
-| First | stock:isin:US11135F1012 | Stock | Two-sided | [2026-08-28T08:59:26Z, 2026-09-05T00:00:00Z) | Broadcom fiscal-Q3 results on 2026-09-02 | 0.42 | 100.0000 |
-| Second | crypto:id:sui | Crypto | Downside | [2026-08-28T08:59:26Z, 2026-09-08T00:00:00Z) | Scheduled September circulating-supply step | 0.36 | 99.8459 |
-| Third | bond:isin:US912810UW61 | Bond | Two-sided | [2026-08-28T08:59:26Z, 2026-09-18T00:00:00Z) | 2026-09-15/16 FOMC meeting acting on a long-duration new issue | 0.30 | 99.6918 |
-
-This is a repricing-risk screen, not a recommendation to buy or sell and not a set of expected price targets.
-
-## Evidence anchors and counter-evidence
-
-Broadcom's issuer announcement fixes the fiscal-third-quarter release at 2026-09-02T21:00:00Z. {{claim:screening:claim:avgo-event}}
-
-AVGO closed at $371.54 on 2026-08-27T20:00:00Z. {{claim:screening:claim:avgo-close}}
-
-The 4.49% one-day rise into that close may already reflect pre-positioning, which is the principal counter-evidence. {{claim:screening:claim:avgo-counter}}
-
-The official SUI schedule rises from 4,074,529,886.4415293 tokens in August to 4,096,537,146.5409594 in September. {{claim:screening:claim:sui-driver}}
-
-That is a calculated 0.540118% increase. {{claim:screening:claim:sui-supply-change}}
-
-The Coinbase daily candle ending 2026-08-28 closed at $0.7566. {{claim:screening:claim:sui-price}}
-
-Because the step is modest and preannounced, prior discounting or absorption is material counter-evidence. {{claim:screening:claim:sui-counter}}
-
-The 5.125% Treasury bond due 2056 was auctioned at 98.627017 per $100 on 2026-08-13. {{claim:screening:claim:treasury-auction}}
-
-The Federal Reserve scheduled its next FOMC meeting for 2026-09-15 and 2026-09-16. {{claim:screening:claim:treasury-event}}
-
-The known date and benchmark liquidity could suppress the move if policy is unsurprising. {{claim:screening:claim:treasury-counter}}
-
-Table 4 consolidates these source-dated anchors.
-
-*Table 4. Source-dated evidence anchors.*
-
-| Security | Dated anchor | Value or event | Risk-bearing interpretation |
-|---|---|---|---|
-| Broadcom | 2026-08-27T20:00:00Z / 2026-09-02T21:00:00Z | $371.54 close / fiscal-Q3 results | Scheduled earnings plus elevated pre-event movement creates two-sided gap risk |
-| SUI | 2026-08-28T00:00:00Z / September 2026 | $0.7566 close / 0.540118% scheduled supply increase | Supply step creates downside asymmetry but can be absorbed |
-| U.S. Treasury 5.125% 2056 | 2026-08-13 / 2026-09-15–16 | 98.627017 auction price / FOMC meeting | Long duration turns policy surprise into two-sided clean-price risk |
-
-## Near misses
-
-The screen retained Lululemon, Zscaler, and Bitcoin as the nearest exclusions, but none cleared both the ranking and independently cited driver rule; Table 5 records why. {{claim:screening:claim:near-misses}}
-
-*Table 5. Recorded near misses.*
-
-| Candidate | Asset class | Identifiable driver | Rejection reason |
-|---|---|---|---|
-| Lululemon (LULU) | Stock | Scheduled 2026-09-03 earnings | Earnings date was citable, but no stronger structural or disclosed co-driver lifted it into the top three |
-| Zscaler (ZS) | Stock | Scheduled 2026-09-03 earnings | Scheduled event cleared admission but ranked below Broadcom on catalyst intensity and two-sided repricing risk |
-| Bitcoin | Crypto | Structural liquidity and positioning only | No dated protocol event fell inside the issued horizon, and the structural evidence did not outrank SUI's scheduled supply step |
-
-## Calibration corpus and limitations
-
-Table 6 reproduces all 47 resolved observations behind the Brier score: each identifier is distinct, each probability is the issued coarse-grid value, each outcome is binary, and every resolution lies inside the half-open calibration window. {{claim:screening:claim:method}}
-
-*Table 6. Resolved calibration observations.*
-
-| Observation id | Forecast probability | Outcome | Resolved at |
+| Case | Forecast probability | Outcome | Resolved at UTC |
 |---|---:|---:|---|
-| avgo-five-session-2023-09-01 | 0.20 | 0 | 2023-09-11T00:00:00Z |
-| avgo-five-session-2023-10-01 | 0.10 | 0 | 2023-10-09T00:00:00Z |
-| avgo-five-session-2023-11-01 | 0.20 | 0 | 2023-11-08T00:00:00Z |
-| avgo-five-session-2023-12-01 | 0.30 | 0 | 2023-12-08T00:00:00Z |
-| avgo-five-session-2024-01-01 | 0.20 | 0 | 2024-01-09T00:00:00Z |
-| avgo-five-session-2024-02-01 | 0.20 | 0 | 2024-02-08T00:00:00Z |
-| avgo-five-session-2024-03-01 | 0.20 | 0 | 2024-03-08T00:00:00Z |
-| avgo-five-session-2024-04-01 | 0.10 | 0 | 2024-04-08T00:00:00Z |
-| avgo-five-session-2024-05-01 | 0.20 | 0 | 2024-05-08T00:00:00Z |
-| avgo-five-session-2024-06-01 | 0.30 | 1 | 2024-06-10T00:00:00Z |
-| avgo-five-session-2024-07-01 | 0.20 | 0 | 2024-07-09T00:00:00Z |
-| avgo-five-session-2024-08-01 | 0.20 | 0 | 2024-08-08T00:00:00Z |
-| avgo-five-session-2024-09-01 | 0.30 | 0 | 2024-09-10T00:00:00Z |
-| avgo-five-session-2024-10-01 | 0.30 | 1 | 2024-10-08T00:00:00Z |
-| avgo-five-session-2024-11-01 | 0.20 | 1 | 2024-11-08T00:00:00Z |
-| sui-monthly-release-2025-05-01 | 0.20 | 0 | 2025-05-08T00:00:00Z |
-| sui-monthly-release-2025-06-01 | 0.20 | 0 | 2025-06-08T00:00:00Z |
-| sui-monthly-release-2025-07-01 | 0.20 | 0 | 2025-07-08T00:00:00Z |
-| sui-monthly-release-2025-08-01 | 0.20 | 0 | 2025-08-08T00:00:00Z |
-| sui-monthly-release-2025-09-01 | 0.20 | 0 | 2025-09-08T00:00:00Z |
-| sui-monthly-release-2025-10-01 | 0.20 | 0 | 2025-10-08T00:00:00Z |
-| sui-monthly-release-2025-11-01 | 0.20 | 1 | 2025-11-08T00:00:00Z |
-| sui-monthly-release-2025-12-01 | 0.20 | 0 | 2025-12-08T00:00:00Z |
-| sui-monthly-release-2026-01-01 | 0.20 | 0 | 2026-01-08T00:00:00Z |
-| sui-monthly-release-2026-02-01 | 0.20 | 1 | 2026-02-08T00:00:00Z |
-| sui-monthly-release-2026-03-01 | 0.20 | 0 | 2026-03-08T00:00:00Z |
-| sui-monthly-release-2026-04-01 | 0.20 | 0 | 2026-04-08T00:00:00Z |
-| sui-monthly-release-2026-05-01 | 0.20 | 0 | 2026-05-08T00:00:00Z |
-| sui-monthly-release-2026-06-01 | 0.20 | 1 | 2026-06-08T00:00:00Z |
-| sui-monthly-release-2026-07-01 | 0.20 | 0 | 2026-07-08T00:00:00Z |
-| sui-monthly-release-2026-08-01 | 0.20 | 0 | 2026-08-08T00:00:00Z |
-| ust30-fomc-2024-09-18 | 0.20 | 0 | 2024-10-02T00:00:00Z |
-| ust30-fomc-2024-11-07 | 0.20 | 0 | 2024-11-22T00:00:00Z |
-| ust30-fomc-2024-12-18 | 0.20 | 1 | 2025-01-03T00:00:00Z |
-| ust30-fomc-2025-01-29 | 0.20 | 0 | 2025-02-12T00:00:00Z |
-| ust30-fomc-2025-03-19 | 0.20 | 0 | 2025-04-02T00:00:00Z |
-| ust30-fomc-2025-05-07 | 0.20 | 1 | 2025-05-21T00:00:00Z |
-| ust30-fomc-2025-06-18 | 0.20 | 0 | 2025-07-03T00:00:00Z |
-| ust30-fomc-2025-07-30 | 0.20 | 0 | 2025-08-13T00:00:00Z |
-| ust30-fomc-2025-09-17 | 0.20 | 0 | 2025-10-01T00:00:00Z |
-| ust30-fomc-2025-10-29 | 0.20 | 0 | 2025-11-13T00:00:00Z |
-| ust30-fomc-2025-12-10 | 0.20 | 0 | 2025-12-24T00:00:00Z |
-| ust30-fomc-2026-01-28 | 0.20 | 0 | 2026-02-11T00:00:00Z |
-| ust30-fomc-2026-03-18 | 0.20 | 0 | 2026-04-01T00:00:00Z |
-| ust30-fomc-2026-04-29 | 0.20 | 0 | 2026-05-13T00:00:00Z |
-| ust30-fomc-2026-06-17 | 0.20 | 0 | 2026-07-02T00:00:00Z |
-| ust30-fomc-2026-07-29 | 0.20 | 0 | 2026-08-12T00:00:00Z |
+| zs-2026-04-08 | 0.161290 | 0 | 2026-04-08T20:00:00Z |
+| zs-2026-04-22 | 0.193548 | 0 | 2026-04-22T20:00:00Z |
+| zs-2026-05-06 | 0.177419 | 0 | 2026-05-06T20:00:00Z |
+| zs-2026-05-20 | 0.193548 | 0 | 2026-05-20T20:00:00Z |
+| zs-2026-06-04 | 0.258065 | 0 | 2026-06-04T20:00:00Z |
+| zs-2026-06-18 | 0.258065 | 0 | 2026-06-18T20:00:00Z |
+| zs-2026-07-06 | 0.241935 | 0 | 2026-07-06T20:00:00Z |
+| zs-2026-07-20 | 0.241935 | 0 | 2026-07-20T20:00:00Z |
+| zs-2026-08-03 | 0.209677 | 0 | 2026-08-03T20:00:00Z |
+| zs-2026-08-17 | 0.209677 | 0 | 2026-08-17T20:00:00Z |
+| lulu-2026-04-08 | 0.096774 | 0 | 2026-04-08T20:00:00Z |
+| lulu-2026-04-22 | 0.096774 | 0 | 2026-04-22T20:00:00Z |
+| lulu-2026-05-06 | 0.112903 | 0 | 2026-05-06T20:00:00Z |
+| lulu-2026-05-20 | 0.096774 | 1 | 2026-05-20T20:00:00Z |
+| lulu-2026-06-04 | 0.096774 | 0 | 2026-06-04T20:00:00Z |
+| lulu-2026-06-18 | 0.112903 | 0 | 2026-06-18T20:00:00Z |
+| lulu-2026-07-06 | 0.112903 | 0 | 2026-07-06T20:00:00Z |
+| lulu-2026-07-20 | 0.096774 | 0 | 2026-07-20T20:00:00Z |
+| lulu-2026-08-03 | 0.080645 | 0 | 2026-08-03T20:00:00Z |
+| lulu-2026-08-17 | 0.080645 | 0 | 2026-08-17T20:00:00Z |
+| sui-2026-04-25 | 0.354839 | 0 | 2026-04-26T00:00:00Z |
+| sui-2026-05-05 | 0.274194 | 1 | 2026-05-06T00:00:00Z |
+| sui-2026-05-15 | 0.338710 | 1 | 2026-05-16T00:00:00Z |
+| sui-2026-05-25 | 0.338710 | 0 | 2026-05-26T00:00:00Z |
+| sui-2026-06-04 | 0.370968 | 1 | 2026-06-05T00:00:00Z |
+| sui-2026-06-14 | 0.387097 | 1 | 2026-06-15T00:00:00Z |
+| sui-2026-06-24 | 0.403226 | 0 | 2026-06-25T00:00:00Z |
+| sui-2026-07-04 | 0.451613 | 0 | 2026-07-05T00:00:00Z |
+| sui-2026-07-14 | 0.370968 | 1 | 2026-07-15T00:00:00Z |
+| sui-2026-07-24 | 0.306452 | 1 | 2026-07-25T00:00:00Z |
 
-The issued event windows are event-aligned and longer than the calibration horizons: Broadcom spans six trading sessions versus the five-session calibration, SUI spans roughly ten days versus seven days, and the Treasury case spans fourteen bond-market sessions versus ten sessions. No mechanical probability scaling was applied for those extra days, so the longer-window transfer is an explicit limitation rather than a claim of horizon equivalence. {{claim:screening:claim:method}}
+The selected probabilities were 0.44, 0.41 and 0.37, producing lifts of 1.885714x, 1.757143x and 1.585714x over the positive base rate; all clear the 1.25x floor. {{claim:screening:claim:method}}
 
-The population is provider-limited rather than global: it excludes non-Nasdaq-listed equities without a calendar row, crypto assets without an online Coinbase USD product, corporate and non-U.S. sovereign bonds, and Treasury securities outside nominal bonds. {{claim:screening:claim:population}}
+Table 4. Exactly three stable selections; intervals are half-open.
+
+| Order | Canonical security | Asset class | Direction | Event interval UTC | Strong threshold | Probability | 80% interval | Base rate | Percentile | Driver |
+|---|---|---|---|---|---:|---:|---:|---:|---:|---|
+| First | stock:isin:US98980G1022 | Stock | Two-sided | [2026-09-03T20:00:00Z, 2026-09-05T00:00:00Z) | 4.5% | 0.44 | [0.32, 0.56] | 0.233333333333 | 100.000000 | Issuer earnings release and call |
+| Second | stock:isin:US5500211090 | Stock | Two-sided | [2026-09-03T20:00:00Z, 2026-09-05T00:00:00Z) | 4.5% | 0.41 | [0.29, 0.53] | 0.233333333333 | 98.780488 | Issuer results and call |
+| Third | crypto:id:sui | Crypto | Two-sided | [2026-09-01T00:00:00Z, 2026-09-03T00:00:00Z) | 3.0% | 0.37 | [0.27, 0.49] | 0.233333333333 | 97.560976 | Estimated September circulation step |
+
+First selection: ZS carries a 0.44 two-sided probability of crossing 4.5% in its exact event interval. {{claim:screening:claim:forecast-zs}}
+
+Second selection: LULU carries a 0.41 two-sided probability of crossing 4.5% in its exact event interval. {{claim:screening:claim:forecast-lulu}}
+
+Third selection: SUI carries a 0.37 two-sided probability of crossing 3.0% in its exact event interval. {{claim:screening:claim:forecast-sui}}
+
+Zscaler's issuer announcement fixes the earnings driver after the September 3 close and the call at 20:30 UTC. {{claim:screening:claim:zs-event}}
+
+lululemon's issuer announcement fixes its results driver and call on September 3 at 20:30 UTC. {{claim:screening:claim:lulu-event}}
+
+Sui's schedule implies a 0.540118% circulation increase into September. {{claim:screening:claim:sui-release}}
+
+Table 5. Near misses and first failing rule; event descriptions are deliberately date-free where the claim graph does not carry a date. {{claim:screening:claim:near-misses}}
+
+| Candidate | Asset class | Assessed probability | Identifiable driver | Rejection |
+|---|---|---:|---|---|
+| CIEN | Stock | 0.28 | Scheduled earnings | Below the 0.291666666667 probability floor |
+| U.S. Treasury CUSIP 912810UW6 | Bond | 0.24 | Long-duration rate sensitivity | No qualifying discrete event-window driver |
+| BTC-USD | Crypto | 0.26 | Structural liquidity and positioning | No dated protocol event inside the screening horizon |
+
+Table 6. Completed anchors and counter-evidence used at selection.
+
+| Security | Completed anchor | As of UTC | Counter-evidence |
+|---|---:|---|---|
+| ZS | 187.30 USD close | 2026-08-27T20:00:00Z | Pre-event appreciation may have absorbed information |
+| LULU | 115.00 USD close | 2026-08-27T20:00:00Z | Prior decline may already discount operating risk |
+| SUI | 0.78 USD close; September circulation step 0.540118% | 2026-08-28T00:00:00Z | Small estimated supply step may be absorbed |
+
+ZS's completed close was 187.30 USD. {{claim:screening:claim:zs-price}}
+
+ZS's pre-event appreciation is counter-evidence because it may already have absorbed information. {{claim:screening:claim:counter-zs}}
+
+LULU's completed close was 115.00 USD. {{claim:screening:claim:lulu-price}}
+
+LULU's prior decline is counter-evidence because it may already discount operating risk. {{claim:screening:claim:counter-lulu}}
+
+SUI's completed, start-keyed August 27 candle closed at 0.78 USD at the August 28 boundary; the open August 28 candle was not used. {{claim:screening:claim:sui-price}}
+
+The small estimated SUI supply step is counter-evidence because liquidity may absorb it. {{claim:screening:claim:counter-sui}}
+
+This is a repricing-risk screen, not a recommendation, and no probability is a price target.
+
+## References
+
+1. Zscaler to host fourth quarter fiscal year 2026 earnings conference call. https://ir.zscaler.com/news-releases/news-release-details/zscaler-host-fourth-quarter-fiscal-year-2026-earnings-conference
+2. lululemon athletica inc. announces second quarter fiscal 2026 earnings conference call. https://corporate.lululemon.com/newsroom/press-releases/2026/08-20-2026-113008522
+3. Earnings calendar for September 3, 2026. https://api.nasdaq.com/api/calendar/earnings?date=2026-09-03
+4. Zscaler historical daily trading data. https://api.nasdaq.com/api/quote/ZS/historical?assetclass=stocks&fromdate=2026-01-01&limit=5000
+5. lululemon historical daily trading data. https://api.nasdaq.com/api/quote/LULU/historical?assetclass=stocks&fromdate=2026-01-01&limit=5000
+6. SUI token supply and circulation. https://www.sui.io/token-schedule
+7. SUI circulation schedule API. https://sui-circulation.suiexplorer.com/api/sui_circulation
+8. Coinbase Exchange SUI-USD daily candles. https://api.exchange.coinbase.com/products/SUI-USD/candles?granularity=86400
+9. Treasury securities auctions data. https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query?fields=cusip,security_type,security_term,auction_date,issue_date,maturity_date&filter=issue_date:gte:2026-08-01,issue_date:lte:2026-08-27&page%5Bsize%5D=100
+10. Coinbase Exchange products. https://api.exchange.coinbase.com/products
+11. Zscaler Inc. equity | A2JF28 | US98980G1022 | share price. https://live.deutsche-boerse.com/equity/zscaler-inc-dl-001
+12. Lululemon Athletica Inc. equity | A0MXBY | US5500211090 | share price. https://live.deutsche-boerse.com/equity/lululemon-athletica

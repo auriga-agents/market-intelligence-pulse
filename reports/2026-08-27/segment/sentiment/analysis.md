@@ -1,29 +1,33 @@
-## Sentiment summary
+# Sentiment — 27 August 2026
 
-VIX and VVIX declined from their August 26 closes while SKEW rose, producing a split options-implied sentiment signal. {{claim:sentiment:claim.options-split}}
+## Daily market-based gauge
 
-CNN's Fear & Greed graph-data feed reported a previous-close score of 58.1714285714286 for the report-day close. {{claim:sentiment:claim.cnn-previous-close}}
+CNN's dated Fear & Greed feed reported a composite score of 58.1714285714286 at 2026-08-27T21:44:39Z.{{claim:sentiment:claim.cnn-score}}
 
-## Options-implied risk
+CNN classified the composite reading as greed.{{claim:sentiment:claim.cnn-rating}}
 
-The VIX closed at 14.51 on August 27, below its 15.21 close on August 26. {{claim:sentiment:claim.vix-close}}
+- CNN's market-momentum component scored 44 and was rated fear.{{claim:sentiment:claim.cnn-market-momentum}}
+- CNN's stock-price-strength component scored 28.2 and was rated fear.{{claim:sentiment:claim.cnn-price-strength}}
+- CNN's stock-price-breadth component scored 60.2 and was rated greed.{{claim:sentiment:claim.cnn-market-breadth}}
+- CNN's put/call-options component scored 81.8 and was rated extreme greed.{{claim:sentiment:claim.cnn-put-call}}
+- CNN's market-volatility component scored 50 and was rated neutral.{{claim:sentiment:claim.cnn-volatility}}
+- CNN's junk-bond-demand component scored 86.8 and was rated extreme greed.{{claim:sentiment:claim.cnn-junk-bond}}
+- CNN's safe-haven-demand component scored 56.2 and was rated greed.{{claim:sentiment:claim.cnn-safe-haven}}
 
-The VVIX closed at 82.90 on August 27, below its 85.24 August 26 reading. {{claim:sentiment:claim.vvix-close}}
+CNN's component set was internally dispersed, spanning fear, neutral, greed, and extreme greed ratings.{{claim:sentiment:claim.cnn-dispersion}}
 
-The SKEW Index closed at 144.05 on August 27, above its 142.96 August 26 reading. {{claim:sentiment:claim.skew-close}}
+## Retail survey
 
-## Individual-investor survey
+AAII's weekly survey asks individual investors about the market's direction over the next six months.{{claim:sentiment:claim.aaii-methodology}}
 
-AAII's August 27 release reported 32.9% bullish responses for the week ending August 26. {{claim:sentiment:claim.aaii-bullish}}
+AAII bullish sentiment was 32.9% for the week ending 2026-08-26.{{claim:sentiment:claim.aaii-bullish}}
 
-AAII's August 27 release reported 22.6% neutral responses for the week ending August 26. {{claim:sentiment:claim.aaii-neutral}}
+AAII neutral sentiment was 22.6% for the week ending 2026-08-26.{{claim:sentiment:claim.aaii-neutral}}
 
-AAII's August 27 release reported 44.4% bearish responses for the week ending August 26. {{claim:sentiment:claim.aaii-bearish}}
+AAII bearish sentiment was 44.4% for the week ending 2026-08-26.{{claim:sentiment:claim.aaii-bearish}}
 
-Bearishness was the largest of AAII's three response categories in the August 27 release. {{claim:sentiment:claim.aaii-bearish-largest}}
+AAII's latest reading tilted bearish relative to its historical baselines: bearish sentiment was above average while bullish and neutral sentiment were below average.{{claim:sentiment:claim.aaii-relative-tilt}}
 
-## Positioning and coverage
+## Read-through
 
-NAAIM moved current Exposure Index access to a subscription model effective August 1, 2026 and states that its public-page values are delayed by three months. {{claim:sentiment:claim.naaim-public-delay}}
-
-The report-day NAAIM reading is therefore recorded as coverage gap `sentiment:gap.naaim-current`; no value is inferred from the delayed public series. An exchange-level aggregate put/call ratio could not be reproduced from an admissible official source and is recorded as `sentiment:gap.exchange-put-call`.
+Sentiment was split across gauges: CNN's daily market-based composite was greed, while AAII's latest weekly retail reading was bearish relative to historical baselines.{{claim:sentiment:claim.cross-gauge-split}}

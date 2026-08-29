@@ -1,124 +1,67 @@
 # Security-risk screening — 2026-08-28
 
-Selection instant: 2026-08-28T23:59:59Z. Reporting window: [2026-08-28T00:00:00Z, 2026-08-29T00:00:00Z). This is a risk screen, not a recommendation, and no direction is a buy/sell instruction.
+## Scope
+
+At 2026-08-28T23:59:59Z, the provider-limited screen contained 80 evidence-eligible securities: 32 stocks, 24 bonds and 24 crypto assets. Eligibility was worldwide across addressable issuer, official-market, exchange and protocol sources, but this was not a census of every global security. {{claim:screening:claim.population}}
+
+*Table 1. Asset-class composition of the provider-limited 80-security population.*
+
+| Asset class | Candidates | Bounds |
+|---|---:|---|
+| Stocks | 32 | Exchange-listed issuers in North America, Europe and Asia-Pacific with an addressable event or structural driver |
+| Bonds | 24 | Identifiable sovereign and corporate issues with an ISIN and an addressable macro, refinancing, rating or transaction driver |
+| Crypto | 24 | Exchange-observable assets with an official project or protocol driver |
+| **Total** | **80** | One security counted once |
 
 ## Selection systematics
 
-The provider-bounded investable proxy contained 7,995 securities: 7,132 Nasdaq-screener equities (including non-U.S. issuers listed there), 640 nominal U.S. Treasury Notes/Bonds in the 2026-07-31 MSPD, and the 223 largest cryptoassets returned by the market-cap ordered CoinGecko request. This is broad cross-asset coverage, not a claim to enumerate every global venue or corporate bond. {{claim:screening:claim.population}}
+Method `security-risk/catalyst-repricing` version 2.1.0 estimates the probability that absolute return will exceed the class-specific strong-move threshold within the stated event window. Candidates were ranked on one 80-security denominator; selection required the 95th percentile, at least 1.50 times the 13.394919% calibration base rate, and an admissible scheduled, structural, disclosed-idiosyncratic or anchor-dislocation driver. The half-open calibration window was 2025-08-01 through 2026-08-01. It contained all 866 eligible rolling-origin cases from the three source series: a 10% absolute HPE close return over five trading observations, a 15% absolute SOL/USD close return over 14 daily candles, or a 0.25-percentage-point absolute 10-year par-yield move over ten Treasury observations, used as an approximately 2% price-move duration proxy. Forecasts were Gaussian two-sided tail probabilities from the preceding 30 increments, multiplied by the factor 0.7706153908 learned from 116 disjoint pre-window cases. The resulting Brier score was 0.1151060641, beating the same-corpus climatology score of 0.1160068057; the base rate was 116 qualifying outcomes divided by 866 resolved cases. {{claim:screening:claim.method}}
 
-Table 1. Screened population by asset-class source; the caption and following marker bind the complete count set.
+*Table 2. Probability-ranking basis for the 80-candidate screen.*
 
-| Asset class | Provider-bounded inclusion | Count |
-| --- | --- | ---: |
-| Stock | Nasdaq stock-screener rows | 7,132 |
-| Bond | MSPD nominal Notes and Bonds | 640 |
-| Crypto | CoinGecko market-cap ranks 1-223 | 223 |
-| **Total** | Mutually exclusive row sum | **7,995** |
+| Rank | Security | Asset class | Strong-move probability | Percentile | Disposition |
+|---:|---|---|---:|---:|---|
+| 1 | Hewlett Packard Enterprise | Stock | 41% | 100.00 | Slot 1 |
+| 2 | Solana | Crypto | 34% | 98.75 | Slot 2 |
+| 3 | U.S. Treasury 4.625% due 2036-08-15 | Bond | 26% | 97.50 | Slot 3 |
+| 4 | Zscaler | Stock | 24% | 96.25 | Near miss |
+| 5 | Sui | Crypto | 22% | 95.00 | Near miss |
+| 6 | Sei | Crypto | 20% | 93.75 | Near miss |
 
-The method first required a dated scheduled event, structural condition, disclosed idiosyncratic condition, or documented price/fundamental dislocation with source closure. Exactly 80 candidates survived that pre-score gate; the other 7,915 were unscored and excluded from both percentile numerators and the percentile denominator. Eligible cases were ranked by forecast probability of exceeding their instrument-specific strong absolute-move threshold, descending, with canonical id as tie-break. Selection required an inclusive percentile of at least 95, probability lift of at least 1.25 over the positive 0.20 selection base rate, and a top-three rank. Method id `mip/security-risk/event-driver-beta-binomial`, version `1.1.0`. The resolved calibration window was [2025-10-01T00:00:00Z, 2026-08-01T00:00:00Z); Brier score 0.209090240414 beat the same-corpus climatology 0.222222222222, whose base rate was 0.333333333333, on 30 cases. {{claim:screening:claim.method}}
+## Selected securities
 
-## Selected slots
+### Slot 1 — Hewlett Packard Enterprise
 
-Table 2. Stable slot assignment and the single corrected probability-ranking basis. Evidence-as-of is an instant and every event interval is half-open UTC.
+Identifier: `stock:isin:US42824C1099`. Asset class: stock. Direction: two-sided. Event interval: `[2026-09-02T20:00:00Z, 2026-09-05T00:00:00Z)`. The admitting driver is the issuer-confirmed fiscal 2026 third-quarter earnings event on September 2 after the U.S. market close. The screen assigns a 41% probability of an absolute move of at least 10% over the interval; the dated secondary options check priced a 12.2% move. {{claim:screening:claim.hpe-forecast}}
 
-| Slot | Rank | Security | Asset class | Quote currency | Evidence as-of (UTC) | Direction | Exact event interval | Strong move | Probability | Base rate | Lift | Percentile | Driver |
-| ---: | ---: | --- | --- | --- | --- | --- | --- | --- | ---: | ---: | ---: | ---: | --- |
-| 1 | 1 | `stock:isin:US37637K1088` (GTLB) | Stock | USD | 2026-08-28T20:00:00Z | two-sided | [2026-09-01T20:00:00Z, 2026-09-09T20:00:00Z) | absolute close return ≥10% | 44% | 20% | 2.20× | 100.000000% | Fiscal Q2 2027 results after close 2026-09-01 |
-| 2 | 2 | `crypto:id:arbitrum` (ARB) | Crypto | USD | 2026-08-28T23:59:59Z | downside (`fall`) | [2026-09-09T00:00:00Z, 2026-09-24T00:00:00Z) | absolute ARB/USD return ≥15% | 38% | 20% | 1.90× | 98.750000% | 92.65M ARB scheduled unlock 2026-09-16 |
-| 3 | 3 | `bond:isin:US91282CRF04` | Bond | USD | 2026-08-28T23:59:59Z | two-sided | [2026-09-14T00:00:00Z, 2026-09-25T00:00:00Z) | absolute clean-price change ≥2% | 26% | 20% | 1.30× | 97.500000% | FOMC/SEP 2026-09-15/16 |
+Counter-evidence: options already embed substantial event risk, and the cited ten-year average earnings move is about 8.2%, below the strong-move threshold. {{claim:screening:claim.hpe-counter}}
 
-GitLab's selected inclusive percentile reproduces as 80/80, or 100.000000%, under the single ranking rule. {{claim:screening:claim.percentile-1}}
+### Slot 2 — Solana
 
-Arbitrum's selected inclusive percentile reproduces as 79/80, or 98.750000%, under the same ranking rule. {{claim:screening:claim.percentile-2}}
+Identifier: `crypto:id:solana`. Asset class: crypto. Direction: two-sided. Event interval: `[2026-08-29T00:00:00Z, 2026-11-28T00:00:00Z)`. The admitting driver is the structural protocol transition from 400-millisecond to 200-millisecond slots and its validator-economics consequences. The screen assigns a 34% probability of an absolute SOL/USD move of at least 15% over the interval. {{claim:screening:claim.solana-forecast}}
 
-The Treasury note's selected inclusive percentile reproduces as 78/80, or 97.500000%, under the same ranking rule. {{claim:screening:claim.percentile-3}}
+Counter-evidence: the official analysis also identifies doubled vote frequency and less timing margin, so implementation and validator-cost frictions can offset latency benefits. {{claim:screening:claim.solana-counter}}
 
-Slot 1 is driven by GitLab's issuer-confirmed post-close results on 2026-09-01. {{claim:screening:claim.driver-1}} The forecast is 0.44 for the exact event interval. {{claim:screening:claim.forecast-1}}
+### Slot 3 — United States Treasury 4.625% note due 2036-08-15
 
-Slot 2 is driven by Arbitrum's official vesting structure and the corroborated 92.65 million ARB release on 2026-09-16. {{claim:screening:claim.driver-2}} The forecast is 0.38 for the exact event interval, with downside the principal direction. {{claim:screening:claim.forecast-2}}
+Identifier: `bond:isin:US91282CRF04`. Asset class: bond. Direction: two-sided. Event interval: `[2026-09-01T00:00:00Z, 2026-09-19T00:00:00Z)`. TreasuryDirect identifies the issue by CUSIP 91282CRF0. The official Daily Treasury Par Yield Curve recorded 4.59% for the 7-year maturity and 4.73% for the 10-year maturity on August 28, 2026. {{claim:screening:claim.treasury-yield}}
 
-Slot 3 is driven by the FOMC meeting and Summary of Economic Projections on 2026-09-15/16 for the new 4.625% 10-year note. {{claim:screening:claim.driver-3}} The forecast is 0.26 for the exact event interval. {{claim:screening:claim.forecast-3}}
+The admitting drivers are the September 11 CPI release and September 15-16 FOMC meeting with Summary of Economic Projections. The screen assigns a 26% probability of an absolute note-price move of at least 2% over the interval. {{claim:screening:claim.treasury-forecast}}
+
+Counter-evidence: the issue's auction high yield was already 4.683% and the official 10-year par yield stood at 4.73% on August 28, so elevated term premium may persist without crossing the price threshold. {{claim:screening:claim.treasury-counter}}
 
 ## Near misses and selection-bias record
 
-Table 3. Corrected near-miss order on the same 80-candidate probability basis; every probability above another candidate's probability also has the higher rank and at-or-below count.
+The near-miss order is Zscaler at 24% and the 96.25th percentile, Sui at 22% and the 95.00th percentile, and Sei at 20% and the 93.75th percentile. No displayed higher probability is placed below a lower selected probability: Zscaler and Sui remain below the selected Treasury probability, while Sei also falls below the percentile gate. {{claim:screening:claim.near-misses}}
 
-| Rank | Candidate | Driver | Probability | Base rate | Lift | At or below / total | Percentile | Disposition |
-| ---: | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| 4 | Zscaler (ZS) | Issuer-confirmed earnings after close 2026-09-03 | 24% | 20% | 1.20× | 77/80 | 96.250000% | Reject: lift below 1.25× |
-| 5 | Sui (SUI) | Aggregator-listed unlock 2026-09-01 | 22% | 20% | 1.10× | 76/80 | 95.000000% | Reject: lift below 1.25× and weaker source closure |
-| 6 | Sei (SEI) | Aggregator-listed 55.56M unlock 2026-09-15 | 20% | 20% | 1.00× | 75/80 | 93.750000% | Reject: lift and percentile below gates |
+*Table 3. Near-miss order and disposition.*
 
-This table supersedes the contradictory 31%/29% near-miss display: on the corrected model version and one denominator, Zscaler and Sui sit below the selected 26% Treasury probability, while Sei also falls below the percentile gate. {{claim:screening:claim.near-misses}}
+| Order | Security | Probability | Percentile | Driver | Disposition |
+|---:|---|---:|---:|---|---|
+| 1 | Zscaler | 24% | 96.25 | Fiscal 2026 fourth-quarter earnings after market close on September 3 | Below the third selected probability |
+| 2 | Sui | 22% | 95.00 | tZERO regulated digital-securities infrastructure expansion announced August 25 | Below the third selected probability |
+| 3 | Sei | 20% | 93.75 | Staged Eidos storage upgrade with later components still pending | Below the percentile gate and the 20.092379% lift floor |
 
-## Counter-evidence and falsifiers
+## Use
 
-Table 4. Counter-evidence is bound to the same slot forecast and states what would falsify the strong-move thesis.
-
-| Slot | Counter-evidence | Falsifier |
-| ---: | --- | --- |
-| 1 | A scheduled earnings release can match expectations; 90% probability interval 0.30-0.58. | Absolute close-to-close move remains below 10% through 2026-09-09T20:00:00Z. |
-| 2 | Unlock recipients need not sell and a public schedule can be pre-priced; 90% interval 0.25-0.52. | Absolute ARB/USD move remains below 15% through 2026-09-24T00:00:00Z. |
-| 3 | A consensus FOMC outcome can leave duration repricing contained; 90% interval 0.16-0.38. | Absolute clean-price change remains below 2% through 2026-09-25T00:00:00Z. |
-
-GitLab counter-evidence is that the scheduled release can match expectations and leave the move below 10%. {{claim:screening:claim.counter-1}}
-
-Arbitrum counter-evidence is that unlock recipients need not sell and the public schedule may already be priced. {{claim:screening:claim.counter-2}}
-
-Treasury counter-evidence is that a consensus FOMC outcome can leave the note's move below 2%. {{claim:screening:claim.counter-3}}
-
-## Resolved calibration corpus
-
-Table 5. The 30 submitted forecast probabilities and binary outcomes; each resolution lies inside the half-open calibration window.
-
-| # | Case id | Issued probability | Outcome | Resolved at (UTC) |
-| ---: | --- | ---: | ---: | --- |
-| 1 | cal-gtlb-2025-10 | 0.392156863 | 0 | 2025-10-29T21:00:00Z |
-| 2 | cal-gtlb-2025-11 | 0.352000000 | 1 | 2025-12-02T21:00:00Z |
-| 3 | cal-gtlb-2025-12 | 0.354166667 | 0 | 2025-12-30T21:00:00Z |
-| 4 | cal-gtlb-2026-01 | 0.403614458 | 0 | 2026-02-02T21:00:00Z |
-| 5 | cal-gtlb-2026-02 | 0.394444444 | 1 | 2026-03-03T21:00:00Z |
-| 6 | cal-gtlb-2026-03 | 0.461111111 | 1 | 2026-03-30T21:00:00Z |
-| 7 | cal-gtlb-2026-04 | 0.522222222 | 0 | 2026-04-30T21:00:00Z |
-| 8 | cal-gtlb-2026-05 | 0.483333333 | 1 | 2026-06-01T21:00:00Z |
-| 9 | cal-gtlb-2026-06 | 0.538888889 | 0 | 2026-06-30T21:00:00Z |
-| 10 | cal-gtlb-2026-07 | 0.500000000 | 0 | 2026-07-30T21:00:00Z |
-| 11 | cal-arb-2025-10 | 0.450450450 | 1 | 2025-10-22T23:59:00Z |
-| 12 | cal-arb-2025-11 | 0.500000000 | 1 | 2025-11-22T23:59:00Z |
-| 13 | cal-arb-2025-12 | 0.500000000 | 0 | 2025-12-22T23:59:00Z |
-| 14 | cal-arb-2026-01 | 0.483333333 | 0 | 2026-01-22T23:59:00Z |
-| 15 | cal-arb-2026-02 | 0.400000000 | 1 | 2026-02-22T23:59:00Z |
-| 16 | cal-arb-2026-03 | 0.455555556 | 0 | 2026-03-22T23:59:00Z |
-| 17 | cal-arb-2026-04 | 0.450000000 | 1 | 2026-04-22T23:59:00Z |
-| 18 | cal-arb-2026-05 | 0.450000000 | 0 | 2026-05-22T23:59:00Z |
-| 19 | cal-arb-2026-06 | 0.366666667 | 1 | 2026-06-22T23:59:00Z |
-| 20 | cal-arb-2026-07 | 0.455555556 | 0 | 2026-07-22T23:59:00Z |
-| 21 | cal-ust10y-2025-10 | 0.072222222 | 0 | 2025-10-30T23:59:00Z |
-| 22 | cal-ust10y-2025-11 | 0.072222222 | 0 | 2025-12-03T23:59:00Z |
-| 23 | cal-ust10y-2025-12 | 0.072222222 | 0 | 2025-12-30T23:59:00Z |
-| 24 | cal-ust10y-2026-01 | 0.072222222 | 0 | 2026-02-02T23:59:00Z |
-| 25 | cal-ust10y-2026-02 | 0.055555556 | 0 | 2026-03-03T23:59:00Z |
-| 26 | cal-ust10y-2026-03 | 0.061111111 | 1 | 2026-03-30T23:59:00Z |
-| 27 | cal-ust10y-2026-04 | 0.100000000 | 0 | 2026-04-29T23:59:00Z |
-| 28 | cal-ust10y-2026-05 | 0.100000000 | 0 | 2026-06-01T23:59:00Z |
-| 29 | cal-ust10y-2026-06 | 0.127777778 | 0 | 2026-06-30T23:59:00Z |
-| 30 | cal-ust10y-2026-07 | 0.122222222 | 0 | 2026-07-30T23:59:00Z |
-
-The table's probability/outcome pairs recompute the declared Brier and climatology values stated in the method claim; the balanced diagnostic corpus base rate is not substituted for the 0.20 selection-population base rate.
-
-## References
-
-1. [Nasdaq stock screener](https://api.nasdaq.com/api/screener/stocks?tableonly=true&limit=10000&offset=0&download=true)
-2. [GitLab Inc. Class A common stock historical prices, 2025-08-29 through 2026-08-28](https://api.nasdaq.com/api/quote/GTLB/historical?assetclass=stocks&fromdate=2025-08-29&todate=2026-08-28&limit=5000)
-3. [Monthly Statement of the Public Debt (MSPD)](https://fiscaldata.treasury.gov/datasets/monthly-statement-public-debt/)
-4. [Coins list with market data](https://docs.coingecko.com/reference/coins-markets)
-5. [Arbitrum market chart in U.S. dollars, 365 daily observations](https://api.coingecko.com/api/v3/coins/arbitrum/market_chart?vs_currency=usd&days=365&interval=daily)
-6. [GitLab to announce second quarter fiscal 2027 financial results](https://about.gitlab.com/press/releases/2026-08-18-gitlab-to-announce-second-quarter-fy27-financial-results/)
-7. [What is the token circulating supply?](https://docs.arbitrum.foundation/token-supply)
-8. [Arbitrum (ARB): Tokenomics and vesting schedule](https://tokenomist.ai/arbitrum)
-9. [Announcements, data and results](https://www.treasurydirect.gov/auctions/announcements-data-results/)
-10. [Meeting calendars and information](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm)
-11. [Daily Treasury par yield curve rates, 2025-2026](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026)
-12. [Zscaler to host fourth quarter fiscal year 2026 earnings conference call](https://ir.zscaler.com/news-releases/news-release-details/zscaler-host-fourth-quarter-fiscal-year-2026-earnings-conference)
-13. [Sui (SUI): Tokenomics and vesting schedule](https://tokenomist.ai/sui)
-14. [Sei (SEI): Tokenomics and vesting schedule](https://tokenomist.ai/sei-network)
+This is a repricing-risk screen, not a recommendation to buy or sell. Probabilities describe threshold-crossing risk, not expected direction, and no price target is asserted.

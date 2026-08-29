@@ -25,20 +25,27 @@
   },
   "$defs": {
     "utcInstant": { "$ref": "https://auriga.agents/idao/idao-segment-submission.schema.json#/$defs/utcInstant" },
-    "probability": { "type": "number", "minimum": 0, "maximum": 1 },
+    "decimalString": {
+      "$comment": "MIP canonical JSON admits only booleans and integral JSON numbers, so every fractional quantity of this subject crosses the boundary as a plain decimal string. The numeric bound each slot used to carry is re-enforced by SecurityRiskContract, which reads the primitive content either way.",
+      "type": "string",
+      "pattern": "^-?(?:0|[1-9][0-9]*)(?:\\.[0-9]+)?$",
+      "maxLength": 40,
+      "description": "A plain base-10 decimal with no exponent, leading plus sign, NaN, Infinity, or leading integer zero."
+    },
+    "probability": { "$ref": "#/$defs/decimalString", "description": "A probability in [0, 1]; the numeric bound is enforced by SecurityRiskContract." },
     "instrument": {
       "type": "object", "additionalProperties": false,
       "required": ["canonicalId", "assetClass", "name", "quoteCurrency", "identifiers"],
       "properties": {
-        "canonicalId": { "type": "string", "pattern": "^(?:stock:(?:isin:[A-Z]{2}[A-Z0-9]{9}[0-9]|ticker:[A-Z0-9._-]{1,80}:[A-Z0-9._-]{1,40})|bond:isin:[A-Z]{2}[A-Z0-9]{9}[0-9]|crypto:id:[a-z0-9][a-z0-9._-]{0,159})$", "maxLength": 170 },
+        "canonicalId": { "type": "string", "pattern": "^(?:stock:(?:isin:[A-Z]{2}[A-Z0-9]{9}[0-9]|ticker:[A-Z0-9](?:[A-Z0-9._-]{0,38}[A-Z0-9])?:[A-Z0-9](?:[A-Z0-9._-]{0,18}[A-Z0-9])?)|bond:isin:[A-Z]{2}[A-Z0-9]{9}[0-9]|crypto:id:[a-z0-9][a-z0-9._-]{0,159})$", "maxLength": 170 },
         "assetClass": { "enum": ["stock", "bond", "crypto"] },
         "name": { "type": "string", "minLength": 1, "maxLength": 300 },
         "quoteCurrency": { "type": "string", "pattern": "^[A-Z]{3,8}$", "maxLength": 8 },
         "identifiers": {
           "type": "object", "additionalProperties": false, "minProperties": 1,
           "properties": {
-            "ticker": { "type": "string", "pattern": "^[A-Z0-9._-]{1,40}$", "maxLength": 40 },
-            "venue": { "type": "string", "pattern": "^[A-Z0-9._-]{1,80}$", "maxLength": 80 },
+            "ticker": { "type": "string", "pattern": "^[A-Z0-9](?:[A-Z0-9._-]{0,18}[A-Z0-9])?$", "maxLength": 20 },
+            "venue": { "type": "string", "pattern": "^[A-Z0-9](?:[A-Z0-9._-]{0,38}[A-Z0-9])?$", "maxLength": 40 },
             "isin": { "type": "string", "pattern": "^[A-Z]{2}[A-Z0-9]{9}[0-9]$", "maxLength": 12 },
             "cryptoAssetId": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._-]{0,159}$", "maxLength": 160 }
           },
@@ -53,7 +60,7 @@
     "threshold": {
       "type": "object", "additionalProperties": false, "required": ["absoluteMovePercent", "basis"],
       "properties": {
-        "absoluteMovePercent": { "type": "number", "exclusiveMinimum": 0, "maximum": 1000000 },
+        "absoluteMovePercent": { "$ref": "#/$defs/decimalString", "description": "A percentage move in (0, 1000000]; the numeric bound is enforced by SecurityRiskContract." },
         "basis": { "type": "string", "minLength": 1, "maxLength": 500 }
       }
     },
@@ -61,7 +68,7 @@
       "type": "object", "additionalProperties": false, "required": ["lower", "upper", "level"],
       "properties": {
         "lower": { "$ref": "#/$defs/probability" }, "upper": { "$ref": "#/$defs/probability" },
-        "level": { "type": "number", "exclusiveMinimum": 0, "exclusiveMaximum": 1 }
+        "level": { "$ref": "#/$defs/decimalString", "description": "An interval level in (0, 1); the numeric bound is enforced by SecurityRiskContract." }
       }
     },
     "eventWindow": {
@@ -70,18 +77,30 @@
     },
     "claimRef": { "type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$", "maxLength": 512 },
     "resolvedObservations": {
-      "description": "The resolved observation corpus that the declared calibration is recomputed from. The semantic boundary refuses any declared score, benchmark score, or sample size that does not reproduce over exactly these cases.",
+      "description": "The source-bound resolved observation corpus that mechanically derives every outcome and every dependent calibration value. The semantic boundary refuses an asserted outcome or aggregate that does not reproduce from this envelope.",
       "type": "array",
       "minItems": 30,
       "maxItems": 100000,
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["id", "forecastProbability", "outcome", "resolvedAt"],
+        "required": [
+          "id", "forecastProbability", "sourceReference", "claimRef", "preValue", "postValue", "unit",
+          "direction", "comparator", "threshold", "window", "outcome", "resolvedAt"
+        ],
         "properties": {
           "id": { "type": "string", "minLength": 1, "maxLength": 200 },
-          "forecastProbability": { "type": "number", "minimum": 0, "maximum": 1 },
-          "outcome": { "type": "integer", "enum": [0, 1] },
+          "forecastProbability": { "$ref": "#/$defs/decimalString", "description": "A forecast probability in [0, 1]; the numeric bound is enforced by SecurityRiskContract." },
+          "sourceReference": { "$ref": "#/$defs/claimRef", "description": "The id of the submitted source reference from which the bounded pre/post observation can be reproduced." },
+          "claimRef": { "$ref": "#/$defs/claimRef", "description": "A quantitative claim whose source-rooted provenance reaches sourceReference, uses the same unit and covers the exact observation window." },
+          "preValue": { "$ref": "#/$defs/decimalString", "description": "The strictly positive bounded value at the start of the observation window." },
+          "postValue": { "$ref": "#/$defs/decimalString", "description": "The non-negative bounded value at the end of the observation window." },
+          "unit": { "type": "string", "minLength": 1, "maxLength": 80 },
+          "direction": { "enum": ["rise", "fall", "two-sided"] },
+          "comparator": { "const": "greater-than-or-equal" },
+          "threshold": { "$ref": "#/$defs/decimalString", "description": "A percentage threshold in (0, 1000000]; the numeric bound is enforced by SecurityRiskContract." },
+          "window": { "$ref": "#/$defs/eventWindow" },
+          "outcome": { "type": "integer", "enum": [0, 1], "description": "A readable projection that must equal the outcome mechanically derived from the bounded observation envelope." },
           "resolvedAt": { "$ref": "#/$defs/utcInstant" }
         }
       }
@@ -106,7 +125,7 @@
         "probability": { "$ref": "#/$defs/probability" },
         "uncertainty": { "$ref": "#/$defs/uncertainty" },
         "baseRate": { "$ref": "#/$defs/probability" },
-        "minimumLift": { "type": "number", "minimum": 1.25, "maximum": 1000000 },
+        "minimumLift": { "$ref": "#/$defs/decimalString", "description": "A minimum lift in [1.25, 1000000]; the numeric bound is enforced by SecurityRiskContract." },
         "forecastClaimRef": { "$ref": "#/$defs/claimRef" },
         "method": {
           "type": "object", "additionalProperties": false, "required": ["id", "version", "description", "selectionRule"],
@@ -123,8 +142,8 @@
             "startInclusive": { "$ref": "#/$defs/utcInstant" }, "endExclusive": { "$ref": "#/$defs/utcInstant" },
             "sampleSize": { "type": "integer", "minimum": 30, "maximum": 1000000000 },
             "metric": { "const": "brier-score" },
-            "score": { "type": "number", "minimum": 0, "maximum": 1 },
-            "benchmarkScore": { "type": "number", "exclusiveMinimum": 0, "maximum": 1 },
+            "score": { "$ref": "#/$defs/decimalString", "description": "A Brier score in [0, 1]; the numeric bound is enforced by SecurityRiskContract." },
+            "benchmarkScore": { "$ref": "#/$defs/decimalString", "description": "A benchmark Brier score in (0, 1]; the numeric bound is enforced by SecurityRiskContract." },
             "baseRate": { "$ref": "#/$defs/probability", "description": "The climatology base rate scored against the same resolved observations to obtain benchmarkScore; it must equal the outcome mean of those observations." },
             "outcomeDefinition": { "type": "string", "minLength": 1, "maxLength": 3000 },
             "resolvedObservations": { "$ref": "#/$defs/resolvedObservations" }

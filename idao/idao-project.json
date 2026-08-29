@@ -107,7 +107,7 @@
       "owner": {
         "skill": "security-screening",
         "submissionSchema": "security-screening-submission",
-        "checkProfile": "idao-mip.security-screening-pre-acceptance/v1"
+        "checkProfile": "idao-mip.security-screening-pre-acceptance/v3"
       },
       "reviewer": {
         "skill": "segment-review",
@@ -119,7 +119,7 @@
       "owner": {
         "skill": "security-analysis",
         "submissionSchema": "security-analysis-submission",
-        "checkProfile": "idao-mip.security-analysis-pre-acceptance/v1"
+        "checkProfile": "idao-mip.security-analysis-pre-acceptance/v3"
       },
       "reviewer": {
         "skill": "segment-review",
@@ -185,8 +185,8 @@
       "idao-mip.assembly-review/v1": "checks/assembly-review-v1.json",
       "idao-mip.publication-pre-acceptance/v1": "checks/publication-owner-v1.json",
       "idao-mip.publication-review/v1": "checks/publication-review-v1.json",
-      "idao-mip.security-screening-pre-acceptance/v1": "checks/security-screening-owner-v1.json",
-      "idao-mip.security-analysis-pre-acceptance/v1": "checks/security-analysis-owner-v1.json",
+      "idao-mip.security-screening-pre-acceptance/v3": "checks/security-screening-owner-v3.json",
+      "idao-mip.security-analysis-pre-acceptance/v3": "checks/security-analysis-owner-v3.json",
       "idao-mip.security-post-pre-acceptance/v1": "checks/security-post-owner-v1.json"
     },
     "registries": {

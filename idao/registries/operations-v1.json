@@ -17,53 +17,6 @@
         "current"
       ],
       "resultUnit": "ucum:%"
-    },
-    {
-      "id": "idao-mip.log-return/v1",
-      "implementation": "log-return",
-      "inputNames": [
-        "previous",
-        "current"
-      ],
-      "resultUnit": "ucum:1"
-    },
-    {
-      "id": "idao-mip.percentile-rank/v1",
-      "implementation": "percentile-rank",
-      "inputNames": [
-        "atOrBelow",
-        "total"
-      ],
-      "resultUnit": "ucum:%"
-    },
-    {
-      "id": "idao-mip.mean-of-sum/v1",
-      "implementation": "mean-of-sum",
-      "inputNames": [
-        "sum",
-        "count"
-      ],
-      "resultUnit": "ucum:1"
-    },
-    {
-      "id": "idao-mip.wilson-lower/v1",
-      "implementation": "wilson-lower",
-      "inputNames": [
-        "successes",
-        "trials",
-        "z"
-      ],
-      "resultUnit": "ucum:1"
-    },
-    {
-      "id": "idao-mip.wilson-upper/v1",
-      "implementation": "wilson-upper",
-      "inputNames": [
-        "successes",
-        "trials",
-        "z"
-      ],
-      "resultUnit": "ucum:1"
     }
   ]
 }

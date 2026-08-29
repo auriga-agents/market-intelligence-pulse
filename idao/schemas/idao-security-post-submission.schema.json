@@ -225,7 +225,7 @@
           "$comment": "Deliberately open: free text bounded by the enclosing document's transport maximum, not by this slot.",
           "type": "string",
           "format": "uri",
-          "pattern": "^https://"
+          "pattern": "^https?://"
         }
       }
     },

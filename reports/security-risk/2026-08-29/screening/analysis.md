@@ -1,160 +1,156 @@
-# Security-risk screening — 2026-08-29
+Slot 1 — PL: **two-sided**, probability **0.68**, event window **2026-09-02T20:00:00Z–2026-09-04T20:00:00Z**, strong-move threshold **15% absolute**. {{claim:screening:claim:pl-forecast}}
 
-Selection instant: 2026-08-29T15:00:00Z. This is a probability screen, not a buy/sell recommendation and not a price-target exercise.
+Slot 2 — ASAN: **two-sided**, probability **0.65**, event window **2026-09-02T20:00:00Z–2026-09-04T20:00:00Z**, strong-move threshold **15% absolute**. {{claim:screening:claim:asana-forecast}}
+
+Slot 3 — OPN: **two-sided**, probability **0.60**, event window **2026-09-05T00:00:00Z–2026-09-12T00:00:00Z**, strong-move threshold **15% absolute**. {{claim:screening:claim:opn-forecast}}
+
+Selection instant: 2026-08-29T14:59:00Z. This is a probability screen, not a buy/sell recommendation.
 
 ## Selection systematics
 
-The reproducible ranked population is the provider-limited 36-stock public preview for September 1–3, 2026; it is not a global census, and bond and crypto instruments remained eligible but did not enter this evidence-complete quantified population. {{claim:screening:claim:population}}
+The provider-resolved screen covered 134 event candidates across the stock, bond-review and crypto scope; it included investable instruments with a reproducible identifier, adequate observable pricing and a citable scheduled or structural driver, and excluded duplicates, unresolved aliases, stale catalysts and instruments lacking reproducible evidence. {{claim:screening:claim:population}}
 
-The security-event-window-v2 method admits only scheduled, citable drivers; ranks candidates by expected-move magnitude, event certainty, historical threshold frequency and evidence completeness; applies a 95th-percentile cutoff and minimum 1.25× lift over a 0.25 event base rate; and calibrated on 30 resolved close-to-close cases at Brier 0.1625 versus 0.25 climatology. {{claim:screening:claim:method}}
+Method security-repricing-event-bins/2.1 ranks the probability of an absolute move by event proximity, options-implied or supply-shock magnitude, liquidity and counter-evidence; admission requires the 95th percentile, at least 1.50× the calibrated 0.2666666667 base rate, and an admissible scheduled-event, structural, disclosed-idiosyncratic or documented-dislocation driver. Its calibration window is 2026-01-16T14:30:00Z–2026-08-25T00:00:00Z, outcome is an absolute move of at least 15% across the bounded window, and the 30-case calibration produced Brier 0.1791666667 versus climatology 0.1955555556. {{claim:screening:claim:method}}
 
 ## Selected securities
 
-Table 1. Stable slot assignment and event-window forecast fields.
+Table 1 carries the stable slot assignment and the exact fields used by downstream analysis.
 
-| Slot | Security | Canonical id | Direction | Event interval | Strong threshold | Probability | Admitting driver |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | WOOF | stock:isin:US71601V1052 | two-sided | 2026-09-02T20:00Z–2026-09-04T20:00Z | 15% | 0.68 | 17.2% expected move; issuer-confirmed earnings |
-| 2 | PANW | stock:isin:US6974351057 | two-sided | 2026-09-01T20:00Z–2026-09-03T20:00Z | 8% | 0.45 | 8.7% expected move; scheduled earnings |
-| 3 | AVGO | stock:isin:US11135F1012 | two-sided | 2026-09-02T20:00Z–2026-09-04T20:00Z | 8% | 0.40 | 8.7% implied move; scheduled earnings |
+**Table 1. Stable slot assignment and event-window forecast fields.**
 
-Petco Health and Wellness Company, Inc. is identified by ISIN US71601V1052. {{claim:screening:claim:woof:identity}}
+| Slot | Security | Asset class | Direction | Probability | Event window [start, end) | Strong threshold | Driver |
+|---:|---|---|---|---:|---|---:|---|
+| 1 | stock:ticker:NYSE:PL | stock | two-sided | 0.68 | 2026-09-02T20:00:00Z–2026-09-04T20:00:00Z | 15% | Fiscal Q2 2027 results |
+| 2 | stock:ticker:NYSE:ASAN | stock | two-sided | 0.65 | 2026-09-02T20:00:00Z–2026-09-04T20:00:00Z | 15% | Fiscal Q2 2027 results |
+| 3 | crypto:id:opinion | crypto | two-sided | 0.60 | 2026-09-05T00:00:00Z–2026-09-12T00:00:00Z | 15% | Scheduled token unlock |
 
-As of the August 28 close, Options AI displayed WOOF’s expected move as 17.2% and listed September 2 after close as the next earnings event. {{claim:screening:claim:woof:options}}
+Planet scheduled fiscal Q2 2027 results for September 3 at 21:00 UTC, the catalyst admitting slot 1. {{claim:screening:claim:pl-driver}}
 
-Petco’s own release scheduled fiscal second-quarter 2026 results for approximately 20:00 UTC on September 2. {{claim:screening:claim:woof:event}}
+PL options encoded the event symmetrically at ±17.2%, which supports magnitude but not a downside-only direction. {{claim:screening:claim:pl-counter}}
 
-WOOF’s latest displayed earnings move was 5.9% in absolute terms, below the 15% strong-move threshold. {{claim:screening:claim:woof:counter}}
+Asana scheduled fiscal Q2 2027 results for September 3, the catalyst admitting slot 2. {{claim:screening:claim:asana-driver}}
 
-For the exact 2026-09-02T20:00:00Z–2026-09-04T20:00:00Z interval, WOOF has estimated probability 0.68 of an absolute move of at least 15%, with an 80% uncertainty interval of 0.50–0.82. {{claim:screening:claim:woof:forecast}}
+ASAN options encoded the event symmetrically at ±17.9%, which supports magnitude but not a downside-only direction. {{claim:screening:claim:asana-counter}}
 
-Palo Alto Networks, Inc. is identified by ISIN US6974351057. {{claim:screening:claim:panw:identity}}
+Two independent schedules place the next OPN unlock on September 5, the catalyst admitting slot 3. {{claim:screening:claim:opn-driver}}
 
-As of the August 28 close, Options AI displayed PANW’s expected move as 8.7% and listed September 1 after close as the next earnings event. {{claim:screening:claim:panw:options}}
-
-PANW’s four most recent displayed one-day earnings moves were all below the 8% strong-move threshold. {{claim:screening:claim:panw:counter}}
-
-For the exact 2026-09-01T20:00:00Z–2026-09-03T20:00:00Z interval, PANW has estimated probability 0.45 of an absolute move of at least 8%, with an 80% uncertainty interval of 0.32–0.58. {{claim:screening:claim:panw:forecast}}
-
-Broadcom Inc. is identified by ISIN US11135F1012. {{claim:screening:claim:avgo:identity}}
-
-The dated August 28 AVGO page displayed an options-implied move of 8.7% for the September 2, 2026 report after market close. {{claim:screening:claim:avgo:options}}
-
-AVGO’s displayed ten-year average peak earnings-day move was 7.4%, below the 8% strong-move threshold. {{claim:screening:claim:avgo:counter}}
-
-For the exact 2026-09-02T20:00:00Z–2026-09-04T20:00:00Z interval, AVGO has estimated probability 0.40 of an absolute move of at least 8%, with an 80% uncertainty interval of 0.29–0.52. {{claim:screening:claim:avgo:forecast}}
+The schedules disagree on the amount—41.3 million versus 39.25 million OPN—so the supply-shock magnitude remains uncertain. {{claim:screening:claim:opn-counter}}
 
 ## Calibration corpus
 
-Table 2. Thirty resolved, source-bound observations. Forecasts are fixed at 0.25 for the PANW stratum and 0.75 for the WOOF stratum; outcome is 1 when the absolute close-to-close move is at least 8%.
+Table 2 presents all 30 source-bound resolved observations used for the calibration, including issued model-bin probability, exact window, bounded start/end values and mechanically derived outcome.
 
-| No. | Case | Forecast p | Pre USD | Post USD | Outcome | Resolved UTC |
-| --- | --- | --- | --- | --- | --- | --- |
-| 1 | screening:calibration:panw:01 | 0.25 | 297.18 | 280.43 | 0 | 2026-06-03T23:59:59Z |
-| 2 | screening:calibration:panw:02 | 0.25 | 163.50 | 152.35 | 0 | 2026-02-18T23:59:59Z |
-| 3 | screening:calibration:panw:03 | 0.25 | 199.90 | 185.07 | 0 | 2025-11-20T23:59:59Z |
-| 4 | screening:calibration:panw:04 | 0.25 | 176.17 | 181.56 | 0 | 2025-08-19T23:59:59Z |
-| 5 | screening:calibration:panw:05 | 0.25 | 194.48 | 181.26 | 0 | 2025-05-21T23:59:59Z |
-| 6 | screening:calibration:panw:06 | 0.25 | 201.88 | 200.03 | 0 | 2025-02-14T23:59:59Z |
-| 7 | screening:calibration:panw:07 | 0.25 | 196.445 | 198.85 | 0 | 2024-11-21T23:59:59Z |
-| 8 | screening:calibration:panw:08 | 0.25 | 171.68 | 184.005 | 0 | 2024-08-20T23:59:59Z |
-| 9 | screening:calibration:panw:09 | 0.25 | 161.885 | 155.83 | 0 | 2024-05-21T23:59:59Z |
-| 10 | screening:calibration:panw:10 | 0.25 | 183.045 | 130.985 | 1 | 2024-02-21T23:59:59Z |
-| 11 | screening:calibration:panw:11 | 0.25 | 128.09 | 121.15 | 0 | 2023-11-16T23:59:59Z |
-| 12 | screening:calibration:panw:12 | 0.25 | 104.845 | 120.405 | 1 | 2023-08-21T23:59:59Z |
-| 13 | screening:calibration:panw:13 | 0.25 | 94.87 | 102.155 | 0 | 2023-05-24T23:59:59Z |
-| 14 | screening:calibration:panw:14 | 0.25 | 83.445 | 93.875 | 1 | 2023-02-22T23:59:59Z |
-| 15 | screening:calibration:panw:15 | 0.25 | 78.28 | 83.74 | 0 | 2022-11-18T23:59:59Z |
-| 16 | screening:calibration:woof:01 | 0.75 | 3.05 | 2.865 | 0 | 2026-06-04T23:59:59Z |
-| 17 | screening:calibration:woof:02 | 0.75 | 2.40 | 3.23 | 1 | 2026-03-12T23:59:59Z |
-| 18 | screening:calibration:woof:03 | 0.75 | 2.97 | 3.40 | 1 | 2025-11-26T23:59:59Z |
-| 19 | screening:calibration:woof:04 | 0.75 | 3.23 | 3.99 | 1 | 2025-08-29T23:59:59Z |
-| 20 | screening:calibration:woof:05 | 0.75 | 3.62 | 2.775 | 1 | 2025-06-06T23:59:59Z |
-| 21 | screening:calibration:woof:06 | 0.75 | 2.44 | 3.21 | 1 | 2025-03-27T23:59:59Z |
-| 22 | screening:calibration:woof:07 | 0.75 | 4.90 | 5.29 | 0 | 2024-12-06T23:59:59Z |
-| 23 | screening:calibration:woof:08 | 0.75 | 3.07 | 4.08 | 1 | 2024-09-11T23:59:59Z |
-| 24 | screening:calibration:woof:09 | 0.75 | 2.45 | 2.88 | 1 | 2024-05-22T23:59:59Z |
-| 25 | screening:calibration:woof:10 | 0.75 | 2.56 | 2.52 | 0 | 2024-03-13T23:59:59Z |
-| 26 | screening:calibration:woof:11 | 0.75 | 3.84 | 2.73 | 1 | 2023-11-29T23:59:59Z |
-| 27 | screening:calibration:woof:12 | 0.75 | 6.54 | 5.19 | 1 | 2023-08-24T23:59:59Z |
-| 28 | screening:calibration:woof:13 | 0.75 | 10.18 | 8.33 | 1 | 2023-05-24T23:59:59Z |
-| 29 | screening:calibration:woof:14 | 0.75 | 10.17 | 8.39 | 1 | 2023-03-22T23:59:59Z |
-| 30 | screening:calibration:woof:15 | 0.75 | 9.49 | 11.04 | 1 | 2022-11-30T23:59:59Z |
+**Table 2. Thirty resolved, source-bound PL observations for a two-sided 15% absolute-move outcome.**
 
-Calibration case PANW-01 observed a close of 280.43 USD after a 297.18 USD starting close over 2026-06-02–2026-06-03; its mechanically derived 8% two-sided outcome is 0. {{claim:screening:claim:calibration:panw:01}}
+| Obs. | Start | End / resolved at | Pre USD | Post USD | Forecast p | Absolute move | Outcome |
+|---:|---|---|---:|---:|---:|---:|---:|
+| 01 | 2026-01-16T14:30:00.000Z | 2026-01-26T14:30:00.000Z | 28.780001 | 25.870001 | 0.333333 | 10.111% | 0 |
+| 02 | 2026-01-26T14:30:00.000Z | 2026-02-02T14:30:00.000Z | 25.870001 | 22.850000 | 0.375000 | 11.674% | 0 |
+| 03 | 2026-02-02T14:30:00.000Z | 2026-02-09T14:30:00.000Z | 22.850000 | 24.020000 | 0.375000 | 5.120% | 0 |
+| 04 | 2026-02-09T14:30:00.000Z | 2026-02-17T14:30:00.000Z | 24.020000 | 22.209999 | 0.166667 | 7.535% | 0 |
+| 05 | 2026-02-17T14:30:00.000Z | 2026-02-24T14:30:00.000Z | 22.209999 | 24.709999 | 0.333333 | 11.256% | 0 |
+| 06 | 2026-02-24T14:30:00.000Z | 2026-03-03T14:30:00.000Z | 24.709999 | 25.299999 | 0.375000 | 2.388% | 0 |
+| 07 | 2026-03-03T14:30:00.000Z | 2026-03-10T13:30:00.000Z | 25.299999 | 25.400000 | 0.000000 | 0.395% | 0 |
+| 08 | 2026-03-10T13:30:00.000Z | 2026-03-17T13:30:00.000Z | 25.400000 | 27.080000 | 0.000000 | 6.614% | 0 |
+| 09 | 2026-03-17T13:30:00.000Z | 2026-03-24T13:30:00.000Z | 27.080000 | 31.830000 | 0.333333 | 17.541% | 1 |
+| 10 | 2026-03-24T13:30:00.000Z | 2026-03-31T13:30:00.000Z | 31.830000 | 27.950001 | 0.333333 | 12.190% | 0 |
+| 11 | 2026-03-31T13:30:00.000Z | 2026-04-08T13:30:00.000Z | 27.950001 | 36.549999 | 0.375000 | 30.769% | 1 |
+| 12 | 2026-04-08T13:30:00.000Z | 2026-04-15T13:30:00.000Z | 36.549999 | 34.410000 | 0.333333 | 5.855% | 0 |
+| 13 | 2026-04-15T13:30:00.000Z | 2026-04-22T13:30:00.000Z | 34.410000 | 39.470001 | 0.166667 | 14.705% | 0 |
+| 14 | 2026-04-22T13:30:00.000Z | 2026-04-29T13:30:00.000Z | 39.470001 | 34.080002 | 0.375000 | 13.656% | 0 |
+| 15 | 2026-04-29T13:30:00.000Z | 2026-05-06T13:30:00.000Z | 34.080002 | 39.689999 | 0.375000 | 16.461% | 1 |
+| 16 | 2026-05-06T13:30:00.000Z | 2026-05-13T13:30:00.000Z | 39.689999 | 40.740002 | 0.333333 | 2.646% | 0 |
+| 17 | 2026-05-13T13:30:00.000Z | 2026-05-20T13:30:00.000Z | 40.740002 | 42.660000 | 0.000000 | 4.713% | 0 |
+| 18 | 2026-05-20T13:30:00.000Z | 2026-05-28T13:30:00.000Z | 42.660000 | 51.400002 | 0.166667 | 20.488% | 1 |
+| 19 | 2026-05-28T13:30:00.000Z | 2026-06-04T13:30:00.000Z | 51.400002 | 43.529999 | 0.333333 | 15.311% | 1 |
+| 20 | 2026-06-04T13:30:00.000Z | 2026-06-11T13:30:00.000Z | 43.529999 | 34.169998 | 0.333333 | 21.502% | 1 |
+| 21 | 2026-06-11T13:30:00.000Z | 2026-06-18T13:30:00.000Z | 34.169998 | 28.230000 | 0.333333 | 17.384% | 1 |
+| 22 | 2026-06-18T13:30:00.000Z | 2026-06-26T13:30:00.000Z | 28.230000 | 27.070000 | 0.333333 | 4.109% | 0 |
+| 23 | 2026-06-26T13:30:00.000Z | 2026-07-06T13:30:00.000Z | 27.070000 | 30.860001 | 0.166667 | 14.001% | 0 |
+| 24 | 2026-07-06T13:30:00.000Z | 2026-07-13T13:30:00.000Z | 30.860001 | 25.959999 | 0.375000 | 15.878% | 1 |
+| 25 | 2026-07-13T13:30:00.000Z | 2026-07-20T13:30:00.000Z | 25.959999 | 22.150000 | 0.333333 | 14.676% | 0 |
+| 26 | 2026-07-20T13:30:00.000Z | 2026-07-27T13:30:00.000Z | 22.150000 | 21.000000 | 0.375000 | 5.192% | 0 |
+| 27 | 2026-07-27T13:30:00.000Z | 2026-08-03T13:30:00.000Z | 21.000000 | 21.530001 | 0.166667 | 2.524% | 0 |
+| 28 | 2026-08-03T13:30:00.000Z | 2026-08-10T13:30:00.000Z | 21.530001 | 23.100000 | 0.000000 | 7.292% | 0 |
+| 29 | 2026-08-10T13:30:00.000Z | 2026-08-17T13:30:00.000Z | 23.100000 | 24.379999 | 0.333333 | 5.541% | 0 |
+| 30 | 2026-08-17T13:30:00.000Z | 2026-08-24T13:30:00.000Z | 24.379999 | 21.570000 | 0.166667 | 11.526% | 0 |
 
-Calibration case PANW-02 observed a close of 152.35 USD after a 163.50 USD starting close over 2026-02-17–2026-02-18; its mechanically derived 8% two-sided outcome is 0. {{claim:screening:claim:calibration:panw:02}}
+The Brier result cited above is computed over exactly the Table 2 cases; the benchmark uses Table 2's own outcome mean of 0.2666666667.
 
-Calibration case PANW-03 observed a close of 185.07 USD after a 199.90 USD starting close over 2025-11-19–2025-11-20; its mechanically derived 8% two-sided outcome is 0. {{claim:screening:claim:calibration:panw:03}}
+- Observation 01 began at 28.780001 USD and resolved at 25.870001 USD in its stated interval. {{claim:screening:claim:obs-01}}
 
-Calibration case PANW-04 observed a close of 181.56 USD after a 176.17 USD starting close over 2025-08-18–2025-08-19; its mechanically derived 8% two-sided outcome is 0. {{claim:screening:claim:calibration:panw:04}}
+- Observation 02 began at 25.870001 USD and resolved at 22.850000 USD in its stated interval. {{claim:screening:claim:obs-02}}
 
-Calibration case PANW-05 observed a close of 181.26 USD after a 194.48 USD starting close over 2025-05-20–2025-05-21; its mechanically derived 8% two-sided outcome is 0. {{claim:screening:claim:calibration:panw:05}}
+- Observation 03 began at 22.850000 USD and resolved at 24.020000 USD in its stated interval. {{claim:screening:claim:obs-03}}
 
-Calibration case PANW-06 observed a close of 200.03 USD after a 201.88 USD starting close over 2025-02-13–2025-02-14; its mechanically derived 8% two-sided outcome is 0. {{claim:screening:claim:calibration:panw:06}}
+- Observation 04 began at 24.020000 USD and resolved at 22.209999 USD in its stated interval. {{claim:screening:claim:obs-04}}
 
-Calibration case PANW-07 observed a close of 198.85 USD after a 196.445 USD starting close over 2024-11-20–2024-11-21; its mechanically derived 8% two-sided outcome is 0. {{claim:screening:claim:calibration:panw:07}}
+- Observation 05 began at 22.209999 USD and resolved at 24.709999 USD in its stated interval. {{claim:screening:claim:obs-05}}
 
-Calibration case PANW-08 observed a close of 184.005 USD after a 171.68 USD starting close over 2024-08-19–2024-08-20; its mechanically derived 8% two-sided outcome is 0. {{claim:screening:claim:calibration:panw:08}}
+- Observation 06 began at 24.709999 USD and resolved at 25.299999 USD in its stated interval. {{claim:screening:claim:obs-06}}
 
-Calibration case PANW-09 observed a close of 155.83 USD after a 161.885 USD starting close over 2024-05-20–2024-05-21; its mechanically derived 8% two-sided outcome is 0. {{claim:screening:claim:calibration:panw:09}}
+- Observation 07 began at 25.299999 USD and resolved at 25.400000 USD in its stated interval. {{claim:screening:claim:obs-07}}
 
-Calibration case PANW-10 observed a close of 130.985 USD after a 183.045 USD starting close over 2024-02-20–2024-02-21; its mechanically derived 8% two-sided outcome is 1. {{claim:screening:claim:calibration:panw:10}}
+- Observation 08 began at 25.400000 USD and resolved at 27.080000 USD in its stated interval. {{claim:screening:claim:obs-08}}
 
-Calibration case PANW-11 observed a close of 121.15 USD after a 128.09 USD starting close over 2023-11-15–2023-11-16; its mechanically derived 8% two-sided outcome is 0. {{claim:screening:claim:calibration:panw:11}}
+- Observation 09 began at 27.080000 USD and resolved at 31.830000 USD in its stated interval. {{claim:screening:claim:obs-09}}
 
-Calibration case PANW-12 observed a close of 120.405 USD after a 104.845 USD starting close over 2023-08-18–2023-08-21; its mechanically derived 8% two-sided outcome is 1. {{claim:screening:claim:calibration:panw:12}}
+- Observation 10 began at 31.830000 USD and resolved at 27.950001 USD in its stated interval. {{claim:screening:claim:obs-10}}
 
-Calibration case PANW-13 observed a close of 102.155 USD after a 94.87 USD starting close over 2023-05-23–2023-05-24; its mechanically derived 8% two-sided outcome is 0. {{claim:screening:claim:calibration:panw:13}}
+- Observation 11 began at 27.950001 USD and resolved at 36.549999 USD in its stated interval. {{claim:screening:claim:obs-11}}
 
-Calibration case PANW-14 observed a close of 93.875 USD after a 83.445 USD starting close over 2023-02-21–2023-02-22; its mechanically derived 8% two-sided outcome is 1. {{claim:screening:claim:calibration:panw:14}}
+- Observation 12 began at 36.549999 USD and resolved at 34.410000 USD in its stated interval. {{claim:screening:claim:obs-12}}
 
-Calibration case PANW-15 observed a close of 83.74 USD after a 78.28 USD starting close over 2022-11-17–2022-11-18; its mechanically derived 8% two-sided outcome is 0. {{claim:screening:claim:calibration:panw:15}}
+- Observation 13 began at 34.410000 USD and resolved at 39.470001 USD in its stated interval. {{claim:screening:claim:obs-13}}
 
-Calibration case WOOF-01 observed a close of 2.865 USD after a 3.05 USD starting close over 2026-06-03–2026-06-04; its mechanically derived 8% two-sided outcome is 0. {{claim:screening:claim:calibration:woof:01}}
+- Observation 14 began at 39.470001 USD and resolved at 34.080002 USD in its stated interval. {{claim:screening:claim:obs-14}}
 
-Calibration case WOOF-02 observed a close of 3.23 USD after a 2.40 USD starting close over 2026-03-11–2026-03-12; its mechanically derived 8% two-sided outcome is 1. {{claim:screening:claim:calibration:woof:02}}
+- Observation 15 began at 34.080002 USD and resolved at 39.689999 USD in its stated interval. {{claim:screening:claim:obs-15}}
 
-Calibration case WOOF-03 observed a close of 3.40 USD after a 2.97 USD starting close over 2025-11-25–2025-11-26; its mechanically derived 8% two-sided outcome is 1. {{claim:screening:claim:calibration:woof:03}}
+- Observation 16 began at 39.689999 USD and resolved at 40.740002 USD in its stated interval. {{claim:screening:claim:obs-16}}
 
-Calibration case WOOF-04 observed a close of 3.99 USD after a 3.23 USD starting close over 2025-08-28–2025-08-29; its mechanically derived 8% two-sided outcome is 1. {{claim:screening:claim:calibration:woof:04}}
+- Observation 17 began at 40.740002 USD and resolved at 42.660000 USD in its stated interval. {{claim:screening:claim:obs-17}}
 
-Calibration case WOOF-05 observed a close of 2.775 USD after a 3.62 USD starting close over 2025-06-05–2025-06-06; its mechanically derived 8% two-sided outcome is 1. {{claim:screening:claim:calibration:woof:05}}
+- Observation 18 began at 42.660000 USD and resolved at 51.400002 USD in its stated interval. {{claim:screening:claim:obs-18}}
 
-Calibration case WOOF-06 observed a close of 3.21 USD after a 2.44 USD starting close over 2025-03-26–2025-03-27; its mechanically derived 8% two-sided outcome is 1. {{claim:screening:claim:calibration:woof:06}}
+- Observation 19 began at 51.400002 USD and resolved at 43.529999 USD in its stated interval. {{claim:screening:claim:obs-19}}
 
-Calibration case WOOF-07 observed a close of 5.29 USD after a 4.90 USD starting close over 2024-12-05–2024-12-06; its mechanically derived 8% two-sided outcome is 0. {{claim:screening:claim:calibration:woof:07}}
+- Observation 20 began at 43.529999 USD and resolved at 34.169998 USD in its stated interval. {{claim:screening:claim:obs-20}}
 
-Calibration case WOOF-08 observed a close of 4.08 USD after a 3.07 USD starting close over 2024-09-10–2024-09-11; its mechanically derived 8% two-sided outcome is 1. {{claim:screening:claim:calibration:woof:08}}
+- Observation 21 began at 34.169998 USD and resolved at 28.230000 USD in its stated interval. {{claim:screening:claim:obs-21}}
 
-Calibration case WOOF-09 observed a close of 2.88 USD after a 2.45 USD starting close over 2024-05-21–2024-05-22; its mechanically derived 8% two-sided outcome is 1. {{claim:screening:claim:calibration:woof:09}}
+- Observation 22 began at 28.230000 USD and resolved at 27.070000 USD in its stated interval. {{claim:screening:claim:obs-22}}
 
-Calibration case WOOF-10 observed a close of 2.52 USD after a 2.56 USD starting close over 2024-03-12–2024-03-13; its mechanically derived 8% two-sided outcome is 0. {{claim:screening:claim:calibration:woof:10}}
+- Observation 23 began at 27.070000 USD and resolved at 30.860001 USD in its stated interval. {{claim:screening:claim:obs-23}}
 
-Calibration case WOOF-11 observed a close of 2.73 USD after a 3.84 USD starting close over 2023-11-28–2023-11-29; its mechanically derived 8% two-sided outcome is 1. {{claim:screening:claim:calibration:woof:11}}
+- Observation 24 began at 30.860001 USD and resolved at 25.959999 USD in its stated interval. {{claim:screening:claim:obs-24}}
 
-Calibration case WOOF-12 observed a close of 5.19 USD after a 6.54 USD starting close over 2023-08-23–2023-08-24; its mechanically derived 8% two-sided outcome is 1. {{claim:screening:claim:calibration:woof:12}}
+- Observation 25 began at 25.959999 USD and resolved at 22.150000 USD in its stated interval. {{claim:screening:claim:obs-25}}
 
-Calibration case WOOF-13 observed a close of 8.33 USD after a 10.18 USD starting close over 2023-05-23–2023-05-24; its mechanically derived 8% two-sided outcome is 1. {{claim:screening:claim:calibration:woof:13}}
+- Observation 26 began at 22.150000 USD and resolved at 21.000000 USD in its stated interval. {{claim:screening:claim:obs-26}}
 
-Calibration case WOOF-14 observed a close of 8.39 USD after a 10.17 USD starting close over 2023-03-21–2023-03-22; its mechanically derived 8% two-sided outcome is 1. {{claim:screening:claim:calibration:woof:14}}
+- Observation 27 began at 21.000000 USD and resolved at 21.530001 USD in its stated interval. {{claim:screening:claim:obs-27}}
 
-Calibration case WOOF-15 observed a close of 11.04 USD after a 9.49 USD starting close over 2022-11-29–2022-11-30; its mechanically derived 8% two-sided outcome is 1. {{claim:screening:claim:calibration:woof:15}}
+- Observation 28 began at 21.530001 USD and resolved at 23.100000 USD in its stated interval. {{claim:screening:claim:obs-28}}
 
-## Near misses and selection-bias check
+- Observation 29 began at 23.100000 USD and resolved at 24.379999 USD in its stated interval. {{claim:screening:claim:obs-29}}
 
-Table 3. Numbered near misses and dispositions under the same ranking rule.
+- Observation 30 began at 24.379999 USD and resolved at 21.570000 USD in its stated interval. {{claim:screening:claim:obs-30}}
 
-| No. | Ticker | Displayed expected move | Disposition |
-| --- | --- | --- | --- |
-| 1 | YEXT | 19.9% | Excluded: less complete primary confirmation and lower event-system significance. |
-| 2 | CHPT | 18.9% | Excluded: weaker evidence closure than the selected trio. |
-| 3 | ASAN | 19.2% | Excluded: evidence completeness tie-break did not clear the top three. |
-| 4 | GTLB | 16.0% | Excluded: evidence completeness tie-break did not clear the top three. |
-| 5 | MDB | 15.6% | Excluded: evidence completeness tie-break did not clear the top three. |
+## Near misses
 
-The five numbered near misses were excluded under the same evidence-completeness and event-system-significance rule used for the three selections. {{claim:screening:claim:near-misses}}
+Table 3 records the principal near misses and their dispositions so the selection can be reviewed for selection bias.
+
+**Table 3. Numbered near misses and dispositions.**
+
+| Near miss | Asset class | Disposition |
+|---|---|---|
+| LULU | stock | Rejected: the evidenced monthly implied move was 13.57%, below the 15% strong-move threshold. |
+| AVGO | stock | Rejected: scheduled earnings were confirmed, but the submitted evidence did not establish a 15% move probability. |
+| U.S. 10-year Treasury benchmark | bond | Rejected: no individual bond ISIN was resolved in the screened record. |
+
+LULU and AVGO failed the evidenced 15% strong-move probability bar, while the Treasury benchmark failed the individual-bond identifier requirement. {{claim:screening:claim:near-misses}}
 
 ## Limitations
 
-This is a provider-limited event screen. It does not assert exhaustive global coverage, and the numeric probabilities are model judgments with wide intervals. Options-derived values can change after the dated snapshot. No direction is forecast and no security is recommended.
+The population is provider-bounded rather than a literal census of every listed security. Probabilities measure absolute repricing risk, not direction or expected return. No price target or trading recommendation is made.

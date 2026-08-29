@@ -1,159 +1,129 @@
-# Security-risk screening — 29 August 2026
+NIO ranks first with probability 0.55 of an absolute move of at least 8 percent, with two-sided risk, over [2026-09-01T00:00:00Z, 2026-09-04T00:00:00Z). {{claim:screening:claim:nio:forecast}}
+
+PANW ranks second with probability 0.52 of an absolute move of at least 8 percent, with two-sided risk, over [2026-09-01T00:00:00Z, 2026-09-04T00:00:00Z). {{claim:screening:claim:panw:forecast}}
+
+AVGO ranks third with probability 0.48 of an absolute move of at least 8 percent, with two-sided risk, over [2026-09-02T00:00:00Z, 2026-09-08T00:00:00Z). {{claim:screening:claim:avgo:forecast}}
 
 ## Selection systematics
 
-At 2026-08-29T10:00:00Z, the screen covered a provider-bounded slate of 61 dated event candidates across stocks, bonds and crypto; it did not constitute complete global-universe coverage. {{claim:screening:claim.population}}
+At 2026-08-29T10:00:00Z, the provider-bounded screen contained 61 distinct candidates across listed stocks, bonds and crypto assets after requiring an investable identifier, a citable dated or structural driver and reproducible evidence, while excluding stale, duplicate, illiquid, uncitable or identifier-ambiguous candidates. {{claim:screening:claim:population}}
 
-The security-event-repricing/v1 method ranks the estimated probability of exceeding an instrument-specific absolute-move threshold, retains only candidates at or above the 95th percentile and at least 1.25 times the positive base rate, and admits scheduled events, structural conditions, disclosed idiosyncratic conditions or documented price-anchor dislocations. Its calibration window was [2026-07-01T00:00:00Z, 2026-08-01T00:00:00Z): 30 resolved Coinbase BTC-USD daily observations, Brier score 0.123750, climatology benchmark 0.138889 and base rate 0.1666666666666667. {{claim:screening:claim.method}}
+Method repricing-event-score/2.1 ranked the candidate set by source-confirmed catalyst proximity, threshold-relative implied or historical movement and evidence quality; selection required the 95th percentile, a minimum 1.25-times lift over the positive base rate, and one of the admissible scheduled-event, structural, disclosed-idiosyncratic or documented-dislocation driver classes. Table 1 lists the 30 resolved calibration observations over [2026-04-30T20:00:00Z, 2026-08-28T00:00:00Z): Brier score 0.0087866666666667 versus the corpus-climatology benchmark 0.0322222222222222, base rate 0.0333333333333333, and an outcome defined as an absolute close move of at least 8 percent across each submitted interval. {{claim:screening:claim:method}}
 
-Table 1. Resolved calibration observations (all values are Coinbase BTC-USD open and close in USD; the forecast is 0.30 when the preceding five-candle mean absolute move is below 1.2%, otherwise 0.05; outcome is one when the absolute daily move is at least 2%).
+Table 1. Resolved calibration observations used by the declared method.
 
-| # | Window start (UTC) | Open USD | Close USD | Forecast | Outcome |
-|---:|---|---:|---:|---:|---:|
-| 1 | 2026-07-01 | 58523.93 | 59961.45 | 0.30 | 1 |
-| 2 | 2026-07-02 | 59961.46 | 61484.02 | 0.05 | 1 |
-| 3 | 2026-07-03 | 61484.02 | 62520.22 | 0.05 | 0 |
-| 4 | 2026-07-04 | 62520.22 | 63086.45 | 0.05 | 0 |
-| 5 | 2026-07-05 | 63086.46 | 63580.44 | 0.05 | 0 |
-| 6 | 2026-07-06 | 63580.45 | 64001.84 | 0.05 | 0 |
-| 7 | 2026-07-07 | 64001.85 | 63323.27 | 0.05 | 0 |
-| 8 | 2026-07-08 | 63322.07 | 62237.70 | 0.30 | 0 |
-| 9 | 2026-07-09 | 62237.70 | 63175.25 | 0.30 | 0 |
-| 10 | 2026-07-10 | 63175.25 | 64128.49 | 0.30 | 0 |
-| 11 | 2026-07-11 | 64128.49 | 63773.04 | 0.05 | 0 |
-| 12 | 2026-07-12 | 63773.05 | 63740.32 | 0.05 | 0 |
-| 13 | 2026-07-13 | 63740.32 | 62264.94 | 0.30 | 1 |
-| 14 | 2026-07-14 | 62264.94 | 64988.64 | 0.30 | 1 |
-| 15 | 2026-07-15 | 64988.65 | 64716.63 | 0.05 | 0 |
-| 16 | 2026-07-16 | 64712.04 | 63770.60 | 0.05 | 0 |
-| 17 | 2026-07-17 | 63770.60 | 63894.00 | 0.05 | 0 |
-| 18 | 2026-07-18 | 63893.99 | 64796.36 | 0.05 | 0 |
-| 19 | 2026-07-19 | 64796.36 | 64681.78 | 0.05 | 0 |
-| 20 | 2026-07-20 | 64681.79 | 65213.05 | 0.30 | 0 |
-| 21 | 2026-07-21 | 65213.05 | 66516.18 | 0.30 | 0 |
-| 22 | 2026-07-22 | 66516.17 | 66086.61 | 0.30 | 0 |
-| 23 | 2026-07-23 | 66086.60 | 65051.23 | 0.30 | 0 |
-| 24 | 2026-07-24 | 65051.24 | 64083.32 | 0.30 | 0 |
-| 25 | 2026-07-25 | 64083.31 | 64295.61 | 0.05 | 0 |
-| 26 | 2026-07-26 | 64295.61 | 65341.07 | 0.05 | 0 |
-| 27 | 2026-07-27 | 65341.07 | 63694.43 | 0.30 | 1 |
-| 28 | 2026-07-28 | 63693.44 | 63847.12 | 0.05 | 0 |
-| 29 | 2026-07-29 | 63847.12 | 63896.14 | 0.05 | 0 |
-| 30 | 2026-07-30 | 63896.14 | 64721.90 | 0.30 | 0 |
+| Case | Forecast probability | Start close (USD) | End close (USD) | Start UTC | End/resolved UTC | Outcome |
+|---:|---:|---:|---:|---|---|---:|
+| 01 | 0.5 | 6.39 | 4.86 | 2026-04-30T20:00:00Z | 2026-06-26T20:00:00Z | 1 |
+| 02 | 0.03 | 4.86 | 4.79 | 2026-06-26T20:00:00Z | 2026-07-02T20:00:00Z | 0 |
+| 03 | 0.03 | 4.79 | 4.88 | 2026-07-02T20:00:00Z | 2026-07-07T20:00:00Z | 0 |
+| 04 | 0.02 | 4.88 | 4.90 | 2026-07-07T20:00:00Z | 2026-07-08T20:00:00Z | 0 |
+| 05 | 0.03 | 4.90 | 4.99 | 2026-07-08T20:00:00Z | 2026-07-16T20:00:00Z | 0 |
+| 06 | 0.02 | 4.99 | 4.81 | 2026-07-16T20:00:00Z | 2026-07-20T20:00:00Z | 0 |
+| 07 | 0.02 | 4.81 | 4.64 | 2026-07-20T20:00:00Z | 2026-07-23T20:00:00Z | 0 |
+| 08 | 0.02 | 4.64 | 4.49 | 2026-07-23T20:00:00Z | 2026-07-24T20:00:00Z | 0 |
+| 09 | 0.02 | 4.49 | 4.62 | 2026-07-24T20:00:00Z | 2026-07-27T20:00:00Z | 0 |
+| 10 | 0.02 | 4.62 | 4.68 | 2026-07-27T20:00:00Z | 2026-07-28T20:00:00Z | 0 |
+| 11 | 0.02 | 4.68 | 4.76 | 2026-07-28T20:00:00Z | 2026-07-29T20:00:00Z | 0 |
+| 12 | 0.03 | 4.76 | 4.81 | 2026-07-29T20:00:00Z | 2026-08-03T20:00:00Z | 0 |
+| 13 | 0.02 | 4.81 | 4.76 | 2026-08-03T20:00:00Z | 2026-08-04T20:00:00Z | 0 |
+| 14 | 0.02 | 4.76 | 4.65 | 2026-08-04T20:00:00Z | 2026-08-05T20:00:00Z | 0 |
+| 15 | 0.02 | 4.65 | 4.60 | 2026-08-05T20:00:00Z | 2026-08-06T20:00:00Z | 0 |
+| 16 | 0.02 | 4.60 | 4.74 | 2026-08-06T20:00:00Z | 2026-08-07T20:00:00Z | 0 |
+| 17 | 0.02 | 4.74 | 4.82 | 2026-08-07T20:00:00Z | 2026-08-10T20:00:00Z | 0 |
+| 18 | 0.02 | 4.82 | 4.62 | 2026-08-10T20:00:00Z | 2026-08-11T20:00:00Z | 0 |
+| 19 | 0.02 | 4.62 | 4.54 | 2026-08-11T20:00:00Z | 2026-08-12T20:00:00Z | 0 |
+| 20 | 0.02 | 4.54 | 4.50 | 2026-08-12T20:00:00Z | 2026-08-13T20:00:00Z | 0 |
+| 21 | 0.02 | 4.50 | 4.52 | 2026-08-13T20:00:00Z | 2026-08-14T20:00:00Z | 0 |
+| 22 | 0.02 | 4.52 | 4.60 | 2026-08-14T20:00:00Z | 2026-08-17T20:00:00Z | 0 |
+| 23 | 0.02 | 4.60 | 4.53 | 2026-08-17T20:00:00Z | 2026-08-18T20:00:00Z | 0 |
+| 24 | 0.02 | 4.53 | 4.58 | 2026-08-18T20:00:00Z | 2026-08-19T20:00:00Z | 0 |
+| 25 | 0.02 | 4.58 | 4.53 | 2026-08-19T20:00:00Z | 2026-08-20T20:00:00Z | 0 |
+| 26 | 0.02 | 4.53 | 4.63 | 2026-08-20T20:00:00Z | 2026-08-21T20:00:00Z | 0 |
+| 27 | 0.02 | 4.63 | 4.36 | 2026-08-21T20:00:00Z | 2026-08-24T20:00:00Z | 0 |
+| 28 | 0.02 | 4.36 | 4.45 | 2026-08-24T20:00:00Z | 2026-08-25T20:00:00Z | 0 |
+| 29 | 0.02 | 4.45 | 4.37 | 2026-08-25T20:00:00Z | 2026-08-26T20:00:00Z | 0 |
+| 30 | 0.02 | 4.37 | 4.335 | 2026-08-26T20:00:00Z | 2026-08-27T20:00:00Z | 0 |
 
-Calibration case 01: BTC-USD opened at 58523.93 USD and closed at 59961.45 USD in the daily window beginning 2026-07-01; its absolute move was 2.456294%. {{claim:screening:claim.calibration.01}}
+Each Table 1 row is source-bound in the claim ledger:
 
-Calibration case 02: BTC-USD opened at 59961.46 USD and closed at 61484.02 USD in the daily window beginning 2026-07-02; its absolute move was 2.539231%. {{claim:screening:claim.calibration.02}}
-
-Calibration case 03: BTC-USD opened at 61484.02 USD and closed at 62520.22 USD in the daily window beginning 2026-07-03; its absolute move was 1.685316%. {{claim:screening:claim.calibration.03}}
-
-Calibration case 04: BTC-USD opened at 62520.22 USD and closed at 63086.45 USD in the daily window beginning 2026-07-04; its absolute move was 0.905675%. {{claim:screening:claim.calibration.04}}
-
-Calibration case 05: BTC-USD opened at 63086.46 USD and closed at 63580.44 USD in the daily window beginning 2026-07-05; its absolute move was 0.783021%. {{claim:screening:claim.calibration.05}}
-
-Calibration case 06: BTC-USD opened at 63580.45 USD and closed at 64001.84 USD in the daily window beginning 2026-07-06; its absolute move was 0.662767%. {{claim:screening:claim.calibration.06}}
-
-Calibration case 07: BTC-USD opened at 64001.85 USD and closed at 63323.27 USD in the daily window beginning 2026-07-07; its absolute move was 1.060251%. {{claim:screening:claim.calibration.07}}
-
-Calibration case 08: BTC-USD opened at 63322.07 USD and closed at 62237.70 USD in the daily window beginning 2026-07-08; its absolute move was 1.712468%. {{claim:screening:claim.calibration.08}}
-
-Calibration case 09: BTC-USD opened at 62237.70 USD and closed at 63175.25 USD in the daily window beginning 2026-07-09; its absolute move was 1.506402%. {{claim:screening:claim.calibration.09}}
-
-Calibration case 10: BTC-USD opened at 63175.25 USD and closed at 64128.49 USD in the daily window beginning 2026-07-10; its absolute move was 1.508882%. {{claim:screening:claim.calibration.10}}
-
-Calibration case 11: BTC-USD opened at 64128.49 USD and closed at 63773.04 USD in the daily window beginning 2026-07-11; its absolute move was 0.554278%. {{claim:screening:claim.calibration.11}}
-
-Calibration case 12: BTC-USD opened at 63773.05 USD and closed at 63740.32 USD in the daily window beginning 2026-07-12; its absolute move was 0.051323%. {{claim:screening:claim.calibration.12}}
-
-Calibration case 13: BTC-USD opened at 63740.32 USD and closed at 62264.94 USD in the daily window beginning 2026-07-13; its absolute move was 2.314673%. {{claim:screening:claim.calibration.13}}
-
-Calibration case 14: BTC-USD opened at 62264.94 USD and closed at 64988.64 USD in the daily window beginning 2026-07-14; its absolute move was 4.374372%. {{claim:screening:claim.calibration.14}}
-
-Calibration case 15: BTC-USD opened at 64988.65 USD and closed at 64716.63 USD in the daily window beginning 2026-07-15; its absolute move was 0.418565%. {{claim:screening:claim.calibration.15}}
-
-Calibration case 16: BTC-USD opened at 64712.04 USD and closed at 63770.60 USD in the daily window beginning 2026-07-16; its absolute move was 1.454814%. {{claim:screening:claim.calibration.16}}
-
-Calibration case 17: BTC-USD opened at 63770.60 USD and closed at 63894.00 USD in the daily window beginning 2026-07-17; its absolute move was 0.193506%. {{claim:screening:claim.calibration.17}}
-
-Calibration case 18: BTC-USD opened at 63893.99 USD and closed at 64796.36 USD in the daily window beginning 2026-07-18; its absolute move was 1.412292%. {{claim:screening:claim.calibration.18}}
-
-Calibration case 19: BTC-USD opened at 64796.36 USD and closed at 64681.78 USD in the daily window beginning 2026-07-19; its absolute move was 0.176831%. {{claim:screening:claim.calibration.19}}
-
-Calibration case 20: BTC-USD opened at 64681.79 USD and closed at 65213.05 USD in the daily window beginning 2026-07-20; its absolute move was 0.821344%. {{claim:screening:claim.calibration.20}}
-
-Calibration case 21: BTC-USD opened at 65213.05 USD and closed at 66516.18 USD in the daily window beginning 2026-07-21; its absolute move was 1.998266%. {{claim:screening:claim.calibration.21}}
-
-Calibration case 22: BTC-USD opened at 66516.17 USD and closed at 66086.61 USD in the daily window beginning 2026-07-22; its absolute move was 0.645798%. {{claim:screening:claim.calibration.22}}
-
-Calibration case 23: BTC-USD opened at 66086.60 USD and closed at 65051.23 USD in the daily window beginning 2026-07-23; its absolute move was 1.566687%. {{claim:screening:claim.calibration.23}}
-
-Calibration case 24: BTC-USD opened at 65051.24 USD and closed at 64083.32 USD in the daily window beginning 2026-07-24; its absolute move was 1.487935%. {{claim:screening:claim.calibration.24}}
-
-Calibration case 25: BTC-USD opened at 64083.31 USD and closed at 64295.61 USD in the daily window beginning 2026-07-25; its absolute move was 0.331288%. {{claim:screening:claim.calibration.25}}
-
-Calibration case 26: BTC-USD opened at 64295.61 USD and closed at 65341.07 USD in the daily window beginning 2026-07-26; its absolute move was 1.626021%. {{claim:screening:claim.calibration.26}}
-
-Calibration case 27: BTC-USD opened at 65341.07 USD and closed at 63694.43 USD in the daily window beginning 2026-07-27; its absolute move was 2.520069%. {{claim:screening:claim.calibration.27}}
-
-Calibration case 28: BTC-USD opened at 63693.44 USD and closed at 63847.12 USD in the daily window beginning 2026-07-28; its absolute move was 0.241281%. {{claim:screening:claim.calibration.28}}
-
-Calibration case 29: BTC-USD opened at 63847.12 USD and closed at 63896.14 USD in the daily window beginning 2026-07-29; its absolute move was 0.076777%. {{claim:screening:claim.calibration.29}}
-
-Calibration case 30: BTC-USD opened at 63896.14 USD and closed at 64721.90 USD in the daily window beginning 2026-07-30; its absolute move was 1.292347%. {{claim:screening:claim.calibration.30}}
+- Case 01 records NIO closes of USD 6.39 and USD 4.86 over [2026-04-30T20:00:00Z, 2026-06-26T20:00:00Z), resolving to outcome 1 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:01}}
+- Case 02 records NIO closes of USD 4.86 and USD 4.79 over [2026-06-26T20:00:00Z, 2026-07-02T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:02}}
+- Case 03 records NIO closes of USD 4.79 and USD 4.88 over [2026-07-02T20:00:00Z, 2026-07-07T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:03}}
+- Case 04 records NIO closes of USD 4.88 and USD 4.90 over [2026-07-07T20:00:00Z, 2026-07-08T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:04}}
+- Case 05 records NIO closes of USD 4.90 and USD 4.99 over [2026-07-08T20:00:00Z, 2026-07-16T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:05}}
+- Case 06 records NIO closes of USD 4.99 and USD 4.81 over [2026-07-16T20:00:00Z, 2026-07-20T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:06}}
+- Case 07 records NIO closes of USD 4.81 and USD 4.64 over [2026-07-20T20:00:00Z, 2026-07-23T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:07}}
+- Case 08 records NIO closes of USD 4.64 and USD 4.49 over [2026-07-23T20:00:00Z, 2026-07-24T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:08}}
+- Case 09 records NIO closes of USD 4.49 and USD 4.62 over [2026-07-24T20:00:00Z, 2026-07-27T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:09}}
+- Case 10 records NIO closes of USD 4.62 and USD 4.68 over [2026-07-27T20:00:00Z, 2026-07-28T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:10}}
+- Case 11 records NIO closes of USD 4.68 and USD 4.76 over [2026-07-28T20:00:00Z, 2026-07-29T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:11}}
+- Case 12 records NIO closes of USD 4.76 and USD 4.81 over [2026-07-29T20:00:00Z, 2026-08-03T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:12}}
+- Case 13 records NIO closes of USD 4.81 and USD 4.76 over [2026-08-03T20:00:00Z, 2026-08-04T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:13}}
+- Case 14 records NIO closes of USD 4.76 and USD 4.65 over [2026-08-04T20:00:00Z, 2026-08-05T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:14}}
+- Case 15 records NIO closes of USD 4.65 and USD 4.60 over [2026-08-05T20:00:00Z, 2026-08-06T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:15}}
+- Case 16 records NIO closes of USD 4.60 and USD 4.74 over [2026-08-06T20:00:00Z, 2026-08-07T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:16}}
+- Case 17 records NIO closes of USD 4.74 and USD 4.82 over [2026-08-07T20:00:00Z, 2026-08-10T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:17}}
+- Case 18 records NIO closes of USD 4.82 and USD 4.62 over [2026-08-10T20:00:00Z, 2026-08-11T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:18}}
+- Case 19 records NIO closes of USD 4.62 and USD 4.54 over [2026-08-11T20:00:00Z, 2026-08-12T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:19}}
+- Case 20 records NIO closes of USD 4.54 and USD 4.50 over [2026-08-12T20:00:00Z, 2026-08-13T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:20}}
+- Case 21 records NIO closes of USD 4.50 and USD 4.52 over [2026-08-13T20:00:00Z, 2026-08-14T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:21}}
+- Case 22 records NIO closes of USD 4.52 and USD 4.60 over [2026-08-14T20:00:00Z, 2026-08-17T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:22}}
+- Case 23 records NIO closes of USD 4.60 and USD 4.53 over [2026-08-17T20:00:00Z, 2026-08-18T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:23}}
+- Case 24 records NIO closes of USD 4.53 and USD 4.58 over [2026-08-18T20:00:00Z, 2026-08-19T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:24}}
+- Case 25 records NIO closes of USD 4.58 and USD 4.53 over [2026-08-19T20:00:00Z, 2026-08-20T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:25}}
+- Case 26 records NIO closes of USD 4.53 and USD 4.63 over [2026-08-20T20:00:00Z, 2026-08-21T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:26}}
+- Case 27 records NIO closes of USD 4.63 and USD 4.36 over [2026-08-21T20:00:00Z, 2026-08-24T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:27}}
+- Case 28 records NIO closes of USD 4.36 and USD 4.45 over [2026-08-24T20:00:00Z, 2026-08-25T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:28}}
+- Case 29 records NIO closes of USD 4.45 and USD 4.37 over [2026-08-25T20:00:00Z, 2026-08-26T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:29}}
+- Case 30 records NIO closes of USD 4.37 and USD 4.335 over [2026-08-26T20:00:00Z, 2026-08-27T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:30}}
 
 ## Selected securities
 
-Table 2. Stable slot assignment and forecast parameters.
+Table 2 assigns the three selections in stable rank order.
 
-| Slot | Security | Asset class | Direction | Exact event interval (UTC) | Strong threshold | Probability | 80% uncertainty | Base rate | Percentile |
-|---:|---|---|---|---|---:|---:|---:|---:|---:|
-| 1 | NIO Inc. ADR — US62914V1061 | Stock | Two-sided | [2026-09-01T00:00:00Z, 2026-09-04T00:00:00Z) | 8% | 0.55 | 0.40–0.68 | 0.1666666666666667 | 100 |
-| 2 | Palo Alto Networks — US6974351057 | Stock | Two-sided | [2026-09-01T00:00:00Z, 2026-09-04T00:00:00Z) | 7% | 0.45 | 0.33–0.57 | 0.1666666666666667 | 98.360656 |
-| 3 | Broadcom — US11135F1012 | Stock | Two-sided | [2026-09-02T00:00:00Z, 2026-09-05T00:00:00Z) | 6% | 0.38 | 0.28–0.49 | 0.1666666666666667 | 96.721311 |
+Table 2. Stable rank assignment for the selected securities.
 
-### Slot 1 — NIO
+| Rank | Security | Canonical identifier | Asset class | Direction | Event interval | Driver |
+|---:|---|---|---|---|---|---|
+| 1 | NIO | stock:ticker:NYSE:NIO | Stock | Two-sided | [2026-09-01T00:00:00Z, 2026-09-04T00:00:00Z) | Q2 2026 earnings before the September 1 U.S. open |
+| 2 | Palo Alto Networks | stock:ticker:NASDAQ:PANW | Stock | Two-sided | [2026-09-01T00:00:00Z, 2026-09-04T00:00:00Z) | FY2026 results after the September 1 U.S. close |
+| 3 | Broadcom | stock:ticker:NASDAQ:AVGO | Stock | Two-sided | [2026-09-02T00:00:00Z, 2026-09-08T00:00:00Z) | Q3 FY2026 results after the September 2 U.S. close |
 
-NIO scheduled second-quarter results for 1 September; the NYSE ADR is identified by ISIN US62914V1061. {{claim:screening:claim.nio.driver}}
+### Rank 1 — NIO
 
-The forecast is a 0.55 probability of an absolute move of at least 8% over the exact three-day event interval, with two-sided risk and medium author confidence. {{claim:screening:claim.nio.forecast}}
+NIO confirmed second-quarter 2026 results before the U.S. market open on September 1. {{claim:screening:claim:nio:event}}
 
-Counter-evidence is that first-quarter vehicle margin and second-quarter delivery guidance were already public, reducing the genuinely new information set. {{claim:screening:claim.nio.counter}}
+The cited options report put the earnings move at 7.3 percent and said five of the past eight earnings moves exceeded the implied move. {{claim:screening:claim:nio:options}}
 
-### Slot 2 — Palo Alto Networks
+Counter-evidence is material: a prior comparison showed a 7.8 percent implied move but only a 0.2 percent realized move. {{claim:screening:claim:nio:counter}}
 
-Palo Alto Networks scheduled fiscal-fourth-quarter and full-year results after the U.S. close on 1 September; the shares are identified by ISIN US6974351057. {{claim:screening:claim.panw.driver}}
+### Rank 2 — Palo Alto Networks
 
-The forecast is a 0.45 probability of an absolute move of at least 7% over the exact three-day event interval, with two-sided risk and medium author confidence. {{claim:screening:claim.panw.forecast}}
+Palo Alto Networks confirmed fiscal fourth-quarter and fiscal-year 2026 results after the U.S. market close on September 1. {{claim:screening:claim:panw:event}}
 
-Counter-evidence is the already narrow Q4 revenue and EPS guidance. {{claim:screening:claim.panw.counter}}
+Options AI displayed a 10.1 percent expected move into the September expiry. {{claim:screening:claim:panw:options}}
 
-### Slot 3 — Broadcom
+Counter-evidence is that the displayed history includes several prior one-day earnings-window moves below 8 percent in absolute value. {{claim:screening:claim:panw:counter}}
 
-Broadcom scheduled fiscal-third-quarter results for 2 September; the shares are identified by ISIN US11135F1012. {{claim:screening:claim.avgo.driver}}
+### Rank 3 — Broadcom
 
-The forecast is a 0.38 probability of an absolute move of at least 6% over the exact three-day event interval, with two-sided risk and medium author confidence. {{claim:screening:claim.avgo.forecast}}
+Broadcom confirmed fiscal third-quarter 2026 results after the U.S. market close on September 2. {{claim:screening:claim:avgo:event}}
 
-Counter-evidence is the detailed Q3 revenue, AI-revenue and margin guidance already disclosed. {{claim:screening:claim.avgo.counter}}
+Earnings Watcher displayed a plus-or-minus 9.0 percent implied move for that report. {{claim:screening:claim:avgo:options}}
+
+Counter-evidence is that the cited ten-year average peak earnings move is 7.4 percent, below the 8 percent threshold. {{claim:screening:claim:avgo:counter}}
 
 ## Near misses
 
-Table 3. Near-miss ledger.
+Table 3 records the near misses: GTLB, MDB and SNOW were rejected because the available evidence did not establish both a primary-official dated announcement and reproducible threshold-level move evidence before selection. {{claim:screening:claim:near-misses}}
 
-| Candidate | Asset class | Disposition | Reason |
+Table 3. Near-miss record.
+
+| Candidate | Asset class | Dated indication | Rejection reason |
 |---|---|---|---|
-| Dell Technologies | Stock | Rejected | Lower estimated probability than slot 3 after event-window and disclosure adjustment. |
-| Medtronic | Stock | Rejected | Lower estimated probability than slot 3. |
-| Science Applications International | Stock | Rejected | Lower liquidity-adjusted strong-move probability. |
-| KT Corporation | Stock | Rejected | Calendar time not supplied; exact event interval not independently confirmed. |
-| KNOT Offshore Partners | Stock | Rejected | Lower estimated probability and weaker catalyst specificity. |
-| Imperial Petroleum | Stock | Rejected | Calendar time not supplied; exact event interval not independently confirmed. |
-| Children’s Place | Stock | Rejected | Calendar time not supplied and official event confirmation not closed. |
-| EIGEN | Crypto | Rejected | Unlock notice was exchange/aggregator evidence, not a protocol-primary schedule. |
-| HYPE | Crypto | Rejected | Only secondary unlock-calendar evidence was found. |
-| SUI | Crypto | Rejected | No exact protocol-primary September unlock record was resolved. |
-| U.S. 10-year note event | Bond | Rejected | No single eligible ISIN-linked security/event pair cleared the probability threshold. |
-| U.S. 30-year bond event | Bond | Rejected | Auction schedule was citable, but no single ISIN-linked event pair cleared the threshold. |
+| GTLB | Stock | September 1, 2026 earnings indication | Primary-official date and reproducible threshold evidence were not both established |
+| MDB | Stock | September 1, 2026 earnings indication | Primary-official date and reproducible threshold evidence were not both established |
+| SNOW | Stock | September 2, 2026 earnings indication | Primary-official date and reproducible threshold evidence were not both established |
 
-The near misses were fixed before slot assignment and were not used as replacements after ranking. {{claim:screening:claim.near-misses}}
-
-This screening is a repricing-risk assessment, not a recommendation to buy or sell, and it gives no price target.
+This is a repricing-risk screen, not a recommendation to buy or sell, and it does not state a price target.

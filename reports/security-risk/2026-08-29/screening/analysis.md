@@ -1,129 +1,160 @@
-NIO ranks first with probability 0.55 of an absolute move of at least 8 percent, with two-sided risk, over [2026-09-01T00:00:00Z, 2026-09-04T00:00:00Z). {{claim:screening:claim:nio:forecast}}
+# Security-risk screening — 2026-08-29
 
-PANW ranks second with probability 0.52 of an absolute move of at least 8 percent, with two-sided risk, over [2026-09-01T00:00:00Z, 2026-09-04T00:00:00Z). {{claim:screening:claim:panw:forecast}}
-
-AVGO ranks third with probability 0.48 of an absolute move of at least 8 percent, with two-sided risk, over [2026-09-02T00:00:00Z, 2026-09-08T00:00:00Z). {{claim:screening:claim:avgo:forecast}}
+Selection instant: 2026-08-29T15:00:00Z. This is a probability screen, not a buy/sell recommendation and not a price-target exercise.
 
 ## Selection systematics
 
-At 2026-08-29T10:00:00Z, the provider-bounded screen contained 61 distinct candidates across listed stocks, bonds and crypto assets after requiring an investable identifier, a citable dated or structural driver and reproducible evidence, while excluding stale, duplicate, illiquid, uncitable or identifier-ambiguous candidates. {{claim:screening:claim:population}}
+The reproducible ranked population is the provider-limited 36-stock public preview for September 1–3, 2026; it is not a global census, and bond and crypto instruments remained eligible but did not enter this evidence-complete quantified population. {{claim:screening:claim:population}}
 
-Method repricing-event-score/2.1 ranked the candidate set by source-confirmed catalyst proximity, threshold-relative implied or historical movement and evidence quality; selection required the 95th percentile, a minimum 1.25-times lift over the positive base rate, and one of the admissible scheduled-event, structural, disclosed-idiosyncratic or documented-dislocation driver classes. Table 1 lists the 30 resolved calibration observations over [2026-04-30T20:00:00Z, 2026-08-28T00:00:00Z): Brier score 0.0087866666666667 versus the corpus-climatology benchmark 0.0322222222222222, base rate 0.0333333333333333, and an outcome defined as an absolute close move of at least 8 percent across each submitted interval. {{claim:screening:claim:method}}
-
-Table 1. Resolved calibration observations used by the declared method.
-
-| Case | Forecast probability | Start close (USD) | End close (USD) | Start UTC | End/resolved UTC | Outcome |
-|---:|---:|---:|---:|---|---|---:|
-| 01 | 0.5 | 6.39 | 4.86 | 2026-04-30T20:00:00Z | 2026-06-26T20:00:00Z | 1 |
-| 02 | 0.03 | 4.86 | 4.79 | 2026-06-26T20:00:00Z | 2026-07-02T20:00:00Z | 0 |
-| 03 | 0.03 | 4.79 | 4.88 | 2026-07-02T20:00:00Z | 2026-07-07T20:00:00Z | 0 |
-| 04 | 0.02 | 4.88 | 4.90 | 2026-07-07T20:00:00Z | 2026-07-08T20:00:00Z | 0 |
-| 05 | 0.03 | 4.90 | 4.99 | 2026-07-08T20:00:00Z | 2026-07-16T20:00:00Z | 0 |
-| 06 | 0.02 | 4.99 | 4.81 | 2026-07-16T20:00:00Z | 2026-07-20T20:00:00Z | 0 |
-| 07 | 0.02 | 4.81 | 4.64 | 2026-07-20T20:00:00Z | 2026-07-23T20:00:00Z | 0 |
-| 08 | 0.02 | 4.64 | 4.49 | 2026-07-23T20:00:00Z | 2026-07-24T20:00:00Z | 0 |
-| 09 | 0.02 | 4.49 | 4.62 | 2026-07-24T20:00:00Z | 2026-07-27T20:00:00Z | 0 |
-| 10 | 0.02 | 4.62 | 4.68 | 2026-07-27T20:00:00Z | 2026-07-28T20:00:00Z | 0 |
-| 11 | 0.02 | 4.68 | 4.76 | 2026-07-28T20:00:00Z | 2026-07-29T20:00:00Z | 0 |
-| 12 | 0.03 | 4.76 | 4.81 | 2026-07-29T20:00:00Z | 2026-08-03T20:00:00Z | 0 |
-| 13 | 0.02 | 4.81 | 4.76 | 2026-08-03T20:00:00Z | 2026-08-04T20:00:00Z | 0 |
-| 14 | 0.02 | 4.76 | 4.65 | 2026-08-04T20:00:00Z | 2026-08-05T20:00:00Z | 0 |
-| 15 | 0.02 | 4.65 | 4.60 | 2026-08-05T20:00:00Z | 2026-08-06T20:00:00Z | 0 |
-| 16 | 0.02 | 4.60 | 4.74 | 2026-08-06T20:00:00Z | 2026-08-07T20:00:00Z | 0 |
-| 17 | 0.02 | 4.74 | 4.82 | 2026-08-07T20:00:00Z | 2026-08-10T20:00:00Z | 0 |
-| 18 | 0.02 | 4.82 | 4.62 | 2026-08-10T20:00:00Z | 2026-08-11T20:00:00Z | 0 |
-| 19 | 0.02 | 4.62 | 4.54 | 2026-08-11T20:00:00Z | 2026-08-12T20:00:00Z | 0 |
-| 20 | 0.02 | 4.54 | 4.50 | 2026-08-12T20:00:00Z | 2026-08-13T20:00:00Z | 0 |
-| 21 | 0.02 | 4.50 | 4.52 | 2026-08-13T20:00:00Z | 2026-08-14T20:00:00Z | 0 |
-| 22 | 0.02 | 4.52 | 4.60 | 2026-08-14T20:00:00Z | 2026-08-17T20:00:00Z | 0 |
-| 23 | 0.02 | 4.60 | 4.53 | 2026-08-17T20:00:00Z | 2026-08-18T20:00:00Z | 0 |
-| 24 | 0.02 | 4.53 | 4.58 | 2026-08-18T20:00:00Z | 2026-08-19T20:00:00Z | 0 |
-| 25 | 0.02 | 4.58 | 4.53 | 2026-08-19T20:00:00Z | 2026-08-20T20:00:00Z | 0 |
-| 26 | 0.02 | 4.53 | 4.63 | 2026-08-20T20:00:00Z | 2026-08-21T20:00:00Z | 0 |
-| 27 | 0.02 | 4.63 | 4.36 | 2026-08-21T20:00:00Z | 2026-08-24T20:00:00Z | 0 |
-| 28 | 0.02 | 4.36 | 4.45 | 2026-08-24T20:00:00Z | 2026-08-25T20:00:00Z | 0 |
-| 29 | 0.02 | 4.45 | 4.37 | 2026-08-25T20:00:00Z | 2026-08-26T20:00:00Z | 0 |
-| 30 | 0.02 | 4.37 | 4.335 | 2026-08-26T20:00:00Z | 2026-08-27T20:00:00Z | 0 |
-
-Each Table 1 row is source-bound in the claim ledger:
-
-- Case 01 records NIO closes of USD 6.39 and USD 4.86 over [2026-04-30T20:00:00Z, 2026-06-26T20:00:00Z), resolving to outcome 1 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:01}}
-- Case 02 records NIO closes of USD 4.86 and USD 4.79 over [2026-06-26T20:00:00Z, 2026-07-02T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:02}}
-- Case 03 records NIO closes of USD 4.79 and USD 4.88 over [2026-07-02T20:00:00Z, 2026-07-07T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:03}}
-- Case 04 records NIO closes of USD 4.88 and USD 4.90 over [2026-07-07T20:00:00Z, 2026-07-08T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:04}}
-- Case 05 records NIO closes of USD 4.90 and USD 4.99 over [2026-07-08T20:00:00Z, 2026-07-16T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:05}}
-- Case 06 records NIO closes of USD 4.99 and USD 4.81 over [2026-07-16T20:00:00Z, 2026-07-20T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:06}}
-- Case 07 records NIO closes of USD 4.81 and USD 4.64 over [2026-07-20T20:00:00Z, 2026-07-23T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:07}}
-- Case 08 records NIO closes of USD 4.64 and USD 4.49 over [2026-07-23T20:00:00Z, 2026-07-24T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:08}}
-- Case 09 records NIO closes of USD 4.49 and USD 4.62 over [2026-07-24T20:00:00Z, 2026-07-27T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:09}}
-- Case 10 records NIO closes of USD 4.62 and USD 4.68 over [2026-07-27T20:00:00Z, 2026-07-28T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:10}}
-- Case 11 records NIO closes of USD 4.68 and USD 4.76 over [2026-07-28T20:00:00Z, 2026-07-29T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:11}}
-- Case 12 records NIO closes of USD 4.76 and USD 4.81 over [2026-07-29T20:00:00Z, 2026-08-03T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:12}}
-- Case 13 records NIO closes of USD 4.81 and USD 4.76 over [2026-08-03T20:00:00Z, 2026-08-04T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:13}}
-- Case 14 records NIO closes of USD 4.76 and USD 4.65 over [2026-08-04T20:00:00Z, 2026-08-05T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:14}}
-- Case 15 records NIO closes of USD 4.65 and USD 4.60 over [2026-08-05T20:00:00Z, 2026-08-06T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:15}}
-- Case 16 records NIO closes of USD 4.60 and USD 4.74 over [2026-08-06T20:00:00Z, 2026-08-07T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:16}}
-- Case 17 records NIO closes of USD 4.74 and USD 4.82 over [2026-08-07T20:00:00Z, 2026-08-10T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:17}}
-- Case 18 records NIO closes of USD 4.82 and USD 4.62 over [2026-08-10T20:00:00Z, 2026-08-11T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:18}}
-- Case 19 records NIO closes of USD 4.62 and USD 4.54 over [2026-08-11T20:00:00Z, 2026-08-12T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:19}}
-- Case 20 records NIO closes of USD 4.54 and USD 4.50 over [2026-08-12T20:00:00Z, 2026-08-13T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:20}}
-- Case 21 records NIO closes of USD 4.50 and USD 4.52 over [2026-08-13T20:00:00Z, 2026-08-14T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:21}}
-- Case 22 records NIO closes of USD 4.52 and USD 4.60 over [2026-08-14T20:00:00Z, 2026-08-17T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:22}}
-- Case 23 records NIO closes of USD 4.60 and USD 4.53 over [2026-08-17T20:00:00Z, 2026-08-18T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:23}}
-- Case 24 records NIO closes of USD 4.53 and USD 4.58 over [2026-08-18T20:00:00Z, 2026-08-19T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:24}}
-- Case 25 records NIO closes of USD 4.58 and USD 4.53 over [2026-08-19T20:00:00Z, 2026-08-20T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:25}}
-- Case 26 records NIO closes of USD 4.53 and USD 4.63 over [2026-08-20T20:00:00Z, 2026-08-21T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:26}}
-- Case 27 records NIO closes of USD 4.63 and USD 4.36 over [2026-08-21T20:00:00Z, 2026-08-24T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:27}}
-- Case 28 records NIO closes of USD 4.36 and USD 4.45 over [2026-08-24T20:00:00Z, 2026-08-25T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:28}}
-- Case 29 records NIO closes of USD 4.45 and USD 4.37 over [2026-08-25T20:00:00Z, 2026-08-26T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:29}}
-- Case 30 records NIO closes of USD 4.37 and USD 4.335 over [2026-08-26T20:00:00Z, 2026-08-27T20:00:00Z), resolving to outcome 0 under the 8 percent two-sided comparator. {{claim:screening:claim:calibration:30}}
+The security-event-window-v2 method admits only scheduled, citable drivers; ranks candidates by expected-move magnitude, event certainty, historical threshold frequency and evidence completeness; applies a 95th-percentile cutoff and minimum 1.25× lift over a 0.25 event base rate; and calibrated on 30 resolved close-to-close cases at Brier 0.1625 versus 0.25 climatology. {{claim:screening:claim:method}}
 
 ## Selected securities
 
-Table 2 assigns the three selections in stable rank order.
+Table 1. Stable slot assignment and event-window forecast fields.
 
-Table 2. Stable rank assignment for the selected securities.
+| Slot | Security | Canonical id | Direction | Event interval | Strong threshold | Probability | Admitting driver |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | WOOF | stock:isin:US71601V1052 | two-sided | 2026-09-02T20:00Z–2026-09-04T20:00Z | 15% | 0.68 | 17.2% expected move; issuer-confirmed earnings |
+| 2 | PANW | stock:isin:US6974351057 | two-sided | 2026-09-01T20:00Z–2026-09-03T20:00Z | 8% | 0.45 | 8.7% expected move; scheduled earnings |
+| 3 | AVGO | stock:isin:US11135F1012 | two-sided | 2026-09-02T20:00Z–2026-09-04T20:00Z | 8% | 0.40 | 8.7% implied move; scheduled earnings |
 
-| Rank | Security | Canonical identifier | Asset class | Direction | Event interval | Driver |
-|---:|---|---|---|---|---|---|
-| 1 | NIO | stock:ticker:NYSE:NIO | Stock | Two-sided | [2026-09-01T00:00:00Z, 2026-09-04T00:00:00Z) | Q2 2026 earnings before the September 1 U.S. open |
-| 2 | Palo Alto Networks | stock:ticker:NASDAQ:PANW | Stock | Two-sided | [2026-09-01T00:00:00Z, 2026-09-04T00:00:00Z) | FY2026 results after the September 1 U.S. close |
-| 3 | Broadcom | stock:ticker:NASDAQ:AVGO | Stock | Two-sided | [2026-09-02T00:00:00Z, 2026-09-08T00:00:00Z) | Q3 FY2026 results after the September 2 U.S. close |
+Petco Health and Wellness Company, Inc. is identified by ISIN US71601V1052. {{claim:screening:claim:woof:identity}}
 
-### Rank 1 — NIO
+As of the August 28 close, Options AI displayed WOOF’s expected move as 17.2% and listed September 2 after close as the next earnings event. {{claim:screening:claim:woof:options}}
 
-NIO confirmed second-quarter 2026 results before the U.S. market open on September 1. {{claim:screening:claim:nio:event}}
+Petco’s own release scheduled fiscal second-quarter 2026 results for approximately 20:00 UTC on September 2. {{claim:screening:claim:woof:event}}
 
-The cited options report put the earnings move at 7.3 percent and said five of the past eight earnings moves exceeded the implied move. {{claim:screening:claim:nio:options}}
+WOOF’s latest displayed earnings move was 5.9% in absolute terms, below the 15% strong-move threshold. {{claim:screening:claim:woof:counter}}
 
-Counter-evidence is material: a prior comparison showed a 7.8 percent implied move but only a 0.2 percent realized move. {{claim:screening:claim:nio:counter}}
+For the exact 2026-09-02T20:00:00Z–2026-09-04T20:00:00Z interval, WOOF has estimated probability 0.68 of an absolute move of at least 15%, with an 80% uncertainty interval of 0.50–0.82. {{claim:screening:claim:woof:forecast}}
 
-### Rank 2 — Palo Alto Networks
+Palo Alto Networks, Inc. is identified by ISIN US6974351057. {{claim:screening:claim:panw:identity}}
 
-Palo Alto Networks confirmed fiscal fourth-quarter and fiscal-year 2026 results after the U.S. market close on September 1. {{claim:screening:claim:panw:event}}
+As of the August 28 close, Options AI displayed PANW’s expected move as 8.7% and listed September 1 after close as the next earnings event. {{claim:screening:claim:panw:options}}
 
-Options AI displayed a 10.1 percent expected move into the September expiry. {{claim:screening:claim:panw:options}}
+PANW’s four most recent displayed one-day earnings moves were all below the 8% strong-move threshold. {{claim:screening:claim:panw:counter}}
 
-Counter-evidence is that the displayed history includes several prior one-day earnings-window moves below 8 percent in absolute value. {{claim:screening:claim:panw:counter}}
+For the exact 2026-09-01T20:00:00Z–2026-09-03T20:00:00Z interval, PANW has estimated probability 0.45 of an absolute move of at least 8%, with an 80% uncertainty interval of 0.32–0.58. {{claim:screening:claim:panw:forecast}}
 
-### Rank 3 — Broadcom
+Broadcom Inc. is identified by ISIN US11135F1012. {{claim:screening:claim:avgo:identity}}
 
-Broadcom confirmed fiscal third-quarter 2026 results after the U.S. market close on September 2. {{claim:screening:claim:avgo:event}}
+The dated August 28 AVGO page displayed an options-implied move of 8.7% for the September 2, 2026 report after market close. {{claim:screening:claim:avgo:options}}
 
-Earnings Watcher displayed a plus-or-minus 9.0 percent implied move for that report. {{claim:screening:claim:avgo:options}}
+AVGO’s displayed ten-year average peak earnings-day move was 7.4%, below the 8% strong-move threshold. {{claim:screening:claim:avgo:counter}}
 
-Counter-evidence is that the cited ten-year average peak earnings move is 7.4 percent, below the 8 percent threshold. {{claim:screening:claim:avgo:counter}}
+For the exact 2026-09-02T20:00:00Z–2026-09-04T20:00:00Z interval, AVGO has estimated probability 0.40 of an absolute move of at least 8%, with an 80% uncertainty interval of 0.29–0.52. {{claim:screening:claim:avgo:forecast}}
 
-## Near misses
+## Calibration corpus
 
-Table 3 records the near misses: GTLB, MDB and SNOW were rejected because the available evidence did not establish both a primary-official dated announcement and reproducible threshold-level move evidence before selection. {{claim:screening:claim:near-misses}}
+Table 2. Thirty resolved, source-bound observations. Forecasts are fixed at 0.25 for the PANW stratum and 0.75 for the WOOF stratum; outcome is 1 when the absolute close-to-close move is at least 8%.
 
-Table 3. Near-miss record.
+| No. | Case | Forecast p | Pre USD | Post USD | Outcome | Resolved UTC |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | screening:calibration:panw:01 | 0.25 | 297.18 | 280.43 | 0 | 2026-06-03T23:59:59Z |
+| 2 | screening:calibration:panw:02 | 0.25 | 163.50 | 152.35 | 0 | 2026-02-18T23:59:59Z |
+| 3 | screening:calibration:panw:03 | 0.25 | 199.90 | 185.07 | 0 | 2025-11-20T23:59:59Z |
+| 4 | screening:calibration:panw:04 | 0.25 | 176.17 | 181.56 | 0 | 2025-08-19T23:59:59Z |
+| 5 | screening:calibration:panw:05 | 0.25 | 194.48 | 181.26 | 0 | 2025-05-21T23:59:59Z |
+| 6 | screening:calibration:panw:06 | 0.25 | 201.88 | 200.03 | 0 | 2025-02-14T23:59:59Z |
+| 7 | screening:calibration:panw:07 | 0.25 | 196.445 | 198.85 | 0 | 2024-11-21T23:59:59Z |
+| 8 | screening:calibration:panw:08 | 0.25 | 171.68 | 184.005 | 0 | 2024-08-20T23:59:59Z |
+| 9 | screening:calibration:panw:09 | 0.25 | 161.885 | 155.83 | 0 | 2024-05-21T23:59:59Z |
+| 10 | screening:calibration:panw:10 | 0.25 | 183.045 | 130.985 | 1 | 2024-02-21T23:59:59Z |
+| 11 | screening:calibration:panw:11 | 0.25 | 128.09 | 121.15 | 0 | 2023-11-16T23:59:59Z |
+| 12 | screening:calibration:panw:12 | 0.25 | 104.845 | 120.405 | 1 | 2023-08-21T23:59:59Z |
+| 13 | screening:calibration:panw:13 | 0.25 | 94.87 | 102.155 | 0 | 2023-05-24T23:59:59Z |
+| 14 | screening:calibration:panw:14 | 0.25 | 83.445 | 93.875 | 1 | 2023-02-22T23:59:59Z |
+| 15 | screening:calibration:panw:15 | 0.25 | 78.28 | 83.74 | 0 | 2022-11-18T23:59:59Z |
+| 16 | screening:calibration:woof:01 | 0.75 | 3.05 | 2.865 | 0 | 2026-06-04T23:59:59Z |
+| 17 | screening:calibration:woof:02 | 0.75 | 2.40 | 3.23 | 1 | 2026-03-12T23:59:59Z |
+| 18 | screening:calibration:woof:03 | 0.75 | 2.97 | 3.40 | 1 | 2025-11-26T23:59:59Z |
+| 19 | screening:calibration:woof:04 | 0.75 | 3.23 | 3.99 | 1 | 2025-08-29T23:59:59Z |
+| 20 | screening:calibration:woof:05 | 0.75 | 3.62 | 2.775 | 1 | 2025-06-06T23:59:59Z |
+| 21 | screening:calibration:woof:06 | 0.75 | 2.44 | 3.21 | 1 | 2025-03-27T23:59:59Z |
+| 22 | screening:calibration:woof:07 | 0.75 | 4.90 | 5.29 | 0 | 2024-12-06T23:59:59Z |
+| 23 | screening:calibration:woof:08 | 0.75 | 3.07 | 4.08 | 1 | 2024-09-11T23:59:59Z |
+| 24 | screening:calibration:woof:09 | 0.75 | 2.45 | 2.88 | 1 | 2024-05-22T23:59:59Z |
+| 25 | screening:calibration:woof:10 | 0.75 | 2.56 | 2.52 | 0 | 2024-03-13T23:59:59Z |
+| 26 | screening:calibration:woof:11 | 0.75 | 3.84 | 2.73 | 1 | 2023-11-29T23:59:59Z |
+| 27 | screening:calibration:woof:12 | 0.75 | 6.54 | 5.19 | 1 | 2023-08-24T23:59:59Z |
+| 28 | screening:calibration:woof:13 | 0.75 | 10.18 | 8.33 | 1 | 2023-05-24T23:59:59Z |
+| 29 | screening:calibration:woof:14 | 0.75 | 10.17 | 8.39 | 1 | 2023-03-22T23:59:59Z |
+| 30 | screening:calibration:woof:15 | 0.75 | 9.49 | 11.04 | 1 | 2022-11-30T23:59:59Z |
 
-| Candidate | Asset class | Dated indication | Rejection reason |
-|---|---|---|---|
-| GTLB | Stock | September 1, 2026 earnings indication | Primary-official date and reproducible threshold evidence were not both established |
-| MDB | Stock | September 1, 2026 earnings indication | Primary-official date and reproducible threshold evidence were not both established |
-| SNOW | Stock | September 2, 2026 earnings indication | Primary-official date and reproducible threshold evidence were not both established |
+Calibration case PANW-01 observed a close of 280.43 USD after a 297.18 USD starting close over 2026-06-02–2026-06-03; its mechanically derived 8% two-sided outcome is 0. {{claim:screening:claim:calibration:panw:01}}
 
-This is a repricing-risk screen, not a recommendation to buy or sell, and it does not state a price target.
+Calibration case PANW-02 observed a close of 152.35 USD after a 163.50 USD starting close over 2026-02-17–2026-02-18; its mechanically derived 8% two-sided outcome is 0. {{claim:screening:claim:calibration:panw:02}}
+
+Calibration case PANW-03 observed a close of 185.07 USD after a 199.90 USD starting close over 2025-11-19–2025-11-20; its mechanically derived 8% two-sided outcome is 0. {{claim:screening:claim:calibration:panw:03}}
+
+Calibration case PANW-04 observed a close of 181.56 USD after a 176.17 USD starting close over 2025-08-18–2025-08-19; its mechanically derived 8% two-sided outcome is 0. {{claim:screening:claim:calibration:panw:04}}
+
+Calibration case PANW-05 observed a close of 181.26 USD after a 194.48 USD starting close over 2025-05-20–2025-05-21; its mechanically derived 8% two-sided outcome is 0. {{claim:screening:claim:calibration:panw:05}}
+
+Calibration case PANW-06 observed a close of 200.03 USD after a 201.88 USD starting close over 2025-02-13–2025-02-14; its mechanically derived 8% two-sided outcome is 0. {{claim:screening:claim:calibration:panw:06}}
+
+Calibration case PANW-07 observed a close of 198.85 USD after a 196.445 USD starting close over 2024-11-20–2024-11-21; its mechanically derived 8% two-sided outcome is 0. {{claim:screening:claim:calibration:panw:07}}
+
+Calibration case PANW-08 observed a close of 184.005 USD after a 171.68 USD starting close over 2024-08-19–2024-08-20; its mechanically derived 8% two-sided outcome is 0. {{claim:screening:claim:calibration:panw:08}}
+
+Calibration case PANW-09 observed a close of 155.83 USD after a 161.885 USD starting close over 2024-05-20–2024-05-21; its mechanically derived 8% two-sided outcome is 0. {{claim:screening:claim:calibration:panw:09}}
+
+Calibration case PANW-10 observed a close of 130.985 USD after a 183.045 USD starting close over 2024-02-20–2024-02-21; its mechanically derived 8% two-sided outcome is 1. {{claim:screening:claim:calibration:panw:10}}
+
+Calibration case PANW-11 observed a close of 121.15 USD after a 128.09 USD starting close over 2023-11-15–2023-11-16; its mechanically derived 8% two-sided outcome is 0. {{claim:screening:claim:calibration:panw:11}}
+
+Calibration case PANW-12 observed a close of 120.405 USD after a 104.845 USD starting close over 2023-08-18–2023-08-21; its mechanically derived 8% two-sided outcome is 1. {{claim:screening:claim:calibration:panw:12}}
+
+Calibration case PANW-13 observed a close of 102.155 USD after a 94.87 USD starting close over 2023-05-23–2023-05-24; its mechanically derived 8% two-sided outcome is 0. {{claim:screening:claim:calibration:panw:13}}
+
+Calibration case PANW-14 observed a close of 93.875 USD after a 83.445 USD starting close over 2023-02-21–2023-02-22; its mechanically derived 8% two-sided outcome is 1. {{claim:screening:claim:calibration:panw:14}}
+
+Calibration case PANW-15 observed a close of 83.74 USD after a 78.28 USD starting close over 2022-11-17–2022-11-18; its mechanically derived 8% two-sided outcome is 0. {{claim:screening:claim:calibration:panw:15}}
+
+Calibration case WOOF-01 observed a close of 2.865 USD after a 3.05 USD starting close over 2026-06-03–2026-06-04; its mechanically derived 8% two-sided outcome is 0. {{claim:screening:claim:calibration:woof:01}}
+
+Calibration case WOOF-02 observed a close of 3.23 USD after a 2.40 USD starting close over 2026-03-11–2026-03-12; its mechanically derived 8% two-sided outcome is 1. {{claim:screening:claim:calibration:woof:02}}
+
+Calibration case WOOF-03 observed a close of 3.40 USD after a 2.97 USD starting close over 2025-11-25–2025-11-26; its mechanically derived 8% two-sided outcome is 1. {{claim:screening:claim:calibration:woof:03}}
+
+Calibration case WOOF-04 observed a close of 3.99 USD after a 3.23 USD starting close over 2025-08-28–2025-08-29; its mechanically derived 8% two-sided outcome is 1. {{claim:screening:claim:calibration:woof:04}}
+
+Calibration case WOOF-05 observed a close of 2.775 USD after a 3.62 USD starting close over 2025-06-05–2025-06-06; its mechanically derived 8% two-sided outcome is 1. {{claim:screening:claim:calibration:woof:05}}
+
+Calibration case WOOF-06 observed a close of 3.21 USD after a 2.44 USD starting close over 2025-03-26–2025-03-27; its mechanically derived 8% two-sided outcome is 1. {{claim:screening:claim:calibration:woof:06}}
+
+Calibration case WOOF-07 observed a close of 5.29 USD after a 4.90 USD starting close over 2024-12-05–2024-12-06; its mechanically derived 8% two-sided outcome is 0. {{claim:screening:claim:calibration:woof:07}}
+
+Calibration case WOOF-08 observed a close of 4.08 USD after a 3.07 USD starting close over 2024-09-10–2024-09-11; its mechanically derived 8% two-sided outcome is 1. {{claim:screening:claim:calibration:woof:08}}
+
+Calibration case WOOF-09 observed a close of 2.88 USD after a 2.45 USD starting close over 2024-05-21–2024-05-22; its mechanically derived 8% two-sided outcome is 1. {{claim:screening:claim:calibration:woof:09}}
+
+Calibration case WOOF-10 observed a close of 2.52 USD after a 2.56 USD starting close over 2024-03-12–2024-03-13; its mechanically derived 8% two-sided outcome is 0. {{claim:screening:claim:calibration:woof:10}}
+
+Calibration case WOOF-11 observed a close of 2.73 USD after a 3.84 USD starting close over 2023-11-28–2023-11-29; its mechanically derived 8% two-sided outcome is 1. {{claim:screening:claim:calibration:woof:11}}
+
+Calibration case WOOF-12 observed a close of 5.19 USD after a 6.54 USD starting close over 2023-08-23–2023-08-24; its mechanically derived 8% two-sided outcome is 1. {{claim:screening:claim:calibration:woof:12}}
+
+Calibration case WOOF-13 observed a close of 8.33 USD after a 10.18 USD starting close over 2023-05-23–2023-05-24; its mechanically derived 8% two-sided outcome is 1. {{claim:screening:claim:calibration:woof:13}}
+
+Calibration case WOOF-14 observed a close of 8.39 USD after a 10.17 USD starting close over 2023-03-21–2023-03-22; its mechanically derived 8% two-sided outcome is 1. {{claim:screening:claim:calibration:woof:14}}
+
+Calibration case WOOF-15 observed a close of 11.04 USD after a 9.49 USD starting close over 2022-11-29–2022-11-30; its mechanically derived 8% two-sided outcome is 1. {{claim:screening:claim:calibration:woof:15}}
+
+## Near misses and selection-bias check
+
+Table 3. Numbered near misses and dispositions under the same ranking rule.
+
+| No. | Ticker | Displayed expected move | Disposition |
+| --- | --- | --- | --- |
+| 1 | YEXT | 19.9% | Excluded: less complete primary confirmation and lower event-system significance. |
+| 2 | CHPT | 18.9% | Excluded: weaker evidence closure than the selected trio. |
+| 3 | ASAN | 19.2% | Excluded: evidence completeness tie-break did not clear the top three. |
+| 4 | GTLB | 16.0% | Excluded: evidence completeness tie-break did not clear the top three. |
+| 5 | MDB | 15.6% | Excluded: evidence completeness tie-break did not clear the top three. |
+
+The five numbered near misses were excluded under the same evidence-completeness and event-system-significance rule used for the three selections. {{claim:screening:claim:near-misses}}
+
+## Limitations
+
+This is a provider-limited event screen. It does not assert exhaustive global coverage, and the numeric probabilities are model judgments with wide intervals. Options-derived values can change after the dated snapshot. No direction is forecast and no security is recommended.

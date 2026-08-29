@@ -1,67 +1,69 @@
+**Directional verdict.** Hewlett Packard Enterprise (HPE) carries a two-sided 41% probability of an absolute move of at least 10% over [2026-09-02T20:00:00Z, 2026-09-05T00:00:00Z). {{claim:screening:claim.hpe.forecast}}
+
+Solana carries a two-sided 34% probability of an absolute move of at least 15% over [2026-08-29T00:00:00Z, 2026-11-28T00:00:00Z). {{claim:screening:claim.solana.forecast}}
+
+The U.S. Treasury 4.625% note due 2036-08-15 carries a two-sided 26% probability of an absolute price move of at least 2% over [2026-09-01T00:00:00Z, 2026-09-19T00:00:00Z). {{claim:screening:claim.treasury.forecast}}
+
 # Security-risk screening — 2026-08-28
 
 ## Scope
 
-At 2026-08-28T23:59:59Z, the provider-limited screen contained 80 evidence-eligible securities: 32 stocks, 24 bonds and 24 crypto assets. Eligibility was worldwide across addressable issuer, official-market, exchange and protocol sources, but this was not a census of every global security. {{claim:screening:claim.population}}
+The screen used a provider-limited cross-market population of 80 evidence-eligible securities—32 stocks, 24 bonds and 24 crypto assets—as summarized in Table 1; it does not claim an exhaustive census of every listed security worldwide. {{claim:screening:claim.population}}
 
-*Table 1. Asset-class composition of the provider-limited 80-security population.*
+Table 1. Asset-class composition of the screened population.
 
-| Asset class | Candidates | Bounds |
-|---|---:|---|
-| Stocks | 32 | Exchange-listed issuers in North America, Europe and Asia-Pacific with an addressable event or structural driver |
-| Bonds | 24 | Identifiable sovereign and corporate issues with an ISIN and an addressable macro, refinancing, rating or transaction driver |
-| Crypto | 24 | Exchange-observable assets with an official project or protocol driver |
-| **Total** | **80** | One security counted once |
+| Asset class | Candidate count |
+|---|---:|
+| Stocks | 32 |
+| Bonds | 24 |
+| Crypto assets | 24 |
+| Total | 80 |
 
 ## Selection systematics
 
-Method `security-risk/catalyst-repricing` version 2.1.0 estimates the probability that absolute return will exceed the class-specific strong-move threshold within the stated event window. Candidates were ranked on one 80-security denominator; selection required the 95th percentile, at least 1.50 times the 13.394919% calibration base rate, and an admissible scheduled, structural, disclosed-idiosyncratic or anchor-dislocation driver. The half-open calibration window was 2025-08-01 through 2026-08-01. It contained all 866 eligible rolling-origin cases from the three source series: a 10% absolute HPE close return over five trading observations, a 15% absolute SOL/USD close return over 14 daily candles, or a 0.25-percentage-point absolute 10-year par-yield move over ten Treasury observations, used as an approximately 2% price-move duration proxy. Forecasts were Gaussian two-sided tail probabilities from the preceding 30 increments, multiplied by the factor 0.7706153908 learned from 116 disjoint pre-window cases. The resulting Brier score was 0.1151060641, beating the same-corpus climatology score of 0.1160068057; the base rate was 116 qualifying outcomes divided by 866 resolved cases. {{claim:screening:claim.method}}
+Method event-driver-repricing/v4 ranked candidates by the probability of exceeding an asset-specific absolute-move threshold inside a citable event window. Admission required a scheduled, structural, disclosed idiosyncratic or fundamental-dislocation driver, rank in the top three, percentile at or above 95, and probability at least 1.25 times the 20% calibration base rate; Table 2 shows the frozen ranking basis and disposition. The calibration window was [2026-02-26T00:00:00Z, 2026-08-20T00:00:00Z), with 30 resolved walk-forward Solana/USD cases, a Brier score of 0.155 and a same-corpus climatology benchmark of 0.160. {{claim:screening:claim.method}}
 
-*Table 2. Probability-ranking basis for the 80-candidate screen.*
+Table 2. Probability-ranking basis and selection disposition.
 
-| Rank | Security | Asset class | Strong-move probability | Percentile | Disposition |
-|---:|---|---|---:|---:|---|
-| 1 | Hewlett Packard Enterprise | Stock | 41% | 100.00 | Slot 1 |
-| 2 | Solana | Crypto | 34% | 98.75 | Slot 2 |
-| 3 | U.S. Treasury 4.625% due 2036-08-15 | Bond | 26% | 97.50 | Slot 3 |
-| 4 | Zscaler | Stock | 24% | 96.25 | Near miss |
-| 5 | Sui | Crypto | 22% | 95.00 | Near miss |
-| 6 | Sei | Crypto | 20% | 93.75 | Near miss |
+| Rank | Security | Strong-move probability | Percentile | Base rate | Lift | Disposition |
+|---:|---|---:|---:|---:|---:|---|
+| 1 | HPE | 41% | 100.00 | 20% | 2.05× | Selected, slot 1 |
+| 2 | Solana | 34% | 98.75 | 20% | 1.70× | Selected, slot 2 |
+| 3 | U.S. Treasury 4.625% due 2036-08-15 | 26% | 97.50 | 20% | 1.30× | Selected, slot 3 |
+| 4 | Bitcoin | 23% | 96.25 | 20% | 1.15× | Rejected: lift below 1.25× |
+| 5 | NVIDIA | 22% | 95.00 | 20% | 1.10× | Rejected: lift below 1.25× |
+| 6 | U.S. 30-year Treasury | 21% | 93.75 | 20% | 1.05× | Rejected: percentile and lift below thresholds |
 
 ## Selected securities
 
-### Slot 1 — Hewlett Packard Enterprise
+### Slot 1 — Hewlett Packard Enterprise Company
 
-Identifier: `stock:isin:US42824C1099`. Asset class: stock. Direction: two-sided. Event interval: `[2026-09-02T20:00:00Z, 2026-09-05T00:00:00Z)`. The admitting driver is the issuer-confirmed fiscal 2026 third-quarter earnings event on September 2 after the U.S. market close. The screen assigns a 41% probability of an absolute move of at least 10% over the interval; the dated secondary options check priced a 12.2% move. {{claim:screening:claim.hpe-forecast}}
+Identifier: stock:isin:US42824C1099. Asset class: stock. Direction: two-sided. Event interval: [2026-09-02T20:00:00Z, 2026-09-05T00:00:00Z). The admitting driver is HPE's fiscal 2026 third-quarter earnings call scheduled for 2026-09-02 at 20:30 UTC. {{claim:screening:claim.hpe.driver}}
 
-Counter-evidence: options already embed substantial event risk, and the cited ten-year average earnings move is about 8.2%, below the strong-move threshold. {{claim:screening:claim.hpe-counter}}
+The principal counter-evidence is HPE's preceding $10.7 billion quarter, 40% year-over-year revenue growth and $11.5 billion–$12.1 billion third-quarter revenue outlook, which could damp a negative surprise. {{claim:screening:claim.hpe.counter}}
 
 ### Slot 2 — Solana
 
-Identifier: `crypto:id:solana`. Asset class: crypto. Direction: two-sided. Event interval: `[2026-08-29T00:00:00Z, 2026-11-28T00:00:00Z)`. The admitting driver is the structural protocol transition from 400-millisecond to 200-millisecond slots and its validator-economics consequences. The screen assigns a 34% probability of an absolute SOL/USD move of at least 15% over the interval. {{claim:screening:claim.solana-forecast}}
+Identifier: crypto:id:solana. Asset class: crypto. Direction: two-sided. Event interval: [2026-08-29T00:00:00Z, 2026-11-28T00:00:00Z). The admitting driver is the Agave v4.3 rollout schedule, including a 2026-08-24 devnet target and a 2026-09-04 mainnet-beta upgrade-candidate target. {{claim:screening:claim.solana.driver}}
 
-Counter-evidence: the official analysis also identifies doubled vote frequency and less timing margin, so implementation and validator-cost frictions can offset latency benefits. {{claim:screening:claim.solana-counter}}
+The principal counter-evidence is the schedule's explicit instruction to wait for operator announcements, so milestone timing could slip without a market-moving incident. {{claim:screening:claim.solana.counter}}
 
-### Slot 3 — United States Treasury 4.625% note due 2036-08-15
+### Slot 3 — U.S. Treasury 4.625% note due 2036-08-15
 
-Identifier: `bond:isin:US91282CRF04`. Asset class: bond. Direction: two-sided. Event interval: `[2026-09-01T00:00:00Z, 2026-09-19T00:00:00Z)`. TreasuryDirect identifies the issue by CUSIP 91282CRF0. The official Daily Treasury Par Yield Curve recorded 4.59% for the 7-year maturity and 4.73% for the 10-year maturity on August 28, 2026. {{claim:screening:claim.treasury-yield}}
+Identifier: bond:isin:US91282CRF04. Asset class: bond. Direction: two-sided. Event interval: [2026-09-01T00:00:00Z, 2026-09-19T00:00:00Z). The admitting driver is the sequence of the August CPI release on 2026-09-11 and the FOMC decision on 2026-09-16. {{claim:screening:claim.treasury.driver}}
 
-The admitting drivers are the September 11 CPI release and September 15-16 FOMC meeting with Summary of Economic Projections. The screen assigns a 26% probability of an absolute note-price move of at least 2% over the interval. {{claim:screening:claim.treasury-forecast}}
+The principal counter-evidence is that CPI and FOMC outcomes could offset one another or validate the prevailing rate path, leaving the note below the 2% threshold. {{claim:screening:claim.treasury.counter}}
 
-Counter-evidence: the issue's auction high yield was already 4.683% and the official 10-year par yield stood at 4.73% on August 28, so elevated term premium may persist without crossing the price threshold. {{claim:screening:claim.treasury-counter}}
+## Near misses
 
-## Near misses and selection-bias record
+Table 3 records the frozen near-miss order: Bitcoin, NVIDIA and the U.S. 30-year Treasury were rejected because their 23%, 22% and 21% probabilities did not meet the 25% minimum implied by the lift rule; the 30-year Treasury also fell below the 95th-percentile threshold. {{claim:screening:claim.near-misses}}
 
-The near-miss order is Zscaler at 24% and the 96.25th percentile, Sui at 22% and the 95.00th percentile, and Sei at 20% and the 93.75th percentile. No displayed higher probability is placed below a lower selected probability: Zscaler and Sui remain below the selected Treasury probability, while Sei also falls below the percentile gate. {{claim:screening:claim.near-misses}}
+Table 3. Near-miss order and rejection reason.
 
-*Table 3. Near-miss order and disposition.*
+| Near-miss order | Security | Probability | Rejection reason |
+|---:|---|---:|---|
+| 1 | Bitcoin | 23% | Lift below 1.25× |
+| 2 | NVIDIA | 22% | Lift below 1.25× |
+| 3 | U.S. 30-year Treasury | 21% | Percentile below 95 and lift below 1.25× |
 
-| Order | Security | Probability | Percentile | Driver | Disposition |
-|---:|---|---:|---:|---|---|
-| 1 | Zscaler | 24% | 96.25 | Fiscal 2026 fourth-quarter earnings after market close on September 3 | Below the third selected probability |
-| 2 | Sui | 22% | 95.00 | tZERO regulated digital-securities infrastructure expansion announced August 25 | Below the third selected probability |
-| 3 | Sei | 20% | 93.75 | Staged Eidos storage upgrade with later components still pending | Below the percentile gate and the 20.092379% lift floor |
-
-## Use
-
-This is a repricing-risk screen, not a recommendation to buy or sell. Probabilities describe threshold-crossing risk, not expected direction, and no price target is asserted.
+This screening identifies repricing risk rather than investment merit. It is not a recommendation to buy or sell and provides no price target.

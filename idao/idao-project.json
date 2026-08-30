@@ -13,14 +13,30 @@
     {
       "kind": "daily",
       "schedule": {
-        "type": "previous-utc-day"
+        "type": "previous-local-day",
+        "timezone": "Europe/Berlin",
+        "activeWeekdays": [
+          "tuesday",
+          "wednesday",
+          "thursday",
+          "friday"
+        ],
+        "notBeforeLocalTime": "00:05"
       },
       "template": "mip-daily"
     },
     {
       "kind": "security-risk",
       "schedule": {
-        "type": "previous-utc-day"
+        "type": "previous-local-day",
+        "timezone": "Europe/Berlin",
+        "activeWeekdays": [
+          "tuesday",
+          "wednesday",
+          "thursday",
+          "friday"
+        ],
+        "notBeforeLocalTime": "00:05"
       },
       "template": "mip-security-risk"
     }

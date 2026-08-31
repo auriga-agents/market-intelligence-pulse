@@ -1,0 +1,389 @@
+{
+  "reportingWindow": {
+    "startInclusive": "2026-08-30T00:00:00Z",
+    "endExclusive": "2026-08-31T00:00:00Z",
+    "asOf": "2026-08-30T23:59:59Z"
+  },
+  "references": [
+    {
+      "id": "sentiment:src-umich-final-aug",
+      "type": "webpage",
+      "title": "Final Results for August 2026",
+      "URL": "http://www.sca.isr.umich.edu/",
+      "publisher": "University of Michigan Survey Research Center",
+      "author": [
+        {
+          "literal": "University of Michigan Survey Research Center"
+        }
+      ],
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            8,
+            31
+          ]
+        ]
+      }
+    }
+  ],
+  "provenances": [
+    {
+      "id": "sentiment:prov-umich-index",
+      "kind": "source-extract",
+      "statement": "The final August 2026 Index of Consumer Sentiment was 51.7, versus 55.2 in July 2026 and 58.2 in August 2025.",
+      "method": "Direct transcription from the official publisher's Final Results for August 2026 table.",
+      "evidence": [
+        {
+          "referenceRef": "sentiment:src-umich-final-aug",
+          "role": "sentiment",
+          "locator": {
+            "kind": "table",
+            "value": "Final Results for August 2026"
+          },
+          "excerpt": "Index of Consumer Sentiment | 51.7 | 55.2 | 58.2 | -6.3% | -11.2%"
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "sentiment:prov-umich-components",
+      "kind": "source-extract",
+      "statement": "The August Current Economic Conditions index was 51.9 and the Index of Consumer Expectations was 51.5.",
+      "method": "Direct transcription from the official publisher's Final Results for August 2026 table.",
+      "evidence": [
+        {
+          "referenceRef": "sentiment:src-umich-final-aug",
+          "role": "sentiment",
+          "locator": {
+            "kind": "table",
+            "value": "Final Results for August 2026"
+          },
+          "excerpt": "Current Economic Conditions | 51.9; Index of Consumer Expectations | 51.5"
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "sentiment:prov-umich-inflation",
+      "kind": "source-extract",
+      "statement": "Year-ahead inflation expectations were 4.0% in August, down from 4.2% in July, while long-run inflation expectations held at 3.3% for a third month.",
+      "method": "Direct transcription from the official publisher's release commentary.",
+      "evidence": [
+        {
+          "referenceRef": "sentiment:src-umich-final-aug",
+          "role": "sentiment",
+          "locator": {
+            "kind": "paragraph",
+            "value": "Director commentary, inflation expectations"
+          },
+          "excerpt": "Year-ahead inflation expectations ticked down from 4.2% in July to 4.0%. Long-run inflation expectations held steady at 3.3% for the third consecutive month"
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "sentiment:prov-umich-context",
+      "kind": "source-extract",
+      "statement": "The final release covered interviews completed from July 28 through August 24 and attributed weaker sentiment to inflation worries and broader economic concerns.",
+      "method": "Direct extraction from the official publisher's release commentary.",
+      "evidence": [
+        {
+          "referenceRef": "sentiment:src-umich-final-aug",
+          "role": "sentiment",
+          "locator": {
+            "kind": "paragraph",
+            "value": "Director commentary"
+          },
+          "excerpt": "This release covers interviews completed between July 28 and August 24."
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "sentiment:prov-calc-index",
+      "kind": "calculation",
+      "statement": "Identity normalization of the directly extracted published value for structured quantity reporting.",
+      "method": "Applied the registered identity operation without changing the source value.",
+      "evidence": [],
+      "derivedFrom": [
+        "sentiment:prov-umich-index"
+      ],
+      "calculation": {
+        "operationId": "idao-mip.identity/v1",
+        "inputs": [
+          {
+            "name": "current",
+            "provenanceRef": "sentiment:prov-umich-index",
+            "value": {
+              "value": "51.7",
+              "unit": "ucum:1"
+            }
+          }
+        ],
+        "rounding": {
+          "mode": "unnecessary",
+          "scale": 1
+        },
+        "result": {
+          "value": "51.7",
+          "unit": "ucum:1"
+        }
+      }
+    },
+    {
+      "id": "sentiment:prov-calc-current",
+      "kind": "calculation",
+      "statement": "Identity normalization of the directly extracted published value for structured quantity reporting.",
+      "method": "Applied the registered identity operation without changing the source value.",
+      "evidence": [],
+      "derivedFrom": [
+        "sentiment:prov-umich-components"
+      ],
+      "calculation": {
+        "operationId": "idao-mip.identity/v1",
+        "inputs": [
+          {
+            "name": "current",
+            "provenanceRef": "sentiment:prov-umich-components",
+            "value": {
+              "value": "51.9",
+              "unit": "ucum:1"
+            }
+          }
+        ],
+        "rounding": {
+          "mode": "unnecessary",
+          "scale": 1
+        },
+        "result": {
+          "value": "51.9",
+          "unit": "ucum:1"
+        }
+      }
+    },
+    {
+      "id": "sentiment:prov-calc-expectations",
+      "kind": "calculation",
+      "statement": "Identity normalization of the directly extracted published value for structured quantity reporting.",
+      "method": "Applied the registered identity operation without changing the source value.",
+      "evidence": [],
+      "derivedFrom": [
+        "sentiment:prov-umich-components"
+      ],
+      "calculation": {
+        "operationId": "idao-mip.identity/v1",
+        "inputs": [
+          {
+            "name": "current",
+            "provenanceRef": "sentiment:prov-umich-components",
+            "value": {
+              "value": "51.5",
+              "unit": "ucum:1"
+            }
+          }
+        ],
+        "rounding": {
+          "mode": "unnecessary",
+          "scale": 1
+        },
+        "result": {
+          "value": "51.5",
+          "unit": "ucum:1"
+        }
+      }
+    },
+    {
+      "id": "sentiment:prov-calc-inflation-1y",
+      "kind": "calculation",
+      "statement": "Identity normalization of the directly extracted published value for structured quantity reporting.",
+      "method": "Applied the registered identity operation without changing the source value.",
+      "evidence": [],
+      "derivedFrom": [
+        "sentiment:prov-umich-inflation"
+      ],
+      "calculation": {
+        "operationId": "idao-mip.identity/v1",
+        "inputs": [
+          {
+            "name": "current",
+            "provenanceRef": "sentiment:prov-umich-inflation",
+            "value": {
+              "value": "4.0",
+              "unit": "ucum:%"
+            }
+          }
+        ],
+        "rounding": {
+          "mode": "unnecessary",
+          "scale": 1
+        },
+        "result": {
+          "value": "4.0",
+          "unit": "ucum:%"
+        }
+      }
+    },
+    {
+      "id": "sentiment:prov-calc-inflation-long",
+      "kind": "calculation",
+      "statement": "Identity normalization of the directly extracted published value for structured quantity reporting.",
+      "method": "Applied the registered identity operation without changing the source value.",
+      "evidence": [],
+      "derivedFrom": [
+        "sentiment:prov-umich-inflation"
+      ],
+      "calculation": {
+        "operationId": "idao-mip.identity/v1",
+        "inputs": [
+          {
+            "name": "current",
+            "provenanceRef": "sentiment:prov-umich-inflation",
+            "value": {
+              "value": "3.3",
+              "unit": "ucum:%"
+            }
+          }
+        ],
+        "rounding": {
+          "mode": "unnecessary",
+          "scale": 1
+        },
+        "result": {
+          "value": "3.3",
+          "unit": "ucum:%"
+        }
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "sentiment:clm-index",
+      "kind": "quantitative",
+      "statement": "The final August 2026 University of Michigan Index of Consumer Sentiment was 51.7.",
+      "provenanceRefs": [
+        "sentiment:prov-calc-index"
+      ],
+      "authorConfidence": "high",
+      "temporalScope": {
+        "kind": "as-of",
+        "asOf": "2026-08-30T23:59:59Z"
+      },
+      "quantity": {
+        "value": "51.7",
+        "unit": "ucum:1",
+        "basis": "release",
+        "direction": "down"
+      }
+    },
+    {
+      "id": "sentiment:clm-current",
+      "kind": "quantitative",
+      "statement": "The August Current Economic Conditions index was 51.9.",
+      "provenanceRefs": [
+        "sentiment:prov-calc-current"
+      ],
+      "authorConfidence": "high",
+      "temporalScope": {
+        "kind": "as-of",
+        "asOf": "2026-08-30T23:59:59Z"
+      },
+      "quantity": {
+        "value": "51.9",
+        "unit": "ucum:1",
+        "basis": "release",
+        "direction": "down"
+      }
+    },
+    {
+      "id": "sentiment:clm-expectations",
+      "kind": "quantitative",
+      "statement": "The August Index of Consumer Expectations was 51.5.",
+      "provenanceRefs": [
+        "sentiment:prov-calc-expectations"
+      ],
+      "authorConfidence": "high",
+      "temporalScope": {
+        "kind": "as-of",
+        "asOf": "2026-08-30T23:59:59Z"
+      },
+      "quantity": {
+        "value": "51.5",
+        "unit": "ucum:1",
+        "basis": "release",
+        "direction": "down"
+      }
+    },
+    {
+      "id": "sentiment:clm-inflation-1y",
+      "kind": "quantitative",
+      "statement": "Year-ahead inflation expectations were 4.0% in August.",
+      "provenanceRefs": [
+        "sentiment:prov-calc-inflation-1y"
+      ],
+      "authorConfidence": "high",
+      "temporalScope": {
+        "kind": "as-of",
+        "asOf": "2026-08-30T23:59:59Z"
+      },
+      "quantity": {
+        "value": "4.0",
+        "unit": "ucum:%",
+        "basis": "release",
+        "direction": "down"
+      }
+    },
+    {
+      "id": "sentiment:clm-inflation-long",
+      "kind": "quantitative",
+      "statement": "Long-run inflation expectations were 3.3% in August.",
+      "provenanceRefs": [
+        "sentiment:prov-calc-inflation-long"
+      ],
+      "authorConfidence": "high",
+      "temporalScope": {
+        "kind": "as-of",
+        "asOf": "2026-08-30T23:59:59Z"
+      },
+      "quantity": {
+        "value": "3.3",
+        "unit": "ucum:%",
+        "basis": "release",
+        "direction": "flat"
+      }
+    },
+    {
+      "id": "sentiment:clm-survey-context",
+      "kind": "factual",
+      "statement": "The final August release covered interviews completed from July 28 through August 24.",
+      "provenanceRefs": [
+        "sentiment:prov-umich-context"
+      ],
+      "authorConfidence": "high",
+      "temporalScope": {
+        "kind": "interval",
+        "startInclusive": "2026-07-28T00:00:00Z",
+        "endExclusive": "2026-08-25T00:00:00Z"
+      }
+    }
+  ],
+  "report": {
+    "title": "Sentiment — 30 August 2026",
+    "language": "en",
+    "markdown": "# Sentiment — 30 August 2026\n\n## Consumer mood\n\nThe final August 2026 University of Michigan Index of Consumer Sentiment was 51.7. {{claim:sentiment:clm-index}} The August Current Economic Conditions index was 51.9. {{claim:sentiment:clm-current}} The August Index of Consumer Expectations was 51.5. {{claim:sentiment:clm-expectations}}\n\n## Inflation expectations\n\nYear-ahead inflation expectations were 4.0% in August. {{claim:sentiment:clm-inflation-1y}} Long-run inflation expectations were 3.3% in August. {{claim:sentiment:clm-inflation-long}}\n\n## Window context\n\nThe final August release covered interviews completed from July 28 through August 24. {{claim:sentiment:clm-survey-context}} Because 30 August was a Sunday, this segment treats the latest official survey release available by the reporting cutoff as context rather than as a new survey observation generated during the reporting day.\n\nSource attribution: University of Michigan, Survey Research Center, Surveys of Consumers.\n"
+  },
+  "gaps": [
+    {
+      "id": "sentiment:gap-report-day",
+      "reason": "out-of-window",
+      "description": "No new official survey observation was generated on Sunday, 30 August; the latest official August release is included only as context available by the reporting cutoff.",
+      "section": "Window context",
+      "referenceRefs": [
+        "sentiment:src-umich-final-aug"
+      ],
+      "provenanceRefs": [
+        "sentiment:prov-umich-context"
+      ]
+    }
+  ]
+}

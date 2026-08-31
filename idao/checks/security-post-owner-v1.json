@@ -3,6 +3,11 @@
   "subject": "security-post-submission",
   "checks": [
     {
+      "id": "publication.source-redistribution/v1",
+      "phase": "pre-acceptance",
+      "required": true
+    },
+    {
       "id": "publication.payload-fidelity/v1",
       "phase": "pre-acceptance",
       "required": true
@@ -24,6 +29,11 @@
     },
     {
       "id": "publication.privacy/v1",
+      "phase": "pre-acceptance",
+      "required": true
+    },
+    {
+      "id": "publication.figure.digest/v1",
       "phase": "pre-acceptance",
       "required": true
     }

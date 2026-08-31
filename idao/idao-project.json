@@ -68,10 +68,12 @@
     }
   },
   "limits": {
-    "maxActiveAssignments": 5,
+    "maxActiveAssignments": 2,
     "maxReviewCycles": 5,
-    "maxDispatchAttempts": 2,
-    "maxSubmitFailures": 2
+    "maxDispatchAttempts": 4,
+    "maxSubmitFailures": 2,
+    "maxTurnRestarts": 6,
+    "stalledTurnSeconds": 1800
   },
   "publication": {
     "mode": "auto",

@@ -86,6 +86,11 @@
       "id": "quantity.reproduction/v1",
       "phase": "pre-acceptance",
       "required": true
+    },
+    {
+      "id": "forecast.direction.licensed/v1",
+      "phase": "pre-acceptance",
+      "required": true
     }
   ],
   "registries": [

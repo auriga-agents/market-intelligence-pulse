@@ -16,7 +16,6 @@
         "type": "previous-local-day",
         "timezone": "Europe/Berlin",
         "activeWeekdays": [
-          "monday",
           "tuesday",
           "wednesday",
           "thursday",
@@ -32,7 +31,6 @@
         "type": "previous-local-day",
         "timezone": "Europe/Berlin",
         "activeWeekdays": [
-          "monday",
           "tuesday",
           "wednesday",
           "thursday",

@@ -19,7 +19,8 @@
           "tuesday",
           "wednesday",
           "thursday",
-          "friday"
+          "friday",
+          "saturday"
         ],
         "notBeforeLocalTime": "00:05"
       },
@@ -34,7 +35,8 @@
           "tuesday",
           "wednesday",
           "thursday",
-          "friday"
+          "friday",
+          "saturday"
         ],
         "notBeforeLocalTime": "00:05"
       },

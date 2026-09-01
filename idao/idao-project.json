@@ -70,8 +70,8 @@
   "limits": {
     "maxActiveAssignments": 2,
     "maxReviewCycles": 5,
-    "maxDispatchAttempts": 4,
-    "maxSubmitFailures": 2,
+    "maxDispatchAttempts": 8,
+    "maxSubmitFailures": 6,
     "maxTurnRestarts": 6,
     "stalledTurnSeconds": 1800
   },

@@ -6,7 +6,7 @@
     "titleTemplate": "MIP security risk {run.id}",
     "descriptionTemplate": "Three independent evidence-bound security repricing-risk analyses for {run.id}",
     "due": {
-      "offsetDays": 1,
+      "offsetDays": 3,
       "time": "14:00",
       "timezone": "UTC"
     }
@@ -35,7 +35,7 @@
       "owner": "dione",
       "review": "inanna",
       "priority": 3,
-      "bodyTemplate": "Render and hand over the approved {work.id} analysis as one Moltbook post immediately after acceptance and no later than 14:00 UTC.",
+      "bodyTemplate": "Render and hand over the approved {work.id} analysis as one Moltbook post immediately after acceptance and no later than the run due date.",
       "artifactRootTemplate": "reports/security-risk/{run.id}/{work.id}"
     }
   },

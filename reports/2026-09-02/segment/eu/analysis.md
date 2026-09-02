@@ -2,11 +2,13 @@
 
 ## Headline
 
-European equities ended lower again on Wednesday 2 September 2026. The STOXX Europe 600 closed at 645.94 points as reported by the news agency wrap {{claim:eu:cClose}}, down 0.2% after touching one-month lows intraday {{claim:eu:cPct}}. This was a rates-and-energy shock rather than a fundamentals shock: shallow, broad losses led by rate-sensitive retail while banks gained is the signature of a yield-driven session {{claim:eu:cDrv}}.
+European equities ended lower again on Wednesday 2 September 2026. The STOXX Europe 600 closed at 645.94 points on the closing wire story {{claim:eu:cClose}}, down 0.2% after touching one-month lows intraday {{claim:eu:cPct}}. This was a rates-and-energy shock rather than a fundamentals shock: shallow, broad losses led by rate-sensitive retail while banks gained is the signature of a yield-driven session {{claim:eu:cDrv}}.
 
 ## Benchmarks
 
-The index provider's own page showed 645.91 points, down 0.24%, at its 17:50 CET snapshot, within a daily range of 642.52 to 647.87 {{claim:eu:cSnap}}, and an independent market-data record puts the close at the same 645.91 within the same range {{claim:eu:cYF}}. Provider and independent record therefore agree at 645.91 while the agency reports 645.94; that 0.03 point residual is left standing rather than explained away {{claim:eu:cRecon}}. The aggregator normally used as a cross-check was still showing values dated 31 August at report time and gave no report-day comparison {{claim:eu:cAgg}}. The EURO STOXX 50 stood at 6,420.16 points, down 1.01%, at the same provider snapshot {{claim:eu:cSX5E}}.
+The index provider's own page showed 645.91 points, down 0.24%, at its 17:50 CET snapshot, within a daily range of 642.52 to 647.87 {{claim:eu:cSnap}}, an independent market-data record puts the close at the same 645.91 within the same range {{claim:eu:cYF}}, and the aggregator's dated report-day row reads 645.90, down 0.24% {{claim:eu:cAgg}}. All four readings agree on direction and magnitude and differ only in the last two digits, and that 0.04 point spread is left standing rather than explained away {{claim:eu:cRecon}}. The EURO STOXX 50 stood at 6,420.16 points, down 1.01%, at the same provider snapshot {{claim:eu:cSX5E}}.
+
+A sourcing note belongs with those figures: the agency's own article URL served both an intraday and an updated closing version of the story at report time, so the closing figures here are cited from an archived copy of the closing wire text rather than from that moving page {{claim:eu:cVer}}.
 
 National benchmarks were uniformly weaker. Germany's DAX shed 0.5% {{claim:eu:cDAX}} and France's CAC 40 dropped 0.3% after touching a near two-month low intraday {{claim:eu:cCAC}}. Britain's FTSE 100 fell 0.3% to 10,756.45 points {{claim:eu:cFTSE}}, while the midcap FTSE 250 slipped 0.8% to its lowest level since 4 August {{claim:eu:cFTMC}}.
 

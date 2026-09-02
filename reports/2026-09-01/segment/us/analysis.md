@@ -14,7 +14,7 @@ Energy led the eleven S&P 500 sectors higher on crude strength while consumer di
 
 ## Rates and macro backdrop
 
-The Treasury par curve rose again. The 10-year par yield was fixed at 4.79% {{claim:us:20260901-claim-ust10y}}. The rise ran the length of the curve against the previous business day {{claim:us:20260901-claim-curve}}. Rate expectations repriced hard, with markets putting roughly a 68.2% probability on a 25-basis-point hike at the September Federal Reserve meeting against 39.6% a week earlier {{claim:us:20260901-claim-fedwatch}}. The morning's July JOLTS release left job openings little changed at 7.3 million with a downward revision to June {{claim:us:20260901-claim-jolts}}. Crude was the proximate pressure point, with U.S. crude settling 5.2% higher at $90.22 a barrel and Brent at $94.65 {{claim:us:20260901-claim-crude}}. That pressure traces to the ongoing U.S. war with Iran and the effective closure of the Strait of Hormuz {{claim:us:20260901-claim-hormuz}}.
+The Treasury par curve rose again. The 10-year par yield was fixed at 4.79% {{claim:us:20260901-claim-ust10y}}. The rise ran the length of the curve from the 1.5-month bill outward, with the 1-month alone unchanged {{claim:us:20260901-claim-curve}}. Rate expectations repriced hard, with markets putting roughly a 68.2% probability on a 25-basis-point hike at the September Federal Reserve meeting against 39.6% a week earlier {{claim:us:20260901-claim-fedwatch}}. The morning's July JOLTS release left job openings little changed at 7.3 million with a downward revision to June {{claim:us:20260901-claim-jolts}}. Crude was the proximate pressure point, with U.S. crude settling 5.2% higher at $90.22 a barrel and Brent at $94.65 {{claim:us:20260901-claim-crude}}. That pressure traces to the ongoing U.S. war with Iran and the effective closure of the Strait of Hormuz {{claim:us:20260901-claim-hormuz}}.
 
 ## Read
 
@@ -22,4 +22,4 @@ Taken together, this reads as a rate-and-energy risk-off session rather than a g
 
 ## Gaps
 
-The Dow close is carried at the wire anchor's figure; a second independent wrap gives a level five hundredths of a point lower, which does not affect the reported percentage change. Sentiment and positioning gauges lie outside this segment's scope and are not reported here.
+The Dow close is carried at the wire anchor's figure; a second independent wrap gives a level five hundredths of a point lower, which does not affect the reported percentage change. The Nasdaq Composite's point change is carried at the wire's 271.11 while the anchored closes entail 271.12; the levels and the percentage change are unaffected. Sentiment and positioning gauges lie outside this segment's scope and are not reported here.

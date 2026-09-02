@@ -22,7 +22,15 @@ The mechanism is a liquidity condition, not a dated event: a thinner book damps 
 
 The other direction deserves its due and is the stronger long record: 37 of the 92 completed daily returns of the window moved at least 5%, so a rebound in daily volatility needs no new information, and every value comes from a single venue's candle series with no independent official reference rate as cross-check {{claim:analysis-3:k10}}. What would prove the case wrong is fixed in advance: two or more completed UTC days of the horizon moving at least 5% while median completed-bucket turnover stays below 500000 US dollars, or median turnover back above 1000000 US dollars with no qualifying day at all {{claim:analysis-3:k11}}.
 
-The decay is measurable rather than impressionistic. Of the first 46 completed daily returns, running 2026-06-01T00:00:00Z to 2026-07-18T00:00:00Z, 25 moved at least 5% {{claim:analysis-3:k2}}. Of the 46 most recent completed daily returns, running 2026-07-17T00:00:00Z to 2026-09-02T00:00:00Z, 12 moved at least 5% {{claim:analysis-3:k3}}. Of the 14 most recent completed daily returns, running 2026-08-18T00:00:00Z to 2026-09-02T00:00:00Z, 1 moved at least 5% {{claim:analysis-3:k4}}. Table 3 sets those three counts side by side.
+The decay is measurable rather than impressionistic. Of the first 46 completed daily returns, running 2026-06-01T00:00:00Z to 2026-07-18T00:00:00Z, 25 moved at least 5% {{claim:analysis-3:k2}}. Of the 46 most recent completed daily returns, running 2026-07-17T00:00:00Z to 2026-09-02T00:00:00Z, 12 moved at least 5% {{claim:analysis-3:k3}}. Of the 14 most recent completed daily returns, running 2026-08-18T00:00:00Z to 2026-09-02T00:00:00Z, 1 moved at least 5% {{claim:analysis-3:k4}}. Table 2 sets those three counts side by side.
+
+Table 2: Realised move frequency of ALLO-USD by sub-window, as of 2026-09-02T00:00:00Z.
+
+| Sub-window start | Sub-window end | Completed daily returns | Days moving at least 5% |
+| --- | --- | --- | --- |
+| 2026-06-01T00:00:00Z | 2026-07-18T00:00:00Z | 46 | 25 |
+| 2026-07-17T00:00:00Z | 2026-09-02T00:00:00Z | 46 | 12 |
+| 2026-08-18T00:00:00Z | 2026-09-02T00:00:00Z | 14 | 1 |
 
 ## How this security was selected
 
@@ -30,9 +38,9 @@ The selection is systematic and reproducible from public data: a population of 4
 
 ## What licenses the probability
 
-The estimator is the trailing forty-six-day realised frequency: the share of the 46 most recent completed daily returns that moved at least 5%, rounded to two decimals and issued unchanged as the per-day probability. Measured outside Allora on 30 resolved daily observations from six other markets it scored a Brier score of 0.130800 against a climatology benchmark of 0.138889 at a corpus base rate of 0.166667, so it beat predicting the base rate every day {{claim:analysis-3:k8}}. Table 2 lists every one of those observations with its completed bucket, its prior close and its derived outcome, and each is reconciled in running text below.
+The estimator is the trailing forty-six-day realised frequency: the share of the 46 most recent completed daily returns that moved at least 5%, rounded to two decimals and issued unchanged as the per-day probability. Measured outside Allora on 30 resolved daily observations from six other markets it scored a Brier score of 0.130800 against a climatology benchmark of 0.138889 at a corpus base rate of 0.166667, so it beat predicting the base rate every day {{claim:analysis-3:k8}}. Table 3 lists every one of those observations with its completed bucket, its prior close and its derived outcome, and each is reconciled in running text below.
 
-Table 2: Resolved daily observations behind the calibration result, all buckets completed by 2026-09-02T00:00:00Z.
+Table 3: Resolved daily observations behind the calibration result, all buckets completed by 2026-09-02T00:00:00Z.
 
 | Observation | Market | Bucket start | Bucket end | Prior close (USD) | Close (USD) | Threshold | Direction | Issued probability | Outcome |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -127,15 +135,7 @@ o29: USDT-USD 1.00004 to 0.99997 USD, 2026-08-30T00:00:00Z to 2026-08-31T00:00:0
 
 o30: USDT-USD 0.99997 to 0.99963 USD, 2026-08-31T00:00:00Z to 2026-09-01T00:00:00Z, outcome 0 {{claim:analysis-3:d30}}.
 
-The same estimator applied to Allora over the 46 completed daily returns ending 2026-09-02T00:00:00Z gives 12 qualifying days and therefore 0.26, with a 95 percent Wilson interval of 0.1560 to 0.4026 on the same counts. Table 3 shows the three sub-windows that this single number compresses.
-
-Table 3: Realised move frequency of ALLO-USD by sub-window, as of 2026-09-02T00:00:00Z.
-
-| Sub-window start | Sub-window end | Completed daily returns | Days moving at least 5% |
-| --- | --- | --- | --- |
-| 2026-06-01T00:00:00Z | 2026-07-18T00:00:00Z | 46 | 25 |
-| 2026-07-17T00:00:00Z | 2026-09-02T00:00:00Z | 46 | 12 |
-| 2026-08-18T00:00:00Z | 2026-09-02T00:00:00Z | 14 | 1 |
+The same estimator applied to Allora over the 46 completed daily returns ending 2026-09-02T00:00:00Z gives 12 qualifying days and therefore 0.26, with a 95 percent Wilson interval of 0.1560 to 0.4026 on the same counts; the three sub-windows that this single number compresses are set out in Table 2 above.
 
 ## What it means
 

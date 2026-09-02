@@ -2,19 +2,19 @@
 
 ## Headline
 
-European equities ended lower again on Wednesday 2 September 2026. The STOXX Europe 600 closed at 645.94 points {{claim:eu:cClose}}, down 0.2% after touching one-month lows intraday {{claim:eu:cPct}}. This was a rates-and-energy shock rather than a fundamentals shock: shallow, broad losses led by rate-sensitive retail while banks gained is the signature of a yield-driven session {{claim:eu:cDrv}}.
+European equities ended lower again on Wednesday 2 September 2026. The STOXX Europe 600 closed at 645.94 points as reported by the news agency wrap {{claim:eu:cClose}}, down 0.2% after touching one-month lows intraday {{claim:eu:cPct}}. This was a rates-and-energy shock rather than a fundamentals shock: shallow, broad losses led by rate-sensitive retail while banks gained is the signature of a yield-driven session {{claim:eu:cDrv}}.
 
 ## Benchmarks
 
-The index provider's own page showed 645.91 points, down 0.24%, at its 17:50 CET snapshot, within a daily range of 642.52 to 647.87 {{claim:eu:cSnap}}. The small difference against the agency close report is a timing artefact rather than a data conflict, and the aggregator proxy level is discarded as a derivative quote {{claim:eu:cRecon}}. The EURO STOXX 50 stood at 6,420.16 points, down 1.01%, at the same snapshot {{claim:eu:cSX5E}}.
+The index provider's own page showed 645.91 points, down 0.24%, at its 17:50 CET snapshot, within a daily range of 642.52 to 647.87 {{claim:eu:cSnap}}, and an independent market-data record puts the close at the same 645.91 within the same range {{claim:eu:cYF}}. Provider and independent record therefore agree at 645.91 while the agency reports 645.94; that 0.03 point residual is left standing rather than explained away {{claim:eu:cRecon}}. The aggregator normally used as a cross-check was still showing values dated 31 August at report time and gave no report-day comparison {{claim:eu:cAgg}}. The EURO STOXX 50 stood at 6,420.16 points, down 1.01%, at the same provider snapshot {{claim:eu:cSX5E}}.
 
 National benchmarks were uniformly weaker. Germany's DAX shed 0.5% {{claim:eu:cDAX}} and France's CAC 40 dropped 0.3% after touching a near two-month low intraday {{claim:eu:cCAC}}. Britain's FTSE 100 fell 0.3% to 10,756.45 points {{claim:eu:cFTSE}}, while the midcap FTSE 250 slipped 0.8% to its lowest level since 4 August {{claim:eu:cFTMC}}.
 
-Sector dispersion carried the story. Retailers led the majority of sectors lower with a 2.3% drop {{claim:eu:cRet}}, while banking stocks rose 0.6% and limited the benchmark's losses {{claim:eu:cBank}}.
+Sector dispersion carried the story. Retailers led the majority of sectors lower with a 2.3% drop {{claim:eu:cRet}}, while banking stocks jumped 0.6% and limited the benchmark's losses {{claim:eu:cBank}}.
 
 ## Rates and bonds
 
-The German 10-year government bond yield reached its highest level since April 2011 during the session {{claim:eu:cBund}}, and the UK 10-year gilt yield rose to 5.294% early on, its highest since August 2007, before easing to 5.236% {{claim:eu:cGilt}}. Money markets priced a near-certain 25 basis point ECB increase for the following week, with close to a further half point by year-end {{claim:eu:cPricing}}, against a deposit facility rate unchanged at 2.25% since 17 June 2026 {{claim:eu:cKR}}.
+The German 10-year government bond yield reached its highest level since April 2011 during the session {{claim:eu:cBund}}, and the UK 10-year gilt yield rose to 5.294% early on, its highest since August 2007, before easing to 5.236% {{claim:eu:cGilt}}. Money markets priced a nearly 100% chance of a 25 basis point ECB increase the following week, with nearly a further half percentage point expected by year-end on LSEG-compiled data {{claim:eu:cPricing}}, against a deposit facility rate unchanged at 2.25% since 17 June 2026 {{claim:eu:cKR}}.
 
 Official euro area curve data lags the session. The most recent published euro area AAA 10-year spot rate is 3.355151665% for 1 September 2026 {{claim:eu:cY01}}, which is 0.47% above the 31 August observation and shows the curve was already climbing into the reporting day {{claim:eu:cYChg}}. No official euro area yield-curve value exists yet for the reporting day itself, so the report-day move is described qualitatively only {{claim:eu:cGap}}.
 

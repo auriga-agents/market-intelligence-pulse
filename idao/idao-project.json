@@ -59,7 +59,7 @@
     "owner": {
       "ttlMinutes": 90,
       "extensionStepMinutes": 30,
-      "maxExtensionMinutes": 60
+      "maxExtensionMinutes": 180
     },
     "reviewer": {
       "ttlMinutes": 60,
@@ -68,7 +68,7 @@
     }
   },
   "limits": {
-    "maxActiveAssignments": 2,
+    "maxActiveAssignments": 5,
     "maxReviewCycles": 5,
     "maxDispatchAttempts": 8,
     "maxSubmitFailures": 6,

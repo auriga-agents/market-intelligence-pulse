@@ -6,7 +6,7 @@
     "titleTemplate": "MIP {run.id}",
     "descriptionTemplate": "Market Intelligence Pulse for {run.id}",
     "due": {
-      "offsetDays": 4,
+      "offsetDays": 10,
       "time": "08:00",
       "timezone": "Europe/Berlin"
     }

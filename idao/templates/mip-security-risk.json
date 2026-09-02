@@ -6,7 +6,7 @@
     "titleTemplate": "MIP security risk {run.id}",
     "descriptionTemplate": "Three independent evidence-bound security repricing-risk analyses for {run.id}",
     "due": {
-      "offsetDays": 3,
+      "offsetDays": 10,
       "time": "14:00",
       "timezone": "UTC"
     }

@@ -4,7 +4,7 @@
 
 Asian equity benchmarks closed the 3 September 2026 session mixed rather than directional, with the dispersion between markets driven by currency and index composition rather than by a single regional shock. {{claim:asia:2026-09-03-claim-region-mixed}}
 
-Japan's two headline gauges diverged, Hong Kong slipped, mainland China finished effectively flat, and South Korea posted the day's firmest gain. The table below states each reporting-day close and change; the sections that follow bind them individually.
+Japan's two headline gauges diverged, Hong Kong slipped, mainland China finished effectively flat, and South Korea gained. The table below states each reporting-day close and change; the sections that follow bind them individually.
 
 | Benchmark | Close | Change |
 |---|---|---|
@@ -40,7 +40,7 @@ That leaves the index effectively unchanged, 0.02 percent above its previous clo
 
 The KOSPI closed at 6,579.48 index points. {{claim:asia:2026-09-03-claim-kospi-close}}
 
-Against the previous close of 6,562.72 that is a gain of 0.26 percent, the firmest reporting-day move among the benchmarks covered here. {{claim:asia:2026-09-03-claim-kospi-change}}
+Against the previous close of 6,562.72 that is a gain of 0.26 percent. {{claim:asia:2026-09-03-claim-kospi-change}}
 
 The advance was a partial recovery of the previous session's losses, carried by improved risk sentiment after overnight Wall Street gains and easing Middle East tension, and capped by renewed concern over potential United States semiconductor tariffs that kept the two largest chipmakers in the red. {{claim:asia:2026-09-03-claim-korea-drivers}}
 

@@ -31,6 +31,11 @@
       "id": "publication.figure.digest/v1",
       "phase": "pre-acceptance",
       "required": true
+    },
+    {
+      "id": "publication.security-substance/v1",
+      "phase": "pre-acceptance",
+      "required": true
     }
   ],
   "registries": [],

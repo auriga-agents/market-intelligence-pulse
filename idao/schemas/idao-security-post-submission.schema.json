@@ -221,6 +221,10 @@
         "published": {
           "$ref": "#/$defs/nonemptyString"
         },
+        "attribution": {
+          "$ref": "#/$defs/nonemptyString",
+          "description": "Exact licensed-source attribution emitted verbatim in the visible citation."
+        },
         "url": {
           "$comment": "Deliberately open: free text bounded by the enclosing document's transport maximum, not by this slot.",
           "type": "string",
@@ -286,6 +290,7 @@
         "body",
         "assertions",
         "citationMap",
+        "assets",
         "payloadDigest"
       ],
       "properties": {
@@ -315,6 +320,33 @@
         },
         "citationMap": {
           "$ref": "#/$defs/citationMap"
+        },
+        "assets": {
+          "type": "array",
+          "maxItems": 8,
+          "uniqueItems": true,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "number", "url", "digest", "mediaType", "width", "height", "altText", "caption", "sourceClaimRefs"
+            ],
+            "properties": {
+              "number": { "type": "integer", "minimum": 1, "maximum": 8 },
+              "url": { "type": "string", "format": "uri", "pattern": "^https://", "maxLength": 2048 },
+              "digest": { "$ref": "#/$defs/digest" },
+              "mediaType": { "const": "image/svg+xml" },
+              "width": { "type": "integer", "minimum": 640, "maximum": 1600 },
+              "height": { "type": "integer", "minimum": 360, "maximum": 1200 },
+              "altText": { "type": "string", "minLength": 1, "maxLength": 500 },
+              "caption": { "type": "string", "minLength": 1, "maxLength": 500 },
+              "sourceClaimRefs": {
+                "type": "array", "minItems": 1, "maxItems": 64, "uniqueItems": true,
+                "items": { "$ref": "#/$defs/id" }
+              }
+            }
+          },
+          "description": "Only figures referenced by selected post blocks. Every URL and digest is recomputed from the approved analysis before queue hand-over."
         },
         "payloadDigest": {
           "$ref": "#/$defs/digest"

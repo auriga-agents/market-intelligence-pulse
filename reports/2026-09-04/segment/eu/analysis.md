@@ -18,13 +18,13 @@ The two available sources disagree on that level, and the index administrator is
 
 The DAX closed at 26,046.4 index points. {{claim:eu:claim.dax-close}}
 
-The German benchmark gained 0.17 percent, the widest advance among the markets covered here. {{claim:eu:claim.dax-chg}}
+The German benchmark gained 0.17 percent. {{claim:eu:claim.dax-chg}}
 
 ## United Kingdom
 
 The FTSE 100 closed at 10,831.09 index points. {{claim:eu:claim.ftse-close}}
 
-London was the flattest of the major European markets on the day. {{claim:eu:claim.ftse-chg}}
+London ended the session effectively unchanged, 0.0040 percent below its previous close. {{claim:eu:claim.ftse-chg}}
 
 Index-level movement was narrow but constituent dispersion was not. {{claim:eu:claim.ftse-movers}}
 
@@ -38,13 +38,13 @@ Paris was the weaker of the two large euro-area markets. {{claim:eu:claim.cac-ch
 
 The IBEX 35 closed at 20,050.70 index points. {{claim:eu:claim.ibex-close}}
 
-Madrid was the strongest of the markets covered here. {{claim:eu:claim.ibex-chg}}
+Madrid gained 0.25 percent, the widest advance among the benchmarks for which a daily change is reported here. {{claim:eu:claim.ibex-chg}}
 
 The FTSE MIB closed at 52,153.32 index points. {{claim:eu:claim.mib-close}}
 
 Its daily change is withheld because the only retrieved source contradicts itself. {{claim:eu:claim.mib-change-conflict}}
 
-Milan's constituent moves were the widest of the day among the markets covered. {{claim:eu:claim.mib-movers}}
+Eni led the Milan decliners at -3.29 percent and Lottomatica the gainers at 2.64 percent. {{claim:eu:claim.mib-movers}}
 
 ## Gaps
 

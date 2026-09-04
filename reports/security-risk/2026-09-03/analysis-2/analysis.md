@@ -16,7 +16,7 @@ A second mechanism runs alongside the first and does not depend on new flow: Rea
 
 Both directions are in the forecast by construction, and neither is privileged. The same book that repriced 80.45 percent upward in three buckets can retrace on the same depth, and the historical record contains large moves of both signs; the metric counts the absolute close-to-close change and is blind to sign. This is why the direction stated here is two-sided and why a reader should not convert the 0.47 into a directional expectation.
 
-The case is falsifiable in two stated ways. First: Five consecutive completed daily buckets inside the horizon each closing less than 5 percent from the prior close would put the realised hit rate for the horizon below 0.2 and falsify the persistence premise. Second: Completed-bucket base volume falling back to the calibration-window median of 19893405.8 units or below for three consecutive buckets, while the closes stay inside the band, would falsify the flow-transmission mechanism as the driver of the elevated probability.
+The case is falsifiable in two stated ways. First: Nine consecutive completed daily buckets inside the horizon each closing less than 5 percent from the prior close would put the realised hit rate for the horizon below 0.2 and falsify the persistence premise. Second: Completed-bucket base volume falling back to the calibration-window median of 19893405.8 units or below for three consecutive buckets, while the closes stay inside the band, would falsify the flow-transmission mechanism as the driver of the elevated probability.
 
 ## How this security was selected
 
@@ -121,6 +121,6 @@ The bucket beginning 2026-08-30T00:00:00Z in Table 3 is the useful one: turnover
 
 Three findings carry this case. The realised move frequency of this market is an extreme of its screened population, at 50 of 93 completed returns over the calibration window; the flow that produced the 80.45 percent three-bucket repricing to 0.12301 US dollars arrived on turnover multiples of the 19893405.8-unit median; and the method that converts that record into 0.47 has been scored out of sample at a Brier score of 0.112725 against a 0.138889 benchmark, which is what licenses the number at all.
 
-What would change the verdict is a decay in the regime rather than a move in the price: either of the two stated falsifiers — five consecutive quiet completed buckets inside the horizon, or three consecutive buckets back at or below the median turnover with closes inside the band — would take the case apart, and the second would take the mechanism with it.
+What would change the verdict is a decay in the regime rather than a move in the price: either of the two stated falsifiers — nine consecutive quiet completed buckets inside the horizon, or three consecutive buckets back at or below the median turnover with closes inside the band — would take the case apart, and the second would take the mechanism with it.
 
 The single observable to watch next is completed-bucket base volume against the 19893405.8-unit calibration median, read at each 00:00:00Z bucket boundary. It is the earliest signal available, because in this market turnover leads the move rather than confirming it.

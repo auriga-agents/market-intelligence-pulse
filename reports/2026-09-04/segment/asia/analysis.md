@@ -21,7 +21,7 @@ Market participants were positioned around the Bank of Japan's policy board meet
 ## Greater China
 
 - The Hang Seng Index closed at 25,650.87 index points, up 437.56 points, on a session that ranged between 25,515.74 and 25,791.38. {{claim:asia:cl.hsi-level}}
-- The Hang Seng Index gained 1.74 percent, the strongest advance among the region's major benchmarks. {{claim:asia:cl.hsi-percent}}
+- The Hang Seng Index gained 1.74 percent, the strongest advance among the region's broad market benchmarks, with the technology-focused Hang Seng TECH Index up 2.27 percent. {{claim:asia:cl.hsi-percent}}
 - The Hang Seng TECH Index closed at 4,569.80, up 101.32 points or 2.27 percent, outpacing the broad Hong Kong benchmark. {{claim:asia:cl.hstech}}
 - The SSE Composite Index closed at 3,930.1160 index points, having traded between 3,915.2210 and 3,980.2020. {{claim:asia:cl.ssec-level}}
 - The SSE Composite fell 0.30 percent against its 3 September close of 3,942.0870. {{claim:asia:cl.ssec-percent}}

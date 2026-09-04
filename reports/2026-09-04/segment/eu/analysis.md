@@ -2,7 +2,7 @@
 
 ## Regional benchmarks
 
-European equity benchmarks ended 2026-09-04 narrowly mixed, with the broad regional, German and Spanish benchmarks higher, the FTSE 100 flat and the French and Italian benchmarks lower, and every daily move inside half a percent. {{claim:eu:claim.breadth}}
+European equity benchmarks ended 2026-09-04 narrowly mixed, with the broad regional, German and Spanish benchmarks higher, the FTSE 100 flat and the French benchmark lower, while the Italian daily change is withheld as conflicting, and every reported daily move inside half a percent. {{claim:eu:claim.breadth}}
 
 The STOXX Europe 600 closed at 649.88 index points. {{claim:eu:claim.sxxp-close}}
 

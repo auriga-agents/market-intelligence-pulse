@@ -14,7 +14,7 @@ The shift was front-led, lower at twelve of fourteen published tenors and steepe
 
 ## United States
 
-Equities bought the lower odds of a hike rather than better growth, the S&P 500 closing at 7,747.71. {{claim:us:claim-spx-close}}
+US equities rose, with the S&P 500 closing at 7,747.71. {{claim:us:claim-spx-close}}
 
 That is a gain of 1.06 percent on the session. {{claim:us:claim-spx-change}}
 
@@ -22,7 +22,7 @@ The Nasdaq Composite added 1.40 percent. {{claim:us:claim-ndx-change}}
 
 ## Europe
 
-Europe rebounded without changing regime, the STOXX Europe 600 ending at 649.10 points. {{claim:eu:c-stoxx600-level}}
+Europe rebounded, with the STOXX Europe 600 ending at 649.10 points. {{claim:eu:c-stoxx600-level}}
 
 That is a gain of 0.49 percent, halting three consecutive sessions of losses. {{claim:eu:c-stoxx600-change}}
 
@@ -50,7 +50,7 @@ It drained out of the survey too, retail bearishness falling from 44.4 percent t
 
 ## The reading
 
-Taken together, the conditional hold signal, the front-led decline in Treasury yields and the softer dollar are consistent with a repricing away from near-term policy tightening rather than a verdict on growth. {{claim:macro:claim-day-synthesis}}
+Taken together, the conditional hold signal, the front-led decline in Treasury yields and the softer dollar are consistent with a repricing away from near-term policy tightening. {{claim:macro:claim-day-synthesis}}
 
 ## Complete approved segment analyses
 

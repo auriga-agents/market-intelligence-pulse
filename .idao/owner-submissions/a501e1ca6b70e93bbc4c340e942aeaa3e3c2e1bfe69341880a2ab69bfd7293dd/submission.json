@@ -1,0 +1,1230 @@
+{
+  "reportingWindow": {
+    "startInclusive": "2026-09-03T23:00:00Z",
+    "endExclusive": "2026-09-04T11:00:00Z",
+    "asOf": "2026-09-04T10:59:00Z"
+  },
+  "references": [
+    {
+      "id": "asia:ref.hsi-official",
+      "type": "dataset",
+      "title": "Hang Seng Index and Sub-indexes — real-time index performance service",
+      "container-title": "Hang Seng Indexes",
+      "publisher": "Hang Seng Indexes Company Limited",
+      "author": [{ "literal": "Hang Seng Indexes Company Limited" }],
+      "URL": "https://www.hsi.com.hk/data/eng/rt/index-series/hsi/performance.do",
+      "accessed": { "date-parts": [[2026, 9, 5]] },
+      "note": "Redistribution relation: licensed-internal-only. Index-administrator data service; the operator asserts proprietary rights over its index values and no public redistribution right is evidenced on the endpoint."
+    },
+    {
+      "id": "asia:ref.hstech-official",
+      "type": "dataset",
+      "title": "Hang Seng TECH Index — real-time index performance service",
+      "container-title": "Hang Seng Indexes",
+      "publisher": "Hang Seng Indexes Company Limited",
+      "author": [{ "literal": "Hang Seng Indexes Company Limited" }],
+      "URL": "https://www.hsi.com.hk/data/eng/rt/index-series/hstech/performance.do",
+      "accessed": { "date-parts": [[2026, 9, 5]] },
+      "note": "Redistribution relation: licensed-internal-only. Index-administrator data service; no public redistribution right evidenced on the endpoint."
+    },
+    {
+      "id": "asia:ref.sse-000001",
+      "type": "dataset",
+      "title": "SSE Composite Index (000001) daily bars — Shanghai Stock Exchange market data service",
+      "container-title": "Shanghai Stock Exchange market data service",
+      "publisher": "Shanghai Stock Exchange",
+      "author": [{ "literal": "Shanghai Stock Exchange" }],
+      "URL": "http://yunhq.sse.com.cn:32041/v1/sh1/dayk/000001",
+      "accessed": { "date-parts": [[2026, 9, 5]] },
+      "note": "Redistribution relation: licensed-internal-only. Exchange market-data endpoint serving the exchange's own website; no public redistribution right evidenced."
+    },
+    {
+      "id": "asia:ref.sse-000300",
+      "type": "dataset",
+      "title": "CSI 300 Index (000300) daily bars — Shanghai Stock Exchange market data service",
+      "container-title": "Shanghai Stock Exchange market data service",
+      "publisher": "Shanghai Stock Exchange",
+      "author": [{ "literal": "Shanghai Stock Exchange" }],
+      "URL": "http://yunhq.sse.com.cn:32041/v1/sh1/dayk/000300",
+      "accessed": { "date-parts": [[2026, 9, 5]] },
+      "note": "Redistribution relation: licensed-internal-only. Exchange market-data endpoint serving the exchange's own website; no public redistribution right evidenced."
+    },
+    {
+      "id": "asia:ref.yonhap-seoul-stocks",
+      "type": "article-newspaper",
+      "title": "(2nd LD) Seoul stocks rise for 2nd session on export strength, easing Fed rate concerns",
+      "container-title": "Yonhap News Agency",
+      "publisher": "Yonhap News Agency",
+      "author": [{ "family": "Kang", "given": "Jae-eun" }],
+      "issued": { "date-parts": [[2026, 9, 4]] },
+      "URL": "https://en.yna.co.kr/view/AEN20260904008552320",
+      "accessed": { "date-parts": [[2026, 9, 4]] },
+      "note": "Redistribution relation: licensed-internal-only. National wire agency copy; republication requires a licence that is not evidenced here."
+    },
+    {
+      "id": "asia:ref.ap-kageyama-asia-wrap",
+      "type": "article-newspaper",
+      "title": "Asian benchmarks trade mixed following rally on Wall Street led by technology issues",
+      "container-title": "Japan Today",
+      "publisher": "Associated Press",
+      "author": [{ "family": "Kageyama", "given": "Yuri" }],
+      "issued": { "date-parts": [[2026, 9, 4]] },
+      "URL": "https://japantoday.com/category/business/asian-benchmarks-mostly-rise-after-tech-stocks-lead-rally-on-wall-street",
+      "accessed": { "date-parts": [[2026, 9, 4]] },
+      "note": "Redistribution relation: licensed-internal-only. The page carries the explicit AP notice that the material may not be published, broadcast, rewritten or redistributed without permission, so no public-display right is evidenced. Page stamp 4 September 2026, 03:25 pm JST, updated 04:40 pm JST."
+    },
+    {
+      "id": "asia:ref.newsonjapan-nikkei-rebound",
+      "type": "article-newspaper",
+      "title": "Nikkei Rebounds 806 Points as SoftBank and AI Shares Rally",
+      "container-title": "News On Japan",
+      "publisher": "News On Japan",
+      "author": [{ "literal": "News On Japan" }],
+      "issued": { "date-parts": [[2026, 9, 4]] },
+      "URL": "https://newsonjapan.com/article/150630.php",
+      "accessed": { "date-parts": [[2026, 9, 4]] },
+      "note": "Redistribution relation: licensed-internal-only. No public-display grant is stated on the page."
+    },
+    {
+      "id": "asia:ref.indiatv-closing-bell",
+      "type": "article-newspaper",
+      "title": "Sensex snaps 4-day losing streak, ends 362.57 points higher, Nifty at 23,897.70",
+      "container-title": "India TV News",
+      "publisher": "India TV",
+      "author": [{ "family": "Shukla", "given": "Raghwendra" }],
+      "issued": { "date-parts": [[2026, 9, 4]] },
+      "URL": "https://www.indiatvnews.com/business/markets/sensex-snaps-4-day-losing-streak-ends-362-57-points-higher-nifty-at-23-897-70-2026-09-04-1053310",
+      "accessed": { "date-parts": [[2026, 9, 4]] },
+      "note": "Redistribution relation: licensed-internal-only. Page stamp: published 4 September 2026, 03:52 PM IST, updated 04:19 PM IST. No public-display grant is stated."
+    },
+    {
+      "id": "asia:ref.reuters-asian-markets",
+      "type": "webpage",
+      "title": "Asian Markets — market data board",
+      "container-title": "Reuters",
+      "publisher": "Reuters",
+      "author": [{ "literal": "Reuters" }],
+      "URL": "https://www.reuters.com/markets/asia/",
+      "accessed": { "date-parts": [[2026, 9, 4]] },
+      "note": "Redistribution relation: licensed-internal-only. Quotes supplied by LSEG as Official Data Partner and marked delayed by at least 15 minutes; no public redistribution right evidenced."
+    },
+    {
+      "id": "asia:ref.yahoo-n225-quote",
+      "type": "webpage",
+      "title": "Nikkei 225 (^N225) Charts, Data & News",
+      "container-title": "Yahoo Finance",
+      "publisher": "Yahoo",
+      "author": [{ "literal": "Yahoo Finance" }],
+      "URL": "https://finance.yahoo.com/quote/%5EN225/",
+      "accessed": { "date-parts": [[2026, 9, 4]] },
+      "note": "Redistribution relation: licensed-internal-only. Vendor-licensed market data page; no public redistribution right evidenced."
+    },
+    {
+      "id": "asia:ref.yahoo-n225-history",
+      "type": "dataset",
+      "title": "Nikkei 225 (^N225) Historical Data — daily prices, 4 September 2025 to 4 September 2026",
+      "container-title": "Yahoo Finance",
+      "publisher": "Yahoo",
+      "author": [{ "literal": "Yahoo Finance" }],
+      "URL": "https://finance.yahoo.com/quote/%5EN225/history/",
+      "accessed": { "date-parts": [[2026, 9, 4]] },
+      "note": "Redistribution relation: licensed-internal-only. Vendor-licensed historical price table; no public redistribution right evidenced."
+    },
+    {
+      "id": "asia:ref.yahoo-ks11-history",
+      "type": "dataset",
+      "title": "KOSPI Composite Index (^KS11) Historical Data — daily prices, 4 September 2025 to 4 September 2026",
+      "container-title": "Yahoo Finance",
+      "publisher": "Yahoo",
+      "author": [{ "literal": "Yahoo Finance" }],
+      "URL": "https://finance.yahoo.com/quote/%5EKS11/history/",
+      "accessed": { "date-parts": [[2026, 9, 4]] },
+      "note": "Redistribution relation: licensed-internal-only. Vendor-licensed historical price table; no public redistribution right evidenced."
+    },
+    {
+      "id": "asia:ref.nikkei-indexes-nk225",
+      "type": "webpage",
+      "title": "Nikkei Stock Average (Nikkei 225) — Index Information",
+      "container-title": "Nikkei Indexes",
+      "publisher": "Nikkei Inc.",
+      "author": [{ "literal": "Nikkei Inc." }],
+      "URL": "https://indexes.nikkei.co.jp/en/nkave/index/profile?idx=nk225",
+      "accessed": { "date-parts": [[2026, 9, 4]] },
+      "note": "Redistribution relation: public-primary for the descriptive index-methodology content reproduced here; the page is the openly accessible index-administrator profile and carries no access gate."
+    },
+    {
+      "id": "asia:ref.tradingeconomics-japan-stock-market",
+      "type": "webpage",
+      "title": "Japan Stock Market Index (JP225) — Quote, Chart, Historical Data, News",
+      "container-title": "Trading Economics",
+      "publisher": "Trading Economics",
+      "author": [{ "literal": "Trading Economics" }],
+      "URL": "https://tradingeconomics.com/japan/stock-market",
+      "accessed": { "date-parts": [[2026, 9, 4]] },
+      "note": "Redistribution relation: licensed-internal-only. Cited only as the rejected side of a documented contradiction, never as support for a reported value."
+    }
+  ],
+  "provenances": [
+    {
+      "id": "asia:pv.hsi-official",
+      "kind": "source-extract",
+      "statement": "Hang Seng Indexes Company reports the Hang Seng Index at 25,650.87, change +437.56, +1.74 percent, with a session high of 25,791.38, a session low of 25,515.74 and a previous close of 25,213.31, stamped 2026-09-04 16:08:22 Hong Kong time.",
+      "method": "Requested the index administrator's real-time performance endpoint directly on 2026-09-05 at 06:15 Hong Kong time, after the Hong Kong close, and read the Hang Seng Index object; the payload's own lastUpdate field carries the post-close stamp.",
+      "evidence": [
+        {
+          "referenceRef": "asia:ref.hsi-official",
+          "role": "primary-anchor",
+          "locator": { "kind": "section", "value": "indexSeriesList[hsi].indexList[Hang Seng Index]" },
+          "excerpt": "\"indexName\" : \"Hang Seng Index\", \"indexValue\" : \"25650.87\", \"changeValue\" : \"+437.56\", \"changePercentage\" : \"+1.74\", \"todayHigh\" : \"25791.38\", \"todayLow\" : \"25515.74\", \"previousClose\" : \"25213.31\", \"lastUpdate\" : \"2026-09-04 16:08:22\""
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "asia:pv.calc-hsi-level",
+      "kind": "calculation",
+      "statement": "The Hang Seng Index close of 4 September 2026 is carried forward unchanged at 25,650.87 index points.",
+      "method": "Applied the registered identity operation to the administrator's published closing value with no rescaling.",
+      "evidence": [],
+      "derivedFrom": ["asia:pv.hsi-official"],
+      "calculation": {
+        "operationId": "idao-mip.identity/v1",
+        "inputs": [
+          {
+            "name": "current",
+            "provenanceRef": "asia:pv.hsi-official",
+            "value": { "value": "25650.87", "unit": "ucum:1" }
+          }
+        ],
+        "rounding": { "mode": "unnecessary", "scale": 2 },
+        "result": { "value": "25650.87", "unit": "ucum:1" }
+      }
+    },
+    {
+      "id": "asia:pv.calc-hsi-percent",
+      "kind": "calculation",
+      "statement": "The Hang Seng Index session change of 4 September 2026 is carried forward unchanged at 1.74 percent.",
+      "method": "Applied the registered identity operation to the administrator's published percentage change with no rescaling.",
+      "evidence": [],
+      "derivedFrom": ["asia:pv.hsi-official"],
+      "calculation": {
+        "operationId": "idao-mip.identity/v1",
+        "inputs": [
+          {
+            "name": "current",
+            "provenanceRef": "asia:pv.hsi-official",
+            "value": { "value": "1.74", "unit": "ucum:%" }
+          }
+        ],
+        "rounding": { "mode": "unnecessary", "scale": 2 },
+        "result": { "value": "1.74", "unit": "ucum:%" }
+      }
+    },
+    {
+      "id": "asia:pv.hstech-official",
+      "kind": "source-extract",
+      "statement": "Hang Seng Indexes Company reports the Hang Seng TECH Index at 4,569.80, change +101.32, +2.27 percent, against a previous close of 4,468.48, stamped 2026-09-04 16:08:22 Hong Kong time.",
+      "method": "Requested the index administrator's real-time performance endpoint for the TECH series directly on 2026-09-05 at 06:15 Hong Kong time, after the Hong Kong close, and read the Hang Seng TECH Index object.",
+      "evidence": [
+        {
+          "referenceRef": "asia:ref.hstech-official",
+          "role": "primary-anchor",
+          "locator": { "kind": "section", "value": "indexSeriesList[hstech].indexList[Hang Seng TECH Index]" },
+          "excerpt": "\"indexName\" : \"Hang Seng TECH Index\", \"indexValue\" : \"4569.80\", \"changeValue\" : \"+101.32\", \"changePercentage\" : \"+2.27\", \"previousClose\" : \"4468.48\", \"lastUpdate\" : \"2026-09-04 16:08:22\""
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "asia:pv.calc-hstech",
+      "kind": "calculation",
+      "statement": "The Hang Seng TECH Index close of 4 September 2026 is carried forward unchanged at 4,569.80 index points.",
+      "method": "Applied the registered identity operation to the administrator's published closing value with no rescaling.",
+      "evidence": [],
+      "derivedFrom": ["asia:pv.hstech-official"],
+      "calculation": {
+        "operationId": "idao-mip.identity/v1",
+        "inputs": [
+          {
+            "name": "current",
+            "provenanceRef": "asia:pv.hstech-official",
+            "value": { "value": "4569.80", "unit": "ucum:1" }
+          }
+        ],
+        "rounding": { "mode": "unnecessary", "scale": 2 },
+        "result": { "value": "4569.80", "unit": "ucum:1" }
+      }
+    },
+    {
+      "id": "asia:pv.sse-000001",
+      "kind": "source-extract",
+      "statement": "The Shanghai Stock Exchange daily-bar service records the SSE Composite Index for 4 September 2026 with open 3,955.5480, high 3,980.2020, low 3,915.2210 and close 3,930.1160, and for the preceding session of 3 September 2026 a close of 3,942.0870.",
+      "method": "Requested the exchange's daily-bar endpoint for index code 000001 directly on 2026-09-05 with the exchange site as referer and read the last two kline rows, keyed 20260903 and 20260904.",
+      "evidence": [
+        {
+          "referenceRef": "asia:ref.sse-000001",
+          "role": "primary-anchor",
+          "locator": { "kind": "table", "value": "kline rows 20260903 and 20260904 (date, open, high, low, close, volume, amount)" },
+          "excerpt": "[20260903,3952.7940,3968.1120,3930.4470,3942.0870,496990189,819882350383],[20260904,3955.5480,3980.2020,3915.2210,3930.1160,537286161,938255187184]"
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "asia:pv.calc-ssec-level",
+      "kind": "calculation",
+      "statement": "The SSE Composite close of 4 September 2026 is carried forward unchanged at 3,930.1160 index points.",
+      "method": "Applied the registered identity operation to the exchange's published closing value with no rescaling.",
+      "evidence": [],
+      "derivedFrom": ["asia:pv.sse-000001"],
+      "calculation": {
+        "operationId": "idao-mip.identity/v1",
+        "inputs": [
+          {
+            "name": "current",
+            "provenanceRef": "asia:pv.sse-000001",
+            "value": { "value": "3930.1160", "unit": "ucum:1" }
+          }
+        ],
+        "rounding": { "mode": "unnecessary", "scale": 4 },
+        "result": { "value": "3930.1160", "unit": "ucum:1" }
+      }
+    },
+    {
+      "id": "asia:pv.calc-ssec-percent",
+      "kind": "calculation",
+      "statement": "The SSE Composite Index fell 0.30 percent on 4 September 2026, computed from the exchange's own consecutive daily closes of 3,942.0870 and 3,930.1160.",
+      "method": "Applied the registered percent-change operation to the two consecutive official exchange closes and rounded half-even to two decimal places.",
+      "evidence": [],
+      "derivedFrom": ["asia:pv.sse-000001"],
+      "calculation": {
+        "operationId": "idao-mip.percent-change/v1",
+        "inputs": [
+          {
+            "name": "previous",
+            "provenanceRef": "asia:pv.sse-000001",
+            "value": { "value": "3942.0870", "unit": "ucum:1" }
+          },
+          {
+            "name": "current",
+            "provenanceRef": "asia:pv.sse-000001",
+            "value": { "value": "3930.1160", "unit": "ucum:1" }
+          }
+        ],
+        "rounding": { "mode": "half-even", "scale": 2 },
+        "result": { "value": "-0.30", "unit": "ucum:%" }
+      }
+    },
+    {
+      "id": "asia:pv.sse-000300",
+      "kind": "source-extract",
+      "statement": "The Shanghai Stock Exchange daily-bar service records the CSI 300 Index for 4 September 2026 with open 4,575.3160, high 4,602.1960, low 4,530.7620 and close 4,548.0490, and for the preceding session of 3 September 2026 a close of 4,552.5780.",
+      "method": "Requested the exchange's daily-bar endpoint for index code 000300 directly on 2026-09-05 with the exchange site as referer and read the last two kline rows, keyed 20260903 and 20260904.",
+      "evidence": [
+        {
+          "referenceRef": "asia:ref.sse-000300",
+          "role": "primary-anchor",
+          "locator": { "kind": "table", "value": "kline rows 20260903 and 20260904 (date, open, high, low, close, volume, amount)" },
+          "excerpt": "[20260903,4570.9110,4585.9870,4536.9240,4552.5780,182244060,439940676545],[20260904,4575.3160,4602.1960,4530.7620,4548.0490,196997428,517509323617]"
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "asia:pv.calc-csi300-level",
+      "kind": "calculation",
+      "statement": "The CSI 300 close of 4 September 2026 is carried forward unchanged at 4,548.0490 index points.",
+      "method": "Applied the registered identity operation to the exchange's published closing value with no rescaling.",
+      "evidence": [],
+      "derivedFrom": ["asia:pv.sse-000300"],
+      "calculation": {
+        "operationId": "idao-mip.identity/v1",
+        "inputs": [
+          {
+            "name": "current",
+            "provenanceRef": "asia:pv.sse-000300",
+            "value": { "value": "4548.0490", "unit": "ucum:1" }
+          }
+        ],
+        "rounding": { "mode": "unnecessary", "scale": 4 },
+        "result": { "value": "4548.0490", "unit": "ucum:1" }
+      }
+    },
+    {
+      "id": "asia:pv.calc-csi300-percent",
+      "kind": "calculation",
+      "statement": "The CSI 300 Index fell 0.10 percent on 4 September 2026, computed from the exchange's own consecutive daily closes of 4,552.5780 and 4,548.0490.",
+      "method": "Applied the registered percent-change operation to the two consecutive official exchange closes and rounded half-even to two decimal places.",
+      "evidence": [],
+      "derivedFrom": ["asia:pv.sse-000300"],
+      "calculation": {
+        "operationId": "idao-mip.percent-change/v1",
+        "inputs": [
+          {
+            "name": "previous",
+            "provenanceRef": "asia:pv.sse-000300",
+            "value": { "value": "4552.5780", "unit": "ucum:1" }
+          },
+          {
+            "name": "current",
+            "provenanceRef": "asia:pv.sse-000300",
+            "value": { "value": "4548.0490", "unit": "ucum:1" }
+          }
+        ],
+        "rounding": { "mode": "half-even", "scale": 2 },
+        "result": { "value": "-0.10", "unit": "ucum:%" }
+      }
+    },
+    {
+      "id": "asia:pv.yonhap-kospi",
+      "kind": "source-extract",
+      "statement": "Yonhap reports that the KOSPI closed up 107.73 points, or 1.64 percent, at 6,687.21 on Friday 4 September 2026, following a 0.26 percent gain the previous day, on light trade volume of 235.5 million shares worth 17.46 trillion won.",
+      "method": "Rendered the Yonhap English market report through the Firecrawl-backed fetch on 2026-09-04 and read the close paragraph; the dispatch is datelined SEOUL, Sept. 4 and was filed after the Seoul close.",
+      "evidence": [
+        {
+          "referenceRef": "asia:ref.yonhap-seoul-stocks",
+          "role": "primary-anchor",
+          "locator": { "kind": "paragraph", "value": "Second paragraph, index close" },
+          "excerpt": "The benchmark Korea Composite Stock Price Index (KOSPI) closed up 107.73 points, or 1.64 percent, to 6,687.21, following a 0.26 percent gain the previous day."
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "asia:pv.calc-kospi-level",
+      "kind": "calculation",
+      "statement": "The KOSPI close of 4 September 2026 is carried forward unchanged at 6,687.21 index points.",
+      "method": "Applied the registered identity operation to the closing value published by the Korean national wire with no rescaling.",
+      "evidence": [],
+      "derivedFrom": ["asia:pv.yonhap-kospi"],
+      "calculation": {
+        "operationId": "idao-mip.identity/v1",
+        "inputs": [
+          {
+            "name": "current",
+            "provenanceRef": "asia:pv.yonhap-kospi",
+            "value": { "value": "6687.21", "unit": "ucum:1" }
+          }
+        ],
+        "rounding": { "mode": "unnecessary", "scale": 2 },
+        "result": { "value": "6687.21", "unit": "ucum:1" }
+      }
+    },
+    {
+      "id": "asia:pv.calc-kospi-percent",
+      "kind": "calculation",
+      "statement": "The KOSPI session change of 4 September 2026 is carried forward unchanged at 1.64 percent.",
+      "method": "Applied the registered identity operation to the percentage change published by the Korean national wire with no rescaling.",
+      "evidence": [],
+      "derivedFrom": ["asia:pv.yonhap-kospi"],
+      "calculation": {
+        "operationId": "idao-mip.identity/v1",
+        "inputs": [
+          {
+            "name": "current",
+            "provenanceRef": "asia:pv.yonhap-kospi",
+            "value": { "value": "1.64", "unit": "ucum:%" }
+          }
+        ],
+        "rounding": { "mode": "unnecessary", "scale": 2 },
+        "result": { "value": "1.64", "unit": "ucum:%" }
+      }
+    },
+    {
+      "id": "asia:pv.yahoo-kospi-close",
+      "kind": "source-extract",
+      "statement": "Yahoo Finance's KOSPI daily history table records 4 September 2026 with open 6,654.36, high 6,746.14, low 6,632.77 and close 6,687.21.",
+      "method": "Rendered the Yahoo Finance KOSPI historical-data page through the Firecrawl-backed fetch on 2026-09-04 and read the 4 September 2026 row.",
+      "evidence": [
+        {
+          "referenceRef": "asia:ref.yahoo-ks11-history",
+          "role": "corroboration",
+          "locator": { "kind": "table", "value": "Historical Prices, row Sep 4, 2026" },
+          "excerpt": "Sep 4, 2026 | 6,654.36 | 6,746.14 | 6,632.77 | 6,687.21 | 6,687.21 | 235,491"
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "asia:pv.yonhap-korea-flows-and-macro",
+      "kind": "source-extract",
+      "statement": "Yonhap reports that foreign and institutional investors bought a combined net 2.15 trillion won while retail investors sold 3.72 trillion won, and that Bank of Korea data showed South Korea posted its second-largest current-account surplus in July, the thirty-ninth consecutive month in surplus.",
+      "method": "Rendered the Yonhap English market report through the Firecrawl-backed fetch on 2026-09-04 and read the investor-flow and Bank of Korea paragraphs.",
+      "evidence": [
+        {
+          "referenceRef": "asia:ref.yonhap-seoul-stocks",
+          "role": "primary-anchor",
+          "locator": { "kind": "paragraph", "value": "Investor-flow paragraph and Bank of Korea paragraph" },
+          "excerpt": "The Bank of Korea's data reaffirmed South Korea's robust exports related to artificial intelligence (AI), as the country posted its second-largest current account surplus in July, marking the 39th consecutive month for the balance to stay in the black."
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "asia:pv.newsonjapan-nikkei-topix",
+      "kind": "source-extract",
+      "statement": "News On Japan reports that the Nikkei 225 closed at 65,020.94 on 4 September 2026, up 806.46 points or 1.26 percent, while the broader TOPIX edged up 1.19 points, or 0.03 percent, to 4,103.23.",
+      "method": "Rendered the News On Japan session report through the Firecrawl-backed fetch on 2026-09-04 and read the lead and the TOPIX paragraph.",
+      "evidence": [
+        {
+          "referenceRef": "asia:ref.newsonjapan-nikkei-rebound",
+          "role": "primary-anchor",
+          "locator": { "kind": "paragraph", "value": "Lead paragraph" },
+          "excerpt": "Tokyo stocks rebounded on September 4, with the Nikkei 225 closing at 65,020.94, up 806.46 points, or 1.26%"
+        },
+        {
+          "referenceRef": "asia:ref.newsonjapan-nikkei-rebound",
+          "role": "primary-anchor",
+          "locator": { "kind": "paragraph", "value": "TOPIX paragraph" },
+          "excerpt": "The broader TOPIX edged up 1.19 points, or 0.03%, to 4,103.23"
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "asia:pv.calc-n225-level",
+      "kind": "calculation",
+      "statement": "The Nikkei 225 close of 4 September 2026 is carried forward unchanged at 65,020.94 index points.",
+      "method": "Applied the registered identity operation to the closing value published by the Tokyo session report with no rescaling.",
+      "evidence": [],
+      "derivedFrom": ["asia:pv.newsonjapan-nikkei-topix"],
+      "calculation": {
+        "operationId": "idao-mip.identity/v1",
+        "inputs": [
+          {
+            "name": "current",
+            "provenanceRef": "asia:pv.newsonjapan-nikkei-topix",
+            "value": { "value": "65020.94", "unit": "ucum:1" }
+          }
+        ],
+        "rounding": { "mode": "unnecessary", "scale": 2 },
+        "result": { "value": "65020.94", "unit": "ucum:1" }
+      }
+    },
+    {
+      "id": "asia:pv.calc-topix",
+      "kind": "calculation",
+      "statement": "The TOPIX close of 4 September 2026 is carried forward unchanged at 4,103.23 index points.",
+      "method": "Applied the registered identity operation to the closing value published by the Tokyo session report with no rescaling.",
+      "evidence": [],
+      "derivedFrom": ["asia:pv.newsonjapan-nikkei-topix"],
+      "calculation": {
+        "operationId": "idao-mip.identity/v1",
+        "inputs": [
+          {
+            "name": "current",
+            "provenanceRef": "asia:pv.newsonjapan-nikkei-topix",
+            "value": { "value": "4103.23", "unit": "ucum:1" }
+          }
+        ],
+        "rounding": { "mode": "unnecessary", "scale": 2 },
+        "result": { "value": "4103.23", "unit": "ucum:1" }
+      }
+    },
+    {
+      "id": "asia:pv.newsonjapan-softbank-driver",
+      "kind": "source-extract",
+      "statement": "News On Japan reports that the Nikkei rose for the first time in five sessions after a four-day losing streak, that SoftBank Group was the clearest driver of the rally following gains in Arm Holdings and an OpenAI model release, and that Prime Market volume totalled about 2.21 billion shares with 788 stocks rising and 712 falling.",
+      "method": "Rendered the News On Japan session report through the Firecrawl-backed fetch on 2026-09-04 and read the breadth and SoftBank paragraphs.",
+      "evidence": [
+        {
+          "referenceRef": "asia:ref.newsonjapan-nikkei-rebound",
+          "role": "primary-anchor",
+          "locator": { "kind": "paragraph", "value": "SoftBank driver paragraph" },
+          "excerpt": "SoftBank Group was the clearest driver of the day's rally."
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "asia:pv.reuters-n225",
+      "kind": "source-extract",
+      "statement": "Reuters' Top Asian Markets board reports the Nikkei Index at 65,020.94, change +806.46, +1.26 percent.",
+      "method": "Rendered the Reuters Asian Markets page through the Firecrawl-backed fetch on 2026-09-04 at approximately 22:15 UTC and read the Top Asian Markets row for the Nikkei.",
+      "evidence": [
+        {
+          "referenceRef": "asia:ref.reuters-asian-markets",
+          "role": "corroboration",
+          "locator": { "kind": "table", "value": "Top Asian Markets, Nikkei Index row" },
+          "excerpt": "Nikkei Index .N225 | 65,020.94 | +806.46 | +1.26%"
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "asia:pv.yahoo-n225-history",
+      "kind": "source-extract",
+      "statement": "Yahoo Finance's Nikkei 225 daily history table records 4 September 2026 with open 64,498.94, high 65,182.45, low 64,228.47 and close 65,020.94.",
+      "method": "Rendered the Yahoo Finance Nikkei 225 historical-data page through the Firecrawl-backed fetch on 2026-09-04 and read the 4 September 2026 row.",
+      "evidence": [
+        {
+          "referenceRef": "asia:ref.yahoo-n225-history",
+          "role": "corroboration",
+          "locator": { "kind": "table", "value": "Historical Prices, row Sep 4, 2026" },
+          "excerpt": "Sep 4, 2026 | 64,498.94 | 65,182.45 | 64,228.47 | 65,020.94 | 65,020.94"
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "asia:pv.yahoo-n225-previous-close",
+      "kind": "source-extract",
+      "statement": "Yahoo Finance's Nikkei 225 quote page states a previous close of 64,214.48, the Japanese benchmark's close on the preceding session of 3 September 2026.",
+      "method": "Rendered the Yahoo Finance Nikkei 225 quote page through the Firecrawl-backed fetch on 2026-09-04 and read the Previous Close key-statistic field.",
+      "evidence": [
+        {
+          "referenceRef": "asia:ref.yahoo-n225-quote",
+          "role": "primary-anchor",
+          "locator": { "kind": "section", "value": "Key statistics, Previous Close" },
+          "excerpt": "Previous Close64,214.48"
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "asia:pv.calc-n225-percent",
+      "kind": "calculation",
+      "statement": "The Nikkei 225 gained 1.26 percent on 4 September 2026, computed from the previous close of 64,214.48 and the session close of 65,020.94.",
+      "method": "Applied the registered percent-change operation to the previous and current index levels and rounded half-even to two decimal places; the result reproduces the change published by News On Japan and Reuters.",
+      "evidence": [],
+      "derivedFrom": [
+        "asia:pv.yahoo-n225-previous-close",
+        "asia:pv.newsonjapan-nikkei-topix"
+      ],
+      "calculation": {
+        "operationId": "idao-mip.percent-change/v1",
+        "inputs": [
+          {
+            "name": "previous",
+            "provenanceRef": "asia:pv.yahoo-n225-previous-close",
+            "value": { "value": "64214.48", "unit": "ucum:1" }
+          },
+          {
+            "name": "current",
+            "provenanceRef": "asia:pv.newsonjapan-nikkei-topix",
+            "value": { "value": "65020.94", "unit": "ucum:1" }
+          }
+        ],
+        "rounding": { "mode": "half-even", "scale": 2 },
+        "result": { "value": "1.26", "unit": "ucum:%" }
+      }
+    },
+    {
+      "id": "asia:pv.ap-wrap-indices",
+      "kind": "source-extract",
+      "statement": "The Associated Press wrap filed at 15:25 Tokyo time on 4 September 2026 reports the Nikkei 225 up 1.3 percent to finish at 65,020.94, the Kospi up 1.7 percent at 6,690.72, Australia's S&P/ASX 200 down 0.2 percent at 9,005.90, the Hang Seng up 1.8 percent at 25,658.73 and the Shanghai Composite down 0.5 percent at 3,921.40.",
+      "method": "Rendered the syndicated AP wrap through the Firecrawl-backed fetch on 2026-09-04 and read the index paragraph; the page stamp of 03:25 pm JST is before the Hong Kong, Shanghai and Seoul closing auctions, so the Hong Kong, Shanghai and Korean figures in it are intraday marks rather than closes.",
+      "evidence": [
+        {
+          "referenceRef": "asia:ref.ap-kageyama-asia-wrap",
+          "role": "primary-anchor",
+          "locator": { "kind": "paragraph", "value": "Index paragraph" },
+          "excerpt": "Australia's S&P/ASX 200 declined 0.2% to 9,005.90."
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "asia:pv.calc-axjo",
+      "kind": "calculation",
+      "statement": "The S&P/ASX 200 close of 4 September 2026 is carried forward unchanged at 9,005.90 index points.",
+      "method": "Applied the registered identity operation to the closing value published by the wire wrap with no rescaling.",
+      "evidence": [],
+      "derivedFrom": ["asia:pv.ap-wrap-indices"],
+      "calculation": {
+        "operationId": "idao-mip.identity/v1",
+        "inputs": [
+          {
+            "name": "current",
+            "provenanceRef": "asia:pv.ap-wrap-indices",
+            "value": { "value": "9005.90", "unit": "ucum:1" }
+          }
+        ],
+        "rounding": { "mode": "unnecessary", "scale": 2 },
+        "result": { "value": "9005.90", "unit": "ucum:1" }
+      }
+    },
+    {
+      "id": "asia:pv.ap-usdjpy",
+      "kind": "source-extract",
+      "statement": "The Associated Press reports that in currency trading the U.S. dollar edged up to 156.18 Japanese yen from 155.84 yen, and that the euro cost 1.1632 dollars against 1.1631 previously.",
+      "method": "Rendered the syndicated AP wrap through the Firecrawl-backed fetch on 2026-09-04 and read the currency paragraph; the mark carries the article stamp of 15:25 Tokyo time and is an indicative intraday level, since foreign exchange has no fixed daily close.",
+      "evidence": [
+        {
+          "referenceRef": "asia:ref.ap-kageyama-asia-wrap",
+          "role": "primary-anchor",
+          "locator": { "kind": "paragraph", "value": "Currency trading paragraph" },
+          "excerpt": "In currency trading, the U.S. dollar edged up to 156.18 Japanese yen from 155.84 yen."
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "asia:pv.calc-usdjpy",
+      "kind": "calculation",
+      "statement": "The mid-afternoon Tokyo dollar-yen mark of 4 September 2026 is carried forward unchanged at 156.18 yen per dollar.",
+      "method": "Applied the registered identity operation to the currency level published by the wire wrap with no rescaling.",
+      "evidence": [],
+      "derivedFrom": ["asia:pv.ap-usdjpy"],
+      "calculation": {
+        "operationId": "idao-mip.identity/v1",
+        "inputs": [
+          {
+            "name": "current",
+            "provenanceRef": "asia:pv.ap-usdjpy",
+            "value": { "value": "156.18", "unit": "ucum:1" }
+          }
+        ],
+        "rounding": { "mode": "unnecessary", "scale": 2 },
+        "result": { "value": "156.18", "unit": "ucum:1" }
+      }
+    },
+    {
+      "id": "asia:pv.ap-boj-watch",
+      "kind": "source-extract",
+      "statement": "The Associated Press reports that market participants were watching what the Bank of Japan might do on interest rates at its policy board meeting later in September, with some analysts expecting a rate rise and the open question being its size.",
+      "method": "Rendered the syndicated AP wrap through the Firecrawl-backed fetch on 2026-09-04 and read the Bank of Japan paragraph.",
+      "evidence": [
+        {
+          "referenceRef": "asia:ref.ap-kageyama-asia-wrap",
+          "role": "context",
+          "locator": { "kind": "paragraph", "value": "Bank of Japan paragraph" },
+          "excerpt": "Market players are also closely watching what Japan's central bank might do on interest rates when its policy board meets later this month."
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "asia:pv.ap-wall-street-waller",
+      "kind": "source-extract",
+      "statement": "The Associated Press reports that Wall Street closed higher on Thursday 3 September 2026 with the S&P 500 up 1.1 percent, the Dow up 1.2 percent and the Nasdaq composite up 1.4 percent, and that investors read Federal Reserve governor Christopher Waller's remarks as a sign the Fed might not raise rates at its next meeting.",
+      "method": "Rendered the syndicated AP wrap through the Firecrawl-backed fetch on 2026-09-04 and read the Wall Street and Waller paragraphs; these describe the U.S. session preceding the Asian trading day.",
+      "evidence": [
+        {
+          "referenceRef": "asia:ref.ap-kageyama-asia-wrap",
+          "role": "primary-anchor",
+          "locator": { "kind": "paragraph", "value": "Wall Street and Waller paragraphs" },
+          "excerpt": "Stocks on Wall Street closed higher Thursday as a recent run-up in bond yields eased further and big technology companies rallied."
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "asia:pv.indiatv-closes",
+      "kind": "source-extract",
+      "statement": "India TV News reports that the 30-share BSE Sensex closed 362.57 points, or 0.48 percent, higher at 76,515.43, and that the 50-share NSE Nifty ended 24.25 points, or 0.10 percent, higher at 23,897.70 on 4 September 2026, snapping a four-day losing streak.",
+      "method": "Rendered the India TV News closing-bell report through the Firecrawl-backed fetch on 2026-09-04 and read the index paragraph; the page carries a publication stamp of 15:52 India time, after the 15:30 Indian equity close.",
+      "evidence": [
+        {
+          "referenceRef": "asia:ref.indiatv-closing-bell",
+          "role": "primary-anchor",
+          "locator": { "kind": "paragraph", "value": "Opening paragraph, Sensex close" },
+          "excerpt": "The 30-share BSE Sensex closed 362.57 points or 0.48 per cent higher at 76,515.43."
+        },
+        {
+          "referenceRef": "asia:ref.indiatv-closing-bell",
+          "role": "primary-anchor",
+          "locator": { "kind": "paragraph", "value": "Opening paragraph, Nifty close" },
+          "excerpt": "The 50-share NSE Nifty ended with a gain of 24.25 points or 0.10 per cent and closed the session at 23,897.70."
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "asia:pv.calc-sensex",
+      "kind": "calculation",
+      "statement": "The BSE Sensex close of 4 September 2026 is carried forward unchanged at 76,515.43 index points.",
+      "method": "Applied the registered identity operation to the published closing value with no rescaling.",
+      "evidence": [],
+      "derivedFrom": ["asia:pv.indiatv-closes"],
+      "calculation": {
+        "operationId": "idao-mip.identity/v1",
+        "inputs": [
+          {
+            "name": "current",
+            "provenanceRef": "asia:pv.indiatv-closes",
+            "value": { "value": "76515.43", "unit": "ucum:1" }
+          }
+        ],
+        "rounding": { "mode": "unnecessary", "scale": 2 },
+        "result": { "value": "76515.43", "unit": "ucum:1" }
+      }
+    },
+    {
+      "id": "asia:pv.calc-nifty",
+      "kind": "calculation",
+      "statement": "The NSE Nifty 50 close of 4 September 2026 is carried forward unchanged at 23,897.70 index points.",
+      "method": "Applied the registered identity operation to the published closing value with no rescaling.",
+      "evidence": [],
+      "derivedFrom": ["asia:pv.indiatv-closes"],
+      "calculation": {
+        "operationId": "idao-mip.identity/v1",
+        "inputs": [
+          {
+            "name": "current",
+            "provenanceRef": "asia:pv.indiatv-closes",
+            "value": { "value": "23897.70", "unit": "ucum:1" }
+          }
+        ],
+        "rounding": { "mode": "unnecessary", "scale": 2 },
+        "result": { "value": "23897.70", "unit": "ucum:1" }
+      }
+    },
+    {
+      "id": "asia:pv.reuters-sensex",
+      "kind": "source-extract",
+      "statement": "Reuters' Top Asian Markets board reports the S&P BSE SENSEX Index at 76,515.43, change +362.57, +0.48 percent.",
+      "method": "Rendered the Reuters Asian Markets page through the Firecrawl-backed fetch on 2026-09-04 and read the Top Asian Markets row for the Sensex.",
+      "evidence": [
+        {
+          "referenceRef": "asia:ref.reuters-asian-markets",
+          "role": "corroboration",
+          "locator": { "kind": "table", "value": "Top Asian Markets, S&P BSE SENSEX Index row" },
+          "excerpt": "S&P BSE SENSEX Index .BSESN | 76,515.43 | +362.57 | +0.48%"
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "asia:pv.reuters-jp10y",
+      "kind": "source-extract",
+      "statement": "Reuters' rates board reports the Japanese 10-year government bond yield at 2.913 with a change of +0.007.",
+      "method": "Rendered the Reuters Asian Markets page through the Firecrawl-backed fetch on 2026-09-04 at approximately 22:15 UTC and read the JP 10Y row; the page states its quotes are delayed by at least fifteen minutes, so this is an indicative late-global-day print outside the Asian session window and not an official Tokyo close.",
+      "evidence": [
+        {
+          "referenceRef": "asia:ref.reuters-asian-markets",
+          "role": "context",
+          "locator": { "kind": "table", "value": "Markets Performance, Rates & Bonds, JP 10Y row" },
+          "excerpt": "JP 10Y | 2.913 | +0.007"
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "asia:pv.nikkei-official-axis",
+      "kind": "source-extract",
+      "statement": "The official Nikkei Indexes page for the Nikkei 225 shows the session intraday chart running from 09:00 to 15:30 Tokyo time with a value axis whose highest labelled gridline is 65,200.",
+      "method": "Rendered the official Nikkei Indexes index-information page through the Firecrawl-backed fetch on 2026-09-04 and read the intraday chart axis labels; the axis ceiling bounds the session high and is used only as an upper-bound consistency check, never as a price anchor.",
+      "evidence": [
+        {
+          "referenceRef": "asia:ref.nikkei-indexes-nk225",
+          "role": "corroboration",
+          "locator": { "kind": "figure", "value": "Intraday chart, value-axis gridline labels" },
+          "excerpt": "63,950 64,200 64,450 64,700 64,950 65,200"
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "asia:pv.tradingeconomics-divergent",
+      "kind": "source-extract",
+      "statement": "A Trading Economics page summary retrieved through the search index stated that Japan's JP225 rose to 65,710 points on 4 September 2026, gaining 2.33 percent from the previous session.",
+      "method": "Read the Trading Economics Japan stock-market page summary as returned by the Firecrawl-backed search index on 2026-09-04.",
+      "evidence": [
+        {
+          "referenceRef": "asia:ref.tradingeconomics-japan-stock-market",
+          "role": "context",
+          "locator": { "kind": "paragraph", "value": "Lead summary paragraph as indexed" },
+          "excerpt": "Japan's main stock market index, the JP225, rose to 65710 points on September 4, 2026, gaining 2.33% from the previous session."
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "asia:pv.infer-tradingeconomics-rejected",
+      "kind": "inference",
+      "statement": "The indexed Trading Economics value of 65,710 for the Japanese benchmark on 4 September 2026 is rejected as a stale or transient artifact: four independent carriers report 65,020.94, the Tokyo session report reconciles that level with a stated point change of +806.46 against the prior close of 64,214.48, and the official index administrator's own intraday chart for the session has a value-axis ceiling of 65,200, which 65,710 exceeds.",
+      "method": "Compared the divergent aggregator print against the concordant Tokyo session report, Reuters board and Yahoo history, checked the internal arithmetic of the point change, and tested the outlier against the upper bound implied by the official intraday chart axis.",
+      "evidence": [],
+      "derivedFrom": [
+        "asia:pv.tradingeconomics-divergent",
+        "asia:pv.newsonjapan-nikkei-topix",
+        "asia:pv.reuters-n225",
+        "asia:pv.yahoo-n225-history",
+        "asia:pv.calc-n225-percent",
+        "asia:pv.nikkei-official-axis"
+      ]
+    },
+    {
+      "id": "asia:pv.infer-ap-intraday",
+      "kind": "inference",
+      "statement": "The Hong Kong, Shanghai and Korean levels in the Associated Press wrap are intraday marks, not closes: the wrap was filed at 15:25 Tokyo time, which is 14:25 in Hong Kong and Shanghai and 15:25 in Seoul, before those markets had finished trading, and each of its figures differs from the corresponding official or wire close.",
+      "method": "Placed the wrap's own page timestamp against the Hong Kong, mainland Chinese and Korean session end times, then compared each of its index levels with the administrator, exchange and wire closes obtained separately.",
+      "evidence": [],
+      "derivedFrom": [
+        "asia:pv.ap-wrap-indices",
+        "asia:pv.hsi-official",
+        "asia:pv.sse-000001",
+        "asia:pv.yonhap-kospi"
+      ]
+    },
+    {
+      "id": "asia:pv.infer-session-driver",
+      "kind": "inference",
+      "statement": "The Asian advance of 4 September 2026 was driven by the preceding higher Wall Street session and by the reading of Waller's remarks as reducing the odds of a near-term Federal Reserve rate rise, a reading cited independently in Tokyo, Seoul and Mumbai commentary and expressed regionally through technology and artificial-intelligence names.",
+      "method": "Combined the AP account of the prior U.S. session and of Waller's remarks with the Seoul analyst attribution in the Yonhap dispatch and the Tokyo attribution of the rally to SoftBank and artificial-intelligence shares.",
+      "evidence": [],
+      "derivedFrom": [
+        "asia:pv.ap-wall-street-waller",
+        "asia:pv.yonhap-kospi",
+        "asia:pv.newsonjapan-softbank-driver"
+      ]
+    },
+    {
+      "id": "asia:pv.synth-breadth",
+      "kind": "synthesis",
+      "statement": "Across the benchmarks captured, the session split cleanly: Hong Kong rose 1.74 percent, Japan 1.26 percent and South Korea 1.64 percent, while mainland China fell 0.30 percent on the SSE Composite and 0.10 percent on the CSI 300 and Australia eased 0.2 percent; India closed marginally higher, and within the risers the gain was concentrated in technology, with the Hang Seng TECH Index up 2.27 percent against a TOPIX that moved 0.03 percent.",
+      "method": "Sorted the submitted per-index extractions by direction and magnitude and contrasted the technology-heavy gauges with the broad ones; no value appears that is not carried by an upstream extraction.",
+      "evidence": [],
+      "derivedFrom": [
+        "asia:pv.hsi-official",
+        "asia:pv.hstech-official",
+        "asia:pv.calc-n225-percent",
+        "asia:pv.newsonjapan-nikkei-topix",
+        "asia:pv.yonhap-kospi",
+        "asia:pv.calc-ssec-percent",
+        "asia:pv.calc-csi300-percent",
+        "asia:pv.ap-wrap-indices",
+        "asia:pv.indiatv-closes"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "asia:cl.n225-level",
+      "kind": "quantitative",
+      "statement": "Japan's Nikkei 225 closed the 4 September 2026 session at 65,020.94 index points, up 806.46 points.",
+      "provenanceRefs": [
+        "asia:pv.calc-n225-level",
+        "asia:pv.newsonjapan-nikkei-topix",
+        "asia:pv.reuters-n225",
+        "asia:pv.yahoo-n225-history"
+      ],
+      "authorConfidence": "high",
+      "temporalScope": { "kind": "as-of", "asOf": "2026-09-04T06:00:00Z" },
+      "quantity": { "value": "65020.94", "unit": "ucum:1", "basis": "close", "direction": "up" }
+    },
+    {
+      "id": "asia:cl.n225-percent",
+      "kind": "quantitative",
+      "statement": "The Nikkei 225 gained 1.26 percent, rising for the first time in five sessions after a four-day losing streak.",
+      "provenanceRefs": [
+        "asia:pv.calc-n225-percent",
+        "asia:pv.newsonjapan-softbank-driver"
+      ],
+      "authorConfidence": "high",
+      "temporalScope": { "kind": "as-of", "asOf": "2026-09-04T06:00:00Z" },
+      "quantity": { "value": "1.26", "unit": "ucum:%", "basis": "calculated", "direction": "up" }
+    },
+    {
+      "id": "asia:cl.topix",
+      "kind": "quantitative",
+      "statement": "The broader TOPIX closed at 4,103.23, up just 1.19 points or 0.03 percent.",
+      "provenanceRefs": ["asia:pv.calc-topix", "asia:pv.newsonjapan-nikkei-topix"],
+      "authorConfidence": "medium",
+      "temporalScope": { "kind": "as-of", "asOf": "2026-09-04T06:00:00Z" },
+      "quantity": { "value": "4103.23", "unit": "ucum:1", "basis": "close", "direction": "up" }
+    },
+    {
+      "id": "asia:cl.softbank-driver",
+      "kind": "interpretive",
+      "statement": "SoftBank Group was the clearest single driver of the Tokyo rally, its large index weighting amplifying gains that followed strength in Arm Holdings and an OpenAI model release.",
+      "provenanceRefs": ["asia:pv.newsonjapan-softbank-driver"],
+      "authorConfidence": "medium",
+      "temporalScope": { "kind": "as-of", "asOf": "2026-09-04T06:00:00Z" }
+    },
+    {
+      "id": "asia:cl.hsi-level",
+      "kind": "quantitative",
+      "statement": "Hong Kong's Hang Seng Index closed at 25,650.87 index points, up 437.56 points, on a session that ranged between 25,515.74 and 25,791.38.",
+      "provenanceRefs": ["asia:pv.calc-hsi-level", "asia:pv.hsi-official"],
+      "authorConfidence": "high",
+      "temporalScope": { "kind": "as-of", "asOf": "2026-09-04T08:08:22Z" },
+      "quantity": { "value": "25650.87", "unit": "ucum:1", "basis": "close", "direction": "up" }
+    },
+    {
+      "id": "asia:cl.hsi-percent",
+      "kind": "quantitative",
+      "statement": "The Hang Seng Index gained 1.74 percent, the strongest advance among the region's broad market benchmarks, with the technology-focused Hang Seng TECH Index up 2.27 percent.",
+      "provenanceRefs": [
+        "asia:pv.calc-hsi-percent",
+        "asia:pv.hsi-official",
+        "asia:pv.synth-breadth"
+      ],
+      "authorConfidence": "high",
+      "temporalScope": { "kind": "as-of", "asOf": "2026-09-04T08:08:22Z" },
+      "quantity": { "value": "1.74", "unit": "ucum:%", "basis": "close", "direction": "up" }
+    },
+    {
+      "id": "asia:cl.hstech",
+      "kind": "quantitative",
+      "statement": "The Hang Seng TECH Index closed at 4,569.80, up 101.32 points or 2.27 percent, outpacing the broad Hong Kong benchmark.",
+      "provenanceRefs": ["asia:pv.calc-hstech", "asia:pv.hstech-official"],
+      "authorConfidence": "high",
+      "temporalScope": { "kind": "as-of", "asOf": "2026-09-04T08:08:22Z" },
+      "quantity": { "value": "4569.80", "unit": "ucum:1", "basis": "close", "direction": "up" }
+    },
+    {
+      "id": "asia:cl.ssec-level",
+      "kind": "quantitative",
+      "statement": "The SSE Composite Index closed at 3,930.1160 index points, having traded between 3,915.2210 and 3,980.2020.",
+      "provenanceRefs": ["asia:pv.calc-ssec-level", "asia:pv.sse-000001"],
+      "authorConfidence": "high",
+      "temporalScope": { "kind": "as-of", "asOf": "2026-09-04T07:00:00Z" },
+      "quantity": { "value": "3930.1160", "unit": "ucum:1", "basis": "close", "direction": "down" }
+    },
+    {
+      "id": "asia:cl.ssec-percent",
+      "kind": "quantitative",
+      "statement": "The SSE Composite fell 0.30 percent against its 3 September close of 3,942.0870.",
+      "provenanceRefs": ["asia:pv.calc-ssec-percent"],
+      "authorConfidence": "high",
+      "temporalScope": { "kind": "as-of", "asOf": "2026-09-04T07:00:00Z" },
+      "quantity": { "value": "-0.30", "unit": "ucum:%", "basis": "calculated", "direction": "down" }
+    },
+    {
+      "id": "asia:cl.csi300-level",
+      "kind": "quantitative",
+      "statement": "The CSI 300 closed at 4,548.0490 index points.",
+      "provenanceRefs": ["asia:pv.calc-csi300-level", "asia:pv.sse-000300"],
+      "authorConfidence": "high",
+      "temporalScope": { "kind": "as-of", "asOf": "2026-09-04T07:00:00Z" },
+      "quantity": { "value": "4548.0490", "unit": "ucum:1", "basis": "close", "direction": "down" }
+    },
+    {
+      "id": "asia:cl.csi300-percent",
+      "kind": "quantitative",
+      "statement": "The CSI 300 slipped 0.10 percent against its 3 September close of 4,552.5780.",
+      "provenanceRefs": ["asia:pv.calc-csi300-percent"],
+      "authorConfidence": "high",
+      "temporalScope": { "kind": "as-of", "asOf": "2026-09-04T07:00:00Z" },
+      "quantity": { "value": "-0.10", "unit": "ucum:%", "basis": "calculated", "direction": "down" }
+    },
+    {
+      "id": "asia:cl.kospi-level",
+      "kind": "quantitative",
+      "statement": "South Korea's KOSPI closed at 6,687.21 index points, up 107.73 points, on light volume of 235.5 million shares worth 17.46 trillion won.",
+      "provenanceRefs": [
+        "asia:pv.calc-kospi-level",
+        "asia:pv.yonhap-kospi",
+        "asia:pv.yahoo-kospi-close"
+      ],
+      "authorConfidence": "high",
+      "temporalScope": { "kind": "as-of", "asOf": "2026-09-04T06:30:00Z" },
+      "quantity": { "value": "6687.21", "unit": "ucum:1", "basis": "close", "direction": "up" }
+    },
+    {
+      "id": "asia:cl.kospi-percent",
+      "kind": "quantitative",
+      "statement": "The KOSPI rose 1.64 percent, its second consecutive advance.",
+      "provenanceRefs": ["asia:pv.calc-kospi-percent", "asia:pv.yonhap-kospi"],
+      "authorConfidence": "high",
+      "temporalScope": { "kind": "as-of", "asOf": "2026-09-04T06:30:00Z" },
+      "quantity": { "value": "1.64", "unit": "ucum:%", "basis": "close", "direction": "up" }
+    },
+    {
+      "id": "asia:cl.korea-flows",
+      "kind": "factual",
+      "statement": "Foreign and institutional investors bought a combined net 2.15 trillion won in Seoul while retail investors sold 3.72 trillion won.",
+      "provenanceRefs": ["asia:pv.yonhap-korea-flows-and-macro"],
+      "authorConfidence": "medium",
+      "temporalScope": { "kind": "as-of", "asOf": "2026-09-04T06:30:00Z" }
+    },
+    {
+      "id": "asia:cl.korea-current-account",
+      "kind": "factual",
+      "statement": "Bank of Korea data showed South Korea posted its second-largest current-account surplus on record in July, the thirty-ninth consecutive month in surplus.",
+      "provenanceRefs": ["asia:pv.yonhap-korea-flows-and-macro"],
+      "authorConfidence": "medium",
+      "temporalScope": { "kind": "as-of", "asOf": "2026-09-04T06:30:00Z" }
+    },
+    {
+      "id": "asia:cl.axjo",
+      "kind": "quantitative",
+      "statement": "Australia's S&P/ASX 200 closed at 9,005.90 index points, down 0.2 percent.",
+      "provenanceRefs": ["asia:pv.calc-axjo", "asia:pv.ap-wrap-indices"],
+      "authorConfidence": "medium",
+      "temporalScope": { "kind": "as-of", "asOf": "2026-09-04T06:00:00Z" },
+      "quantity": { "value": "9005.90", "unit": "ucum:1", "basis": "close", "direction": "down" }
+    },
+    {
+      "id": "asia:cl.sensex",
+      "kind": "quantitative",
+      "statement": "India's BSE Sensex closed 362.57 points, or 0.48 percent, higher at 76,515.43, snapping a four-day losing streak.",
+      "provenanceRefs": [
+        "asia:pv.calc-sensex",
+        "asia:pv.indiatv-closes",
+        "asia:pv.reuters-sensex"
+      ],
+      "authorConfidence": "high",
+      "temporalScope": { "kind": "as-of", "asOf": "2026-09-04T10:00:00Z" },
+      "quantity": { "value": "76515.43", "unit": "ucum:1", "basis": "close", "direction": "up" }
+    },
+    {
+      "id": "asia:cl.nifty",
+      "kind": "quantitative",
+      "statement": "The NSE Nifty 50 closed at 23,897.70, a gain of 24.25 points or 0.10 percent.",
+      "provenanceRefs": ["asia:pv.calc-nifty", "asia:pv.indiatv-closes"],
+      "authorConfidence": "medium",
+      "temporalScope": { "kind": "as-of", "asOf": "2026-09-04T10:00:00Z" },
+      "quantity": { "value": "23897.70", "unit": "ucum:1", "basis": "close", "direction": "up" }
+    },
+    {
+      "id": "asia:cl.usdjpy",
+      "kind": "quantitative",
+      "statement": "The dollar edged up to 156.18 yen from 155.84 yen as of the mid-afternoon Tokyo mark, an indicative intraday level rather than a close.",
+      "provenanceRefs": ["asia:pv.calc-usdjpy", "asia:pv.ap-usdjpy"],
+      "authorConfidence": "medium",
+      "temporalScope": { "kind": "as-of", "asOf": "2026-09-04T06:25:00Z" },
+      "quantity": { "value": "156.18", "unit": "ucum:1", "basis": "intraday", "direction": "up" }
+    },
+    {
+      "id": "asia:cl.breadth",
+      "kind": "interpretive",
+      "statement": "The session split along a technology line rather than a geographic one, with Hong Kong, Japan and South Korea advancing on chip and artificial-intelligence names while mainland China and Australia eased.",
+      "provenanceRefs": ["asia:pv.synth-breadth"],
+      "authorConfidence": "high",
+      "temporalScope": {
+        "kind": "interval",
+        "startInclusive": "2026-09-03T23:00:00Z",
+        "endExclusive": "2026-09-04T11:00:00Z"
+      }
+    },
+    {
+      "id": "asia:cl.driver",
+      "kind": "interpretive",
+      "statement": "The regional advance took its cue from Wall Street's higher Thursday close and from the reading of Federal Reserve governor Christopher Waller's remarks as lowering the odds of a September rate rise.",
+      "provenanceRefs": ["asia:pv.infer-session-driver"],
+      "authorConfidence": "high",
+      "temporalScope": {
+        "kind": "interval",
+        "startInclusive": "2026-09-03T23:00:00Z",
+        "endExclusive": "2026-09-04T11:00:00Z"
+      }
+    },
+    {
+      "id": "asia:cl.boj-watch",
+      "kind": "factual",
+      "statement": "Market participants were positioned around the Bank of Japan's policy board meeting later in September, with some analysts expecting a rate rise and the open question being its size.",
+      "provenanceRefs": ["asia:pv.ap-boj-watch"],
+      "authorConfidence": "medium",
+      "temporalScope": { "kind": "as-of", "asOf": "2026-09-04T06:25:00Z" }
+    },
+    {
+      "id": "asia:cl.ap-intraday",
+      "kind": "factual",
+      "statement": "The widely syndicated Associated Press wrap was filed before the Hong Kong, Shanghai and Seoul closing auctions, so its Hang Seng level of 25,658.73, Shanghai Composite level of 3,921.40 and Kospi level of 6,690.72 are intraday marks rather than closes.",
+      "provenanceRefs": ["asia:pv.infer-ap-intraday"],
+      "authorConfidence": "high",
+      "temporalScope": {
+        "kind": "not-applicable",
+        "rationale": "A reconciliation judgment about how a wire carrier's figures relate to the session closes, not an event with a market timestamp."
+      }
+    },
+    {
+      "id": "asia:cl.tradingeconomics-rejected",
+      "kind": "factual",
+      "statement": "An indexed aggregator print of 65,710 points, up 2.33 percent, for the Japanese benchmark conflicts with the wire, vendor and official record and is rejected as not reproducible.",
+      "provenanceRefs": ["asia:pv.infer-tradingeconomics-rejected"],
+      "authorConfidence": "high",
+      "temporalScope": {
+        "kind": "not-applicable",
+        "rationale": "A reconciliation judgment about the reliability of a retrieved carrier, not an event with a market timestamp."
+      }
+    }
+  ],
+  "report": {
+    "title": "Asia Segment — 4 September 2026",
+    "language": "en",
+    "markdown": "# Asia Segment — 4 September 2026\n\n## Session summary\n\nThe Asia-Pacific session of Friday, 4 September 2026 split along a technology line rather than a geographic one, with Hong Kong, Japan and South Korea advancing on chip and artificial-intelligence names while mainland China and Australia eased. {{claim:asia:cl.breadth}}\n\nThe regional advance took its cue from Wall Street's higher Thursday close and from the reading of Federal Reserve governor Christopher Waller's remarks as lowering the odds of a September rate rise. {{claim:asia:cl.driver}}\n\n## Japan\n\n- The Nikkei 225 closed at 65,020.94 index points, up 806.46 points. {{claim:asia:cl.n225-level}}\n- The index gained 1.26 percent, rising for the first time in five sessions after a four-day losing streak. {{claim:asia:cl.n225-percent}}\n- The broader TOPIX closed at 4,103.23, up just 1.19 points or 0.03 percent. {{claim:asia:cl.topix}}\n\nThe narrowness of that move points to a single name. SoftBank Group was the clearest single driver of the Tokyo rally, its large index weighting amplifying gains that followed strength in Arm Holdings and an OpenAI model release. {{claim:asia:cl.softbank-driver}}\n\nIn currency trading the dollar edged up to 156.18 yen from 155.84 yen as of the mid-afternoon Tokyo mark, an indicative intraday level rather than a close. {{claim:asia:cl.usdjpy}}\n\nMarket participants were positioned around the Bank of Japan's policy board meeting later in September, with some analysts expecting a rate rise and the open question being its size. {{claim:asia:cl.boj-watch}}\n\n## Greater China\n\n- The Hang Seng Index closed at 25,650.87 index points, up 437.56 points, on a session that ranged between 25,515.74 and 25,791.38. {{claim:asia:cl.hsi-level}}\n- The Hang Seng Index gained 1.74 percent, the strongest advance among the region's broad market benchmarks, with the technology-focused Hang Seng TECH Index up 2.27 percent. {{claim:asia:cl.hsi-percent}}\n- The Hang Seng TECH Index closed at 4,569.80, up 101.32 points or 2.27 percent, outpacing the broad Hong Kong benchmark. {{claim:asia:cl.hstech}}\n- The SSE Composite Index closed at 3,930.1160 index points, having traded between 3,915.2210 and 3,980.2020. {{claim:asia:cl.ssec-level}}\n- The SSE Composite fell 0.30 percent against its 3 September close of 3,942.0870. {{claim:asia:cl.ssec-percent}}\n- The CSI 300 closed at 4,548.0490 index points. {{claim:asia:cl.csi300-level}}\n- The CSI 300 slipped 0.10 percent against its 3 September close of 4,552.5780. {{claim:asia:cl.csi300-percent}}\n\n## South Korea\n\n- The KOSPI closed at 6,687.21 index points, up 107.73 points, on light volume of 235.5 million shares worth 17.46 trillion won. {{claim:asia:cl.kospi-level}}\n- The KOSPI rose 1.64 percent, its second consecutive advance. {{claim:asia:cl.kospi-percent}}\n- Foreign and institutional investors bought a combined net 2.15 trillion won while retail investors sold 3.72 trillion won. {{claim:asia:cl.korea-flows}}\n\nThe domestic macro backdrop was supportive. Bank of Korea data showed South Korea posted its second-largest current-account surplus on record in July, the thirty-ninth consecutive month in surplus. {{claim:asia:cl.korea-current-account}}\n\n## Australia and India\n\n- Australia's S&P/ASX 200 closed at 9,005.90 index points, down 0.2 percent. {{claim:asia:cl.axjo}}\n- India's BSE Sensex closed 362.57 points, or 0.48 percent, higher at 76,515.43, snapping a four-day losing streak. {{claim:asia:cl.sensex}}\n- The NSE Nifty 50 closed at 23,897.70, a gain of 24.25 points or 0.10 percent. {{claim:asia:cl.nifty}}\n\n## Data reconciliation\n\nTwo divergences were resolved rather than averaged.\n\nThe widely syndicated Associated Press wrap was filed before the Hong Kong, Shanghai and Seoul closing auctions, so its Hang Seng level of 25,658.73, Shanghai Composite level of 3,921.40 and Kospi level of 6,690.72 are intraday marks rather than closes. {{claim:asia:cl.ap-intraday}}\n\nAn indexed aggregator print of 65,710 points, up 2.33 percent, for the Japanese benchmark conflicts with the wire, vendor and official record and is rejected as not reproducible. {{claim:asia:cl.tradingeconomics-rejected}}\n"
+  },
+  "gaps": [
+    {
+      "id": "asia:gap.japan-official-anchor",
+      "reason": "unreachable-source",
+      "description": "No official close for the Nikkei 225 or the TOPIX was obtained from the index administrator or the exchange. The Nikkei Indexes data endpoint returned HTTP 404 and both indexes.nikkei.co.jp and jpx.co.jp refused unrendered requests with HTTP 403. The Japanese levels therefore rest on a Tokyo session report sourced to Reuters, corroborated by the Reuters board, Yahoo Finance history and the AP wrap, with the official administrator page used only as an upper-bound consistency check. This is a documented deviation from the segment's official-exchange anchor rule.",
+      "section": "Japan",
+      "referenceRefs": ["asia:ref.nikkei-indexes-nk225"],
+      "provenanceRefs": ["asia:pv.nikkei-official-axis"]
+    },
+    {
+      "id": "asia:gap.australia-india-official-anchor",
+      "reason": "unreachable-source",
+      "description": "No official close was obtained from ASX, S&P Dow Jones Indices, the National Stock Exchange of India or BSE; those sites were not reachable within the assignment window. The ASX 200 level rests on the AP wrap alone, and the Indian levels on an Indian closing-bell report with the Sensex independently corroborated by the Reuters board. The Nifty 50 has only that single carrier.",
+      "section": "Australia and India",
+      "referenceRefs": [
+        "asia:ref.ap-kageyama-asia-wrap",
+        "asia:ref.indiatv-closing-bell"
+      ],
+      "provenanceRefs": [
+        "asia:pv.ap-wrap-indices",
+        "asia:pv.indiatv-closes"
+      ]
+    },
+    {
+      "id": "asia:gap.csi-administrator",
+      "reason": "missing-source",
+      "description": "The CSI 300 values come from the Shanghai Stock Exchange's own daily-bar service rather than from China Securities Index Company, the index administrator, whose pages returned no values. The exchange feed is a strong anchor but is not the administrator's own publication.",
+      "section": "Greater China",
+      "referenceRefs": ["asia:ref.sse-000300"],
+      "provenanceRefs": ["asia:pv.sse-000300"]
+    },
+    {
+      "id": "asia:gap.jgb-out-of-window",
+      "reason": "out-of-window",
+      "description": "The only Japanese government bond yield obtained, a 10-year print of 2.913 percent up 0.007 on the Reuters board, carried a late-global-day timestamp of about 22:15 UTC on 4 September 2026, well outside the Asian session window, and the carrier states its quotes are delayed by at least fifteen minutes. It is recorded here as out-of-window context and is not reported as a session value, so no Japanese rates level is claimed for the window.",
+      "section": "Japan",
+      "referenceRefs": ["asia:ref.reuters-asian-markets"],
+      "provenanceRefs": ["asia:pv.reuters-jp10y"]
+    },
+    {
+      "id": "asia:gap.fx-cny-krw",
+      "reason": "unavailable-value",
+      "description": "No usable USD/CNY or USD/KRW level was obtained for the Asian close. The only retrieved currency board quoted inverted pairs rounded to four decimal places, which is too coarse to state a currency level without fabricating precision, so no Chinese or Korean exchange rate is reported. The Korean wire noted only that the won rose against the dollar, without a level.",
+      "section": "Session summary",
+      "referenceRefs": [
+        "asia:ref.reuters-asian-markets",
+        "asia:ref.yonhap-seoul-stocks"
+      ],
+      "provenanceRefs": []
+    },
+    {
+      "id": "asia:gap.missing-secondary-indices",
+      "reason": "missing-source",
+      "description": "Closes for the KOSDAQ, the Taiwan weighted index, Singapore's Straits Times Index and the Shenzhen Component were not confirmed to the standard applied above and are omitted rather than estimated.",
+      "section": "Session summary",
+      "referenceRefs": [],
+      "provenanceRefs": []
+    },
+    {
+      "id": "asia:gap.china-macro",
+      "reason": "missing-source",
+      "description": "No Chinese macro release or People's Bank of China action dated 4 September 2026 could be confirmed from an official statistical or central-bank publisher within the assignment window, so none is reported. The Korean current-account item is carried on wire attribution to Bank of Korea data rather than on the central bank's own publication.",
+      "section": "Greater China",
+      "referenceRefs": [],
+      "provenanceRefs": []
+    },
+    {
+      "id": "asia:gap.redistribution-rights",
+      "reason": "other",
+      "description": "Publication constraint rather than an evidence gap: every numeric anchor in this segment comes from a source whose evidenced redistribution relation is licensed-internal-only, including the Hang Seng Indexes and Shanghai Stock Exchange data services, Yonhap, Reuters, Yahoo Finance and the Indian and Japanese session reports. The Associated Press page carries an explicit notice forbidding republication without permission, so it too is licensed-internal-only and no attribution formula suffices. Only the descriptive Nikkei Indexes profile content is evidenced public-primary. Downstream publication of these levels must therefore re-source them from an evidenced public-primary carrier or establish display rights before the values are shown.",
+      "section": "Session summary",
+      "referenceRefs": [
+        "asia:ref.hsi-official",
+        "asia:ref.hstech-official",
+        "asia:ref.sse-000001",
+        "asia:ref.sse-000300",
+        "asia:ref.yonhap-seoul-stocks",
+        "asia:ref.ap-kageyama-asia-wrap",
+        "asia:ref.newsonjapan-nikkei-rebound",
+        "asia:ref.indiatv-closing-bell",
+        "asia:ref.reuters-asian-markets",
+        "asia:ref.yahoo-n225-quote",
+        "asia:ref.yahoo-n225-history",
+        "asia:ref.yahoo-ks11-history",
+        "asia:ref.nikkei-indexes-nk225"
+      ],
+      "provenanceRefs": []
+    }
+  ]
+}

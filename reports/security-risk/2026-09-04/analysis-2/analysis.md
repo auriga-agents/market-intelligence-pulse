@@ -30,7 +30,7 @@ Two observable outcomes would show the case was wrong. If the results are releas
 
 ## How this security was selected
 
-Oracle Corporation was admitted at rank 2 out of a bounded population of 191 stock, bond-tenor and crypto candidates, at percentile 99.4764397905759, under a rule that ranks candidates by the issued two-sided probability of a move of at least 5 percent, requires a citable dated driver, and admits only probabilities of at least 1.25 times the base rate. {{claim:analysis-2:cl.selection}}
+Oracle Corporation was admitted at rank 2 out of a bounded population of 190 stock, bond-tenor and crypto candidates, at percentile 99.4736842105263, under a rule that ranks candidates by the issued two-sided probability of a move of at least 5 percent, requires a citable dated driver, and admits only probabilities of at least 1.25 times the base rate. {{claim:analysis-2:cl.selection}}
 
 The driver class that admitted it is the scheduled, issuer-disclosed results release — not a rumour, not a price pattern — and the minimum lift of 1.25 over the base rate of 0.5666666666666667 sets an admission floor of 0.7083333333333333, which the issued probability of 0.82 clears. Table 1 states those selection parameters together.
 
@@ -39,8 +39,8 @@ Table 1: Selection and forecast parameters carried by this analysis, as of 2026-
 | Parameter | Value |
 | --- | --- |
 | Instrument | Oracle Corporation, ORCL, NYSE, USD |
-| Rank in population | 2 of 191 |
-| Percentile | 99.4764397905759 |
+| Rank in population | 2 of 190 |
+| Percentile | 99.4736842105263 |
 | Direction | two-sided |
 | Strong threshold | 5 percent absolute |
 | Event window start (inclusive) | 2026-09-04T23:59:59Z |

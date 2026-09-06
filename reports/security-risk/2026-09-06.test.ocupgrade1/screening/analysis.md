@@ -115,22 +115,22 @@ Table 3: The five candidates ranked immediately below the third slot, with the r
 | 4 | UNI-USD | 96.97 | 5.0 | 0.47 | 6.5476 | 10622642 | Only three slots are admitted |
 | 5 | JUPITER-USD | 96.21 | 4.5 | 0.46 | 5.2771 | 456765 | Only three slots are admitted |
 | 6 | ENA-USD | 95.45 | 4.5 | 0.45 | 6.4532 | 6725745 | Only three slots are admitted |
-| 7 | STX-USD | 94.70 | 3.5 | 0.44 | 3.8748 | 1723490 | Only three slots are admitted |
-| 8 | FLR-USD | 93.94 | 3 | 0.43 | 3.4336 | 757835 | Only three slots are admitted |
+| 7 | STX-USD | 94.70 | 3.5 | 0.44 | 3.8748 | 1723490 | Below the 95th-percentile cut |
+| 8 | FLR-USD | 93.94 | 3 | 0.43 | 3.4336 | 757835 | Below the 95th-percentile cut |
 
-Table 3 records the five candidates ranked immediately below the third slot. The nearest rejected candidate was UNI-USD at an issued probability of 0.47 and percentile 96.97. {{claim:screening:claim:near-miss}}
+Table 3 records the five candidates ranked immediately below the third slot. The nearest rejected candidate was UNI-USD at an issued probability of 0.47 and percentile 96.97; UNI-USD, JUPITER-USD and ENA-USD clear both admission gates and are held out only by the three-slot capacity, while STX-USD at percentile 94.70 and FLR-USD at percentile 93.94 fall below the 95th-percentile cut, and the 0.37500000 floor binds none of the five. {{claim:screening:claim:near-miss}}
 
 ## Table 4: the bond leg
 
-Table 4: The three strongest bond-leg candidates under the identical statistic, computed on the official Treasury par yield curve.
+Table 4: The bond leg under the identical statistic, computed on the official Treasury par yield curve over the twenty most recent published business days, 2026-08-10 through 2026-09-04, which give 19 daily changes per tenor. The 2 Yr tenor is the single strongest candidate; the 1 Mo and 1 Yr rows are two of the thirteen tenors that sit at the estimator's 0.05 clamp floor.
 
 | Tenor | Issued probability | Threshold (%) | Median abs. daily change (%) | Last published value (%) | Last published date |
 |---|---|---|---|---|---|
-| 2 Yr | 0.07 | 3 | 0.7371 | 4.37 | 2026-09-04 |
-| 1 Mo | 0.05 | 3 | 0.2681 | 3.79 | 2026-09-04 |
-| 1 Yr | 0.05 | 3 | 0.5051 | 4.13 | 2026-09-04 |
+| 2 Yr | 0.11 | 3 | 0.4796 | 4.37 | 2026-09-04 |
+| 1 Mo | 0.05 | 3 | 0.2632 | 3.79 | 2026-09-04 |
+| 1 Yr | 0.05 | 3 | 0.4808 | 4.13 | 2026-09-04 |
 
-Table 4 lists the strongest bond-leg candidates under the same statistic. No tenor of the Treasury curve reached the third selected rank, so the bond leg contributed candidates and rejections but no selection. {{claim:screening:claim:bond-leg}}
+Table 4 states the bond leg on that single window. The 2 Yr tenor is the strongest candidate at an issued probability of 0.11 on a median absolute daily change of 0.4796 percent, and the thirteen other tenors, the 1 Mo row at a median of 0.2632 percent and the 1 Yr row at 0.4808 percent among them, record no daily change reaching their 3 percent threshold and therefore sit at the 0.05 clamp floor. No tenor of the Treasury curve reached the third selected rank, so the bond leg contributed candidates and rejections but no selection. {{claim:screening:claim:bond-leg}}
 
 ## Coverage and limitations
 

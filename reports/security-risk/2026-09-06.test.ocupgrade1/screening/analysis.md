@@ -1,10 +1,10 @@
 # Security-risk screening for 2026-09-06: three securities with an unusually large repricing probability
 
-Two-sided, probability 0.57, over the completed UTC daily bucket that begins 2026-09-07T00:00:00Z and ends 2026-09-08T00:00:00Z, at an absolute close-to-close threshold of 4.5% of the prior close. {{claim:screening:cfc1}} A rise or fall direction is not licensed for this product, because no out-of-sample, overlap-corrected directional calibration exists; only the magnitude of the move is forecast, and nothing here is a recommendation to buy or sell. Slot 1 holds HNT-USD, asset class crypto, quoted in USD on Coinbase Exchange, admitted on a structural driver: a documented realized-volatility extreme in which 9 of the last 10 completed UTC daily buckets moved at or above 4.5 percent and 18 of the 66 completed buckets of its full retrieved history did the same, with a trailing-ten mean absolute daily move of 26.5922 percent against a full-window median of 2.3069 percent. {{claim:screening:cdrv1}}
+Two-sided, probability 0.57, over the completed UTC daily bucket that begins 2026-09-07T00:00:00Z and ends 2026-09-08T00:00:00Z, at an absolute close-to-close threshold of 4.5% of the prior close. {{claim:screening:cfc1}} A rise or fall direction is not licensed for this product, because no out-of-sample, overlap-corrected directional calibration exists; only the magnitude of the move is forecast, and nothing here is a recommendation to buy or sell. The first selection is HNT-USD, asset class crypto, quoted in USD on Coinbase Exchange, admitted on a structural driver: a documented realized-volatility extreme in which 9 of the last 10 completed UTC daily buckets moved at or above 4.5 percent and 18 of the 66 completed buckets of its full retrieved history did the same, with a trailing-ten mean absolute daily move of 26.5922 percent against a full-window median of 2.3069 percent. {{claim:screening:cdrv1}}
 
-Two-sided, probability 0.55, over the completed UTC daily bucket that begins 2026-09-07T00:00:00Z and ends 2026-09-08T00:00:00Z, at an absolute close-to-close threshold of 5% of the prior close. {{claim:screening:cfc2}} A rise or fall direction is not licensed for this product, because no out-of-sample, overlap-corrected directional calibration exists; only the magnitude of the move is forecast, and nothing here is a recommendation to buy or sell. Slot 2 holds SKR-USD, asset class crypto, quoted in USD on Coinbase Exchange, admitted on a structural driver: a documented realized-volatility extreme in which 8 of the last 10 completed UTC daily buckets moved at or above 5.0 percent and 22 of the 66 completed buckets of its full retrieved history did the same, with a trailing-ten mean absolute daily move of 23.8654 percent against a full-window median of 2.6039 percent. {{claim:screening:cdrv2}}
+Two-sided, probability 0.55, over the completed UTC daily bucket that begins 2026-09-07T00:00:00Z and ends 2026-09-08T00:00:00Z, at an absolute close-to-close threshold of 5% of the prior close. {{claim:screening:cfc2}} A rise or fall direction is not licensed for this product, because no out-of-sample, overlap-corrected directional calibration exists; only the magnitude of the move is forecast, and nothing here is a recommendation to buy or sell. The second selection is SKR-USD, asset class crypto, quoted in USD on Coinbase Exchange, admitted on a structural driver: a documented realized-volatility extreme in which 8 of the last 10 completed UTC daily buckets moved at or above 5.0 percent and 22 of the 66 completed buckets of its full retrieved history did the same, with a trailing-ten mean absolute daily move of 23.8654 percent against a full-window median of 2.6039 percent. {{claim:screening:cdrv2}}
 
-Two-sided, probability 0.55, over the completed UTC daily bucket that begins 2026-09-07T00:00:00Z and ends 2026-09-08T00:00:00Z, at an absolute close-to-close threshold of 3% of the prior close. {{claim:screening:cfc3}} A rise or fall direction is not licensed for this product, because no out-of-sample, overlap-corrected directional calibration exists; only the magnitude of the move is forecast, and nothing here is a recommendation to buy or sell. Slot 3 holds MDT-USD, asset class crypto, quoted in USD on Coinbase Exchange, admitted on a structural driver: a documented realized-volatility extreme in which 8 of the last 10 completed UTC daily buckets moved at or above 3 percent and 22 of the 66 completed buckets of its full retrieved history did the same, with a trailing-ten mean absolute daily move of 10.9454 percent against a full-window median of 1.5094 percent. {{claim:screening:cdrv3}}
+Two-sided, probability 0.55, over the completed UTC daily bucket that begins 2026-09-07T00:00:00Z and ends 2026-09-08T00:00:00Z, at an absolute close-to-close threshold of 3% of the prior close. {{claim:screening:cfc3}} A rise or fall direction is not licensed for this product, because no out-of-sample, overlap-corrected directional calibration exists; only the magnitude of the move is forecast, and nothing here is a recommendation to buy or sell. The third selection is MDT-USD, asset class crypto, quoted in USD on Coinbase Exchange, admitted on a structural driver: a documented realized-volatility extreme in which 8 of the last 10 completed UTC daily buckets moved at or above 3 percent and 22 of the 66 completed buckets of its full retrieved history did the same, with a trailing-ten mean absolute daily move of 10.9454 percent against a full-window median of 1.5094 percent. {{claim:screening:cdrv3}}
 
 ## Selection systematics
 
@@ -12,7 +12,7 @@ The screen fixed its selection instant at 2026-09-06T00:00:00Z and ranked 132 ca
 
 The ranking metric is an equal-weight blend of two Jeffreys-smoothed frequencies of an absolute close-to-close move at or above a candidate-specific strong-move threshold: one measured over the ten most recently completed UTC daily buckets, one over the candidate's entire retrieved history. That threshold is twice the candidate's own median absolute daily move over the retrieved history, rounded to the nearest half percentage point with a three-percent floor, and ties resolve on the larger trailing-ten mean absolute daily move and then on ascending identifier. {{claim:screening:claim:method}}
 
-Admission required both the 95th percentile of the ranked population and a probability at or above 0.37500000, which is the 0.30000000 base rate of the resolved observation corpus lifted by the declared minimum factor of 1.25. The three admitted candidates sit at percentiles 99.24, 98.48 and 97.73 with lifts of 1.9000, 1.8333 and 1.8333 over that base rate. Table 1 states the three selections in slot order.
+Admission required both the 95th percentile of the ranked population and a probability at or above 0.37500000, which is the 0.30000000 base rate of the resolved observation corpus lifted by the declared minimum factor of 1.25. The three admitted candidates sit at percentiles 99.24, 98.48 and 97.73 with lifts of 1.9000, 1.8333 and 1.8333 over that base rate. Table 1 states the three selections in order.
 
 Calibration ran over 30 resolved observations between 2026-08-06T00:00:00Z and 2026-09-06T00:00:00Z, of which 9 resolved as hits. The issued probabilities scored a Brier score of 0.19925000; the constant base-rate benchmark scored 0.21000000 on the identical cases, so the estimator beat its climatology, but by only 0.01075000 across thirty observations. {{claim:screening:claim:calibration}} That thin margin is the main weakness of this screen and is why the three forecast claims carry medium rather than high author confidence. The full corpus is stated in Table 2 and each observation is restated with its own claim below it.
 
@@ -20,9 +20,9 @@ Read as a method: a cross-asset screen scored every admitted candidate on how of
 
 ## Table 1: the three selections
 
-Table 1: Selected securities in slot order, with the percentile, threshold, issued two-sided probability, corpus base rate, lift and the venue-derived driver statistics.
+Table 1: Selected securities in order, with the percentile, threshold, issued two-sided probability, corpus base rate, lift and the venue-derived driver statistics.
 
-| Slot | Instrument | Asset class | Percentile | Threshold (%) | Probability | Base rate | Lift | Trailing-10 mean abs. move (%) | Median daily notional (USD) |
+| Selection | Instrument | Asset class | Percentile | Threshold (%) | Probability | Base rate | Lift | Trailing-10 mean abs. move (%) | Median daily notional (USD) |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | HNT-USD | crypto | 99.24 | 4.5 | 0.57 | 0.30000000 | 1.9000 | 26.5922 | 648775 |
 | 2 | SKR-USD | crypto | 98.48 | 5.0 | 0.55 | 0.30000000 | 1.8333 | 23.8654 | 460747 |
@@ -108,17 +108,17 @@ Each corpus close is restated here as its own source-bound claim.
 
 ## Table 3: near misses
 
-Table 3: The five candidates ranked immediately below the third slot, with the reason each was rejected.
+Table 3: The five candidates ranked immediately below the third selection, with the reason each was rejected.
 
 | Rank | Candidate | Percentile | Threshold (%) | Issued probability | Trailing-10 mean abs. move (%) | Median daily notional (USD) | Reason for rejection |
 |---|---|---|---|---|---|---|---|
-| 4 | UNI-USD | 96.97 | 5.0 | 0.47 | 6.5476 | 10622642 | Only three slots are admitted |
-| 5 | JUPITER-USD | 96.21 | 4.5 | 0.46 | 5.2771 | 456765 | Only three slots are admitted |
-| 6 | ENA-USD | 95.45 | 4.5 | 0.45 | 6.4532 | 6725745 | Only three slots are admitted |
+| 4 | UNI-USD | 96.97 | 5.0 | 0.47 | 6.5476 | 10622642 | Only three selections are admitted |
+| 5 | JUPITER-USD | 96.21 | 4.5 | 0.46 | 5.2771 | 456765 | Only three selections are admitted |
+| 6 | ENA-USD | 95.45 | 4.5 | 0.45 | 6.4532 | 6725745 | Only three selections are admitted |
 | 7 | STX-USD | 94.70 | 3.5 | 0.44 | 3.8748 | 1723490 | Below the 95th-percentile cut |
 | 8 | FLR-USD | 93.94 | 3 | 0.43 | 3.4336 | 757835 | Below the 95th-percentile cut |
 
-Table 3 records the five candidates ranked immediately below the third slot. The nearest rejected candidate was UNI-USD at an issued probability of 0.47 and percentile 96.97; UNI-USD, JUPITER-USD and ENA-USD clear both admission gates and are held out only by the three-slot capacity, while STX-USD at percentile 94.70 and FLR-USD at percentile 93.94 fall below the 95th-percentile cut, and the 0.37500000 floor binds none of the five. {{claim:screening:claim:near-miss}}
+Table 3 records the five candidates ranked immediately below the third selection. The nearest rejected candidate was UNI-USD at an issued probability of 0.47 and percentile 96.97; UNI-USD, JUPITER-USD and ENA-USD clear both admission gates and are held out only by the capacity of three admitted selections, while STX-USD at percentile 94.70 and FLR-USD at percentile 93.94 fall below the 95th-percentile cut, and the 0.37500000 floor binds none of the five. {{claim:screening:claim:near-miss}}
 
 ## Table 4: the bond leg
 

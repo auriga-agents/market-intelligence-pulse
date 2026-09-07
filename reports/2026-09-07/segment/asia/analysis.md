@@ -14,15 +14,17 @@ The Nikkei 225 closed the 2026-09-07 Tokyo session at 66,399.84 index points. {{
 
 The Tokyo benchmark thereby gained 2.12 percent against its 2026-09-04 close of 65,020.94. {{claim:asia:c-nikkei-change}}
 
-Both Japanese figures come from the index publisher's own daily series and reproduce against two independent post-close sources.
+Both Japanese figures come from the index publisher's own daily series and reproduce against multiple independent post-close sources.
 
 The broader TOPIX closed at 4,125.80 points, up 0.55 percent, a markedly narrower advance than the price-weighted Nikkei. {{claim:asia:c-topix-close}}
 
-That spread is the signature of a session carried by a handful of large price-weighted names rather than by the market as a whole.
+That spread is the signature of a session carried by a handful of large price-weighted names rather than by the market as a whole. The TOPIX level is taken from a Japanese national news agency's dated Tokyo close report and reproduces against a second Japanese agency's closing print and a third dated close summary.
 
-The dollar was quoted at 155.95 yen shortly after the Tokyo close, easing from 156.22 yen. {{claim:asia:c-usdjpy}}
+The dollar was quoted at 155.95 yen at the time of the session wrap, easing from 156.22 yen. {{claim:asia:c-usdjpy}}
 
-The Japanese ten-year government bond yield stood at 2.908 percent on a delayed vendor quote, down 0.027 percentage points. {{claim:asia:c-jgb}}
+The benchmark ten-year Japanese government bond yield ended the Tokyo session at 2.930 percent, up 0.025 percentage points from the previous close. {{claim:asia:c-jgb}}
+
+A delayed vendor quote board read late on the reporting day showed a different level and the opposite direction for the same benchmark. That divergence is disclosed as an evidence gap rather than reconciled, because no official settlement print from the Japanese bond market was reachable within the lease.
 
 ## Korea, Australia and the chip complex
 
@@ -72,4 +74,4 @@ For an energy-importing region this is the standing downside risk against which 
 
 ## Coverage and evidence limits
 
-Taiwan and Southeast Asia are absent from this segment: no admissible anchor was reachable within the assignment window, and aggregator prints were not substituted for one. Only the Nikkei 225 is anchored to its index publisher's own series; the remaining closes rest on the session wrap with independent cross-checks. None of the sources used evidences a public-display grant, so this segment reports attributed values and carries no redistributable source text. The gap records accompanying this submission state each limit in full.
+Taiwan and Southeast Asia are absent from this segment: no admissible anchor was reachable within the assignment window, and aggregator prints were not substituted for one. Only the Nikkei 225 is anchored to its index publisher's own daily series. The TOPIX close rests on a Japanese national news agency's dated Tokyo close report, corroborated by a second Japanese agency's closing print and by a dated third-party close summary; no TOPIX publisher series was reachable within the lease. The Greater China levels are carried by two independent post-close sources; the Kospi and the S&P/ASX 200 rest on the Associated Press session wrap alone; the Sensex comes from a delayed vendor quote board. The ten-year Japanese government bond level is the wire-reported Tokyo close and conflicts with the delayed vendor board read late on the reporting day. None of the sources used evidences a public-display grant, so this segment reports attributed values and carries no redistributable source text. The gap records accompanying this submission state each limit in full.

@@ -8,7 +8,7 @@ The day's sentiment picture is one of contained, equity-specific risk aversion r
 
 The Cboe Volatility Index closed at 15.72 index points on 2026-09-08 {{claim:sentiment:clm.vix-close}}. That is a gain of 8.19 percent against the preceding US session close {{claim:sentiment:clm.vix-change}}. The reference close was 14.53 index points, set on 2026-09-04 {{claim:sentiment:clm.vix-prior-close}}.
 
-Near-dated volatility moved considerably more than the one-month gauge. The Cboe 9-Day Volatility Index closed at 14.81 index points {{claim:sentiment:clm.vix9d-close}}. That is a rise of 23.73 percent from its 2026-09-04 close {{claim:sentiment:clm.vix9d-change}}. Even after that jump the nine-day gauge stayed below the 30-day gauge, so the front of the term structure steepened without inverting {{claim:sentiment:clm.front-end-slope}}.
+Near-dated volatility moved considerably more than the one-month gauge. The Cboe 9-Day Volatility Index closed at 14.81 index points {{claim:sentiment:clm.vix9d-close}}. That is a rise of 23.73 percent from its 2026-09-04 close {{claim:sentiment:clm.vix9d-change}}. Even after that jump the nine-day gauge stayed below the 30-day gauge: the front of the term structure flattened toward the 30-day gauge without inverting, contango narrowing from 2.56 index points at the 2026-09-04 close to 0.91 index points at the 2026-09-08 close {{claim:sentiment:clm.front-end-slope}}.
 
 ## Cross-asset risk appetite
 

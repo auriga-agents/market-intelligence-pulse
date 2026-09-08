@@ -12,6 +12,10 @@ The selection instant is 2026-09-08T12:00:00Z. The screened population is the un
 
 The crypto sleeve is the Coinbase Exchange USD-quoted spot universe, which held 402 online products at the selection instant {{claim:screening:clm.population}}. The equity sleeve is restricted to the two issuers whose release date inside the event window was confirmed from a primary disclosure, giving a candidate count of 404.
 
+Of those 402 enumerated Coinbase Exchange USD spot products, only 21 carried a retrieved 30-bucket completed candle history in this run, and three further requested products returned no candle history at all. The crypto ranking is therefore measured over that subset of 21 products rather than over the full enumerated sleeve, and the ranks and percentiles this report states for the three carried slots against the 404-candidate population rest on that partial coverage.
+
+Government and corporate bonds were in scope for this screen, but no bond cleared the citable-driver and evidence bar, so the bond asset class is unrepresented among the three carried slots.
+
 The metric is the probability that an absolute, two-sided repricing reaches a stated percentage threshold against a stated prior close at any point inside a dated event window, and the ranking rule orders candidates by that probability {{claim:screening:clm.method}}. Only the top three candidates are carried, which places every selection at or above the 95th percentile of the 404-candidate population. The minimum lift over the base rate is 1.25, so a candidate must clear a probability floor of 0.25 to be eligible, and the corpus sample size behind that floor is 30.
 
 Admissible drivers are a scheduled event with a known date, a structural condition such as an extreme in volatility, positioning, short interest, funding or liquidity, a disclosed idiosyncratic condition, or a documented dislocation from a stated fundamental anchor. Every carried selection cites at least one of them, and the Federal Open Market Committee meets on 15 and 16 September 2026 inside all three windows {{claim:screening:clm.fomc}}.

@@ -2,7 +2,7 @@
 
 ## Session summary
 
-European equity benchmarks finished the Tuesday session narrowly mixed, with no reconciled benchmark moving more than 0.15% in either direction {{claim:eu:clm.tone}}. The tone was set by the energy-price shock and by positioning before the European Central Bank decision, which lifted inflation expectations while leaving equity benchmarks close to unchanged {{claim:eu:clm.drivers}}. The central bank is widely expected to raise its policy rate by 25 basis points on Thursday, with traders pricing at least one further increase by year-end {{claim:eu:clm.ecb}}. Brent crude approached 100 US dollars a barrel while European natural gas reached its highest level since late 2022 amid renewed Middle East tensions {{claim:eu:clm.energy}}.
+European equity benchmarks finished the Tuesday session narrowly mixed, with no reconciled benchmark moving more than 0.15% in either direction {{claim:eu:clm.tone}}. The tone was set by the energy-price shock and by positioning before the European Central Bank decision, which lifted inflation expectations while leaving equity benchmarks close to unchanged {{claim:eu:clm.drivers}}. The central bank is widely expected to raise its policy rate by 25 basis points on Thursday, with traders pricing at least one further increase by year-end {{claim:eu:clm.ecb}}. European natural gas prices rose to their highest level since the Russian invasion of Ukraine while oil prices extended their gains amid elevated Middle East tensions {{claim:eu:clm.energy}}.
 
 ## Benchmark levels
 
@@ -20,7 +20,7 @@ European equity benchmarks finished the Tuesday session narrowly mixed, with no 
 
 ## Rates and macro backdrop
 
-The German 10-year Bund yield was quoted at 3.37% for the day, one basis point below the previous session {{claim:eu:clm.bund.level}}. Intraday the same yield reached 3.40%, its highest level since April 2011 {{claim:eu:clm.bund.high}}. Euro-area headline inflation for the August 2026 reference month is reported at 3.30%, up from 2.90% previously {{claim:eu:clm.hicp}}.
+No dated German 10-year Bund close for 8 September 2026 was retrievable at report time. The last retrievable dated close is 3.38% for the 7 September session {{claim:eu:clm.bund.level}}. The same page reports that the yield had moved closer to a more than 15-year high of 3.3951%, touched in the week before that session {{claim:eu:clm.bund.high}}. Euro-area headline inflation for the August 2026 reference month is reported at 3.30%, up from 2.90% previously {{claim:eu:clm.hicp}}.
 
 ## Movers
 
@@ -30,4 +30,4 @@ The German 10-year Bund yield was quoted at 3.37% for the day, one basis point b
 
 ## Evidence notes
 
-Every same-day index level in this segment comes from a publisher that states its displayed index prices are OTC, CFD and derivative quotes and not official exchange-traded index values {{claim:eu:clm.sourcing}}. The preferred Reuters same-day wrap was not retrievable at report time, no official exchange close was obtained, one source contradicts itself on a single component move, the euro-area inflation reading is carried from an aggregator rather than from the statistical release, and no public-display right is evidenced on any retrieved resource; all five limitations are recorded as declared gaps.
+Every same-day index level in this segment comes from a publisher that states its displayed index prices are OTC, CFD and derivative quotes and not official exchange-traded index values {{claim:eu:clm.sourcing}}. The preferred Reuters same-day wrap was not retrievable at report time, no official exchange close was obtained, one source contradicts itself on a single component move, the euro-area inflation reading is carried from an aggregator rather than from the statistical release, and no public-display right is evidenced on any retrieved resource. The German yield page has since rotated its dated content, so this segment states no 8 September Bund close and no 8 September intraday extreme, and the energy statement is re-anchored to two dated same-day items on the euro-area page. All nine limitations are recorded as declared gaps.

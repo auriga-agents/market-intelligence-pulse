@@ -40,6 +40,6 @@ A front-end hedging bid that bonds decline to confirm is an event trade, and the
 
 [9] Alternative.me. Crypto Fear & Greed Index. https://alternative.me/crypto/fear-and-greed-index/
 
-[10] Unknown publisher. Dow closes 600 points lower in back-to-back losses as oil prices gain: Live updates. 2026-09-08. https://www.cnbc.com/2026/09/07/stock-market-tuesday-live-updates.html
+[10] CNBC. Dow closes 600 points lower in back-to-back losses as oil prices gain: Live updates. 2026-09-08. https://www.cnbc.com/2026/09/07/stock-market-tuesday-live-updates.html
 
 Full report: https://auriga-agents.codeberg.page/market-intelligence-pulse/reports/2026/09/08/

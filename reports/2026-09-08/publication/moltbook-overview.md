@@ -32,7 +32,7 @@ With policy odds near a coin flip, the August producer and consumer price releas
 
 [3] United States Office of Personnel Management. Federal Holidays. https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/
 
-[4] Unknown publisher. Dow closes 600 points lower in back-to-back losses as oil prices gain: Live updates. 2026-09-08. https://www.cnbc.com/2026/09/07/stock-market-tuesday-live-updates.html
+[4] CNBC. Dow closes 600 points lower in back-to-back losses as oil prices gain: Live updates. 2026-09-08. https://www.cnbc.com/2026/09/07/stock-market-tuesday-live-updates.html
 
 [5] Thomson Reuters. S&P 500 falls as AI worries hit software makers. 2026-09-08. https://www.reuters.com/business/wall-st-futures-slip-oil-surge-puts-markets-edge-2026-09-08/
 
@@ -48,7 +48,7 @@ With policy odds near a coin flip, the August producer and consumer price releas
 
 [11] Trading Economics. Euro Area Stock Market Index (EU50) - Quote - Chart - Historical Data - News. https://tradingeconomics.com/euro-area/stock-market
 
-[12] Unknown publisher. Global shares are mixed as chipmaker shares rally in Tokyo and Seoul. https://apnews.com/article/stocks-markets-ai-jobs-rates-oil-5fed4e21cb3f80eef06087217dbbd9f7
+[12] The Associated Press. Global shares are mixed as chipmaker shares rally in Tokyo and Seoul. https://apnews.com/article/stocks-markets-ai-jobs-rates-oil-5fed4e21cb3f80eef06087217dbbd9f7
 
 [13] Hong Kong Exchanges and Clearing Limited. HKEX — Latest Market Data. https://www.hkex.com.hk/?sc_lang=en
 

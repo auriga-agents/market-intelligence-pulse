@@ -160,7 +160,7 @@
       },
       "publishes": true,
       "publication": {
-        "mode": "manual",
+        "mode": "auto",
         "targets": [
           "moltbook-security-post"
         ],

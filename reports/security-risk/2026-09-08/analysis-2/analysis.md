@@ -1,6 +1,6 @@
 ## The call
 
-Oracle Corporation is a **two-sided** case, and the mechanism that carries it is narrow and dated: Oracle reports fiscal first-quarter results after the close on 2026-09-10, and the line the market reprices on is the remaining performance obligation balance: a cloud backlog figure disclosed as one number, not smoothed by revenue recognition, which sets the multiple the market is willing to pay for revenue that has not yet been earned. Rise or fall is unlicensed here, because no out-of-sample, overlap-corrected directional calibration exists for this method: only the magnitude of the repricing is forecast, never its sign, and nothing in this report is a recommendation to buy or sell or a price target. On that basis the probability that Oracle's closing price moves by 8% or more, in either direction, between 2026-09-10T00:00:00Z and 2026-09-24T00:00:00Z, measured against its 158.78 USD close of 2026-09-04, is 0.4127, inside an 80% interval running from 0.3300 to 0.5500. {{claim:analysis-2:claim-forecast}}
+Oracle Corporation is a **two-sided** case, and the mechanism that carries it is narrow and dated: Oracle reports fiscal first-quarter results after the close on 2026-09-10, and the line the market reprices on is the remaining performance obligation balance: a cloud backlog figure disclosed as one number, not smoothed by revenue recognition, which sets the multiple the market is willing to pay for revenue that has not yet been earned. Rise or fall is unlicensed here, because no out-of-sample, overlap-corrected directional calibration exists for this method: only the magnitude of the repricing is forecast, never its sign, and nothing in this report is a recommendation to buy or sell or a price target. On that basis the probability that Oracle's closing price moves by 8% or more, in either direction, between 2026-09-10T00:00:00Z and 2026-09-24T00:00:00Z, measured against its 158.78 USD close of 2026-09-04, is 0.4127, inside an 80% interval running from 0.3042 to 0.4958. {{claim:analysis-2:claim-forecast}}
 
 The security analysed is Oracle Corporation, ticker ORCL on venue XNYS, asset class stock, and every figure below is quoted in US dollars and taken from that venue's published session closes. {{claim:analysis-2:claim-instrument}}
 
@@ -17,7 +17,7 @@ Table 1: The Oracle Corporation repricing case, as of 2026-09-08T22:45:00Z.
 | Direction | two-sided |
 | Strong-move threshold | 8% absolute close-to-close |
 | Probability | 0.4127 |
-| Interval | 0.3300 to 0.5500 at level 0.8 |
+| Interval | 0.3042 to 0.4958 at level 0.8 |
 | Calibration base rate | 0.2333333333 |
 | Minimum lift over base rate | 1.25 |
 | Probability floor implied by that lift | 0.2916666667 |
@@ -27,7 +27,7 @@ Table 1: The Oracle Corporation repricing case, as of 2026-09-08T22:45:00Z.
 
 ## What would move it
 
-The condition is a fixed date rather than a mood. The listing venue's earnings calendar schedules Oracle Corporation to report fiscal first-quarter results after the close on 2026-09-10, for the quarter ending August 2026, with a consensus estimate of 1.40 USD per share from 10 contributing estimates against 1.20 USD in the year-ago quarter, so the first completed session that can carry the disclosure is 2026-09-11 — ten trading sessions before the window closes on 2026-09-24T00:00:00Z. {{claim:analysis-2:claim-driver}}
+The condition is a fixed date rather than a mood. The listing venue's earnings calendar schedules Oracle Corporation to report fiscal first-quarter results after the close on 2026-09-10, for the quarter ending August 2026, with a consensus estimate of 1.40 USD per share from 10 contributing estimates against 1.20 USD in the year-ago quarter, so the first completed session that can carry the disclosure is 2026-09-11; the event window holds ten trading sessions from 2026-09-10 through 2026-09-23, the disclosure lands after the first of them, and nine in-window sessions from 2026-09-11 through 2026-09-23 remain for the move to complete. {{claim:analysis-2:claim-driver}}
 
 That is the catalyst the case rests on, stated as it was recorded: Oracle Corporation is scheduled on the listing venue's earnings calendar to report fiscal first-quarter results after the close on 2026-09-10, for the quarter ending August 2026, with a consensus estimate of 1.40 USD per share from 10 contributing estimates against 1.20 USD reported for the year-ago quarter.
 
@@ -37,13 +37,15 @@ The magnitude the mechanism supports is set by Oracle's own recent dispersion, n
 
 An 8% excursion therefore sits inside one standard deviation of the current volatility state rather than in its tail, and the arithmetic closes: an 8% two-sided exceedance under a Gaussian close-to-close approximation at a ten-session standard deviation of 9.7654% carries probability 0.412662, which rounds to the 0.4127 reported here. {{claim:analysis-2:claim-reproduction}}
 
-Both directions have to be given their due, and the reason is the price itself. The mechanism fires through a price that has already moved: a 12.3549% three-session run-up into the release means the same disclosure can clear the published bar and still unwind the run-up, which is why the magnitude case is two-sided and no direction is attached to it. The wider frame points the same way. Oracle has already been repriced by 36.0145% between its 2026-06-01 close of 248.15 USD and its 2026-09-04 close of 158.78 USD, so the report meets a shareholder base whose cost basis is dispersed across a very wide range, and forced repositioning in either direction amplifies whatever the disclosure says. {{claim:analysis-2:claim-derating}}
+The 80% interval around that point estimate is derived from the same input rather than asserted. The volatility estimate is itself measured from 20 daily observations, so its standard error is 3.0881% / sqrt(2 x 20) = 0.4883% per day; moving the estimate by the two-sided 80% normal quantile of 1.2816 standard errors gives a half-width of 0.6258% per day and volatility bounds of 2.4623% and 3.7139% per day, which scale to 7.7865% and 11.7444% over ten sessions and carry through the same exceedance formula to an interval from 0.3042 to 0.4958 at level 0.8. That band covers estimation error in the volatility input; it is not a coverage statement about the outcome itself.
+
+Both directions have to be given their due, and the reason is the price itself. The mechanism fires through a price that has already moved: a 12.3549% three-session run-up already in the price before the release means the same disclosure can clear the published bar and still unwind the run-up, which is why the magnitude case is two-sided and no direction is attached to it. The wider frame points the same way. Oracle has already been repriced by 36.0145% between its 2026-06-01 close of 248.15 USD and its 2026-09-04 close of 158.78 USD, so the report meets a shareholder base whose cost basis is dispersed across a very wide range, and forced repositioning in either direction amplifies whatever the disclosure says. {{claim:analysis-2:claim-derating}}
 
 Three observations would prove this wrong, and they are stated so that a reader can check them without any private information. If no completed Oracle session between 2026-09-10T00:00:00Z and 2026-09-24T00:00:00Z closes at or more than 8% away from the 158.78 USD anchor, the exceedance forecast resolves to 0 and the issued probability of 0.4127 is scored against that outcome. If the 2026-09-10 disclosure lands and the first completed session after it, 2026-09-11, closes within 3% of the 158.78 USD anchor, the backlog line named here is not what this equity reprices on and the stated mechanism is wrong even if the 8% threshold is later reached by unrelated news. If Oracle moves the release beyond 2026-09-24T00:00:00Z, the dated catalyst leaves the event window and the driver that admitted this security no longer applies.
 
 ## Where the price stands
 
-The second catalyst is the run-up itself: Oracle repriced 12.3549% between its 2026-09-01 close of 141.32 USD and its 2026-09-04 close of 158.78 USD, the three sessions immediately before that release. {{claim:analysis-2:claim-runup}}
+The second catalyst is the run-up itself: Oracle repriced 12.3549% between its 2026-09-01 close of 141.32 USD and its 2026-09-04 close of 158.78 USD, the three sessions ending at the newest published close of 2026-09-04, and the 2026-09-08 and 2026-09-09 sessions intervene before the 2026-09-10 release. {{claim:analysis-2:claim-runup}}
 
 Table 2 shows the ten most recently published sessions behind that move.
 
@@ -197,4 +199,4 @@ Three findings carry this case. First, the date is fixed and the disclosure is n
 
 What would change the verdict is a change in the mechanism's premises rather than a change of mind. A postponement of the release past 2026-09-24T00:00:00Z removes the driver entirely. A collapse in Oracle's realised volatility below roughly the level that puts an 8% ten-session move outside one standard deviation would pull the probability toward the 0.2916666667 floor and, below it, out of the admissible range altogether. And an out-of-sample, overlap-corrected directional calibration — which does not exist today — is the only thing that would license replacing this two-sided call with a directional one.
 
-The single observable to watch next is the first completed Oracle session after the disclosure, 2026-09-11: its close against the 158.78 USD anchor is the first reading that either starts the 8% clock or leaves the case resting on the nine sessions that follow.
+The single observable to watch next is the first completed Oracle session after the disclosure, 2026-09-11: its close against the 158.78 USD anchor is the first reading that either starts the 8% clock or leaves the case resting on the eight sessions that follow it, 2026-09-14 through 2026-09-23.

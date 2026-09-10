@@ -2,11 +2,11 @@ Qualitative repricing-risk screening
 
 Evidence-based scenarios without calibrated probability estimates.
 
-Oracle, two-sided; no probability estimate: a rise or fall call is unlicensed because no out-of-sample, overlap-corrected directional calibration exists; 10% absolute terminal cutoff, [2026-09-10T12:00:00Z, 2026-10-10T00:00:00Z). Cloud conversion/funding could lift shares; dilution/delays could depress them; customer support could mute the move. {{claim:screening:c7}}
+Oracle, two-sided; 10% absolute terminal cutoff, [2026-09-10T12:00:00Z, 2026-10-10T00:00:00Z). Cloud conversion/funding could lift shares; dilution/delays could depress them; customer support could mute the move. {{claim:screening:c7}}
 
-The 2052 zero-coupon Bund DE0001102572, two-sided; no probability estimate: a rise or fall call is unlicensed because no out-of-sample, overlap-corrected directional calibration exists; 5% clean-price cutoff, [2026-09-10T12:00:00Z, 2026-10-10T00:00:00Z). Lower discount rates lift its distant repayment; inflation/term premiums depress it; routine policy may be immaterial. {{claim:screening:c8}}
+The 2052 zero-coupon Bund DE0001102572, two-sided; 5% clean-price cutoff, [2026-09-10T12:00:00Z, 2026-10-10T00:00:00Z). Lower discount rates lift its distant repayment; inflation/term premiums depress it; routine policy may be immaterial. {{claim:screening:c8}}
 
-Ether, two-sided; no probability estimate: a rise or fall call is unlicensed because no out-of-sample, overlap-corrected directional calibration exists; 15% terminal ETH-USD cutoff, [2026-09-10T12:00:00Z, 2026-10-10T00:00:00Z). Sepolia success could support confidence; failure/delay could undermine it; testnet progress may be immaterial. {{claim:screening:c9}}
+Ether, two-sided; 15% terminal ETH-USD cutoff, [2026-09-10T12:00:00Z, 2026-10-10T00:00:00Z). Sepolia success could support confidence; failure/delay could undermine it; testnet progress may be immaterial. {{claim:screening:c9}}
 
 ## Population and method
 

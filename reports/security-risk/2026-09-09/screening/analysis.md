@@ -2,17 +2,17 @@ Qualitative repricing-risk screening
 
 Evidence-based scenarios without calibrated probability estimates.
 
-Slot 1: Oracle, two-sided, 10% absolute terminal cutoff, [2026-09-10T12:00:00Z, 2026-10-10T00:00:00Z). Cloud conversion/funding could lift shares; dilution/delays could depress them; customer support could mute the move. {{claim:screening:c7}}
+Oracle, two-sided; no probability estimate: a rise or fall call is unlicensed because no out-of-sample, overlap-corrected directional calibration exists; 10% absolute terminal cutoff, [2026-09-10T12:00:00Z, 2026-10-10T00:00:00Z). Cloud conversion/funding could lift shares; dilution/delays could depress them; customer support could mute the move. {{claim:screening:c7}}
 
-Slot 2: Bund DE0001102572, two-sided, 5% clean-price cutoff, [2026-09-10T12:00:00Z, 2026-10-10T00:00:00Z). Lower discount rates lift its distant repayment; inflation/term premiums depress it; routine policy may be immaterial. {{claim:screening:c8}}
+The 2052 zero-coupon Bund DE0001102572, two-sided; no probability estimate: a rise or fall call is unlicensed because no out-of-sample, overlap-corrected directional calibration exists; 5% clean-price cutoff, [2026-09-10T12:00:00Z, 2026-10-10T00:00:00Z). Lower discount rates lift its distant repayment; inflation/term premiums depress it; routine policy may be immaterial. {{claim:screening:c8}}
 
-Slot 3: ether, two-sided, 15% terminal ETH-USD cutoff, [2026-09-10T12:00:00Z, 2026-10-10T00:00:00Z). Sepolia success could support confidence; failure/delay could undermine it; testnet progress may be immaterial. {{claim:screening:c9}}
+Ether, two-sided; no probability estimate: a rise or fall call is unlicensed because no out-of-sample, overlap-corrected directional calibration exists; 15% terminal ETH-USD cutoff, [2026-09-10T12:00:00Z, 2026-10-10T00:00:00Z). Sepolia success could support confidence; failure/delay could undermine it; testnet progress may be immaterial. {{claim:screening:c9}}
 
 ## Population and method
 
 Exactly five instruments were screened, spanning stocks, sovereign bonds and crypto; no corporate bond was individually screened. This is a watchlist, not global coverage. {{claim:screening:c5}}
 
-Method event-tension-watchlist v1.0 selects complementary official event/condition risks with opposing channels. Slots are workflow labels; cutoffs are materiality, not statistical ordering. Reporting interval: [2026-09-09T00:00:00Z, 2026-09-10T00:00:00Z); analytical cutoff 2026-09-09T23:59:59Z; produced 2026-09-10T10:07:01Z. Live pages were retrieved September 10 without historical snapshots; timestamps express analytical scope, not source availability. No September 10 earnings/ECB outcome is used. {{claim:screening:c6}}
+Method event-tension-watchlist v1.0 selects complementary official event/condition risks with opposing channels. The three selections are not a statistical ranking. Reporting interval: [2026-09-09T00:00:00Z, 2026-09-10T00:00:00Z); analytical cutoff 2026-09-09T23:59:59Z; produced 2026-09-10T10:07:01Z. Live pages were retrieved September 10 without historical snapshots; timestamps express analytical scope, not source availability. No September 10 earnings/ECB outcome is used. {{claim:screening:c6}}
 
 Table 1 lists the actual population.
 
@@ -20,10 +20,10 @@ Table 1: Actual screened population.
 
 | Instrument | Class | Disposition |
 | --- | --- | --- |
-| Oracle ORCL, US68389X1054 | Stock | Slot 1 |
+| Oracle ORCL, US68389X1054 | Stock | Selected: Oracle |
 | Adobe ADBE | Stock | Near miss: overlaps earnings channel |
-| Bund DE0001102572 | Bond | Slot 2 |
-| Ether ETH, ethereum | Crypto | Slot 3 |
+| Bund DE0001102572 | Bond | Selected: 2052 zero-coupon Bund |
+| Ether ETH, ethereum | Crypto | Selected: ether |
 | Bitcoin BTC, bitcoin | Crypto | Near miss: generic volatility only |
 
 Adobe has September 10 earnings and AI/competition risks but overlaps Oracle. Bitcoin's FAQ establishes generic sensitivity, not a dated specific catalyst. Rejection is not a low-risk verdict. {{claim:screening:c4}}
@@ -44,8 +44,8 @@ Table 2: short-term cutoffs summarized.
 
 Table 2: Author-defined terminal thresholds.
 
-| Slot | Direction | Absolute move |
+| Instrument | Direction | Absolute move |
 | --- | --- | --- |
-| 1 | two-sided | 10% |
-| 2 | two-sided | 5% |
-| 3 | two-sided | 15% |
+| Oracle | two-sided | 10% |
+| 2052 zero-coupon Bund | two-sided | 5% |
+| Ether | two-sided | 15% |

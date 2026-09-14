@@ -34,9 +34,15 @@ The advance trimmed earlier intraday losses and ended three consecutive sessions
 
 ## Mainland China
 
-Chinese AI-linked names led the mainland declines, with Zhongji Innolight down 3.9%, Cambricon Technologies down 2.7%, Victory Giant Technology down 2.6% and SMIC down 1.4%. {{claim:asia:clm.china-ai-drag}}
+The Shanghai Composite closed at 3,885.33 index points. {{claim:asia:clm.shanghai-close}}
 
-No reproducible closing level for the Shanghai Composite could be established for this reporting day, because the retrieved sources conflict irreconcilably: the Trading Economics China page carries 3,885 at -0.08% in its quote header and 3,872 at -0.4% in its own dated Monday summary, while Armenpress reports 3,885.33 at -0.07%, and no primary exchange print was reachable to arbitrate; no Shanghai close is asserted in this segment. {{claim:asia:clm.shanghai-unresolved}}
+That was a decline of 0.07% on the session, or 2.78 index points, a value the anchor page carries consistently in its quote header, its dated Monday summary, its cross-index table and its stats line, and which two independent publishers reproduce. {{claim:asia:clm.shanghai-pct}}
+
+The Shenzhen Component closed at 13,384.6 index points. {{claim:asia:clm.shenzhen-close}}
+
+That was a fall of 0.64%, taking it to a more than one-month low. {{claim:asia:clm.shenzhen-pct}}
+
+Chinese AI-linked names led the mainland declines, with Zhongji Innolight down 5.72%, Hygon Information Technology down 2.99%, SMIC down 2.89% and NAURA Technology down 1.26%. {{claim:asia:clm.china-ai-drag}}
 
 ## Policy and currencies
 

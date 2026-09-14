@@ -42,4 +42,4 @@ No reproducible closing level for the Shanghai Composite could be established fo
 
 Markets priced about a 76% probability that the Bank of Japan would raise its policy rate by 25 basis points to 1.25% at its Friday meeting. {{claim:asia:clm.boj-odds}}
 
-The dollar rose 0.42% against the yen to 154.18 yen. {{claim:asia:clm.usdjpy}}
+The USD/JPY exchange rate stood at 154.349 yen per dollar, up 0.48% from the previous session, with the dollar stronger against the yen; spot foreign exchange has no official close, so this dated print is carried on an intraday basis. {{claim:asia:clm.usdjpy}}

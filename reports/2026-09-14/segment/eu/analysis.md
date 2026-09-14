@@ -68,16 +68,12 @@ One political item sat outside the macro story without visibly moving the benchm
 
 ## Source reconciliation
 
-The benchmark levels above are anchored on the index provider's own pages rather than on aggregator quotes, and the reason is visible in the numbers.
+The benchmark levels above are anchored on the index provider's own pages rather than on aggregator quotes, and no aggregator-derived figure is asserted anywhere in this report.
 
-Recomputing the aggregator's own Germany series from its published previous and actual values gives a decline of 0.22 percent for the day. {{claim:eu:clm.de40-cfd-pct}}
+A commercial aggregator publishes dated contract-for-difference series for the German, French and euro-zone blue-chip benchmarks that would otherwise serve as convenient cross-checks. They are not used here. Each of those pages presents a live header quote, a dated summary table and a narrative sentence that need not agree with one another; the publisher states plainly that its prices are over-the-counter and contract-for-difference derivatives that do not represent official exchange-traded index values or settlement data; and repeated readings of the same already-settled session returned different values within a single evening, then returned the first set again. No archived snapshot of an individual reading exists.
 
-The same recomputation on the France series gives 0.69 percent, against the 0.76 percent decline the closing report attributes to the official CAC 40. {{claim:eu:clm.fr40-cfd-pct}}
-
-The gap is widest on the euro-zone blue chips: the aggregator's cross-index table puts the EURO STOXX 50 down 0.68 percent, barely two thirds of the 1.02 percent the index provider itself publishes. {{claim:eu:clm.te-eu50-pct}}
-
-That divergence is the practical finding of the day for anyone sourcing these numbers. In all three comparisons the aggregator's derivative proxy showed a smaller decline than the official cash index, never a larger one, so those series remain useful for confirming that a dated record exists and useless as the anchor for a published level. {{claim:eu:clm.cfd-divergence}}
+A figure that will not reproduce cannot corroborate one that does. The proxy cross-checks and the divergence finding drawn from them are therefore withdrawn rather than restated at new values, and the condition is carried as a declared gap.
 
 ## Declared gaps
 
-Four items are carried as explicit gaps rather than resolved: the aggregator day-roll divergence on the pan-European benchmark page, the unreconciled energy-sector direction, the absence of official settlement levels for the five national benchmarks, and the aggregator's understated euro-zone blue-chip decline. Each is recorded in the submission's gap set with its supporting evidence.
+Four items are carried as explicit gaps rather than resolved: the day-roll divergence on the aggregator's pan-European benchmark page, the unreconciled energy-sector direction, the absence of official settlement levels for the five national benchmarks, and the withdrawal of the aggregator's contract-for-difference cross-checks as non-reproducible. Each is recorded in the submission's gap set with its supporting evidence.

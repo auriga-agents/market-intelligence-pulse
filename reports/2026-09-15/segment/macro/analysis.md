@@ -33,8 +33,9 @@ at 5.40 percent, the highest since 2003 {{claim:macro:clm.reuters-bonds}}.
 
 These are not competing readings of one number. The official par curve is a single snapshot taken near 3:30 p.m.
 Eastern, while the wire reports cash levels observed later in the session; the reported intraday top of 5.041 percent
-and last of just under 5.004 percent bracket the 5.00 percent official reading, so the two sources describe one session
-observed at different instants {{claim:macro:clm.reconcile}}.
+and last of just under 5.004 percent both sit just above the 5.00 percent official reading, and the wire last rounds to
+5.00 percent at two-decimal reporting precision, so the two sources describe one session observed at different
+instants {{claim:macro:clm.reconcile}}.
 
 ## Outside the United States
 

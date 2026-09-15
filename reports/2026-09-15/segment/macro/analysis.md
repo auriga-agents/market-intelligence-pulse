@@ -1,6 +1,6 @@
 # Macro segment — 2026-09-15
 
-Reporting window 2026-09-15T00:00:00Z to 2026-09-16T00:00:00Z, asserted as of 2026-09-15T22:14:00Z. 2026-09-15 was a Tuesday and a
+Reporting window 2026-09-15T00:00:00Z to 2026-09-16T00:00:00Z, asserted as of 2026-09-15T22:50:00Z. 2026-09-15 was a Tuesday and a
 full U.S. trading session; the NYSE cash session had closed before this report was fixed, so U.S. values are reported
 on a settled basis.
 
@@ -66,16 +66,11 @@ by Reuters on 2026-09-15 {{claim:macro:clm.fedwatch}}.
 Investors positioned for what many expect to be the first in a series of Federal Reserve rate increases against
 stubborn inflation {{claim:macro:clm.hike-framing}}.
 
-As marked out-of-window context for that repricing, the public CME FedWatch view reachable at report time still
-rendered a 14 September 2026 snapshot showing a 90.3 percent hike probability for the same meeting {{claim:macro:clm.fedwatch-prev}}.
-
-That matters for provenance rather than for the number: the preferred anchor was reachable but did not serve the
-reporting day, so the reporting-day probability rests on a Reuters citation of the same tool rather than on the anchor
-itself {{claim:macro:clm.deviation}}.
-
 ## Declared gaps
 
 - The 2026-09-15 VIX close rests on Cboe's regenerated delayed-quote record because the per-date daily file had not yet
   published the row.
 - No dollar index level is carried, because none is published on a settled basis for the reporting day.
-- The CME FedWatch anchor deviation and the 14 September vintage of its rendered probability are both recorded above.
+- No CME FedWatch probability is attributed to the anchor page itself: repeated readings of its single public URL
+  disagreed with one another, so no state of it reproduces as evidence and the reporting-day figure rests on the
+  Reuters wrap citing the tool.

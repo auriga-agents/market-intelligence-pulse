@@ -1,0 +1,1236 @@
+{
+"reportingWindow": {
+"startInclusive": "2026-09-16T00:00:00Z",
+"endExclusive": "2026-09-17T00:00:00Z",
+"asOf": "2026-09-16T22:14:00Z"
+},
+"references": [
+{
+"id": "asia:ref.jiji-close-20260916",
+"type": "webpage",
+"title": "Nikkei Average/TOPIX Index (Closing), Sept. 16",
+"container-title": "Jiji Press English News Service",
+"author": [
+{
+"literal": "Jiji Press"
+}
+],
+"URL": "https://jen.jiji.com/jc/eng?g=mkt&k=2026091600695",
+"issued": {
+"date-parts": [
+[
+2026,
+9,
+16
+]
+]
+},
+"accessed": {
+"date-parts": [
+[
+2026,
+9,
+16
+]
+]
+}
+},
+{
+"id": "asia:ref.jiji-close-20260915",
+"type": "webpage",
+"title": "Nikkei Average/TOPIX Index (Closing), Sept. 15",
+"container-title": "Jiji Press English News Service",
+"author": [
+{
+"literal": "Jiji Press"
+}
+],
+"URL": "https://jen.jiji.com/jc/eng?g=mkt&k=2026091500705",
+"issued": {
+"date-parts": [
+[
+2026,
+9,
+15
+]
+]
+},
+"accessed": {
+"date-parts": [
+[
+2026,
+9,
+16
+]
+]
+}
+},
+{
+"id": "asia:ref.xinhua-cn-20260916",
+"type": "article-newspaper",
+"title": "Chinese shares close higher Wednesday",
+"container-title": "China.org.cn",
+"author": [
+{
+"literal": "Xinhua News Agency"
+}
+],
+"URL": "http://www.china.org.cn/china/Off_the_Wire/2026-09/16/content_118698899.shtml",
+"issued": {
+"date-parts": [
+[
+2026,
+9,
+16
+]
+]
+},
+"accessed": {
+"date-parts": [
+[
+2026,
+9,
+16
+]
+]
+}
+},
+{
+"id": "asia:ref.xinhua-cn-20260915",
+"type": "article-newspaper",
+"title": "Chinese shares close lower Tuesday",
+"container-title": "Xinhuanet English",
+"author": [
+{
+"literal": "Xinhua News Agency"
+}
+],
+"URL": "https://english.news.cn/20260915/b0f3d54a2777400989b0c9179f90cbff/c.html",
+"issued": {
+"date-parts": [
+[
+2026,
+9,
+15
+]
+]
+},
+"accessed": {
+"date-parts": [
+[
+2026,
+9,
+16
+]
+]
+}
+},
+{
+"id": "asia:ref.cdhk-hsi-20260916",
+"type": "article-newspaper",
+"title": "Hang Seng Index closes 0.19% higher",
+"container-title": "China Daily Hong Kong",
+"author": [
+{
+"literal": "Xinhua News Agency"
+}
+],
+"URL": "https://www.chinadailyhk.com/hk/article/639644",
+"issued": {
+"date-parts": [
+[
+2026,
+9,
+16
+]
+]
+},
+"accessed": {
+"date-parts": [
+[
+2026,
+9,
+16
+]
+]
+}
+},
+{
+"id": "asia:ref.cdhk-hsi-20260915",
+"type": "article-newspaper",
+"title": "Hang Seng Index closes 1% lower",
+"container-title": "China Daily Hong Kong",
+"author": [
+{
+"literal": "Xinhua News Agency"
+}
+],
+"URL": "https://www.chinadailyhk.com/hk/article/639585",
+"issued": {
+"date-parts": [
+[
+2026,
+9,
+15
+]
+]
+},
+"accessed": {
+"date-parts": [
+[
+2026,
+9,
+16
+]
+]
+}
+},
+{
+"id": "asia:ref.afp-wrap-20260916",
+"type": "article-newspaper",
+"title": "Stocks edge higher ahead of US Fed rate call",
+"container-title": "Agence France-Presse",
+"author": [
+{
+"literal": "Agence France-Presse"
+}
+],
+"URL": "https://www.afp.com/en/asian-stocks-stutter-traders-prepare-fed-decision",
+"issued": {
+"date-parts": [
+[
+2026,
+9,
+16
+]
+]
+},
+"accessed": {
+"date-parts": [
+[
+2026,
+9,
+16
+]
+]
+}
+}
+],
+"provenances": [
+{
+"id": "asia:prov.src.nikkei-close",
+"kind": "source-extract",
+"statement": "Jiji Press reported the Nikkei Stock Average closing at 63,923.00, up 438.90 points, in its Sept. 16 closing index item stamped 15:30 Japan time.",
+"method": "Read the per-date Jiji closing item for Sept. 16 and took the Nikkei Average level, its point change and the item's own publication stamp verbatim.",
+"evidence": [
+{
+"referenceRef": "asia:ref.jiji-close-20260916",
+"role": "primary-anchor",
+"locator": {
+"kind": "section",
+"value": "Nikkei Average/TOPIX Index (Closing), Sept. 16, Nikkei Average line"
+},
+"excerpt": "63,923.00 ( +438.90 )"
+},
+{
+"referenceRef": "asia:ref.jiji-close-20260916",
+"role": "primary-anchor",
+"locator": {
+"kind": "timestamp",
+"value": "2026/09/16-15:30 Japan Standard Time"
+},
+"excerpt": "(2026/09/16-15:30)"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "asia:prov.src.topix-close",
+"kind": "source-extract",
+"statement": "The same Jiji Press Sept. 16 closing item reported TOPIX closing at 4,061.72, up 24.56 points.",
+"method": "Read the TOPIX line of the per-date Jiji closing item for Sept. 16 verbatim.",
+"evidence": [
+{
+"referenceRef": "asia:ref.jiji-close-20260916",
+"role": "primary-anchor",
+"locator": {
+"kind": "section",
+"value": "Nikkei Average/TOPIX Index (Closing), Sept. 16, TOPIX line"
+},
+"excerpt": "4,061.72"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "asia:prov.src.nikkei-prev",
+"kind": "source-extract",
+"statement": "Jiji Press reported the Nikkei Stock Average closing at 63,484.10 in its Sept. 15 closing index item, which is the prior-session level for the reporting day.",
+"method": "Read the per-date Jiji closing item for the prior session, Sept. 15, and took the Nikkei Average level verbatim.",
+"evidence": [
+{
+"referenceRef": "asia:ref.jiji-close-20260915",
+"role": "primary-anchor",
+"locator": {
+"kind": "section",
+"value": "Nikkei Average/TOPIX Index (Closing), Sept. 15, Nikkei Average line"
+},
+"excerpt": "63,484.10"
+},
+{
+"referenceRef": "asia:ref.jiji-close-20260915",
+"role": "primary-anchor",
+"locator": {
+"kind": "timestamp",
+"value": "2026/09/15-15:30 Japan Standard Time"
+},
+"excerpt": "(2026/09/15-15:30)"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "asia:prov.src.topix-prev",
+"kind": "source-extract",
+"statement": "The same Jiji Press Sept. 15 closing item reported TOPIX closing at 4,037.16, down 21.05 points, which is the prior-session level for the reporting day.",
+"method": "Read the TOPIX line of the per-date Jiji closing item for the prior session, Sept. 15, verbatim.",
+"evidence": [
+{
+"referenceRef": "asia:ref.jiji-close-20260915",
+"role": "primary-anchor",
+"locator": {
+"kind": "section",
+"value": "Nikkei Average/TOPIX Index (Closing), Sept. 15, TOPIX line"
+},
+"excerpt": "4,037.16 ( -21.05 )"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "asia:prov.src.ssec-close",
+"kind": "source-extract",
+"statement": "Xinhua reported Chinese stocks closing higher on Wednesday, with the Shanghai Composite Index up 0.71 percent at 3,891.6 points and the Shenzhen Component Index up 1.26 percent at 13,454.74 points.",
+"method": "Read the per-date Xinhua mainland close report for Sept. 16 and took the two index levels and their stated percentage changes verbatim.",
+"evidence": [
+{
+"referenceRef": "asia:ref.xinhua-cn-20260916",
+"role": "primary-anchor",
+"locator": {
+"kind": "paragraph",
+"value": "Lead paragraph"
+},
+"excerpt": "the benchmark Shanghai Composite Index up 0.71 percent to 3,891.6 points"
+},
+{
+"referenceRef": "asia:ref.xinhua-cn-20260916",
+"role": "primary-anchor",
+"locator": {
+"kind": "paragraph",
+"value": "Second paragraph"
+},
+"excerpt": "The Shenzhen Component Index closed 1.26 percent higher at 13,454.74 points."
+}
+],
+"derivedFrom": []
+},
+{
+"id": "asia:prov.src.ssec-prev",
+"kind": "source-extract",
+"statement": "Xinhua reported the Shanghai Composite Index closing at 3,864.28 points on Tuesday, Sept. 15, which is the prior-session level for the reporting day.",
+"method": "Read the per-date Xinhua mainland close report for the prior session, Sept. 15, and took the Shanghai Composite level verbatim.",
+"evidence": [
+{
+"referenceRef": "asia:ref.xinhua-cn-20260915",
+"role": "primary-anchor",
+"locator": {
+"kind": "paragraph",
+"value": "Lead paragraph"
+},
+"excerpt": "the benchmark Shanghai Composite Index down 0.54 percent to 3,864.28 points"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "asia:prov.src.hsi-close",
+"kind": "source-extract",
+"statement": "Xinhua, carried by China Daily Hong Kong, reported the Hang Seng Index closing 0.19 percent higher at 24,713.78 points on Wednesday, with the Hang Seng Tech Index up 0.79 percent at 4,325.45 points and the Hang Seng China Enterprises Index up 0.02 percent at 8,206.37 points.",
+"method": "Read the per-date Hong Kong close report for Sept. 16 and took the three index levels and their stated percentage changes verbatim.",
+"evidence": [
+{
+"referenceRef": "asia:ref.cdhk-hsi-20260916",
+"role": "primary-anchor",
+"locator": {
+"kind": "paragraph",
+"value": "Lead paragraph"
+},
+"excerpt": "the benchmark Hang Seng Index up 0.19 percent to close at 24,713.78 points"
+},
+{
+"referenceRef": "asia:ref.cdhk-hsi-20260916",
+"role": "primary-anchor",
+"locator": {
+"kind": "paragraph",
+"value": "Second paragraph"
+},
+"excerpt": "the Hang Seng Tech Index rose 0.79 percent to end at 4,325.45 points"
+},
+{
+"referenceRef": "asia:ref.cdhk-hsi-20260916",
+"role": "primary-anchor",
+"locator": {
+"kind": "paragraph",
+"value": "Second paragraph"
+},
+"excerpt": "The Hang Seng China Enterprises Index rose 0.02 percent to end at 8,206.37 points"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "asia:prov.src.hsi-prev",
+"kind": "source-extract",
+"statement": "The same publisher reported the Hang Seng Index closing at 24,667.24 points on Tuesday, Sept. 15, which is the prior-session level for the reporting day.",
+"method": "Read the per-date Hong Kong close report for the prior session, Sept. 15, and took the Hang Seng Index level verbatim.",
+"evidence": [
+{
+"referenceRef": "asia:ref.cdhk-hsi-20260915",
+"role": "primary-anchor",
+"locator": {
+"kind": "paragraph",
+"value": "Lead paragraph"
+},
+"excerpt": "the benchmark Hang Seng Index down 1 percent to close at 24,667.24 points"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "asia:prov.src.afp-backdrop",
+"kind": "source-extract",
+"statement": "An Agence France-Presse markets wrap read at 22:12 UTC on the reporting day stated that the Federal Reserve was widely tipped to raise rates for the first time since 2023 and that the 10-year US Treasury yield had climbed above five percent that week.",
+"method": "Read the continuously updated AFP markets wrap once and took two background sentences verbatim, recording the read instant because the page is rewritten in place.",
+"evidence": [
+{
+"referenceRef": "asia:ref.afp-wrap-20260916",
+"role": "context",
+"locator": {
+"kind": "paragraph",
+"value": "Second paragraph"
+},
+"excerpt": "the Fed is widely tipped to lift borrowing costs for the first time since 2023"
+},
+{
+"referenceRef": "asia:ref.afp-wrap-20260916",
+"role": "context",
+"locator": {
+"kind": "paragraph",
+"value": "Treasury yield paragraph"
+},
+"excerpt": "The yield on the 10-year US Treasury note climbed above five percent this week"
+},
+{
+"referenceRef": "asia:ref.afp-wrap-20260916",
+"role": "context",
+"locator": {
+"kind": "timestamp",
+"value": "Read at 2026-09-16T22:12:00Z; page is updated in place"
+},
+"excerpt": "Global stock markets mostly rose as oil prices fell on Wednesday ahead of the Federal Reserve's decision on US interest rates"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "asia:prov.src.afp-keyfigures",
+"kind": "source-extract",
+"statement": "The key-figures block of the same wrap rendered the Shanghai Composite close as 3,891.60, marked as a close, which is the same value Xinhua published to one decimal.",
+"method": "Read the key-figures block of the AFP wrap and took the Shanghai line verbatim as a precision cross-check on the Xinhua anchor.",
+"evidence": [
+{
+"referenceRef": "asia:ref.afp-wrap-20260916",
+"role": "corroboration",
+"locator": {
+"kind": "section",
+"value": "Key figures block"
+},
+"excerpt": "Shanghai - Composite: UP 0.7 percent at 3,891.60 (close)"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "asia:prov.calc.nikkei-level",
+"kind": "calculation",
+"statement": "The Nikkei Stock Average closing level for the reporting day carried at reporting precision is 63923.00 index points.",
+"method": "Identity carrier over the Jiji-published closing level, reported at two decimals as published.",
+"evidence": [],
+"derivedFrom": [
+"asia:prov.src.nikkei-close"
+],
+"calculation": {
+"operationId": "idao-mip.identity/v1",
+"inputs": [
+{
+"name": "current",
+"provenanceRef": "asia:prov.src.nikkei-close",
+"value": {
+"value": "63923.00",
+"unit": "ucum:1"
+}
+}
+],
+"rounding": {
+"mode": "half-up",
+"scale": 2
+},
+"result": {
+"value": "63923.00",
+"unit": "ucum:1"
+}
+}
+},
+{
+"id": "asia:prov.calc.topix-level",
+"kind": "calculation",
+"statement": "The TOPIX closing level for the reporting day carried at reporting precision is 4061.72 index points.",
+"method": "Identity carrier over the Jiji-published closing level, reported at two decimals as published.",
+"evidence": [],
+"derivedFrom": [
+"asia:prov.src.topix-close"
+],
+"calculation": {
+"operationId": "idao-mip.identity/v1",
+"inputs": [
+{
+"name": "current",
+"provenanceRef": "asia:prov.src.topix-close",
+"value": {
+"value": "4061.72",
+"unit": "ucum:1"
+}
+}
+],
+"rounding": {
+"mode": "half-up",
+"scale": 2
+},
+"result": {
+"value": "4061.72",
+"unit": "ucum:1"
+}
+}
+},
+{
+"id": "asia:prov.calc.ssec-level",
+"kind": "calculation",
+"statement": "The Shanghai Composite Index closing level for the reporting day carried at reporting precision is 3891.6 index points.",
+"method": "Identity carrier over the Xinhua-published closing level, reported at one decimal because that is the precision Xinhua prints.",
+"evidence": [],
+"derivedFrom": [
+"asia:prov.src.ssec-close"
+],
+"calculation": {
+"operationId": "idao-mip.identity/v1",
+"inputs": [
+{
+"name": "current",
+"provenanceRef": "asia:prov.src.ssec-close",
+"value": {
+"value": "3891.6",
+"unit": "ucum:1"
+}
+}
+],
+"rounding": {
+"mode": "half-up",
+"scale": 1
+},
+"result": {
+"value": "3891.6",
+"unit": "ucum:1"
+}
+}
+},
+{
+"id": "asia:prov.calc.szse-level",
+"kind": "calculation",
+"statement": "The Shenzhen Component Index closing level for the reporting day carried at reporting precision is 13454.74 index points.",
+"method": "Identity carrier over the Xinhua-published closing level, reported at two decimals as published.",
+"evidence": [],
+"derivedFrom": [
+"asia:prov.src.ssec-close"
+],
+"calculation": {
+"operationId": "idao-mip.identity/v1",
+"inputs": [
+{
+"name": "current",
+"provenanceRef": "asia:prov.src.ssec-close",
+"value": {
+"value": "13454.74",
+"unit": "ucum:1"
+}
+}
+],
+"rounding": {
+"mode": "half-up",
+"scale": 2
+},
+"result": {
+"value": "13454.74",
+"unit": "ucum:1"
+}
+}
+},
+{
+"id": "asia:prov.calc.hsi-level",
+"kind": "calculation",
+"statement": "The Hang Seng Index closing level for the reporting day carried at reporting precision is 24713.78 index points.",
+"method": "Identity carrier over the published Hong Kong closing level, reported at two decimals as published.",
+"evidence": [],
+"derivedFrom": [
+"asia:prov.src.hsi-close"
+],
+"calculation": {
+"operationId": "idao-mip.identity/v1",
+"inputs": [
+{
+"name": "current",
+"provenanceRef": "asia:prov.src.hsi-close",
+"value": {
+"value": "24713.78",
+"unit": "ucum:1"
+}
+}
+],
+"rounding": {
+"mode": "half-up",
+"scale": 2
+},
+"result": {
+"value": "24713.78",
+"unit": "ucum:1"
+}
+}
+},
+{
+"id": "asia:prov.calc.hstech-level",
+"kind": "calculation",
+"statement": "The Hang Seng Tech Index closing level for the reporting day carried at reporting precision is 4325.45 index points.",
+"method": "Identity carrier over the published Hong Kong closing level, reported at two decimals as published.",
+"evidence": [],
+"derivedFrom": [
+"asia:prov.src.hsi-close"
+],
+"calculation": {
+"operationId": "idao-mip.identity/v1",
+"inputs": [
+{
+"name": "current",
+"provenanceRef": "asia:prov.src.hsi-close",
+"value": {
+"value": "4325.45",
+"unit": "ucum:1"
+}
+}
+],
+"rounding": {
+"mode": "half-up",
+"scale": 2
+},
+"result": {
+"value": "4325.45",
+"unit": "ucum:1"
+}
+}
+},
+{
+"id": "asia:prov.calc.hscei-level",
+"kind": "calculation",
+"statement": "The Hang Seng China Enterprises Index closing level for the reporting day carried at reporting precision is 8206.37 index points.",
+"method": "Identity carrier over the published Hong Kong closing level, reported at two decimals as published.",
+"evidence": [],
+"derivedFrom": [
+"asia:prov.src.hsi-close"
+],
+"calculation": {
+"operationId": "idao-mip.identity/v1",
+"inputs": [
+{
+"name": "current",
+"provenanceRef": "asia:prov.src.hsi-close",
+"value": {
+"value": "8206.37",
+"unit": "ucum:1"
+}
+}
+],
+"rounding": {
+"mode": "half-up",
+"scale": 2
+},
+"result": {
+"value": "8206.37",
+"unit": "ucum:1"
+}
+}
+},
+{
+"id": "asia:prov.calc.nikkei-pct",
+"kind": "calculation",
+"statement": "The Nikkei Stock Average gained 0.69 percent against its prior-session close.",
+"method": "Percent change of the Jiji-published Sept. 16 close against the Jiji-published Sept. 15 close, divided at scale 2 with half-up rounding. Jiji publishes levels and point changes but no percentage, so the scale is the segment's own two-decimal reporting precision.",
+"evidence": [],
+"derivedFrom": [
+"asia:prov.src.nikkei-prev",
+"asia:prov.src.nikkei-close"
+],
+"calculation": {
+"operationId": "idao-mip.percent-change/v1",
+"inputs": [
+{
+"name": "previous",
+"provenanceRef": "asia:prov.src.nikkei-prev",
+"value": {
+"value": "63484.10",
+"unit": "ucum:1"
+}
+},
+{
+"name": "current",
+"provenanceRef": "asia:prov.src.nikkei-close",
+"value": {
+"value": "63923.00",
+"unit": "ucum:1"
+}
+}
+],
+"rounding": {
+"mode": "half-up",
+"scale": 2
+},
+"result": {
+"value": "0.69",
+"unit": "ucum:%"
+}
+}
+},
+{
+"id": "asia:prov.calc.topix-pct",
+"kind": "calculation",
+"statement": "TOPIX gained 0.61 percent against its prior-session close.",
+"method": "Percent change of the Jiji-published Sept. 16 close against the Jiji-published Sept. 15 close, divided at scale 2 with half-up rounding. Jiji publishes levels and point changes but no percentage, so the scale is the segment's own two-decimal reporting precision.",
+"evidence": [],
+"derivedFrom": [
+"asia:prov.src.topix-prev",
+"asia:prov.src.topix-close"
+],
+"calculation": {
+"operationId": "idao-mip.percent-change/v1",
+"inputs": [
+{
+"name": "previous",
+"provenanceRef": "asia:prov.src.topix-prev",
+"value": {
+"value": "4037.16",
+"unit": "ucum:1"
+}
+},
+{
+"name": "current",
+"provenanceRef": "asia:prov.src.topix-close",
+"value": {
+"value": "4061.72",
+"unit": "ucum:1"
+}
+}
+],
+"rounding": {
+"mode": "half-up",
+"scale": 2
+},
+"result": {
+"value": "0.61",
+"unit": "ucum:%"
+}
+}
+},
+{
+"id": "asia:prov.calc.ssec-pct",
+"kind": "calculation",
+"statement": "The Shanghai Composite Index gained 0.71 percent against its prior-session close, reproducing the percentage Xinhua published.",
+"method": "Percent change of the Xinhua-published Sept. 16 close against the Xinhua-published Sept. 15 close, divided at scale 2 with half-up rounding; the reproduction equals the 0.71 percent Xinhua states.",
+"evidence": [],
+"derivedFrom": [
+"asia:prov.src.ssec-prev",
+"asia:prov.src.ssec-close"
+],
+"calculation": {
+"operationId": "idao-mip.percent-change/v1",
+"inputs": [
+{
+"name": "previous",
+"provenanceRef": "asia:prov.src.ssec-prev",
+"value": {
+"value": "3864.28",
+"unit": "ucum:1"
+}
+},
+{
+"name": "current",
+"provenanceRef": "asia:prov.src.ssec-close",
+"value": {
+"value": "3891.6",
+"unit": "ucum:1"
+}
+}
+],
+"rounding": {
+"mode": "half-up",
+"scale": 2
+},
+"result": {
+"value": "0.71",
+"unit": "ucum:%"
+}
+}
+},
+{
+"id": "asia:prov.calc.hsi-pct",
+"kind": "calculation",
+"statement": "The Hang Seng Index gained 0.19 percent against its prior-session close, reproducing the percentage the publisher stated.",
+"method": "Percent change of the published Sept. 16 Hong Kong close against the published Sept. 15 close, divided at scale 2 with half-up rounding; the reproduction equals the 0.19 percent the report states.",
+"evidence": [],
+"derivedFrom": [
+"asia:prov.src.hsi-prev",
+"asia:prov.src.hsi-close"
+],
+"calculation": {
+"operationId": "idao-mip.percent-change/v1",
+"inputs": [
+{
+"name": "previous",
+"provenanceRef": "asia:prov.src.hsi-prev",
+"value": {
+"value": "24667.24",
+"unit": "ucum:1"
+}
+},
+{
+"name": "current",
+"provenanceRef": "asia:prov.src.hsi-close",
+"value": {
+"value": "24713.78",
+"unit": "ucum:1"
+}
+}
+],
+"rounding": {
+"mode": "half-up",
+"scale": 2
+},
+"result": {
+"value": "0.19",
+"unit": "ucum:%"
+}
+}
+},
+{
+"id": "asia:prov.inf.sessions-held",
+"kind": "inference",
+"statement": "Tokyo, Shanghai, Shenzhen and Hong Kong all held full trading sessions on the reporting day, so no market-holiday branch applies to this segment.",
+"method": "Inferred from four independent per-date close reports each publishing a full closing level and change for the reporting day; a closed market publishes no such values.",
+"evidence": [],
+"derivedFrom": [
+"asia:prov.src.nikkei-close",
+"asia:prov.src.ssec-close",
+"asia:prov.src.hsi-close"
+]
+},
+{
+"id": "asia:prov.syn.broad-advance",
+"kind": "synthesis",
+"statement": "Every headline benchmark reproduced in this segment closed higher on the reporting day; of the four reproduced percentage moves Shanghai is the largest and Hong Kong the smallest.",
+"method": "Synthesized from the four reproduced percentage changes: Shanghai 0.71, Nikkei 0.69, TOPIX 0.61 and Hang Seng 0.19 percent, all positive.",
+"evidence": [],
+"derivedFrom": [
+"asia:prov.calc.nikkei-pct",
+"asia:prov.calc.topix-pct",
+"asia:prov.calc.ssec-pct",
+"asia:prov.calc.hsi-pct"
+]
+},
+{
+"id": "asia:prov.syn.hk-tech-led",
+"kind": "synthesis",
+"statement": "Hong Kong's advance was concentrated in technology: the Hang Seng Tech Index rose 0.79 percent against 0.19 percent for the broad Hang Seng Index and 0.02 percent for the China Enterprises Index.",
+"method": "Compared the three published Hong Kong index percentage changes taken from one per-date report, so all three readings come from a single page state.",
+"evidence": [],
+"derivedFrom": [
+"asia:prov.src.hsi-close"
+]
+}
+],
+"claims": [
+{
+"id": "asia:clm.sessions-held",
+"kind": "factual",
+"statement": "Tokyo, Shanghai, Shenzhen and Hong Kong each held a full trading session on 2026-09-16; the reporting day was not a market holiday in this segment.",
+"provenanceRefs": [
+"asia:prov.inf.sessions-held"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "interval",
+"startInclusive": "2026-09-16T00:00:00Z",
+"endExclusive": "2026-09-17T00:00:00Z"
+}
+},
+{
+"id": "asia:clm.nikkei-close",
+"kind": "quantitative",
+"statement": "The Nikkei Stock Average ended the Tokyo session at 63923.00 index points.",
+"provenanceRefs": [
+"asia:prov.src.nikkei-close",
+"asia:prov.calc.nikkei-level"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-16T06:30:00Z"
+},
+"quantity": {
+"value": "63923.00",
+"unit": "ucum:1",
+"basis": "close",
+"direction": "up"
+}
+},
+{
+"id": "asia:clm.nikkei-pct",
+"kind": "quantitative",
+"statement": "Against its prior-session close the Nikkei Stock Average gained 0.69 percent on the reporting day.",
+"provenanceRefs": [
+"asia:prov.src.nikkei-close",
+"asia:prov.src.nikkei-prev",
+"asia:prov.calc.nikkei-pct"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-16T06:30:00Z"
+},
+"quantity": {
+"value": "0.69",
+"unit": "ucum:%",
+"basis": "close",
+"direction": "up"
+}
+},
+{
+"id": "asia:clm.topix-close",
+"kind": "quantitative",
+"statement": "TOPIX ended the Tokyo session at 4061.72 index points.",
+"provenanceRefs": [
+"asia:prov.src.topix-close",
+"asia:prov.calc.topix-level"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-16T06:30:00Z"
+},
+"quantity": {
+"value": "4061.72",
+"unit": "ucum:1",
+"basis": "close",
+"direction": "up"
+}
+},
+{
+"id": "asia:clm.topix-pct",
+"kind": "quantitative",
+"statement": "Against its prior-session close TOPIX gained 0.61 percent on the reporting day.",
+"provenanceRefs": [
+"asia:prov.src.topix-close",
+"asia:prov.src.topix-prev",
+"asia:prov.calc.topix-pct"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-16T06:30:00Z"
+},
+"quantity": {
+"value": "0.61",
+"unit": "ucum:%",
+"basis": "close",
+"direction": "up"
+}
+},
+{
+"id": "asia:clm.ssec-close",
+"kind": "quantitative",
+"statement": "The Shanghai Composite Index ended the mainland session at 3891.6 index points as published by Xinhua.",
+"provenanceRefs": [
+"asia:prov.src.ssec-close",
+"asia:prov.calc.ssec-level",
+"asia:prov.src.afp-keyfigures"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-16T07:00:00Z"
+},
+"quantity": {
+"value": "3891.6",
+"unit": "ucum:1",
+"basis": "close",
+"direction": "up"
+}
+},
+{
+"id": "asia:clm.ssec-pct",
+"kind": "quantitative",
+"statement": "Against its prior-session close the Shanghai Composite Index gained 0.71 percent on the reporting day.",
+"provenanceRefs": [
+"asia:prov.src.ssec-close",
+"asia:prov.src.ssec-prev",
+"asia:prov.calc.ssec-pct"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-16T07:00:00Z"
+},
+"quantity": {
+"value": "0.71",
+"unit": "ucum:%",
+"basis": "close",
+"direction": "up"
+}
+},
+{
+"id": "asia:clm.szse-close",
+"kind": "quantitative",
+"statement": "The Shenzhen Component Index ended the mainland session at 13454.74 index points on the same Xinhua close report.",
+"provenanceRefs": [
+"asia:prov.src.ssec-close",
+"asia:prov.calc.szse-level"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-16T07:00:00Z"
+},
+"quantity": {
+"value": "13454.74",
+"unit": "ucum:1",
+"basis": "close",
+"direction": "up"
+}
+},
+{
+"id": "asia:clm.hsi-close",
+"kind": "quantitative",
+"statement": "The Hang Seng Index ended the Hong Kong session at 24713.78 index points.",
+"provenanceRefs": [
+"asia:prov.src.hsi-close",
+"asia:prov.calc.hsi-level"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-16T08:10:00Z"
+},
+"quantity": {
+"value": "24713.78",
+"unit": "ucum:1",
+"basis": "close",
+"direction": "up"
+}
+},
+{
+"id": "asia:clm.hsi-pct",
+"kind": "quantitative",
+"statement": "Against its prior-session close the Hang Seng Index gained 0.19 percent on the reporting day.",
+"provenanceRefs": [
+"asia:prov.src.hsi-close",
+"asia:prov.src.hsi-prev",
+"asia:prov.calc.hsi-pct"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-16T08:10:00Z"
+},
+"quantity": {
+"value": "0.19",
+"unit": "ucum:%",
+"basis": "close",
+"direction": "up"
+}
+},
+{
+"id": "asia:clm.hstech-close",
+"kind": "quantitative",
+"statement": "The Hang Seng Tech Index ended the Hong Kong session at 4325.45 index points.",
+"provenanceRefs": [
+"asia:prov.src.hsi-close",
+"asia:prov.calc.hstech-level"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-16T08:10:00Z"
+},
+"quantity": {
+"value": "4325.45",
+"unit": "ucum:1",
+"basis": "close",
+"direction": "up"
+}
+},
+{
+"id": "asia:clm.hscei-close",
+"kind": "quantitative",
+"statement": "The Hang Seng China Enterprises Index ended the Hong Kong session at 8206.37 index points.",
+"provenanceRefs": [
+"asia:prov.src.hsi-close",
+"asia:prov.calc.hscei-level"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-16T08:10:00Z"
+},
+"quantity": {
+"value": "8206.37",
+"unit": "ucum:1",
+"basis": "close",
+"direction": "up"
+}
+},
+{
+"id": "asia:clm.xinhua-characterisation",
+"kind": "factual",
+"statement": "Xinhua characterised the mainland session as Chinese stocks closing higher on Wednesday, with both the Shanghai and Shenzhen benchmarks advancing.",
+"provenanceRefs": [
+"asia:prov.src.ssec-close"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-16T07:00:00Z"
+}
+},
+{
+"id": "asia:clm.broad-advance",
+"kind": "interpretive",
+"statement": "The Asian session was a broad advance: all four headline benchmarks reproduced in this segment closed higher, with Shanghai the strongest of the four reproduced moves and Hong Kong the weakest.",
+"provenanceRefs": [
+"asia:prov.syn.broad-advance"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "interval",
+"startInclusive": "2026-09-16T00:00:00Z",
+"endExclusive": "2026-09-17T00:00:00Z"
+}
+},
+{
+"id": "asia:clm.hk-tech-led",
+"kind": "interpretive",
+"statement": "Hong Kong's modest headline gain understates a technology-led session, since the Hang Seng Tech Index outpaced both the broad index and the China Enterprises gauge.",
+"provenanceRefs": [
+"asia:prov.syn.hk-tech-led"
+],
+"authorConfidence": "medium",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-16T08:10:00Z"
+}
+},
+{
+"id": "asia:clm.fed-backdrop",
+"kind": "factual",
+"statement": "An Agence France-Presse markets wrap read late on the reporting day reported that the session ran ahead of a widely expected first Federal Reserve rate rise since 2023, with the 10-year US Treasury yield having climbed above five percent that week.",
+"provenanceRefs": [
+"asia:prov.src.afp-backdrop"
+],
+"authorConfidence": "medium",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-16T22:12:00Z"
+}
+}
+],
+"report": {
+"title": "Asia segment — 2026-09-16",
+"language": "en",
+"markdown": "# Asia segment — 2026-09-16\n\n## Session summary\n\nAsian equity markets closed broadly higher on Wednesday 16 September 2026, with every headline benchmark reproduced in this segment finishing above its prior-session close {{claim:asia:clm.broad-advance}}.\n\nTokyo, Shanghai, Shenzhen and Hong Kong each traded a full session, so no market-holiday branch applies to the reporting day {{claim:asia:clm.sessions-held}}.\n\nStamping differs by market and follows what each market's source supports: the Japanese figures carry 06:30 UTC, the instant recorded on the Jiji closing item that states them; the mainland figures carry 07:00 UTC, the 15:00 Beijing close bell itself rather than the later instant of the carrying publication; and the Hong Kong figures carry 08:10 UTC, the instant of the per-date close report that states them.\n\n## Japan\n\n- The Nikkei Stock Average ended the Tokyo session at 63923.00 on the Jiji Press closing report {{claim:asia:clm.nikkei-close}}.\n- That is a gain of 0.69 percent measured against the prior-session closing level {{claim:asia:clm.nikkei-pct}}.\n- The broader TOPIX ended the same session at 4061.72 on the same closing report {{claim:asia:clm.topix-close}}.\n- TOPIX gained 0.61 percent measured against its own prior-session closing level {{claim:asia:clm.topix-pct}}.\n\nBoth Japanese figures are stamped at 06:30 UTC, the instant of the Jiji closing item that states them, rather than at the 15:00 Tokyo bell half an hour earlier.\n\n## Mainland China\n\n- The Shanghai Composite Index ended the mainland session at 3891.6 index points as Xinhua published it {{claim:asia:clm.ssec-close}}.\n- That is a gain of 0.71 percent against the prior-session close, reproducing the percentage Xinhua states {{claim:asia:clm.ssec-pct}}.\n- The Shenzhen Component Index ended the same session at 13454.74 points on the same Xinhua close report {{claim:asia:clm.szse-close}}.\n- Xinhua characterised the day as Chinese stocks closing higher, with both mainland benchmarks advancing {{claim:asia:clm.xinhua-characterisation}}.\n\n## Hong Kong\n\n- The Hang Seng Index ended the Hong Kong session at 24713.78 points on the per-date close report {{claim:asia:clm.hsi-close}}.\n- That is a gain of 0.19 percent against the prior-session close, reproducing the published percentage {{claim:asia:clm.hsi-pct}}.\n- The Hang Seng Tech Index ended the session at 4325.45 points on that same report {{claim:asia:clm.hstech-close}}.\n- The Hang Seng China Enterprises Index ended the session at 8206.37 points on that same report {{claim:asia:clm.hscei-close}}.\n\nHong Kong's small headline move understates the composition of the session, because the technology gauge outpaced both the broad index and the China Enterprises gauge {{claim:asia:clm.hk-tech-led}}.\n\n## Backdrop\n\nA markets wrap read late on the reporting day placed the Asian session ahead of a widely expected first Federal Reserve rate rise since 2023, with the 10-year US Treasury yield having climbed above five percent that week {{claim:asia:clm.fed-backdrop}}. That reading is attributed to a continuously updated page and anchors no value in this segment.\n\n## Gaps\n\n- Seoul, Sydney, Singapore, Taipei, Manila, Jakarta and Wellington carry no close of their own here, and no session-outcome direction is asserted for them.\n- No advancing-versus-declining breadth counts and no single-stock mover detail could be bound to a source that reproduces on refetch.\n- The Agence France-Presse wrap used for backdrop is rewritten in place; its headline had already changed between the search result and the fetch.\n- Jiji Press states no percentage change for the Japanese benchmarks, so both Japanese percentages are this segment's own two-decimal reproduction.\n- Xinhua prints the Shanghai close to one decimal and the AFP key-figures block to two; that is one value at two precisions, not a conflict.\n"
+},
+"gaps": [
+{
+"id": "asia:gap.no-close-markets",
+"reason": "missing-source",
+"description": "Seoul, Sydney, Singapore, Taipei, Manila, Jakarta and Wellington carry no close of their own in this segment, because no reproducible per-date publisher close was retrieved for them. No session-outcome direction is asserted for those markets at all, and the broad-advance reading is scoped to the four benchmarks actually reproduced here.",
+"section": "Regional breadth",
+"referenceRefs": [
+"asia:ref.afp-wrap-20260916"
+],
+"provenanceRefs": []
+},
+{
+"id": "asia:gap.breadth-and-movers",
+"reason": "missing-source",
+"description": "No advancing-versus-declining breadth counts and no single-stock mover detail are reported for the Asian session. The per-date close reports anchored here publish index levels and changes only, and the narrative wraps that carry mover colour are rewritten in place under one URL, so no mover figure could be bound to evidence that reproduces on refetch.",
+"section": "Breadth and movers",
+"referenceRefs": [],
+"provenanceRefs": []
+},
+{
+"id": "asia:gap.afp-wrap-mutability",
+"reason": "other",
+"description": "The Agence France-Presse wrap cited for backdrop and for one precision cross-check is a continuously updated page: its headline had already changed from 'Asian stocks stutter as traders prepare for Fed decision' to 'Stocks edge higher ahead of US Fed rate call' between the search result and the fetch. Its read instant is recorded on the extracting provenance, it anchors no value of this segment, and every reproduced level rests on a per-date publication instead.",
+"section": "Sources",
+"referenceRefs": [
+"asia:ref.afp-wrap-20260916"
+],
+"provenanceRefs": [
+"asia:prov.src.afp-backdrop",
+"asia:prov.src.afp-keyfigures"
+]
+},
+{
+"id": "asia:gap.japan-percentage-unpublished",
+"reason": "unavailable-value",
+"description": "Jiji Press publishes the Nikkei and TOPIX closing levels with their point changes but states no percentage change, so the Japanese percentage moves reported here are the segment's own reproduction at two decimals rather than a figure quoted from the anchor. The Shanghai and Hong Kong percentages are reproductions that equal the percentages their anchors state.",
+"section": "Japan",
+"referenceRefs": [
+"asia:ref.jiji-close-20260916",
+"asia:ref.jiji-close-20260915"
+],
+"provenanceRefs": [
+"asia:prov.calc.nikkei-pct",
+"asia:prov.calc.topix-pct"
+]
+},
+{
+"id": "asia:gap.shanghai-precision",
+"reason": "other",
+"description": "Xinhua prints the Shanghai Composite close to one decimal as 3,891.6 while the AFP key-figures block renders the same close as 3,891.60. The two renderings are one value at two precisions rather than a conflict, so no conflicting-evidence gap is filed; the claim carries the anchor's own one-decimal precision.",
+"section": "Mainland China",
+"referenceRefs": [
+"asia:ref.xinhua-cn-20260916",
+"asia:ref.afp-wrap-20260916"
+],
+"provenanceRefs": [
+"asia:prov.src.ssec-close",
+"asia:prov.src.afp-keyfigures"
+]
+}
+]
+}

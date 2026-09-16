@@ -30,9 +30,9 @@ Both operations cleared without strain. {{claim:analysis-2:c-demand}}
 
 ## The policy event
 
-The first of the two dated events falls on the opening day of the window. {{claim:analysis-2:c-mpc-date}}
+The first of the two dated events, the Bank Rate decision confirmed for Thursday 17 September 2026, falls on the first full day of the window. {{claim:analysis-2:c-mpc-date}}
 
-The decision is taken from a rate that has not moved for several meetings. {{claim:analysis-2:c-bank-rate}}
+The decision is taken from a Bank Rate standing at 3.75%. {{claim:analysis-2:c-bank-rate}}
 
 The Committee is not unanimous about that, and the dissent points upwards rather than downwards. {{claim:analysis-2:c-july-vote}}
 

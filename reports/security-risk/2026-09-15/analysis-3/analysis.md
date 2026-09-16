@@ -1,30 +1,30 @@
-# LayerZero (ZRO), 2026-09-15: a cliff release worth more than a day of trading meets an issuer record of selling far below schedule
+# LayerZero (ZRO), 2026-09-15: a cliff release worth just under half a day of trading meets an issuer record of selling far below schedule
 
-Qualitative repricing-risk assessment of LayerZero (ZRO), a crypto asset quoted in US dollars and identified by the crypto asset id layerzero: across the half-open window that opens on 19 September 2026 at 00:00 UTC (2026-09-19T00:00:00Z) and ends on 27 September 2026 at 00:00 UTC (2026-09-27T00:00:00Z), an absolute move of 20 percent or more in the USD price between the completed UTC daily close of 18 September 2026 and the completed UTC daily close of 26 September 2026 is a credible two-sided scenario, carried by a dated cliff release of tokens whose value is larger than a full day of recorded trading in the asset. {{claim:analysis-3:c-thesis}}
+Qualitative repricing-risk assessment of LayerZero (ZRO), a crypto asset quoted in US dollars and identified by the crypto asset id layerzero: across the half-open window that opens on 19 September 2026 at 00:00 UTC (2026-09-19T00:00:00Z) and ends on 27 September 2026 at 00:00 UTC (2026-09-27T00:00:00Z), an absolute move of 20 percent or more in the USD price between the completed UTC daily close of 18 September 2026 and the completed UTC daily close of 26 September 2026 is a credible two-sided scenario, carried by a dated cliff release of tokens equal to 6.69 percent of float whose value is just under half of one day of recorded trading in the asset. {{claim:analysis-3:c-thesis}}
 
 This is a qualitative assessment and it states no calibrated probability estimate for either side of that scenario. The direction is two-sided by construction, the horizon is short-term, nothing written here is a recommendation to buy or sell, and no price target is presented as an expectation.
 
 ## The release that opens the window
 
-As re-read on 15 September 2026, a cliff release for this asset is recorded for 19 September 2026 at 19:04 UTC with a stated value of 24.43 million US dollars, split into 10.63 million ZRO to core contributors and 13 million ZRO to strategic partners, unchanged from the record that first surfaced it. {{claim:analysis-3:c-unlock-driver}}
+As read again at the page state of 15 September 2026 at 23:10:14 UTC, a cliff release for this asset is recorded for 19 September 2026 at 19:04 UTC, split into 10.63 million ZRO to core contributors and 13 million ZRO to strategic partners, and the dated instant, the allocation split and the share of float are unchanged from the record that first surfaced it, while the US dollar restatement of that fixed token quantity moves with the asset's price and reads 23.05 million US dollars at that state. {{claim:analysis-3:c-unlock-driver}}
 
 That release equals 6.69 percent of the asset's float on the same statement. {{claim:analysis-3:c-float-share}}
 
-In currency terms the release is stated at 24,430,000 US dollars. {{claim:analysis-3:c-unlock-value}}
+In currency terms the release is stated at 23,050,000 US dollars at that state. {{claim:analysis-3:c-unlock-value}}
 
-Recorded trading in the asset over the trailing 24 hours at the same instant was 23,950,000 US dollars. {{claim:analysis-3:c-vol24h}}
+Recorded trading in the asset over the trailing 24 hours, read from the same page at the same state, was 47,610,000 US dollars. {{claim:analysis-3:c-vol24h}}
 
-The release notional therefore exceeds one full day of recorded trading by 2.00 percent. {{claim:analysis-3:c-unlock-vs-volume}}
+The release notional is therefore 51.59 percent smaller than one full day of recorded trading, which leaves it at just under half a day of turnover at that rate. {{claim:analysis-3:c-unlock-vs-volume}}
 
-Circulating supply at that instant is stated as 353,310,000 ZRO, and that is the float the release is measured against. {{claim:analysis-3:c-circ-supply}}
+Circulating supply at that state is stated as 353,310,000 ZRO, and that is the float the release is measured against. {{claim:analysis-3:c-circ-supply}}
 
 The size of the event is not settled, however, and Table 2 sets the recorded account against the competing one.
 
-Table 2: The two published accounts of the September 2026 LayerZero release, as of 2026-09-15T23:30:00Z.
+Table 2: The two published accounts of the September 2026 LayerZero release, with every US dollar figure at the page state of 2026-09-15T23:10:14Z.
 
 | Account | Tokens released | Stated value | Recorded instant (UTC) | Core contributors | Strategic partners | Stated share |
 | --- | --- | --- | --- | --- | --- | --- |
-| Unlock-schedule record used here | 23.63 million ZRO, as the two allocation rows together | 24.43 million US dollars | 2026-09-19 19:04 | 10.63 million ZRO | 13 million ZRO | 6.69% of float |
+| Unlock-schedule record used here | 23.63 million ZRO, as the two allocation rows together | 23.05 million US dollars | 2026-09-19 19:04 | 10.63 million ZRO | 13 million ZRO | 6.69% of float |
 | Competing tracker account | 25.71 million ZRO | about 26 million US dollars | 2026-09-20, no instant stated | not stated | not stated | 4.22% of released supply |
 
 ## Where the price stands
@@ -52,7 +52,7 @@ The span that decides this scenario is eight days long, and the most recent comp
 
 ## How the price could move
 
-A dated cliff release equal to 6.69 percent of float, worth 24,430,000 US dollars at the price used by the record that carries it, arrives at one recorded instant in a market whose trailing 24-hour recorded turnover is 23,950,000 US dollars, so if a material share of the released tokens is routed to exchanges inside the absorption week the marginal seller meets a book roughly one day deep and the price clears lower until fresh demand appears. {{claim:analysis-3:c-mechanism-overhang}}
+A dated cliff release equal to 6.69 percent of float, worth 23,050,000 US dollars at the price the record that carries it states, arrives at one recorded instant in a market whose trailing 24-hour recorded turnover is 47,610,000 US dollars, so if a material share of the released tokens is routed to exchanges inside the absorption week the marginal seller has to clear roughly half of that day's recorded turnover and the price clears lower until fresh demand appears. {{claim:analysis-3:c-mechanism-overhang}}
 
 A release that is pre-announced, widely tracked and then absorbed without material selling removes a known overhang, so hedges and short exposure placed against the event unwind once the instant has passed, and the same catalyst can produce an upward repricing of comparable size. {{claim:analysis-3:c-mechanism-absorption}}
 
@@ -96,7 +96,7 @@ If the price moves by 20 percent or more while recipient addresses show no trans
 
 ## What it means
 
-Three findings carry this case. The release is large against the market that has to absorb it, exceeding a full day of recorded trading at the same instant. The issuer's own published record says the opposite about behaviour: realized selling has run far below the headline schedule, and an active buyback programme runs against the release. And the event itself is not cleanly documented, because the two published accounts of its size and date disagree and the issuer names no tranche.
+Three findings carry this case. The release is sizeable against float at 6.69 percent, but against turnover it is just under half of one day of recorded trading measured at the same page state, so the market it arrives in turns over more than twice the release in a day. The issuer's own published record says the opposite of the supply story about behaviour: realized selling has run far below the headline schedule, and an active buyback programme runs against the release. And the event itself is not cleanly documented, because the two published accounts of its size and date disagree and the issuer names no tranche.
 
 What would change the verdict is a resolution of that documentation gap in either direction: an issuer statement or on-chain record that fixes the released quantity and instant would either restore the supply mechanism in full or remove most of it. Absent that, the eight-day realized move of -10.70 percent is the measuring stick, and the scenario asks for roughly twice it.
 

@@ -6,7 +6,7 @@ Asian equity markets closed broadly higher on Wednesday 16 September 2026, with 
 
 Tokyo, Shanghai, Shenzhen and Hong Kong each traded a full session, so no market-holiday branch applies to the reporting day {{claim:asia:clm.sessions-held}}.
 
-All values below are stamped at the instant the publication carrying them stated the close, not at the nominal bell.
+Stamping differs by market and follows what each market's source supports: the Japanese figures carry 06:30 UTC, the instant recorded on the Jiji closing item that states them; the mainland figures carry 07:00 UTC, the 15:00 Beijing close bell itself rather than the later instant of the carrying publication; and the Hong Kong figures carry 08:10 UTC, the instant of the per-date close report that states them.
 
 ## Japan
 

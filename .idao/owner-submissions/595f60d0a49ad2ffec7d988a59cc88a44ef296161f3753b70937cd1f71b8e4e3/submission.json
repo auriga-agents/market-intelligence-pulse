@@ -1,0 +1,1198 @@
+{
+"securityScreening": {
+"mode": "qualitative",
+"selectionInstant": "2026-09-16T22:30:00Z",
+"population": {
+"description": "The instruments actually examined in this run, reachable from the primary-official publishers consulted: the nine distinct gilts named in the UK Debt Management Office auction calendar for October to December 2026; the two US-listed issuers whose own investor-relations newsrooms confirmed a results date inside the screening horizon; and one crypto asset whose protocol upgrade path is documented by its own foundation. This is a bounded, publisher-limited population and not a global screen.",
+"assetClasses": [
+"stock",
+"bond",
+"crypto"
+],
+"candidateCount": 12,
+"inclusionRules": [
+"The instrument trades on a public venue in the stock, bond or crypto asset class.",
+"A repricing driver is dated by a primary-official publisher and falls inside the stated horizon.",
+"The instrument identity is bound to a primary source, by ISIN for a bond and by ticker and venue or ISIN for a share.",
+"At least one piece of counter-evidence is retrievable from a primary-official source."
+],
+"exclusionRules": [
+"No citable dated driver was retrieved for the instrument.",
+"The instrument identity could not be bound to a primary source retrieved in this run.",
+"The only available evidence was an aggregator print with no primary-official anchor.",
+"The driver's date falls outside the stated horizon."
+]
+},
+"populationClaimRef": "screening:clm.population",
+"method": {
+"id": "idao-mip.security-screening.qualitative-evidence-scan",
+"version": "1.0.0",
+"selectionRule": "Admit a candidate only on an identifiable, citable repricing driver retrieved from a primary-official publisher and dated by that publisher, with the instrument identity bound to a primary source. Score no probabilities and rank nothing; retain the three candidates whose drivers are the best evidenced and whose two-sided scenarios survive their own cited counter-evidence, and record the rejected near misses with the reason each failed."
+},
+"methodClaimRef": "screening:clm.method",
+"selections": [
+{
+"slot": 1,
+"instrument": {
+"canonicalId": "stock:ticker:XNAS:MU",
+"assetClass": "stock",
+"name": "Micron Technology, Inc. ordinary shares",
+"quoteCurrency": "USD",
+"identifiers": {
+"ticker": "MU",
+"venue": "XNAS"
+}
+},
+"horizon": "short-term",
+"eventWindow": {
+"startInclusive": "2026-09-16T22:30:00Z",
+"endExclusive": "2026-10-02T00:00:00Z"
+},
+"direction": "two-sided",
+"metric": "Absolute percentage change in the ordinary-share closing price, measured from the closing price of the last completed regular session before the window to any closing price inside it.",
+"strongThreshold": {
+"absoluteMovePercent": "8",
+"basis": "An absolute close-to-close move of 8 percent or more against the last completed regular session before the window."
+},
+"rationale": "The driver is a scheduled event with a known date: the issuer's own newsroom fixes the fiscal fourth quarter earnings conference call for 30 September 2026, inside the horizon. The issuer's last published quarter, released on 24 June 2026, shows a sequential revenue change of 73.75 percent at a GAAP gross margin of 84.6 percent of revenue, so the quarterly operating result is moving fast enough in its own reported figures that the outcome around the dated event is wide in both directions. The screen asserts no direction and no probability.",
+"counterEvidence": [
+"The results date has been public since the issuer announced it on 26 August 2026, so the calendar itself is not new information.",
+"The same issuer release documents record results at a GAAP gross margin of 84.6 percent of revenue, so the published trend is neither deteriorating nor unexplained, which cuts against reading the event as a one-sided repricing risk."
+],
+"counterEvidenceClaimRefs": [
+"screening:clm.mu-date",
+"screening:clm.mu-margin"
+],
+"thesisClaimRef": "screening:clm.thesis-mu"
+},
+{
+"slot": 2,
+"instrument": {
+"canonicalId": "bond:isin:GB00BVP99780",
+"assetClass": "bond",
+"name": "4⅛% Treasury Gilt 2033",
+"quoteCurrency": "GBP",
+"identifiers": {
+"isin": "GB00BVP99780"
+}
+},
+"horizon": "short-term",
+"eventWindow": {
+"startInclusive": "2026-09-16T22:30:00Z",
+"endExclusive": "2026-11-13T00:00:00Z"
+},
+"direction": "two-sided",
+"metric": "Absolute percentage change in the clean price of the gilt per 100 pounds nominal, measured from the last settled reference price before the window.",
+"strongThreshold": {
+"absoluteMovePercent": "3",
+"basis": "An absolute clean-price move of 3 percent or more per 100 pounds nominal against the last settled reference price before the window."
+},
+"rationale": "Two driver classes fall inside the horizon and both are dated by their own publishers. The Bank of England has confirmed Bank Rate announcements for 17 September 2026 and 5 November 2026 against a current Bank Rate of 3.75 percent, and the Debt Management Office has scheduled an auction of this exact gilt for 12 November 2026 with its size announced on 5 November 2026. The instrument still carries roughly six and a half years to its redemption at par on 7 March 2033, so a policy-rate or supply surprise transmits into the clean price rather than being absorbed by a short remaining life.",
+"counterEvidence": [
+"The same gilt was sold at auction on 25 August 2026 with a cover of 3.39 times and a tail of 0.2 basis points, which evidences orderly rather than strained demand.",
+"Gilt issuance is programmatic and pre-announced: the auction date was published on 28 August 2026 and the size is announced a week ahead on 5 November 2026, so the supply leg is largely known in advance."
+],
+"counterEvidenceClaimRefs": [
+"screening:clm.gilt-cover",
+"screening:clm.dmo-calendar"
+],
+"thesisClaimRef": "screening:clm.thesis-gilt"
+},
+{
+"slot": 3,
+"instrument": {
+"canonicalId": "crypto:id:ethereum",
+"assetClass": "crypto",
+"name": "Ether",
+"quoteCurrency": "USD",
+"identifiers": {
+"cryptoAssetId": "ethereum"
+}
+},
+"horizon": "short-term",
+"eventWindow": {
+"startInclusive": "2026-09-16T22:30:00Z",
+"endExclusive": "2026-10-30T00:00:00Z"
+},
+"direction": "two-sided",
+"metric": "Absolute percentage change in the US dollar reference level of ether, measured from the last reference level before the window.",
+"strongThreshold": {
+"absoluteMovePercent": "15",
+"basis": "An absolute move of 15 percent or more in the US dollar reference level against the last reference level before the window."
+},
+"rationale": "Two cited conditions fall inside the horizon. The Federal Reserve Board's own calendar schedules a Federal Open Market Committee meeting for 27-28 October 2026, a dated macro event to which this asset class has an established sensitivity. Alongside it, the Ethereum Foundation's protocol announcement of 17 August 2026 places the network in an openly documented pre-activation state whose changes break tooling that relies on a hardcapped maximum gas limit. Neither condition licenses a direction, and the screen states none.",
+"counterEvidence": [
+"The Ethereum Foundation describes the Platåberget testnet as running for a few months before Glamsterdam reaches the longer-lived Sepolia and Hoodi testnets, so no mainnet activation date falls inside this horizon and the upgrade is unlikely to be the trigger on its own.",
+"The Federal Open Market Committee's meeting dates are published well in advance on the Federal Reserve Board's own calendar, so the timing of the macro event is not itself a surprise."
+],
+"counterEvidenceClaimRefs": [
+"screening:clm.eth-upgrade",
+"screening:clm.fomc-dates"
+],
+"thesisClaimRef": "screening:clm.thesis-eth"
+}
+]
+},
+"reportingWindow": {
+"startInclusive": "2026-09-16T00:00:00Z",
+"endExclusive": "2026-09-17T00:00:00Z",
+"asOf": "2026-09-16T22:30:00Z"
+},
+"references": [
+{
+"id": "screening:ref.micron-q4-date",
+"type": "webpage",
+"title": "Micron Technology to Report Fiscal Fourth Quarter Results on September 30, 2026",
+"author": [
+{
+"literal": "Micron Technology, Inc."
+}
+],
+"container-title": "Micron Technology Investor Relations",
+"issued": {
+"date-parts": [
+[
+2026,
+8,
+26
+]
+]
+},
+"accessed": {
+"date-parts": [
+[
+2026,
+9,
+16
+]
+]
+},
+"URL": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-Fourth-Quarter-Results-on-September-30-2026/default.aspx"
+},
+{
+"id": "screening:ref.micron-fq3",
+"type": "webpage",
+"title": "Micron Technology, Inc. Reports Record Results for the Third Quarter of Fiscal 2026",
+"author": [
+{
+"literal": "Micron Technology, Inc."
+}
+],
+"container-title": "Micron Technology Investor Relations",
+"issued": {
+"date-parts": [
+[
+2026,
+6,
+24
+]
+]
+},
+"accessed": {
+"date-parts": [
+[
+2026,
+9,
+16
+]
+]
+},
+"URL": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-Third-Quarter-of-Fiscal-2026/default.aspx"
+},
+{
+"id": "screening:ref.nike-q1-date",
+"type": "webpage",
+"title": "NIKE, Inc. Announces First Quarter Fiscal 2027 Earnings and Conference Call",
+"author": [
+{
+"literal": "NIKE, Inc."
+}
+],
+"container-title": "NIKE, Inc. Investor Relations",
+"issued": {
+"date-parts": [
+[
+2026,
+8,
+28
+]
+]
+},
+"accessed": {
+"date-parts": [
+[
+2026,
+9,
+16
+]
+]
+},
+"URL": "https://investors.nike.com/investors/news-events-and-reports/investor-news/investor-news-details/2026/NIKE-Inc--Announces-First-Quarter-Fiscal-2027-Earnings-and-Conference-Call/default.aspx"
+},
+{
+"id": "screening:ref.dmo-calendar",
+"type": "report",
+"title": "Calendar of gilt auctions and planned programmatic gilt tenders in October to December 2026, and an update on the gilt syndication programme",
+"author": [
+{
+"literal": "United Kingdom Debt Management Office"
+}
+],
+"issued": {
+"date-parts": [
+[
+2026,
+8,
+28
+]
+]
+},
+"accessed": {
+"date-parts": [
+[
+2026,
+9,
+16
+]
+]
+},
+"URL": "https://www.dmo.gov.uk/media/qpeksrc0/pr280826.pdf"
+},
+{
+"id": "screening:ref.dmo-auction-result",
+"type": "report",
+"title": "Result of the Sale by Auction of £4,000 million of 4⅛% Treasury Gilt 2033",
+"author": [
+{
+"literal": "United Kingdom Debt Management Office"
+}
+],
+"issued": {
+"date-parts": [
+[
+2026,
+8,
+25
+]
+]
+},
+"accessed": {
+"date-parts": [
+[
+2026,
+9,
+16
+]
+]
+},
+"URL": "https://www.dmo.gov.uk/media/rwgo5vmi/250826conventional.pdf"
+},
+{
+"id": "screening:ref.dmo-prospectus",
+"type": "report",
+"title": "Auction of £4,000,000,000 4⅛% Treasury Gilt 2033 on a fully paid bid price basis on 25 August 2026 — Prospectus",
+"author": [
+{
+"literal": "United Kingdom Debt Management Office"
+}
+],
+"issued": {
+"date-parts": [
+[
+2026,
+8,
+18
+]
+]
+},
+"accessed": {
+"date-parts": [
+[
+2026,
+9,
+16
+]
+]
+},
+"URL": "https://www.dmo.gov.uk/media/32wnmf4z/prosp180826a.pdf"
+},
+{
+"id": "screening:ref.boe-mpc-dates",
+"type": "webpage",
+"title": "Monetary Policy Committee dates for 2026 and 2027",
+"author": [
+{
+"literal": "Bank of England"
+}
+],
+"issued": {
+"date-parts": [
+[
+2026,
+5,
+26
+]
+]
+},
+"accessed": {
+"date-parts": [
+[
+2026,
+9,
+16
+]
+]
+},
+"URL": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
+},
+{
+"id": "screening:ref.ef-plataberget",
+"type": "post-weblog",
+"title": "Announcing the Platåberget Testnet",
+"author": [
+{
+"literal": "Ethereum Foundation Protocol DevOps"
+}
+],
+"container-title": "Ethereum Foundation Blog",
+"issued": {
+"date-parts": [
+[
+2026,
+8,
+17
+]
+]
+},
+"accessed": {
+"date-parts": [
+[
+2026,
+9,
+16
+]
+]
+},
+"URL": "https://blog.ethereum.org/2026/08/17/plataberget-testnet"
+},
+{
+"id": "screening:ref.fomc-calendar",
+"type": "webpage",
+"title": "Federal Open Market Committee: Meeting calendars and information",
+"author": [
+{
+"literal": "Board of Governors of the Federal Reserve System"
+}
+],
+"accessed": {
+"date-parts": [
+[
+2026,
+9,
+16
+]
+]
+},
+"URL": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+}
+],
+"provenances": [
+{
+"id": "screening:prov.src.mu-date",
+"kind": "source-extract",
+"statement": "Micron Technology's investor-relations newsroom item of 26 August 2026 states that the company will hold its fiscal fourth quarter earnings conference call on Wednesday, 30 September 2026, at 2:30 p.m. Mountain time.",
+"method": "Retrieved the issuer press release from Micron's own investor-relations newsroom on 16 September 2026 and read the announcement sentence verbatim.",
+"evidence": [
+{
+"referenceRef": "screening:ref.micron-q4-date",
+"role": "primary-anchor",
+"locator": {
+"kind": "paragraph",
+"value": "Announcement paragraph"
+},
+"excerpt": "announced today that it will hold its fiscal fourth quarter earnings conference call on Wednesday, Sep. 30, 2026"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "screening:prov.src.mu-revenue",
+"kind": "source-extract",
+"statement": "Micron's results release of 24 June 2026 reports fiscal third quarter 2026 revenue of 41,456 million US dollars against 23,860 million US dollars in the immediately preceding fiscal quarter.",
+"method": "Retrieved the issuer results release from Micron's investor-relations newsroom on 16 September 2026 and read the revenue line of the consolidated statements of operations.",
+"evidence": [
+{
+"referenceRef": "screening:ref.micron-fq3",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "Consolidated statements of operations, revenue line"
+},
+"excerpt": "Revenue of $41.46 billion versus $23.86 billion for the prior quarter"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "screening:prov.src.mu-margin",
+"kind": "source-extract",
+"statement": "The same Micron results release of 24 June 2026 reports a GAAP gross margin equal to 84.6 percent of revenue for the fiscal third quarter of 2026.",
+"method": "Read the percent-of-revenue gross-margin row of the quarterly financial results table in the retrieved issuer release.",
+"evidence": [
+{
+"referenceRef": "screening:ref.micron-fq3",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "Quarterly financial results, gross margin percent of revenue, FQ3-26 column"
+},
+"excerpt": "Percent of revenue"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "screening:prov.src.nike-date",
+"kind": "source-extract",
+"statement": "NIKE's investor-relations news item of 28 August 2026 states that the company plans to release its first quarter fiscal 2027 financial results on Thursday, 1 October 2026.",
+"method": "Retrieved the issuer announcement from NIKE's investor-relations newsroom on 16 September 2026 and read the results-date sentence.",
+"evidence": [
+{
+"referenceRef": "screening:ref.nike-q1-date",
+"role": "primary-anchor",
+"locator": {
+"kind": "paragraph",
+"value": "Announcement paragraph"
+},
+"excerpt": "plans to release its first quarter fiscal 2027 financial results on Thursday, October 1, 2026"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "screening:prov.src.dmo-calendar",
+"kind": "source-extract",
+"statement": "The UK Debt Management Office press notice of 28 August 2026 sets out twelve gilt auctions for the October to December 2026 quarter, covering nine distinct gilts, and schedules the 4⅛% Treasury Gilt 2033 for auction on Thursday 12 November 2026 with its size and further details announced on Thursday 5 November 2026.",
+"method": "Retrieved the dated DMO press-notice PDF and read the gilt auction calendar table row by row.",
+"evidence": [
+{
+"referenceRef": "screening:ref.dmo-calendar",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "Section 1, Table 1: gilt auction calendar for Q3 2026-27, row for Thursday 12 November"
+},
+"excerpt": "plans to hold 12 gilt auctions"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "screening:prov.src.dmo-prospectus",
+"kind": "source-extract",
+"statement": "The DMO auction prospectus dated 18 August 2026 identifies the gilt as 4⅛% Treasury Gilt 2033 with ISIN code GB00BVP99780, repayable at par on 7 March 2033, with interest payable half-yearly on 7 March and 7 September.",
+"method": "Retrieved the dated DMO prospectus PDF and read the instrument identification and maturity paragraphs.",
+"evidence": [
+{
+"referenceRef": "screening:ref.dmo-prospectus",
+"role": "primary-anchor",
+"locator": {
+"kind": "section",
+"value": "Prospectus heading and paragraph 3"
+},
+"excerpt": "The Gilt will be repaid at par on 7 March 2033."
+}
+],
+"derivedFrom": []
+},
+{
+"id": "screening:prov.src.dmo-result",
+"kind": "source-extract",
+"statement": "The DMO auction result notice for the 25 August 2026 sale by auction of 4,000 million pounds of 4⅛% Treasury Gilt 2033 records a non-competitive allotment price, that is the rounded average accepted price, of 96.464 pounds per 100 pounds nominal at a yield of 4.761 percent, total bids of 13,544 million pounds and a cover of 3.39 times.",
+"method": "Retrieved the dated DMO auction result PDF and read the accepted-price range table and the cover line.",
+"evidence": [
+{
+"referenceRef": "screening:ref.dmo-auction-result",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "Range of bids accepted, non-competitive allotment price row, and the times-covered line"
+},
+"excerpt": "96.464"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "screening:prov.src.boe-mpc",
+"kind": "source-extract",
+"statement": "The Bank of England's published Monetary Policy Committee calendar lists confirmed 2026 Bank Rate announcement dates of Thursday 17 September, Thursday 5 November and Thursday 17 December, and states a current Bank Rate of 3.75 percent with the next decision due on 17 September 2026.",
+"method": "Retrieved the Bank of England's own upcoming-MPC-dates page on 16 September 2026 and read the confirmed 2026 table and the current Bank Rate panel.",
+"evidence": [
+{
+"referenceRef": "screening:ref.boe-mpc-dates",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "2026 confirmed dates"
+},
+"excerpt": "Thursday 5 November"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "screening:prov.src.boe-rate",
+"kind": "source-extract",
+"statement": "The same Bank of England page states the current Bank Rate as 3.75 percent.",
+"method": "Read the current Bank Rate panel of the retrieved Bank of England page.",
+"evidence": [
+{
+"referenceRef": "screening:ref.boe-mpc-dates",
+"role": "primary-anchor",
+"locator": {
+"kind": "section",
+"value": "Current Bank Rate panel"
+},
+"excerpt": "Current Bank Rate  3.75%"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "screening:prov.src.ef",
+"kind": "source-extract",
+"statement": "The Ethereum Foundation protocol announcement of 17 August 2026 introduces the Platåberget testnet as Glamsterdam's early testing ground, states that the upgrade carries breaking changes for application developers including tooling that relies on a hardcapped maximum gas limit, and describes Platåberget as a short-term testnet intended to run for a few months before Glamsterdam reaches the longer-lived Sepolia and Hoodi testnets.",
+"method": "Retrieved the Ethereum Foundation protocol blog post on 16 September 2026 and read its summary and scope paragraphs.",
+"evidence": [
+{
+"referenceRef": "screening:ref.ef-plataberget",
+"role": "primary-anchor",
+"locator": {
+"kind": "paragraph",
+"value": "Summary and scope paragraphs"
+},
+"excerpt": "any tool that relies on a hardcapped maximum gas limit"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "screening:prov.src.fomc",
+"kind": "source-extract",
+"statement": "The Federal Reserve Board's own Federal Open Market Committee calendar lists the remaining 2026 regularly scheduled meetings as 27-28 October and 8-9 December.",
+"method": "Retrieved the Federal Reserve Board FOMC meeting calendar page on 16 September 2026 and read the 2026 meeting list.",
+"evidence": [
+{
+"referenceRef": "screening:ref.fomc-calendar",
+"role": "primary-anchor",
+"locator": {
+"kind": "section",
+"value": "2026 FOMC Meetings, October and December entries"
+},
+"excerpt": "2026 FOMC Meetings"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "screening:prov.calc.mu-revenue-change",
+"kind": "calculation",
+"statement": "Micron's sequential revenue change between the second and third fiscal quarters of 2026 is 73.75 percent.",
+"method": "Applied the registered percent-change operation to the two revenue levels published in the same issuer release, rounded half-up to two decimals.",
+"evidence": [],
+"derivedFrom": [
+"screening:prov.src.mu-revenue"
+],
+"calculation": {
+"operationId": "idao-mip.percent-change/v1",
+"inputs": [
+{
+"name": "previous",
+"provenanceRef": "screening:prov.src.mu-revenue",
+"value": {
+"value": "23860000000",
+"unit": "idao-mip:currency-usd"
+}
+},
+{
+"name": "current",
+"provenanceRef": "screening:prov.src.mu-revenue",
+"value": {
+"value": "41456000000",
+"unit": "idao-mip:currency-usd"
+}
+}
+],
+"rounding": {
+"mode": "half-up",
+"scale": 2
+},
+"result": {
+"value": "73.75",
+"unit": "ucum:%"
+}
+}
+},
+{
+"id": "screening:prov.calc.mu-margin",
+"kind": "calculation",
+"statement": "Micron's published GAAP gross margin for the fiscal third quarter of 2026 is carried at 84.6 percent of revenue.",
+"method": "Applied the registered identity operation to the published percent-of-revenue figure at one decimal.",
+"evidence": [],
+"derivedFrom": [
+"screening:prov.src.mu-margin"
+],
+"calculation": {
+"operationId": "idao-mip.identity/v1",
+"inputs": [
+{
+"name": "current",
+"provenanceRef": "screening:prov.src.mu-margin",
+"value": {
+"value": "84.6",
+"unit": "ucum:%"
+}
+}
+],
+"rounding": {
+"mode": "unnecessary",
+"scale": 1
+},
+"result": {
+"value": "84.6",
+"unit": "ucum:%"
+}
+}
+},
+{
+"id": "screening:prov.calc.gilt-price",
+"kind": "calculation",
+"statement": "The rounded average accepted price of the 25 August 2026 auction of 4⅛% Treasury Gilt 2033 is carried at 96.464 pounds per 100 pounds nominal.",
+"method": "Applied the registered identity operation to the published non-competitive allotment price at three decimals; the unit registry carries no sterling unit, so the currency and denomination are stated in the claim text.",
+"evidence": [],
+"derivedFrom": [
+"screening:prov.src.dmo-result"
+],
+"calculation": {
+"operationId": "idao-mip.identity/v1",
+"inputs": [
+{
+"name": "current",
+"provenanceRef": "screening:prov.src.dmo-result",
+"value": {
+"value": "96.464",
+"unit": "ucum:1"
+}
+}
+],
+"rounding": {
+"mode": "unnecessary",
+"scale": 3
+},
+"result": {
+"value": "96.464",
+"unit": "ucum:1"
+}
+}
+},
+{
+"id": "screening:prov.calc.gilt-yield",
+"kind": "calculation",
+"statement": "The yield at the non-competitive allotment price of that auction is carried at 4.761 percent.",
+"method": "Applied the registered identity operation to the published yield at three decimals.",
+"evidence": [],
+"derivedFrom": [
+"screening:prov.src.dmo-result"
+],
+"calculation": {
+"operationId": "idao-mip.identity/v1",
+"inputs": [
+{
+"name": "current",
+"provenanceRef": "screening:prov.src.dmo-result",
+"value": {
+"value": "4.761",
+"unit": "ucum:%"
+}
+}
+],
+"rounding": {
+"mode": "unnecessary",
+"scale": 3
+},
+"result": {
+"value": "4.761",
+"unit": "ucum:%"
+}
+}
+},
+{
+"id": "screening:prov.calc.gilt-cover",
+"kind": "calculation",
+"statement": "The cover ratio of that auction is carried at 3.39 times.",
+"method": "Applied the registered identity operation to the published times-covered figure at two decimals.",
+"evidence": [],
+"derivedFrom": [
+"screening:prov.src.dmo-result"
+],
+"calculation": {
+"operationId": "idao-mip.identity/v1",
+"inputs": [
+{
+"name": "current",
+"provenanceRef": "screening:prov.src.dmo-result",
+"value": {
+"value": "3.39",
+"unit": "ucum:1"
+}
+}
+],
+"rounding": {
+"mode": "unnecessary",
+"scale": 2
+},
+"result": {
+"value": "3.39",
+"unit": "ucum:1"
+}
+}
+},
+{
+"id": "screening:prov.calc.boe-rate",
+"kind": "calculation",
+"statement": "The Bank of England's current Bank Rate is carried at 3.75 percent.",
+"method": "Applied the registered identity operation to the published Bank Rate at two decimals.",
+"evidence": [],
+"derivedFrom": [
+"screening:prov.src.boe-rate"
+],
+"calculation": {
+"operationId": "idao-mip.identity/v1",
+"inputs": [
+{
+"name": "current",
+"provenanceRef": "screening:prov.src.boe-rate",
+"value": {
+"value": "3.75",
+"unit": "ucum:%"
+}
+}
+],
+"rounding": {
+"mode": "unnecessary",
+"scale": 2
+},
+"result": {
+"value": "3.75",
+"unit": "ucum:%"
+}
+}
+},
+{
+"id": "screening:prov.syn.population",
+"kind": "synthesis",
+"statement": "The population actually examined in this run comprises twelve instruments: the nine distinct gilts named in the DMO's published October to December 2026 auction calendar, the two US-listed issuers whose own investor-relations newsrooms confirmed a results date inside the screening horizon, and one crypto asset whose protocol upgrade path is documented by its own foundation.",
+"method": "Enumerated every instrument reachable from the primary-official publishers consulted in this run and counted the distinct instruments rather than the distinct events.",
+"evidence": [],
+"derivedFrom": [
+"screening:prov.src.dmo-calendar",
+"screening:prov.src.mu-date",
+"screening:prov.src.nike-date",
+"screening:prov.src.ef"
+]
+},
+{
+"id": "screening:prov.syn.method",
+"kind": "synthesis",
+"statement": "The selection rule admits a candidate only on an identifiable, citable and dated repricing driver retrieved from a primary-official publisher, requires an instrument identity bound to a primary source, and requires at least one piece of cited counter-evidence; it produces qualitative two-sided scenarios and no calibrated probability estimates.",
+"method": "Stated the screen's own systematics and bound them to the retrieved primary sources that the rule was applied to.",
+"evidence": [],
+"derivedFrom": [
+"screening:prov.src.dmo-calendar",
+"screening:prov.src.mu-date",
+"screening:prov.src.boe-mpc"
+]
+},
+{
+"id": "screening:prov.inf.thesis-mu",
+"kind": "inference",
+"statement": "Because Micron's own newsroom fixes a fiscal fourth quarter results call inside the horizon and the issuer's last published quarter shows a sequential revenue change of 73.75 percent at a gross margin of 84.6 percent of revenue, the distribution of outcomes around that dated event is wide in both directions.",
+"method": "Combined the dated scheduled-event extract with the published quarterly figures and reasoned only to a two-sided scenario, without any probability estimate.",
+"evidence": [],
+"derivedFrom": [
+"screening:prov.src.mu-date",
+"screening:prov.calc.mu-revenue-change",
+"screening:prov.calc.mu-margin"
+]
+},
+{
+"id": "screening:prov.inf.thesis-gilt",
+"kind": "inference",
+"statement": "Because two confirmed Bank Rate announcements and a scheduled auction of this exact gilt fall inside the horizon while the gilt still carries roughly six and a half years to its 7 March 2033 redemption, its clean price is exposed to a two-sided move in both the policy-rate and the supply dimension.",
+"method": "Combined the Bank of England calendar extract, the DMO auction calendar extract and the instrument identification from the DMO prospectus, reasoning only to a two-sided scenario.",
+"evidence": [],
+"derivedFrom": [
+"screening:prov.src.boe-mpc",
+"screening:prov.src.dmo-calendar",
+"screening:prov.src.dmo-prospectus",
+"screening:prov.calc.gilt-price"
+]
+},
+{
+"id": "screening:prov.inf.thesis-eth",
+"kind": "inference",
+"statement": "Because a scheduled Federal Open Market Committee meeting falls inside the horizon while ether's own protocol roadmap is in an openly documented pre-activation state with breaking changes still under test, the asset carries a two-sided repricing scenario over the horizon.",
+"method": "Combined the Federal Reserve calendar extract with the Ethereum Foundation protocol announcement, reasoning only to a two-sided scenario and asserting no activation date the sources do not state.",
+"evidence": [],
+"derivedFrom": [
+"screening:prov.src.fomc",
+"screening:prov.src.ef"
+]
+},
+{
+"id": "screening:prov.inf.near-misses",
+"kind": "inference",
+"statement": "Two examined candidates were rejected: NIKE, whose 1 October 2026 results date is confirmed by its own newsroom but whose driver is supported by a single dated document and no second retrieved condition, and the 4⅞% Treasury Gilt 2036, scheduled for auction on 20 October 2026, whose prospectus retrieved in this run carries no ISIN, so its instrument identity could not be bound to a primary source.",
+"method": "Recorded the rejected candidates and the exact reason each failed the selection rule, from the documents retrieved in this run.",
+"evidence": [],
+"derivedFrom": [
+"screening:prov.src.nike-date",
+"screening:prov.src.dmo-calendar"
+]
+}
+],
+"claims": [
+{
+"id": "screening:clm.population",
+"kind": "factual",
+"statement": "The screened population of this run is twelve instruments across three asset classes: nine distinct gilts from the published DMO auction calendar for October to December 2026, two US-listed issuers with a newsroom-confirmed results date inside the horizon, and one crypto asset with a foundation-documented upgrade path.",
+"provenanceRefs": [
+"screening:prov.syn.population"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-16T22:30:00Z"
+}
+},
+{
+"id": "screening:clm.method",
+"kind": "factual",
+"statement": "The screen admits a candidate only on a dated, citable repricing driver from a primary-official publisher, requires the instrument identity to be bound to a primary source, requires cited counter-evidence, and produces two-sided qualitative scenarios without calibrated probability estimates.",
+"provenanceRefs": [
+"screening:prov.syn.method"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-16T22:30:00Z"
+}
+},
+{
+"id": "screening:clm.mu-date",
+"kind": "factual",
+"statement": "Micron Technology has announced that it will hold its fiscal fourth quarter earnings conference call on Wednesday, 30 September 2026, at 2:30 p.m. Mountain time.",
+"provenanceRefs": [
+"screening:prov.src.mu-date"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "not-applicable",
+"rationale": "The scheduled-event announcement was published by the issuer on 26 August 2026, before the reporting window, and fixes a future calendar date rather than a measured state."
+}
+},
+{
+"id": "screening:clm.mu-revenue-change",
+"kind": "quantitative",
+"statement": "Micron's results release of 24 June 2026 reports fiscal third quarter 2026 revenue against the immediately preceding quarter, a sequential change of 73.75 percent on the issuer's own published revenue lines.",
+"provenanceRefs": [
+"screening:prov.src.mu-revenue",
+"screening:prov.calc.mu-revenue-change"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-16T22:30:00Z"
+},
+"quantity": {
+"value": "73.75",
+"unit": "ucum:%",
+"basis": "calculated",
+"direction": "up"
+}
+},
+{
+"id": "screening:clm.mu-margin",
+"kind": "quantitative",
+"statement": "The same Micron release reports a GAAP gross margin of 84.6 percent of revenue for that quarter, which the issuer published on 24 June 2026.",
+"provenanceRefs": [
+"screening:prov.src.mu-margin",
+"screening:prov.calc.mu-margin"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-16T22:30:00Z"
+},
+"quantity": {
+"value": "84.6",
+"unit": "ucum:%",
+"basis": "release",
+"direction": "not-applicable"
+}
+},
+{
+"id": "screening:clm.nike-date",
+"kind": "factual",
+"statement": "NIKE has announced that it plans to release its first quarter fiscal 2027 financial results on Thursday, 1 October 2026.",
+"provenanceRefs": [
+"screening:prov.src.nike-date"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "not-applicable",
+"rationale": "The scheduled-event announcement was published by the issuer on 28 August 2026, before the reporting window, and fixes a future calendar date rather than a measured state."
+}
+},
+{
+"id": "screening:clm.dmo-calendar",
+"kind": "factual",
+"statement": "The UK Debt Management Office has scheduled twelve gilt auctions covering nine distinct gilts for October to December 2026, among them an auction of the 4⅛% Treasury Gilt 2033 on Thursday 12 November 2026 whose size and further details are announced on Thursday 5 November 2026.",
+"provenanceRefs": [
+"screening:prov.src.dmo-calendar"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "not-applicable",
+"rationale": "The auction calendar was published by the debt office on 28 August 2026, before the reporting window, and fixes future operation dates rather than a measured state."
+}
+},
+{
+"id": "screening:clm.gilt-identity",
+"kind": "factual",
+"statement": "The gilt identified by ISIN GB00BVP99780 is the 4⅛% Treasury Gilt 2033, repayable at par on 7 March 2033 with interest payable half-yearly on 7 March and 7 September.",
+"provenanceRefs": [
+"screening:prov.src.dmo-prospectus"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "not-applicable",
+"rationale": "The instrument identification comes from the debt office prospectus dated 18 August 2026, published before the reporting window, and states terms of the security rather than a measured state."
+}
+},
+{
+"id": "screening:clm.gilt-price",
+"kind": "quantitative",
+"statement": "At the auction of 25 August 2026 the rounded average accepted price of the 4⅛% Treasury Gilt 2033 was 96.464 pounds per 100 pounds nominal, as published in the debt office result notice for that auction.",
+"provenanceRefs": [
+"screening:prov.src.dmo-result",
+"screening:prov.calc.gilt-price"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-16T22:30:00Z"
+},
+"quantity": {
+"value": "96.464",
+"unit": "ucum:1",
+"basis": "release",
+"direction": "not-applicable"
+}
+},
+{
+"id": "screening:clm.gilt-yield",
+"kind": "quantitative",
+"statement": "The yield struck at that non-competitive allotment price was 4.761 percent, as published in the same debt office result notice.",
+"provenanceRefs": [
+"screening:prov.src.dmo-result",
+"screening:prov.calc.gilt-yield"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-16T22:30:00Z"
+},
+"quantity": {
+"value": "4.761",
+"unit": "ucum:%",
+"basis": "release",
+"direction": "not-applicable"
+}
+},
+{
+"id": "screening:clm.gilt-cover",
+"kind": "quantitative",
+"statement": "That auction was covered 3.39 times on the debt office's own published measure, with a tail of 0.2 basis points.",
+"provenanceRefs": [
+"screening:prov.src.dmo-result",
+"screening:prov.calc.gilt-cover"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-16T22:30:00Z"
+},
+"quantity": {
+"value": "3.39",
+"unit": "ucum:1",
+"basis": "release",
+"direction": "not-applicable"
+}
+},
+{
+"id": "screening:clm.boe-dates",
+"kind": "factual",
+"statement": "The Bank of England lists confirmed 2026 Bank Rate announcement dates of Thursday 17 September, Thursday 5 November and Thursday 17 December.",
+"provenanceRefs": [
+"screening:prov.src.boe-mpc"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-16T22:30:00Z"
+}
+},
+{
+"id": "screening:clm.boe-rate",
+"kind": "quantitative",
+"statement": "The Bank of England states a current Bank Rate of 3.75 percent on its own monetary policy pages.",
+"provenanceRefs": [
+"screening:prov.src.boe-rate",
+"screening:prov.calc.boe-rate"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-16T22:30:00Z"
+},
+"quantity": {
+"value": "3.75",
+"unit": "ucum:%",
+"basis": "release",
+"direction": "flat"
+}
+},
+{
+"id": "screening:clm.fomc-dates",
+"kind": "factual",
+"statement": "The Federal Reserve Board's own committee calendar shows the remaining regularly scheduled 2026 meetings on 27-28 October and 8-9 December.",
+"provenanceRefs": [
+"screening:prov.src.fomc"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-16T22:30:00Z"
+}
+},
+{
+"id": "screening:clm.eth-upgrade",
+"kind": "factual",
+"statement": "The Ethereum Foundation has announced the Platåberget testnet as Glamsterdam's early testing ground, has stated that the upgrade carries breaking changes for tooling that relies on a hardcapped maximum gas limit, and has described that testnet as running for a few months before Glamsterdam reaches the longer-lived Sepolia and Hoodi testnets.",
+"provenanceRefs": [
+"screening:prov.src.ef"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "not-applicable",
+"rationale": "The protocol announcement was published on 17 August 2026, before the reporting window, and describes a scheduled testing programme rather than a measured state."
+}
+},
+{
+"id": "screening:clm.thesis-mu",
+"kind": "interpretive",
+"statement": "Over 2026-09-16T22:30:00Z to 2026-10-02T00:00:00Z Micron's ordinary shares carry a two-sided scenario of an absolute move of 8 percent or more against the last completed session close before the window, driven by the issuer's own scheduled fiscal fourth quarter results call.",
+"provenanceRefs": [
+"screening:prov.inf.thesis-mu"
+],
+"authorConfidence": "medium",
+"temporalScope": {
+"kind": "interval",
+"startInclusive": "2026-09-16T22:30:00Z",
+"endExclusive": "2026-10-02T00:00:00Z"
+}
+},
+{
+"id": "screening:clm.thesis-gilt",
+"kind": "interpretive",
+"statement": "Over 2026-09-16T22:30:00Z to 2026-11-13T00:00:00Z the 4⅛% Treasury Gilt 2033 carries a two-sided scenario of an absolute clean-price move of 3 percent or more, driven by two confirmed Bank Rate announcements and a scheduled auction of the same gilt.",
+"provenanceRefs": [
+"screening:prov.inf.thesis-gilt"
+],
+"authorConfidence": "medium",
+"temporalScope": {
+"kind": "interval",
+"startInclusive": "2026-09-16T22:30:00Z",
+"endExclusive": "2026-11-13T00:00:00Z"
+}
+},
+{
+"id": "screening:clm.thesis-eth",
+"kind": "interpretive",
+"statement": "Over 2026-09-16T22:30:00Z to 2026-10-30T00:00:00Z ether carries a two-sided scenario of an absolute move of 15 percent or more in its US dollar reference level, driven by a scheduled Federal Open Market Committee meeting and an openly documented pre-activation protocol upgrade.",
+"provenanceRefs": [
+"screening:prov.inf.thesis-eth"
+],
+"authorConfidence": "medium",
+"temporalScope": {
+"kind": "interval",
+"startInclusive": "2026-09-16T22:30:00Z",
+"endExclusive": "2026-10-30T00:00:00Z"
+}
+},
+{
+"id": "screening:clm.near-misses",
+"kind": "interpretive",
+"statement": "NIKE and the 4⅞% Treasury Gilt 2036 were examined and rejected, the first for resting on a single dated document with no second retrieved condition, the second because the prospectus retrieved in this run carries no ISIN and its identity could not be bound to a primary source.",
+"provenanceRefs": [
+"screening:prov.inf.near-misses"
+],
+"authorConfidence": "medium",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-16T22:30:00Z"
+}
+}
+],
+"report": {
+"title": "Qualitative repricing-risk screening — 2026-09-16",
+"language": "en",
+"markdown": "# Qualitative repricing-risk screening — 2026-09-16\n\nThis is a qualitative repricing-risk screening: it states evidence-based, two-sided scenarios and carries no calibrated probability estimates. Micron Technology's ordinary shares, ticker MU on Nasdaq, carry a two-sided repricing scenario over 2026-09-16T22:30:00Z to 2026-10-02T00:00:00Z, measured as an absolute close-to-close move of 8% or more against the last completed regular session before that window, with the issuer's own confirmed fiscal fourth quarter earnings call on 30 September 2026 as the dated driver {{claim:screening:clm.thesis-mu}}.\n\nThe 4⅛% Treasury Gilt 2033, ISIN GB00BVP99780, carries a two-sided repricing scenario over 2026-09-16T22:30:00Z to 2026-11-13T00:00:00Z, measured as an absolute clean-price move of 3% or more per 100 pounds nominal, driven by the Bank of England's confirmed Bank Rate announcements of 17 September 2026 and 5 November 2026 together with the Debt Management Office's scheduled auction of this same gilt on 12 November 2026 {{claim:screening:clm.thesis-gilt}}.\n\nEther carries a two-sided repricing scenario over 2026-09-16T22:30:00Z to 2026-10-30T00:00:00Z, measured as an absolute move of 15% or more in its US dollar reference level, with the Federal Reserve's scheduled 27-28 October 2026 committee meeting and an openly documented pre-activation protocol upgrade as the cited drivers {{claim:screening:clm.thesis-eth}}.\n\n## Population and method\n\nThe screen examined a bounded population of 12 instruments across three asset classes, namely nine distinct gilts from the published debt-office auction calendar for October to December 2026, two US-listed issuers whose own newsrooms confirmed a results date inside the horizon, and one crypto asset whose upgrade path its own foundation documents; this is a publisher-limited population and no claim of global coverage is made {{claim:screening:clm.population}}.\n\nThe method is recorded as idao-mip.security-screening.qualitative-evidence-scan at version 1.0.0, and its rule admits a candidate only on a dated, citable repricing driver from a primary-official publisher, requires the instrument identity to be bound to a primary source, requires at least one piece of cited counter-evidence, and produces two-sided qualitative scenarios rather than calibrated estimates {{claim:screening:clm.method}}. The screening decision instant is 2026-09-16T22:30:00Z, and the selections are summarised in Table 1.\n\nTable 1: Selected instruments, horizons and strong-move thresholds.\n| Instrument | Asset class | Quote currency | Horizon (UTC) | Direction | Strong move |\n| --- | --- | --- | --- | --- | --- |\n| Micron Technology, Inc. ordinary shares (MU, Nasdaq) | stock | USD | 2026-09-16T22:30:00Z to 2026-10-02T00:00:00Z | two-sided | 8% |\n| 4⅛% Treasury Gilt 2033 (GB00BVP99780) | bond | GBP | 2026-09-16T22:30:00Z to 2026-11-13T00:00:00Z | two-sided | 3% |\n| Ether | crypto | USD | 2026-09-16T22:30:00Z to 2026-10-30T00:00:00Z | two-sided | 15% |\n\n## Cited drivers and counter-evidence\n\nMicron Technology has announced that it will hold its fiscal fourth quarter earnings conference call on Wednesday, 30 September 2026 at 2:30 p.m. Mountain time, which places a scheduled issuer event inside the first horizon {{claim:screening:clm.mu-date}}. That announcement is itself dated 26 August 2026, so the calendar has been public for weeks and is not new information; it is recorded here as counter-evidence to reading the event as a surprise.\n\nThe issuer's last published quarter, released on 24 June 2026, carries revenue for the fiscal third quarter of 2026 against the immediately preceding quarter, a sequential change of 73.75 percent on the issuer's own revenue lines {{claim:screening:clm.mu-revenue-change}}.\n\nThe same release reports a GAAP gross margin of 84.6 percent of revenue for that quarter, a figure that cuts both ways: it evidences how fast the reported operating result is moving, and it also shows a published trend that is neither deteriorating nor unexplained {{claim:screening:clm.mu-margin}}.\n\nThe UK Debt Management Office has scheduled twelve gilt auctions covering nine distinct gilts for October to December 2026, among them an auction of the 4⅛% Treasury Gilt 2033 on Thursday 12 November 2026 whose size and further details are announced on Thursday 5 November 2026 {{claim:screening:clm.dmo-calendar}}. Because that programme is published and pre-announced, the supply leg of the gilt case is largely known in advance, and it is carried here as counter-evidence as well as driver.\n\nThe gilt itself is identified by the debt office prospectus as the 4⅛% Treasury Gilt 2033 under ISIN GB00BVP99780, repayable at par on 7 March 2033, with interest payable half-yearly on 7 March and 7 September {{claim:screening:clm.gilt-identity}}.\n\nThe Bank of England lists confirmed Bank Rate announcement dates for 2026 on Thursday 17 September, Thursday 5 November and Thursday 17 December, so two policy decisions fall inside the gilt horizon {{claim:screening:clm.boe-dates}}.\n\nAgainst those decisions the Bank of England states a current Bank Rate of 3.75 percent on its own monetary policy pages {{claim:screening:clm.boe-rate}}.\n\nWhen this gilt was last sold at auction, on 25 August 2026, the rounded average accepted price was 96.464 pounds per 100 pounds nominal {{claim:screening:clm.gilt-price}}.\n\nThe yield struck at that non-competitive allotment price was 4.761 percent on the debt office's own published measure {{claim:screening:clm.gilt-yield}}.\n\nThat auction was covered 3.39 times with a tail of 0.2 basis points, which evidences orderly rather than strained demand and is the principal counter-evidence against the supply leg of this case {{claim:screening:clm.gilt-cover}}.\n\nFor the crypto case, the Federal Reserve Board's own committee calendar shows the remaining regularly scheduled meetings of 2026 on 27-28 October and 8-9 December, so one dated macro event falls inside the third horizon and its timing is public well in advance {{claim:screening:clm.fomc-dates}}.\n\nThe Ethereum Foundation has announced the Platåberget testnet as the early testing ground for Glamsterdam, has stated that the upgrade carries breaking changes for tooling relying on a hardcapped maximum gas limit, and has described that testnet as running for a few months before the upgrade reaches the longer-lived Sepolia and Hoodi testnets, which is both the structural condition cited here and the counter-evidence that no activation falls inside this horizon {{claim:screening:clm.eth-upgrade}}.\n\n## Rejected candidates\n\nNIKE has announced that it plans to release its first quarter fiscal 2027 financial results on Thursday, 1 October 2026, a confirmed date inside the first horizon {{claim:screening:clm.nike-date}}.\n\nNIKE and the 4⅞% Treasury Gilt 2036 were nevertheless rejected, the first because its case rested on a single dated document with no second retrieved condition, the second because the re-opening prospectus retrieved in this run carries no ISIN, so the instrument identity could not be bound to a primary source {{claim:screening:clm.near-misses}}. Table 2 records both rejections with their reasons.\n\nTable 2: Examined candidates that were rejected, with the rule each failed.\n| Candidate | Asset class | Dated driver examined | Reason for rejection |\n| --- | --- | --- | --- |\n| NIKE, Inc. ordinary shares | stock | Results release on 1 October 2026, announced 28 August 2026 | Single dated document, no second retrieved condition |\n| 4⅞% Treasury Gilt 2036 | bond | Auction scheduled 20 October 2026 | Prospectus retrieved in this run carries no ISIN |\n| Remaining gilts in the published calendar | bond | Auctions scheduled between 6 October and 10 December 2026 | Instrument identity not bound to a retrieved primary source |\n\n## Gaps\n\n- No current market level is asserted for any selected instrument; the screen carries only published values with their own publication dates.\n- ISINs for the other eight gilts in the published auction calendar were not retrieved in this run.\n- No mainnet activation date for the Glamsterdam upgrade is published, so the protocol leg rests on a documented pre-activation state rather than a dated protocol event.\n\nThis screening is not a recommendation to buy or sell any instrument, and it states no price target.\n"
+},
+"gaps": [
+{
+"id": "screening:gap.no-live-levels",
+"reason": "unavailable-value",
+"description": "No current market level is asserted for any selected instrument. No per-date official price artifact for the share, the gilt or the crypto asset was retrieved in this run, so the screen carries only published values with their own publication dates and states no live quote.",
+"section": "Selections",
+"referenceRefs": [],
+"provenanceRefs": []
+},
+{
+"id": "screening:gap.gilt-isins",
+"reason": "missing-source",
+"description": "ISINs for the other eight gilts in the published auction calendar were not retrieved in this run, so those candidates remained in the examined population but could not be bound to an instrument identity. One of them, the 4⅞% Treasury Gilt 2036, failed for exactly this reason after its re-opening prospectus was retrieved and found to carry no ISIN.",
+"section": "Near misses",
+"referenceRefs": [
+"screening:ref.dmo-calendar"
+],
+"provenanceRefs": [
+"screening:prov.inf.near-misses"
+]
+},
+{
+"id": "screening:gap.eth-no-activation-date",
+"reason": "missing-source",
+"description": "No mainnet activation date for the Glamsterdam upgrade is published by the Ethereum Foundation as of this screening, so the protocol leg of the crypto case rests on a documented pre-activation state rather than on a dated protocol event, and the dated driver in that horizon is the macro meeting alone.",
+"section": "Selections",
+"referenceRefs": [
+"screening:ref.ef-plataberget"
+],
+"provenanceRefs": [
+"screening:prov.src.ef"
+]
+}
+]
+}

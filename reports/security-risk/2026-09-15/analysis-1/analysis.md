@@ -12,7 +12,7 @@ That close sits inside a trailing year of extraordinary range: the listing excha
 
 The near tape is where the tension is visible, and Table 1 sets out every completed close-to-close bucket this assessment relies on. Over the completed bucket that opens at 2026-09-11T20:00:00Z with a prior close of 975.26 US dollars and ends at 2026-09-14T20:00:00Z with a close of 924.03 US dollars, MU moved -5.2530 percent. {{claim:analysis-1:c-move-0914}}
 
-The move was not a single session's accident. Over the completed bucket that opens at 2026-09-09T20:00:00Z with a prior close of 1027.77 US dollars and ends at 2026-09-15T20:00:00Z with a close of 927.60 US dollars, MU moved -9.7463 percent — nearly the width of the scenario threshold, four sessions before the issuer has said anything at all. {{claim:analysis-1:c-drawdown}}
+The move was not a single session's accident. Over the completed bucket that opens at 2026-09-09T20:00:00Z with a prior close of 1027.77 US dollars and ends at 2026-09-15T20:00:00Z with a close of 927.60 US dollars, MU moved -9.7463 percent, an absolute move of 9.7463 percent that exceeds the 8% scenario threshold — four sessions before the issuer has said anything at all. {{claim:analysis-1:c-drawdown}}
 
 Table 1: Completed close-to-close buckets for Micron Technology, Inc. (Nasdaq: MU) relied on in this assessment, in US dollars, as of 2026-09-15T20:00:00Z.
 
@@ -29,7 +29,7 @@ The two buckets at the head of Table 1 are the reason the threshold is set where
 
 It then reversed. Over the completed bucket that opens at 2026-07-29T20:00:00Z with a prior close of 739.00 US dollars and ends at 2026-07-30T20:00:00Z with a close of 874.66 US dollars, MU moved 18.3572 percent. {{claim:analysis-1:c-move-0730}}
 
-The realised record of this security supports an absolute threshold of 8% as a demanding but attainable bar rather than an arbitrary one, because two consecutive completed buckets in late July 2026 exceeded it in opposite directions and the four-session bucket ending at the assessment instant approaches it without any company-specific disclosure. {{claim:analysis-1:c-magnitude}}
+The realised record of this security supports an absolute threshold of 8% as a demanding but attainable bar rather than an arbitrary one, because two consecutive completed buckets in late July 2026 exceeded it in opposite directions and the four-session bucket ending at the assessment instant moved -9.7463 percent, an absolute move of 9.7463 percent that exceeds the 8% threshold, without any company-specific disclosure. {{claim:analysis-1:c-magnitude}}
 
 ## What the release actually resolves
 
@@ -99,7 +99,7 @@ The driver attribution for the 14 September 2026 session rests on dated market c
 
 ## What it means
 
-Three findings carry the case. The published outlook for the quarter about to be reported is a very large step up from a quarter that was itself a record, so the release resolves an unusually wide gap between what has been promised and what is printed. The first forward view beyond that quarter arrives on the same call, which puts a multiple-setting disclosure inside a two-day window. And the tape has already moved roughly the width of the threshold in four sessions on sector sentiment alone, without any issuer disclosure at all.
+Three findings carry the case. The published outlook for the quarter about to be reported is a very large step up from a quarter that was itself a record, so the release resolves an unusually wide gap between what has been promised and what is printed. The first forward view beyond that quarter arrives on the same call, which puts a multiple-setting disclosure inside a two-day window. And the tape has already moved -9.7463 percent in four sessions on sector sentiment alone, an absolute move of 9.7463 percent that exceeds the 8% threshold, without any issuer disclosure at all.
 
 What would change the reading is narrow and checkable. A revision or pre-announcement from the issuer before 30 September 2026 would reprice the gap before the window opens and would hollow out the mechanism stated here. A stretch of quiet completed buckets between now and the release would remove the volatility regime that supports the threshold. Either would leave the release scheduled but the case for a large move materially weaker.
 

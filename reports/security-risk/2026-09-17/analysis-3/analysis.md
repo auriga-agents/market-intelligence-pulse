@@ -77,7 +77,7 @@ A 12 per cent threshold is therefore a little more than the peak-to-trough range
 
 ## Evidence against
 
-The protocol announcement itself scopes the testnet as running for a few months before Glamsterdam reaches the longer-lived testnets Sepolia and Hoodi, so no mainnet activation event lands inside the event window. {{claim:analysis-3:c-eth-no-mainnet-date}}
+The Ethereum Foundation's announcement index, retrieved on 2026-09-17, shows the Glamsterdam fork in public testing and approaching mainnet but carries no mainnet activation date or slot for it, so no dated mainnet catalyst is confirmed inside the window. {{claim:analysis-3:c-eth-no-mainnet-date}}
 
 The October meeting date has stood on the Federal Reserve's published 2026 calendar since well before the window, so the timing is anticipated. {{claim:analysis-3:c-fomc-known-in-advance}}
 

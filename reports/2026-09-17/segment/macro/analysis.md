@@ -1,6 +1,6 @@
 # Macro segment — 2026-09-17
 
-Thursday 17 September 2026 was a full U.S. trading session, the first after the Federal Open Market Committee raised rates, and the macro tape retraced part of the previous day's move: official par yields fell across the curve, equity-implied volatility collapsed, and the dollar steadied on the wire while the once-daily official euro fixing still registered the post-decision jump.
+Thursday 17 September 2026 was a full U.S. trading session, the first after the Federal Open Market Committee raised rates, and the macro tape retraced part of the previous day's move: official par yields fell at each of the compared tenors, equity-implied volatility collapsed, and the dollar steadied on the wire while the once-daily official euro fixing still registered the post-decision jump.
 
 ## Treasury curve
 
@@ -9,7 +9,7 @@ Thursday 17 September 2026 was a full U.S. trading session, the first after the 
 - The ten-year tenor printed 4.94 percent on the official par curve {{claim:macro:clm.tsy-10y}}.
 - The thirty-year tenor printed 5.29 percent on the official par curve {{claim:macro:clm.tsy-30y}}.
 
-Against the previous published curve the whole structure shifted lower, by two basis points at three months, seven at two years, seven at ten years and six at thirty years, measured on the official series itself {{claim:macro:clm.curve-shift}}.
+Against the previous published curve yields fell at each of the compared tenors, by two basis points at three months, seven at two years, seven at ten years and six at thirty years, measured on the official series itself {{claim:macro:clm.curve-shift}}.
 
 The ten-year minus two-year spread was unchanged between the two sessions at twenty-seven basis points, so this was a level move rather than a change in curve shape {{claim:macro:clm.curve-slope}}.
 

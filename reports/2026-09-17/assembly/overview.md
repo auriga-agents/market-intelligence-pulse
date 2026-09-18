@@ -1,0 +1,21 @@
+# 2026-09-17: Western equities rebound after the Fed while Asia splits and pessimism deepens
+
+## Rates: the curve fell as a block
+
+The bond market gave its verdict on the previous day's hike by moving down in parallel rather than reshaping: the ten-year minus two-year par spread stood at 27 basis points on both dates, so those tenors moved together {{claim:macro:clm.curve-slope}}. Against the previous published curve, par yields fell at each compared tenor: two basis points at three months, seven at two years, seven at ten years and six at thirty years {{claim:macro:clm.curve-shift}}. The ten-year tenor itself printed 4.94 percent for the reporting day {{claim:macro:clm.tsy-10y}}. The two-year printed 4.67 percent on the same official curve {{claim:macro:clm.tsy-2y}}. Rate expectations did not follow the rally down: the CME FedWatch view, at its own stated vintage during the day, put a further hike at the October meeting at 50.9 percent against 49.1 percent for no change {{claim:macro:clm.fedwatch}}.
+
+## United States: broad, led by tech, and still short of the week
+
+Wall Street's advance was broad rather than narrow, led by the Nasdaq composite, with the Dow Jones Industrial Average and the Russell 2000 posting the same reported percentage at the anchor's one-decimal precision {{claim:us:clm.session-character}}. The close report attributes the recovery to falling oil prices and easing pressure from the bond market reversing much of the prior day's post-Federal-Reserve move {{claim:us:clm.session-driver}}. The S&P 500 gained 1.1 percent against its prior close of 7,551.81 {{claim:us:clm.sp500-change}}. The Nasdaq composite gained 1.7 percent against its prior close of 25,978.42 {{claim:us:clm.nasdaq-change}}. Even after that, the week to the reporting day left the S&P 500 down 19.22 points or 0.3 percent, the Dow down 795.25 points or 1.5 percent, the Russell 2000 down 29.31 points or 1 percent, and the Nasdaq up 85.26 points or 0.3 percent {{claim:us:clm.week-to-date}}.
+
+## Europe: the same relief, with cyclicals in front
+
+Europe reached the same place, the post-close regional wrap describing most regional markets as advancing {{claim:eu:clm.breadth}}. The STOXX Europe 600 gained 0.86 percent against the prior session {{claim:eu:clm.sxxp-pct}}. It ended the session at 642.60 index points {{claim:eu:clm.sxxp-close}}. Underneath the benchmark, metal mining shares jumped 2.1 percent, automakers rose 1.7 percent and the European energy sector edged up 0.1 percent {{claim:eu:clm.sectors}}. Britain and Sweden supplied the standout national moves, the FTSE 100 marking its biggest one-day gain in over two months and the Swedish benchmark rising 1.1 percent after the prime minister said he would resign {{claim:eu:clm.uk-sweden}}.
+
+## Asia: the region that did not join
+
+Asia traded two ways, Tokyo higher on both its benchmarks while the mainland and Hong Kong benchmarks covered here finished lower, with no move exceeding one percent in absolute terms {{claim:asia:clm.divergence}}. The Nikkei Stock Average finished at 64,136.25 index points, up 213.25 points on the day {{claim:asia:clm.nikkei-close}}. The Hang Seng Index fell 0.44 percent against its prior close {{claim:asia:clm.hsi-pct}}. The Shanghai Composite Index fell 0.41 percent against its prior close {{claim:asia:clm.sse-pct}}.
+
+## Sentiment: the rebound investors did not believe
+
+Priced volatility and surveyed opinion parted company on the day, the options market repricing sharply calmer while individual investors turned markedly more bearish and the composite gauge's market internals stayed pinned at their extreme-fear floor {{claim:sentiment:clm.divergence}}. The Cboe Volatility Index fell 12.8176 percent against the prior session, reproducing the percentage the publisher itself states {{claim:sentiment:clm.vix-change}}. Bearish responses in the survey week ending 16 September reached 53.3 percent of the votes cast {{claim:sentiment:clm.aaii-bearish}}. The CNN Business Fear and Greed composite read 28.6857 points on the publisher's hundred-point scale {{claim:sentiment:clm.fng-score}}. Underneath it, breadth scored 0 and strength 2.6 at the extreme-fear floor while market volatility scored 50 and junk bond demand 51 at neutral {{claim:sentiment:clm.fng-components}}.

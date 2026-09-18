@@ -1,0 +1,1286 @@
+{
+  "reportingWindow": {
+    "startInclusive": "2026-09-18T00:00:00Z",
+    "endExclusive": "2026-09-19T00:00:00Z",
+    "asOf": "2026-09-18T22:21:00Z"
+  },
+  "references": [
+    {
+      "id": "us:ref.close-report-20260918",
+      "type": "article-newspaper",
+      "title": "How major US stock indexes fared Friday 9/18/2026",
+      "container-title": "The Seattle Times",
+      "author": [
+        {
+          "literal": "The Associated Press"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            18
+          ]
+        ]
+      },
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            18
+          ]
+        ]
+      },
+      "URL": "https://www.seattletimes.com/business/how-major-us-stock-indexes-fared-friday-9-18-2026/"
+    },
+    {
+      "id": "us:ref.close-report-20260918-yahoo",
+      "type": "webpage",
+      "title": "How major US stock indexes fared Friday 9/18/2026",
+      "container-title": "Yahoo Finance",
+      "author": [
+        {
+          "literal": "The Associated Press"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            18
+          ]
+        ]
+      },
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            18
+          ]
+        ]
+      },
+      "URL": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-202845501.html"
+    },
+    {
+      "id": "us:ref.close-report-20260917",
+      "type": "article-newspaper",
+      "title": "How major US stock indexes fared Thursday 9/17/2026",
+      "container-title": "The Free Press",
+      "publisher-place": "Mankato, Minnesota",
+      "author": [
+        {
+          "literal": "The Associated Press"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            17
+          ]
+        ]
+      },
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            18
+          ]
+        ]
+      },
+      "URL": "https://www.mankatofreepress.com/news/business/how-major-us-stock-indexes-fared-thursday-9-17-2026/article_b9f3ac2c-9b7d-5e3f-8683-e0b0092eb024.html"
+    },
+    {
+      "id": "us:ref.session-wrap-20260918",
+      "type": "article-newspaper",
+      "title": "Wall Street drifts lower as bond yields rise and oil prices swing",
+      "container-title": "Killeen Daily Herald",
+      "author": [
+        {
+          "family": "Choe",
+          "given": "Stan"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            18
+          ]
+        ]
+      },
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            18
+          ]
+        ]
+      },
+      "URL": "https://kdhnews.com/business/wall-street-drifts-lower-as-bond-yields-rise-and-oil-prices-swing/article_a856e143-b918-5803-ad70-7cc2a762fd07.html"
+    },
+    {
+      "id": "us:ref.session-wrap-20260918-blade",
+      "type": "article-newspaper",
+      "title": "Wall Street drifts lower as bond yields rise and oil prices swing",
+      "container-title": "The Blade",
+      "author": [
+        {
+          "literal": "Associated Press"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            18
+          ]
+        ]
+      },
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            18
+          ]
+        ]
+      },
+      "URL": "https://www.toledoblade.com/business/stock-market/2026/09/18/wall-street-drifts-lower-bond-yields-rise-oil-prices-swing/stories/20260918113"
+    }
+  ],
+  "provenances": [
+    {
+      "id": "us:prov.src.fri-lead",
+      "kind": "source-extract",
+      "statement": "The Associated Press close report for Friday 2026-09-18 characterises the session as a mixed finish for US indexes at the end of an up-and-down week, with bond yields rising and oil prices swinging.",
+      "method": "Read the opening paragraph of the retrieved close report and transcribed it verbatim.",
+      "evidence": [
+        {
+          "referenceRef": "us:ref.close-report-20260918",
+          "role": "primary-anchor",
+          "locator": {
+            "kind": "paragraph",
+            "value": "Opening paragraph of the close report"
+          },
+          "excerpt": "Wall Street closed out an up-and-down week with a mixed finish for U.S. indexes as bond yields rose and oil prices swung."
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "us:prov.src.fri-spx",
+      "kind": "source-extract",
+      "statement": "The Associated Press close report for Friday 2026-09-18 states that the S&P 500 rose 12.74 points, or 0.2 percent, to a closing level of 7,650.50.",
+      "method": "Read the per-index line under the On Friday heading of the close report and transcribed the level, point change and stated percentage; confirmed on a second independent rendering of the same wire item.",
+      "evidence": [
+        {
+          "referenceRef": "us:ref.close-report-20260918",
+          "role": "primary-anchor",
+          "locator": {
+            "kind": "section",
+            "value": "On Friday:"
+          },
+          "excerpt": "The S&P 500 rose 12.74 points, or 0.2%, to 7,650.50."
+        },
+        {
+          "referenceRef": "us:ref.close-report-20260918-yahoo",
+          "role": "corroboration",
+          "locator": {
+            "kind": "section",
+            "value": "On Friday:"
+          },
+          "excerpt": "The S&P 500 rose 12.74 points, or 0.2%, to 7,650.50."
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "us:prov.src.fri-dji",
+      "kind": "source-extract",
+      "statement": "The Associated Press close report for Friday 2026-09-18 states that the Dow Jones Industrial Average fell 95.40 points, or 0.2 percent, to a closing level of 51,682.64.",
+      "method": "Read the per-index line under the On Friday heading of the close report and transcribed the level, point change and stated percentage; confirmed on a second independent rendering of the same wire item.",
+      "evidence": [
+        {
+          "referenceRef": "us:ref.close-report-20260918",
+          "role": "primary-anchor",
+          "locator": {
+            "kind": "section",
+            "value": "On Friday:"
+          },
+          "excerpt": "The Dow Jones Industrial Average fell 95.40 points, or 0.2%, to 51,682.64."
+        },
+        {
+          "referenceRef": "us:ref.close-report-20260918-yahoo",
+          "role": "corroboration",
+          "locator": {
+            "kind": "section",
+            "value": "On Friday:"
+          },
+          "excerpt": "The Dow Jones Industrial Average fell 95.40 points, or 0.2%, to 51,682.64."
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "us:prov.src.fri-ndx",
+      "kind": "source-extract",
+      "statement": "The Associated Press close report for Friday 2026-09-18 states that the Nasdaq composite rose 104.25 points, or 0.4 percent, to a closing level of 26,522.55.",
+      "method": "Read the per-index line under the On Friday heading of the close report and transcribed the level, point change and stated percentage; confirmed on a second independent rendering of the same wire item.",
+      "evidence": [
+        {
+          "referenceRef": "us:ref.close-report-20260918",
+          "role": "primary-anchor",
+          "locator": {
+            "kind": "section",
+            "value": "On Friday:"
+          },
+          "excerpt": "The Nasdaq composite rose 104.25 points, or 0.4%, to 26,522.55."
+        },
+        {
+          "referenceRef": "us:ref.close-report-20260918-yahoo",
+          "role": "corroboration",
+          "locator": {
+            "kind": "section",
+            "value": "On Friday:"
+          },
+          "excerpt": "The Nasdaq composite rose 104.25 points, or 0.4%, to 26,522.55."
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "us:prov.src.fri-rut",
+      "kind": "source-extract",
+      "statement": "The Associated Press close report for Friday 2026-09-18 states that the Russell 2000 index of smaller companies fell 14.23 points, or 0.5 percent, to a closing level of 2,860.40.",
+      "method": "Read the per-index line under the On Friday heading of the close report and transcribed the level, point change and stated percentage; confirmed on a second independent rendering of the same wire item.",
+      "evidence": [
+        {
+          "referenceRef": "us:ref.close-report-20260918",
+          "role": "primary-anchor",
+          "locator": {
+            "kind": "section",
+            "value": "On Friday:"
+          },
+          "excerpt": "The Russell 2000 index of smaller companies fell 14.23 points, or 0.5%, to 2,860.40."
+        },
+        {
+          "referenceRef": "us:ref.close-report-20260918-yahoo",
+          "role": "corroboration",
+          "locator": {
+            "kind": "section",
+            "value": "On Friday:"
+          },
+          "excerpt": "The Russell 2000 index of smaller companies fell 14.23 points, or 0.5%, to 2,860.40."
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "us:prov.src.fri-weekly",
+      "kind": "source-extract",
+      "statement": "The Associated Press close report for Friday 2026-09-18 states that over the week the S&P 500 is down 6.48 points, or 0.1 percent.",
+      "method": "Read the S&P 500 line under the For the week heading of the close report and transcribed it verbatim.",
+      "evidence": [
+        {
+          "referenceRef": "us:ref.close-report-20260918",
+          "role": "primary-anchor",
+          "locator": {
+            "kind": "section",
+            "value": "For the week:"
+          },
+          "excerpt": "The S&P 500 is down 6.48 points, or 0.1%."
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "us:prov.src.fri-stamp",
+      "kind": "source-extract",
+      "statement": "The syndicated rendering of the Associated Press close report for Friday 2026-09-18 carries a time-zone-qualified publication stamp of 4:28 PM EDT on 2026-09-18, which is 2026-09-18T20:28:00Z and stands after the 20:00Z closing bell.",
+      "method": "Read the byline publication stamp under the headline of the retrieved rendering and converted the stated EDT offset of UTC minus four hours to UTC.",
+      "evidence": [
+        {
+          "referenceRef": "us:ref.close-report-20260918-yahoo",
+          "role": "context",
+          "locator": {
+            "kind": "timestamp",
+            "value": "Byline publication stamp under the headline"
+          },
+          "excerpt": "September 18, 2026 at 4:28 PM EDT"
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "us:prov.src.thu-spx",
+      "kind": "source-extract",
+      "statement": "The Associated Press close report for Thursday 2026-09-17 states that the S&P 500 rose 85.95 points, or 1.1 percent, to a closing level of 7,637.76, which is the prior close for the reporting day.",
+      "method": "Read the per-index line under the On Thursday heading of the prior session close report and transcribed the closing level.",
+      "evidence": [
+        {
+          "referenceRef": "us:ref.close-report-20260917",
+          "role": "primary-anchor",
+          "locator": {
+            "kind": "section",
+            "value": "On Thursday:"
+          },
+          "excerpt": "The S&P 500 rose 85.95 points, or 1.1%, to 7,637.76."
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "us:prov.src.thu-dji",
+      "kind": "source-extract",
+      "statement": "The Associated Press close report for Thursday 2026-09-17 states that the Dow Jones Industrial Average rose 316.14 points, or 0.6 percent, to a closing level of 51,778.04, which is the prior close for the reporting day.",
+      "method": "Read the per-index line under the On Thursday heading of the prior session close report and transcribed the closing level.",
+      "evidence": [
+        {
+          "referenceRef": "us:ref.close-report-20260917",
+          "role": "primary-anchor",
+          "locator": {
+            "kind": "section",
+            "value": "On Thursday:"
+          },
+          "excerpt": "The Dow Jones Industrial Average rose 316.14 points, or 0.6%, to 51,778.04."
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "us:prov.src.thu-ndx",
+      "kind": "source-extract",
+      "statement": "The Associated Press close report for Thursday 2026-09-17 states that the Nasdaq composite rose 439.87 points, or 1.7 percent, to a closing level of 26,418.30, which is the prior close for the reporting day.",
+      "method": "Read the per-index line under the On Thursday heading of the prior session close report and transcribed the closing level.",
+      "evidence": [
+        {
+          "referenceRef": "us:ref.close-report-20260917",
+          "role": "primary-anchor",
+          "locator": {
+            "kind": "section",
+            "value": "On Thursday:"
+          },
+          "excerpt": "The Nasdaq composite rose 439.87 points, or 1.7%, to 26,418.30."
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "us:prov.src.thu-rut",
+      "kind": "source-extract",
+      "statement": "The Associated Press close report for Thursday 2026-09-17 states that the Russell 2000 index of smaller companies rose 15.82 points, or 0.6 percent, to a closing level of 2,874.63, which is the prior close for the reporting day.",
+      "method": "Read the per-index line under the On Thursday heading of the prior session close report and transcribed the closing level.",
+      "evidence": [
+        {
+          "referenceRef": "us:ref.close-report-20260917",
+          "role": "primary-anchor",
+          "locator": {
+            "kind": "section",
+            "value": "On Thursday:"
+          },
+          "excerpt": "The Russell 2000 index of smaller companies rose 15.82 points, or 0.6%, to 2,874.63."
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "us:prov.src.wrap-breadth",
+      "kind": "source-extract",
+      "statement": "The Associated Press session wrap for Friday 2026-09-18 states that the majority of stocks on Wall Street fell.",
+      "method": "Read the breadth sentence of the retrieved session wrap and transcribed it verbatim; confirmed the same sentence on a second independent syndication of the wire item.",
+      "evidence": [
+        {
+          "referenceRef": "us:ref.session-wrap-20260918",
+          "role": "primary-anchor",
+          "locator": {
+            "kind": "paragraph",
+            "value": "Bond market pressure paragraph of the session wrap"
+          },
+          "excerpt": "The majority of stocks on Wall Street fell"
+        },
+        {
+          "referenceRef": "us:ref.session-wrap-20260918-blade",
+          "role": "corroboration",
+          "locator": {
+            "kind": "paragraph",
+            "value": "Bond market pressure paragraph of the session wrap"
+          },
+          "excerpt": "The majority of stocks on Wall Street fell"
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "us:prov.src.wrap-decliners",
+      "kind": "source-extract",
+      "statement": "The Associated Press session wrap for Friday 2026-09-18 states that General Motors fell 5.1 percent and Qualcomm dropped 5.8 percent, and separately that Nucor stock sank 6.3 percent after the steel maker guided third-quarter profit below analyst expectations.",
+      "method": "Read the named decliner sentences of the retrieved session wrap and transcribed them verbatim.",
+      "evidence": [
+        {
+          "referenceRef": "us:ref.session-wrap-20260918",
+          "role": "primary-anchor",
+          "locator": {
+            "kind": "paragraph",
+            "value": "Elsewhere on Wall Street paragraph of the session wrap"
+          },
+          "excerpt": "Elsewhere on Wall Street, General Motors fell 5.1% and Qualcomm dropped 5.8%."
+        },
+        {
+          "referenceRef": "us:ref.session-wrap-20260918",
+          "role": "primary-anchor",
+          "locator": {
+            "kind": "paragraph",
+            "value": "Nucor paragraph of the session wrap"
+          },
+          "excerpt": "It gave a forecast for overall profit in the third quarter that fell short of analysts"
+        },
+        {
+          "referenceRef": "us:ref.session-wrap-20260918",
+          "role": "primary-anchor",
+          "locator": {
+            "kind": "paragraph",
+            "value": "Closing sentence of the Nucor paragraph of the session wrap"
+          },
+          "excerpt": "and its stock sank 6.3%."
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "us:prov.src.wrap-gainers",
+      "kind": "source-extract",
+      "statement": "The Associated Press session wrap for Friday 2026-09-18 states that Coinbase Global climbed 11.7 percent for the biggest gain among S&P 500 stocks and that Robinhood Markets climbed 9.1 percent.",
+      "method": "Read the named gainer sentence of the retrieved session wrap and transcribed it verbatim.",
+      "evidence": [
+        {
+          "referenceRef": "us:ref.session-wrap-20260918",
+          "role": "primary-anchor",
+          "locator": {
+            "kind": "paragraph",
+            "value": "Stocks that gained ground paragraph of the session wrap"
+          },
+          "excerpt": "Among stocks that gained ground were Coinbase Global, which climbed 11.7% for the biggest gain among S&P 500 stocks, and Robinhood Markets, which climbed 9.1%."
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "us:prov.src.wrap-berkshire",
+      "kind": "source-extract",
+      "statement": "The Associated Press session wrap for Friday 2026-09-18 states that Berkshire Hathaway edged up 0.1 percent after Warren Buffett said he is giving up his role as chairman of the company.",
+      "method": "Read the Berkshire Hathaway sentence of the retrieved session wrap and transcribed the move and its stated cause.",
+      "evidence": [
+        {
+          "referenceRef": "us:ref.session-wrap-20260918",
+          "role": "primary-anchor",
+          "locator": {
+            "kind": "paragraph",
+            "value": "Berkshire Hathaway paragraph of the session wrap"
+          },
+          "excerpt": "Berkshire Hathaway edged up 0.1%"
+        },
+        {
+          "referenceRef": "us:ref.session-wrap-20260918",
+          "role": "primary-anchor",
+          "locator": {
+            "kind": "paragraph",
+            "value": "Chairmanship clause of the Berkshire Hathaway paragraph"
+          },
+          "excerpt": "giving up his role as chairman"
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "us:prov.src.wrap-yield",
+      "kind": "source-extract",
+      "statement": "The Associated Press session wrap for Friday 2026-09-18 states that the yield on the 10-year Treasury climbed to 5 percent from 4.94 percent late Thursday, after topping the 5 percent level early in the week for the first time since 2023.",
+      "method": "Read the bond market paragraph of the retrieved session wrap and transcribed the two stated yield readings and the stated historical comparison.",
+      "evidence": [
+        {
+          "referenceRef": "us:ref.session-wrap-20260918",
+          "role": "primary-anchor",
+          "locator": {
+            "kind": "paragraph",
+            "value": "Bond market pressure paragraph of the session wrap"
+          },
+          "excerpt": "The yield on the 10-year Treasury climbed to 5% from 4.94% late Thursday"
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "us:prov.src.wrap-oil",
+      "kind": "source-extract",
+      "statement": "The Associated Press session wrap for Friday 2026-09-18 states that Brent crude briefly dropped below 102 dollars in overnight trading before erasing much of the loss and settling at 103.87 dollars, down 0.9 percent from the day before.",
+      "method": "Read the crude oil paragraph of the retrieved session wrap and transcribed the stated settlement and its stated change.",
+      "evidence": [
+        {
+          "referenceRef": "us:ref.session-wrap-20260918",
+          "role": "primary-anchor",
+          "locator": {
+            "kind": "paragraph",
+            "value": "Brent crude paragraph of the session wrap"
+          },
+          "excerpt": "It briefly dropped below $102 in overnight trading before erasing much of the loss and settling at $103.87, down 0.9% from the day before."
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "us:prov.src.wrap-weekly",
+      "kind": "source-extract",
+      "statement": "The Associated Press session wrap for Friday 2026-09-18 states that the S&P 500 posted its second straight weekly loss.",
+      "method": "Read the second paragraph of the retrieved session wrap and transcribed the weekly characterisation.",
+      "evidence": [
+        {
+          "referenceRef": "us:ref.session-wrap-20260918",
+          "role": "primary-anchor",
+          "locator": {
+            "kind": "paragraph",
+            "value": "S&P 500 lead paragraph of the session wrap"
+          },
+          "excerpt": "The benchmark index also posted its second straight weekly loss."
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "us:prov.src.wrap-levels",
+      "kind": "source-extract",
+      "statement": "The Associated Press session wrap for Friday 2026-09-18 restates the session totals as the S&P 500 rising 12.74 points to 7,650.50, the Dow dropping 95.40 points to 51,682.64 and the Nasdaq adding 104.25 points to 26,552.55; the first two agree with the close report while the Nasdaq level does not. The presence of full closing levels places this version of the continuously updated wrap after the closing bells.",
+      "method": "Read the summary paragraph of the retrieved session wrap, transcribed all three stated levels, and compared them with the independently anchored close report.",
+      "evidence": [
+        {
+          "referenceRef": "us:ref.session-wrap-20260918",
+          "role": "primary-anchor",
+          "locator": {
+            "kind": "paragraph",
+            "value": "All told summary paragraph of the session wrap"
+          },
+          "excerpt": "The Dow dropped 95.40 points to 51,682.64, and the Nasdaq added 104.25 points to 26,552.55."
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "us:prov.calc.spx-level",
+      "kind": "calculation",
+      "statement": "The S&P 500 closing level for 2026-09-18 carried at reporting precision is 7650.50 index points.",
+      "method": "Identity carrier over the closing level stated in the Associated Press close report, reported at the two decimals the anchor prints.",
+      "evidence": [],
+      "derivedFrom": [
+        "us:prov.src.fri-spx"
+      ],
+      "calculation": {
+        "operationId": "idao-mip.identity/v1",
+        "inputs": [
+          {
+            "name": "current",
+            "provenanceRef": "us:prov.src.fri-spx",
+            "value": {
+              "value": "7650.50",
+              "unit": "ucum:1"
+            }
+          }
+        ],
+        "rounding": {
+          "mode": "half-up",
+          "scale": 2
+        },
+        "result": {
+          "value": "7650.50",
+          "unit": "ucum:1"
+        }
+      }
+    },
+    {
+      "id": "us:prov.calc.dji-level",
+      "kind": "calculation",
+      "statement": "The Dow Jones Industrial Average closing level for 2026-09-18 carried at reporting precision is 51682.64 index points.",
+      "method": "Identity carrier over the closing level stated in the Associated Press close report, reported at the two decimals the anchor prints.",
+      "evidence": [],
+      "derivedFrom": [
+        "us:prov.src.fri-dji"
+      ],
+      "calculation": {
+        "operationId": "idao-mip.identity/v1",
+        "inputs": [
+          {
+            "name": "current",
+            "provenanceRef": "us:prov.src.fri-dji",
+            "value": {
+              "value": "51682.64",
+              "unit": "ucum:1"
+            }
+          }
+        ],
+        "rounding": {
+          "mode": "half-up",
+          "scale": 2
+        },
+        "result": {
+          "value": "51682.64",
+          "unit": "ucum:1"
+        }
+      }
+    },
+    {
+      "id": "us:prov.calc.ndx-level",
+      "kind": "calculation",
+      "statement": "The Nasdaq composite closing level for 2026-09-18 carried at reporting precision is 26522.55 index points.",
+      "method": "Identity carrier over the closing level stated in the Associated Press close report, reported at the two decimals the anchor prints.",
+      "evidence": [],
+      "derivedFrom": [
+        "us:prov.src.fri-ndx"
+      ],
+      "calculation": {
+        "operationId": "idao-mip.identity/v1",
+        "inputs": [
+          {
+            "name": "current",
+            "provenanceRef": "us:prov.src.fri-ndx",
+            "value": {
+              "value": "26522.55",
+              "unit": "ucum:1"
+            }
+          }
+        ],
+        "rounding": {
+          "mode": "half-up",
+          "scale": 2
+        },
+        "result": {
+          "value": "26522.55",
+          "unit": "ucum:1"
+        }
+      }
+    },
+    {
+      "id": "us:prov.calc.rut-level",
+      "kind": "calculation",
+      "statement": "The Russell 2000 closing level for 2026-09-18 carried at reporting precision is 2860.40 index points.",
+      "method": "Identity carrier over the closing level stated in the Associated Press close report, reported at the two decimals the anchor prints.",
+      "evidence": [],
+      "derivedFrom": [
+        "us:prov.src.fri-rut"
+      ],
+      "calculation": {
+        "operationId": "idao-mip.identity/v1",
+        "inputs": [
+          {
+            "name": "current",
+            "provenanceRef": "us:prov.src.fri-rut",
+            "value": {
+              "value": "2860.40",
+              "unit": "ucum:1"
+            }
+          }
+        ],
+        "rounding": {
+          "mode": "half-up",
+          "scale": 2
+        },
+        "result": {
+          "value": "2860.40",
+          "unit": "ucum:1"
+        }
+      }
+    },
+    {
+      "id": "us:prov.calc.spx-change",
+      "kind": "calculation",
+      "statement": "The S&P 500 session change from the 2026-09-17 close of 7637.76 to the 2026-09-18 close of 7650.50 is 0.2 percent at one decimal, which equals the percentage the anchor states.",
+      "method": "Registered percent-change over the two source-bound closing levels, rounded half-up to the single decimal the close report prints.",
+      "evidence": [],
+      "derivedFrom": [
+        "us:prov.src.thu-spx",
+        "us:prov.src.fri-spx"
+      ],
+      "calculation": {
+        "operationId": "idao-mip.percent-change/v1",
+        "inputs": [
+          {
+            "name": "previous",
+            "provenanceRef": "us:prov.src.thu-spx",
+            "value": {
+              "value": "7637.76",
+              "unit": "ucum:1"
+            }
+          },
+          {
+            "name": "current",
+            "provenanceRef": "us:prov.src.fri-spx",
+            "value": {
+              "value": "7650.50",
+              "unit": "ucum:1"
+            }
+          }
+        ],
+        "rounding": {
+          "mode": "half-up",
+          "scale": 1
+        },
+        "result": {
+          "value": "0.2",
+          "unit": "ucum:%"
+        }
+      }
+    },
+    {
+      "id": "us:prov.calc.dji-change",
+      "kind": "calculation",
+      "statement": "The Dow Jones Industrial Average session change from the 2026-09-17 close of 51778.04 to the 2026-09-18 close of 51682.64 is -0.2 percent at one decimal, which equals the 0.2 percent decline the anchor states.",
+      "method": "Registered percent-change over the two source-bound closing levels, rounded half-up to the single decimal the close report prints.",
+      "evidence": [],
+      "derivedFrom": [
+        "us:prov.src.thu-dji",
+        "us:prov.src.fri-dji"
+      ],
+      "calculation": {
+        "operationId": "idao-mip.percent-change/v1",
+        "inputs": [
+          {
+            "name": "previous",
+            "provenanceRef": "us:prov.src.thu-dji",
+            "value": {
+              "value": "51778.04",
+              "unit": "ucum:1"
+            }
+          },
+          {
+            "name": "current",
+            "provenanceRef": "us:prov.src.fri-dji",
+            "value": {
+              "value": "51682.64",
+              "unit": "ucum:1"
+            }
+          }
+        ],
+        "rounding": {
+          "mode": "half-up",
+          "scale": 1
+        },
+        "result": {
+          "value": "-0.2",
+          "unit": "ucum:%"
+        }
+      }
+    },
+    {
+      "id": "us:prov.calc.ndx-change",
+      "kind": "calculation",
+      "statement": "The Nasdaq composite session change from the 2026-09-17 close of 26418.30 to the 2026-09-18 close of 26522.55 is 0.4 percent at one decimal, which equals the percentage the anchor states.",
+      "method": "Registered percent-change over the two source-bound closing levels, rounded half-up to the single decimal the close report prints.",
+      "evidence": [],
+      "derivedFrom": [
+        "us:prov.src.thu-ndx",
+        "us:prov.src.fri-ndx"
+      ],
+      "calculation": {
+        "operationId": "idao-mip.percent-change/v1",
+        "inputs": [
+          {
+            "name": "previous",
+            "provenanceRef": "us:prov.src.thu-ndx",
+            "value": {
+              "value": "26418.30",
+              "unit": "ucum:1"
+            }
+          },
+          {
+            "name": "current",
+            "provenanceRef": "us:prov.src.fri-ndx",
+            "value": {
+              "value": "26522.55",
+              "unit": "ucum:1"
+            }
+          }
+        ],
+        "rounding": {
+          "mode": "half-up",
+          "scale": 1
+        },
+        "result": {
+          "value": "0.4",
+          "unit": "ucum:%"
+        }
+      }
+    },
+    {
+      "id": "us:prov.calc.rut-change",
+      "kind": "calculation",
+      "statement": "The Russell 2000 session change from the 2026-09-17 close of 2874.63 to the 2026-09-18 close of 2860.40 is -0.5 percent at one decimal, which equals the 0.5 percent decline the anchor states.",
+      "method": "Registered percent-change over the two source-bound closing levels, rounded half-up to the single decimal the close report prints.",
+      "evidence": [],
+      "derivedFrom": [
+        "us:prov.src.thu-rut",
+        "us:prov.src.fri-rut"
+      ],
+      "calculation": {
+        "operationId": "idao-mip.percent-change/v1",
+        "inputs": [
+          {
+            "name": "previous",
+            "provenanceRef": "us:prov.src.thu-rut",
+            "value": {
+              "value": "2874.63",
+              "unit": "ucum:1"
+            }
+          },
+          {
+            "name": "current",
+            "provenanceRef": "us:prov.src.fri-rut",
+            "value": {
+              "value": "2860.40",
+              "unit": "ucum:1"
+            }
+          }
+        ],
+        "rounding": {
+          "mode": "half-up",
+          "scale": 1
+        },
+        "result": {
+          "value": "-0.5",
+          "unit": "ucum:%"
+        }
+      }
+    },
+    {
+      "id": "us:prov.inf.session-held",
+      "kind": "inference",
+      "statement": "2026-09-18 was a full US equity trading session rather than a market holiday or an abbreviated no-session day, because the wire published complete closing levels and point changes for all four headline benchmarks for that date.",
+      "method": "Inferred from the existence of a full per-date close report carrying closing levels for every benchmark; a full US market holiday carries no such values.",
+      "evidence": [],
+      "derivedFrom": [
+        "us:prov.src.fri-spx",
+        "us:prov.src.fri-dji",
+        "us:prov.src.fri-ndx",
+        "us:prov.src.fri-rut"
+      ]
+    },
+    {
+      "id": "us:prov.inf.pair-check",
+      "kind": "inference",
+      "statement": "For all four benchmarks the prior close plus the point change stated for 2026-09-18 reproduces the stated closing level exactly: 7637.76 plus 12.74 equals 7650.50; 51778.04 minus 95.40 equals 51682.64; 26418.30 plus 104.25 equals 26522.55; 2874.63 minus 14.23 equals 2860.40.",
+      "method": "Checked each stated point change against the difference of the two source-bound closing levels; all four residuals are zero, which validates both extractions and the anchor.",
+      "evidence": [],
+      "derivedFrom": [
+        "us:prov.src.thu-spx",
+        "us:prov.src.fri-spx",
+        "us:prov.src.thu-dji",
+        "us:prov.src.fri-dji",
+        "us:prov.src.thu-ndx",
+        "us:prov.src.fri-ndx",
+        "us:prov.src.thu-rut",
+        "us:prov.src.fri-rut"
+      ]
+    },
+    {
+      "id": "us:prov.inf.nasdaq-conflict",
+      "kind": "inference",
+      "statement": "The two Associated Press items published for 2026-09-18 state different Nasdaq composite closing levels, 26,522.55 in the close report and 26,552.55 in the session wrap. The close report is the internally consistent figure, because the wrap itself states a point change of 104.25 which added to the prior close of 26,418.30 yields 26,522.55 and not 26,552.55; the wrap level is therefore treated as a transposition and is not carried.",
+      "method": "Compared the Nasdaq level stated in each item, then tested each against the prior close plus the commonly stated point change; only the close report level satisfies the identity.",
+      "evidence": [],
+      "derivedFrom": [
+        "us:prov.src.fri-ndx",
+        "us:prov.src.thu-ndx",
+        "us:prov.src.wrap-levels"
+      ]
+    },
+    {
+      "id": "us:prov.syn.session-character",
+      "kind": "synthesis",
+      "statement": "The session was a narrow, mixed advance rather than a broad one: two of the four headline benchmarks closed higher while the majority of listed stocks fell, the small-cap benchmark was the weakest of the four, and the wire attributes the weakness to rising pressure from a 10-year Treasury yield at the 5 percent level.",
+      "method": "Synthesised the reproduced index changes, the wire breadth statement, the wire lead characterisation and the stated bond-market driver into one reading of the session.",
+      "evidence": [],
+      "derivedFrom": [
+        "us:prov.src.fri-lead",
+        "us:prov.src.wrap-breadth",
+        "us:prov.src.wrap-yield",
+        "us:prov.calc.spx-change",
+        "us:prov.calc.dji-change",
+        "us:prov.calc.ndx-change",
+        "us:prov.calc.rut-change"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "us:clm.session-held",
+      "kind": "factual",
+      "statement": "Friday 2026-09-18 was a full US equity trading session, and the wire published the complete set of closing levels and point changes for the day, stamped 2026-09-18T20:28:00Z.",
+      "provenanceRefs": [
+        "us:prov.inf.session-held",
+        "us:prov.src.fri-stamp"
+      ],
+      "authorConfidence": "high",
+      "temporalScope": {
+        "kind": "interval",
+        "startInclusive": "2026-09-18T13:30:00Z",
+        "endExclusive": "2026-09-18T20:00:00Z"
+      }
+    },
+    {
+      "id": "us:clm.spx-close",
+      "kind": "quantitative",
+      "statement": "The S&P 500 closed at 7,650.50 on 2026-09-18.",
+      "provenanceRefs": [
+        "us:prov.src.fri-spx",
+        "us:prov.calc.spx-level"
+      ],
+      "authorConfidence": "high",
+      "temporalScope": {
+        "kind": "as-of",
+        "asOf": "2026-09-18T20:28:00Z"
+      },
+      "quantity": {
+        "value": "7650.50",
+        "unit": "ucum:1",
+        "basis": "close",
+        "direction": "up"
+      }
+    },
+    {
+      "id": "us:clm.spx-change",
+      "kind": "quantitative",
+      "statement": "The S&P 500 session change on 2026-09-18 was 0.2 percent against the prior close of 7,637.76.",
+      "provenanceRefs": [
+        "us:prov.src.fri-spx",
+        "us:prov.src.thu-spx",
+        "us:prov.calc.spx-change"
+      ],
+      "authorConfidence": "high",
+      "temporalScope": {
+        "kind": "as-of",
+        "asOf": "2026-09-18T20:28:00Z"
+      },
+      "quantity": {
+        "value": "0.2",
+        "unit": "ucum:%",
+        "basis": "calculated",
+        "direction": "up"
+      }
+    },
+    {
+      "id": "us:clm.dji-close",
+      "kind": "quantitative",
+      "statement": "The Dow Jones Industrial Average closed at 51,682.64 on 2026-09-18.",
+      "provenanceRefs": [
+        "us:prov.src.fri-dji",
+        "us:prov.calc.dji-level"
+      ],
+      "authorConfidence": "high",
+      "temporalScope": {
+        "kind": "as-of",
+        "asOf": "2026-09-18T20:28:00Z"
+      },
+      "quantity": {
+        "value": "51682.64",
+        "unit": "ucum:1",
+        "basis": "close",
+        "direction": "down"
+      }
+    },
+    {
+      "id": "us:clm.dji-change",
+      "kind": "quantitative",
+      "statement": "The Dow Jones Industrial Average session change on 2026-09-18 was -0.2 percent against the prior close of 51,778.04.",
+      "provenanceRefs": [
+        "us:prov.src.fri-dji",
+        "us:prov.src.thu-dji",
+        "us:prov.calc.dji-change"
+      ],
+      "authorConfidence": "high",
+      "temporalScope": {
+        "kind": "as-of",
+        "asOf": "2026-09-18T20:28:00Z"
+      },
+      "quantity": {
+        "value": "-0.2",
+        "unit": "ucum:%",
+        "basis": "calculated",
+        "direction": "down"
+      }
+    },
+    {
+      "id": "us:clm.ndx-close",
+      "kind": "quantitative",
+      "statement": "The Nasdaq composite closed at 26,522.55 on 2026-09-18.",
+      "provenanceRefs": [
+        "us:prov.src.fri-ndx",
+        "us:prov.calc.ndx-level"
+      ],
+      "authorConfidence": "high",
+      "temporalScope": {
+        "kind": "as-of",
+        "asOf": "2026-09-18T20:28:00Z"
+      },
+      "quantity": {
+        "value": "26522.55",
+        "unit": "ucum:1",
+        "basis": "close",
+        "direction": "up"
+      }
+    },
+    {
+      "id": "us:clm.ndx-change",
+      "kind": "quantitative",
+      "statement": "The Nasdaq composite session change on 2026-09-18 was 0.4 percent against the prior close of 26,418.30, the strongest of the four benchmarks.",
+      "provenanceRefs": [
+        "us:prov.src.fri-ndx",
+        "us:prov.src.thu-ndx",
+        "us:prov.calc.ndx-change"
+      ],
+      "authorConfidence": "high",
+      "temporalScope": {
+        "kind": "as-of",
+        "asOf": "2026-09-18T20:28:00Z"
+      },
+      "quantity": {
+        "value": "0.4",
+        "unit": "ucum:%",
+        "basis": "calculated",
+        "direction": "up"
+      }
+    },
+    {
+      "id": "us:clm.rut-close",
+      "kind": "quantitative",
+      "statement": "The Russell 2000 index of smaller companies closed at 2,860.40 on 2026-09-18.",
+      "provenanceRefs": [
+        "us:prov.src.fri-rut",
+        "us:prov.calc.rut-level"
+      ],
+      "authorConfidence": "high",
+      "temporalScope": {
+        "kind": "as-of",
+        "asOf": "2026-09-18T20:28:00Z"
+      },
+      "quantity": {
+        "value": "2860.40",
+        "unit": "ucum:1",
+        "basis": "close",
+        "direction": "down"
+      }
+    },
+    {
+      "id": "us:clm.rut-change",
+      "kind": "quantitative",
+      "statement": "The Russell 2000 session change on 2026-09-18 was -0.5 percent against the prior close of 2,874.63, the weakest of the four benchmarks.",
+      "provenanceRefs": [
+        "us:prov.src.fri-rut",
+        "us:prov.src.thu-rut",
+        "us:prov.calc.rut-change"
+      ],
+      "authorConfidence": "high",
+      "temporalScope": {
+        "kind": "as-of",
+        "asOf": "2026-09-18T20:28:00Z"
+      },
+      "quantity": {
+        "value": "-0.5",
+        "unit": "ucum:%",
+        "basis": "calculated",
+        "direction": "down"
+      }
+    },
+    {
+      "id": "us:clm.pair-reconciliation",
+      "kind": "factual",
+      "statement": "For each of the four headline benchmarks the prior session close plus the point change stated for 2026-09-18 reproduces the published closing level exactly, with a zero residual in every case.",
+      "provenanceRefs": [
+        "us:prov.inf.pair-check"
+      ],
+      "authorConfidence": "high",
+      "temporalScope": {
+        "kind": "not-applicable",
+        "rationale": "The arithmetic consistency of two published per-date close reports is a property of those documents and does not vary over time."
+      }
+    },
+    {
+      "id": "us:clm.breadth",
+      "kind": "factual",
+      "statement": "The majority of stocks on Wall Street fell on 2026-09-18 even though two of the four headline benchmarks closed higher, according to the Associated Press session wrap.",
+      "provenanceRefs": [
+        "us:prov.src.wrap-breadth"
+      ],
+      "authorConfidence": "high",
+      "temporalScope": {
+        "kind": "interval",
+        "startInclusive": "2026-09-18T13:30:00Z",
+        "endExclusive": "2026-09-18T20:00:00Z"
+      }
+    },
+    {
+      "id": "us:clm.decliners",
+      "kind": "factual",
+      "statement": "Among the named decliners of the 2026-09-18 session, General Motors fell 5.1 percent, Qualcomm dropped 5.8 percent and Nucor sank 6.3 percent after guiding third-quarter profit below analyst expectations.",
+      "provenanceRefs": [
+        "us:prov.src.wrap-decliners"
+      ],
+      "authorConfidence": "medium",
+      "temporalScope": {
+        "kind": "interval",
+        "startInclusive": "2026-09-18T13:30:00Z",
+        "endExclusive": "2026-09-18T20:00:00Z"
+      }
+    },
+    {
+      "id": "us:clm.gainers",
+      "kind": "factual",
+      "statement": "Coinbase Global climbed 11.7 percent on 2026-09-18 for the biggest gain among S&P 500 stocks, and Robinhood Markets climbed 9.1 percent.",
+      "provenanceRefs": [
+        "us:prov.src.wrap-gainers"
+      ],
+      "authorConfidence": "high",
+      "temporalScope": {
+        "kind": "interval",
+        "startInclusive": "2026-09-18T13:30:00Z",
+        "endExclusive": "2026-09-18T20:00:00Z"
+      }
+    },
+    {
+      "id": "us:clm.berkshire",
+      "kind": "factual",
+      "statement": "Berkshire Hathaway edged up 0.1 percent on 2026-09-18, the day Warren Buffett said he is giving up his role as chairman of the company.",
+      "provenanceRefs": [
+        "us:prov.src.wrap-berkshire"
+      ],
+      "authorConfidence": "medium",
+      "temporalScope": {
+        "kind": "interval",
+        "startInclusive": "2026-09-18T13:30:00Z",
+        "endExclusive": "2026-09-18T20:00:00Z"
+      }
+    },
+    {
+      "id": "us:clm.yield",
+      "kind": "factual",
+      "statement": "The yield on the 10-year Treasury climbed to 5 percent from 4.94 percent late on Thursday 2026-09-17, after topping the 5 percent level earlier in the week for the first time since 2023.",
+      "provenanceRefs": [
+        "us:prov.src.wrap-yield"
+      ],
+      "authorConfidence": "medium",
+      "temporalScope": {
+        "kind": "interval",
+        "startInclusive": "2026-09-17T20:00:00Z",
+        "endExclusive": "2026-09-18T20:00:00Z"
+      }
+    },
+    {
+      "id": "us:clm.oil",
+      "kind": "factual",
+      "statement": "Brent crude briefly dropped below 102 dollars a barrel in overnight trading before erasing much of the loss and settling at 103.87 dollars, down 0.9 percent from the day before.",
+      "provenanceRefs": [
+        "us:prov.src.wrap-oil"
+      ],
+      "authorConfidence": "medium",
+      "temporalScope": {
+        "kind": "interval",
+        "startInclusive": "2026-09-17T20:00:00Z",
+        "endExclusive": "2026-09-18T20:00:00Z"
+      }
+    },
+    {
+      "id": "us:clm.weekly",
+      "kind": "factual",
+      "statement": "Over the trading week ending 2026-09-18 the S&P 500 lost 6.48 points, or 0.1 percent, its second straight weekly loss.",
+      "provenanceRefs": [
+        "us:prov.src.fri-weekly",
+        "us:prov.src.wrap-weekly"
+      ],
+      "authorConfidence": "high",
+      "temporalScope": {
+        "kind": "interval",
+        "startInclusive": "2026-09-14T00:00:00Z",
+        "endExclusive": "2026-09-19T00:00:00Z"
+      }
+    },
+    {
+      "id": "us:clm.nasdaq-conflict",
+      "kind": "factual",
+      "statement": "The Associated Press close report and the Associated Press session wrap for 2026-09-18 state different Nasdaq composite closing levels, 26,522.55 and 26,552.55; only the close report figure reconciles with the prior close plus the point change both items state, so the close report is anchored and the wrap level is not carried.",
+      "provenanceRefs": [
+        "us:prov.inf.nasdaq-conflict"
+      ],
+      "authorConfidence": "high",
+      "temporalScope": {
+        "kind": "as-of",
+        "asOf": "2026-09-18T22:20:00Z"
+      }
+    },
+    {
+      "id": "us:clm.session-character",
+      "kind": "interpretive",
+      "statement": "The 2026-09-18 session was a narrow mixed advance rather than a broad one: capitalisation-weighted large-cap benchmarks closed higher over a declining majority of listings, the small-cap benchmark was the weakest of the four, and the wire attributes the underlying weakness to rising pressure from a 10-year Treasury yield at the 5 percent level.",
+      "provenanceRefs": [
+        "us:prov.syn.session-character"
+      ],
+      "authorConfidence": "medium",
+      "temporalScope": {
+        "kind": "interval",
+        "startInclusive": "2026-09-18T13:30:00Z",
+        "endExclusive": "2026-09-18T20:00:00Z"
+      }
+    }
+  ],
+  "report": {
+    "title": "US segment - 2026-09-18",
+    "language": "en",
+    "markdown": "# US equities, Friday 18 September 2026\n\n## Session outcome\n\nUS stocks traded a full Friday session on 18 September 2026, and the wire published a complete set of closing levels and point changes for the day {{claim:us:clm.session-held}}. The tape finished mixed. The S&P 500 settled at a level of 7,650.50 on the Associated Press close report {{claim:us:clm.spx-close}}. Measured against the prior close that is a session change of 0.2 percent for the benchmark index {{claim:us:clm.spx-change}}. The Dow Jones Industrial Average ended the day at 51,682.64 index points {{claim:us:clm.dji-close}}. Its session change against the prior close is -0.2 percent on the same basis {{claim:us:clm.dji-change}}.\n\nThe Nasdaq composite closed at 26,522.55 on the same report {{claim:us:clm.ndx-close}}. Its change against Thursday is 0.4 percent, the strongest move of the four benchmarks {{claim:us:clm.ndx-change}}. The Russell 2000 index of smaller companies was the weakest, closing at 2,860.40 index points {{claim:us:clm.rut-close}}. Its session change is -0.5 percent against its own previous close {{claim:us:clm.rut-change}}.\n\nThe two per-date close reports reconcile arithmetically: for every one of the four benchmarks, Thursday's published close plus the point change stated for Friday reproduces Friday's published close with a zero residual {{claim:us:clm.pair-reconciliation}}.\n\n## Breadth and movers\n\nIndex direction overstated the health of the tape. The Associated Press reported that the majority of stocks on Wall Street fell, even as two of the four headline benchmarks closed higher {{claim:us:clm.breadth}}. That divergence, with large-cap benchmarks rising over a declining majority of listings and the small-cap index the weakest of the four, is the defining feature of the session {{claim:us:clm.session-character}}.\n\nAmong the named decliners, General Motors fell 5.1 percent, Qualcomm dropped 5.8 percent, and the steel maker Nucor sank 6.3 percent after guiding third-quarter profit below analyst expectations {{claim:us:clm.decliners}}. On the other side, Coinbase Global climbed 11.7 percent for the biggest gain among S&P 500 constituents, and Robinhood Markets rose 9.1 percent in the same session {{claim:us:clm.gainers}}. Berkshire Hathaway edged up 0.1 percent on the day Warren Buffett said he is giving up the chairmanship of the company {{claim:us:clm.berkshire}}.\n\n## Drivers\n\nThe pressure came from the bond market. The wire reported the yield on the 10-year Treasury climbing to 5 percent from 4.94 percent late on Thursday, after it topped that level earlier in the week for the first time since 2023 {{claim:us:clm.yield}}. Crude was the second swing factor, with Brent briefly below 102 dollars a barrel overnight before settling at 103.87 dollars, down 0.9 percent from the previous day {{claim:us:clm.oil}}.\n\n## The week in context\n\nFriday closed an up-and-down week. Over the week the S&P 500 lost 6.48 points, or 0.1 percent, its second consecutive weekly decline {{claim:us:clm.weekly}}.\n\n## Evidence notes\n\n- The two Associated Press items for the reporting day disagree on the Nasdaq composite closing level, and the close report is the anchored figure because it alone reconciles with the prior close plus the point change both items state {{claim:us:clm.nasdaq-conflict}}.\n- No per-date sector performance or advance-decline counts were obtained from an admissible source, so breadth is carried only as the wire's qualitative statement.\n- The session wrap rendering cited carries no time-zone-qualified publication stamp, so its prose is scoped over the cash session rather than at an instant; its post-close vintage is established by its own closing-level summary paragraph.\n"
+  },
+  "gaps": [
+    {
+      "id": "us:gap.nasdaq-level-conflict",
+      "reason": "conflicting-evidence",
+      "description": "The Associated Press close report for 2026-09-18 states a Nasdaq composite close of 26,522.55 while the Associated Press session wrap for the same day states 26,552.55. Both readings were confirmed on the retrieved pages. They do not reconcile as one value at different precision. The close report is anchored because the prior close of 26,418.30 plus the point change of 104.25 that both items state reproduces 26,522.55; the wrap level is not carried.",
+      "section": "Session outcome",
+      "referenceRefs": [
+        "us:ref.close-report-20260918",
+        "us:ref.close-report-20260918-yahoo",
+        "us:ref.session-wrap-20260918"
+      ],
+      "provenanceRefs": [
+        "us:prov.inf.nasdaq-conflict",
+        "us:prov.src.wrap-levels"
+      ]
+    },
+    {
+      "id": "us:gap.sector-and-breadth-detail",
+      "reason": "missing-source",
+      "description": "No per-date sector performance table and no advance-decline counts for the 2026-09-18 session were obtained from an admissible per-date source. Breadth is therefore carried only as the wire's qualitative statement that the majority of stocks fell, and no numeric breadth value is asserted.",
+      "section": "Breadth and movers",
+      "referenceRefs": [
+        "us:ref.session-wrap-20260918"
+      ],
+      "provenanceRefs": [
+        "us:prov.src.wrap-breadth"
+      ]
+    },
+    {
+      "id": "us:gap.wrap-publication-instant",
+      "reason": "unavailable-value",
+      "description": "The syndicated rendering of the session wrap that returned a readable body carries no time-zone-qualified publication stamp, so no publication instant is asserted for it. Its post-close vintage is established instead by its own summary paragraph, which states full closing levels for the session, and every claim drawn from its prose is scoped as an interval over the cash session rather than at an instant.",
+      "section": "Evidence notes",
+      "referenceRefs": [
+        "us:ref.session-wrap-20260918",
+        "us:ref.session-wrap-20260918-blade"
+      ],
+      "provenanceRefs": [
+        "us:prov.src.wrap-levels"
+      ]
+    }
+  ]
+}

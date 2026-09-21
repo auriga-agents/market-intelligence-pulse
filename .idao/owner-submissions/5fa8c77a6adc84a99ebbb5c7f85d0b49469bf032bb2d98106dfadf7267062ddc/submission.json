@@ -1,0 +1,1130 @@
+{
+"reportingWindow": {
+"startInclusive": "2026-09-21T00:00:00Z",
+"endExclusive": "2026-09-22T00:00:00Z",
+"asOf": "2026-09-21T22:16:00Z"
+},
+"references": [
+{
+"id": "us:ref.ap-close-20260921-wtop",
+"type": "article-newspaper",
+"title": "How major US stock indexes fared Monday 9/21/2026",
+"author": [
+{
+"literal": "The Associated Press"
+}
+],
+"container-title": "WTOP News",
+"issued": {
+"date-parts": [
+[
+2026,
+9,
+21
+]
+]
+},
+"accessed": {
+"date-parts": [
+[
+2026,
+9,
+21
+]
+]
+},
+"URL": "https://wtop.com/national/2026/09/how-major-us-stock-indexes-fared-monday-9-21-2026/"
+},
+{
+"id": "us:ref.ap-close-20260921-yahoo",
+"type": "article-newspaper",
+"title": "How major US stock indexes fared Monday 9/21/2026",
+"author": [
+{
+"literal": "The Associated Press"
+}
+],
+"container-title": "Yahoo Finance",
+"issued": {
+"date-parts": [
+[
+2026,
+9,
+21
+]
+]
+},
+"accessed": {
+"date-parts": [
+[
+2026,
+9,
+21
+]
+]
+},
+"URL": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-203454849.html"
+},
+{
+"id": "us:ref.ap-close-20260918-motherlode",
+"type": "article-newspaper",
+"title": "How major US stock indexes fared Friday 9/18/2026",
+"author": [
+{
+"literal": "The Associated Press"
+}
+],
+"container-title": "myMotherLode.com",
+"issued": {
+"date-parts": [
+[
+2026,
+9,
+18
+]
+]
+},
+"accessed": {
+"date-parts": [
+[
+2026,
+9,
+21
+]
+]
+},
+"URL": "https://mymotherlode.com/news/national/11150943/how-major-us-stock-indexes-fared-friday-9-18-2026.html"
+},
+{
+"id": "us:ref.cnbc-20260921",
+"type": "webpage",
+"title": "Nasdaq jumps 2% to close at a record, buoyed by surge in AI stocks, as well as cooling oil and yields",
+"author": [
+{
+"literal": "CNBC"
+}
+],
+"container-title": "CNBC",
+"issued": {
+"date-parts": [
+[
+2026,
+9,
+21
+]
+]
+},
+"accessed": {
+"date-parts": [
+[
+2026,
+9,
+21
+]
+]
+},
+"URL": "https://www.cnbc.com/2026/09/20/stock-market-today-live-updates.html"
+}
+],
+"provenances": [
+{
+"id": "us:prov.ext.spx.close",
+"kind": "source-extract",
+"statement": "The Associated Press daily close report for Monday 2026-09-21 states that the S&P 500 rose 114.20 points, or 1.5%, to a closing level of 7764.70.",
+"method": "Read the index line verbatim from the syndicated Associated Press close report and recorded the point change, the stated percentage and the closing level as printed.",
+"evidence": [
+{
+"referenceRef": "us:ref.ap-close-20260921-wtop",
+"role": "primary-anchor",
+"locator": {
+"kind": "section",
+"value": "On Monday"
+},
+"excerpt": "The S&P 500 rose 114.20 points, or 1.5%, to 7,764.70."
+}
+],
+"derivedFrom": []
+},
+{
+"id": "us:prov.ext.spx.prev",
+"kind": "source-extract",
+"statement": "The Associated Press daily close report for the prior session, Friday 2026-09-18, states a S&P 500 closing level of 7650.50.",
+"method": "Read the index line verbatim from the prior session's Associated Press close report to obtain the source-bound previous closing level used as the percent-change base.",
+"evidence": [
+{
+"referenceRef": "us:ref.ap-close-20260918-motherlode",
+"role": "primary-anchor",
+"locator": {
+"kind": "section",
+"value": "On Friday"
+},
+"excerpt": "The S&P 500 rose 12.74 points, or 0.2%, to 7,650.50."
+}
+],
+"derivedFrom": []
+},
+{
+"id": "us:prov.ext.dji.close",
+"kind": "source-extract",
+"statement": "The Associated Press daily close report for Monday 2026-09-21 states that the Dow Jones Industrial Average rose 366.19 points, or 0.7%, to a closing level of 52048.83.",
+"method": "Read the index line verbatim from the syndicated Associated Press close report and recorded the point change, the stated percentage and the closing level as printed.",
+"evidence": [
+{
+"referenceRef": "us:ref.ap-close-20260921-wtop",
+"role": "primary-anchor",
+"locator": {
+"kind": "section",
+"value": "On Monday"
+},
+"excerpt": "The Dow Jones Industrial Average rose 366.19 points, or 0.7%, to 52,048.83."
+}
+],
+"derivedFrom": []
+},
+{
+"id": "us:prov.ext.dji.prev",
+"kind": "source-extract",
+"statement": "The Associated Press daily close report for the prior session, Friday 2026-09-18, states a Dow Jones Industrial Average closing level of 51682.64.",
+"method": "Read the index line verbatim from the prior session's Associated Press close report to obtain the source-bound previous closing level used as the percent-change base.",
+"evidence": [
+{
+"referenceRef": "us:ref.ap-close-20260918-motherlode",
+"role": "primary-anchor",
+"locator": {
+"kind": "section",
+"value": "On Friday"
+},
+"excerpt": "The Dow Jones Industrial Average fell 95.40 points, or 0.2%, to 51,682.64."
+}
+],
+"derivedFrom": []
+},
+{
+"id": "us:prov.ext.ixic.close",
+"kind": "source-extract",
+"statement": "The Associated Press daily close report for Monday 2026-09-21 states that the Nasdaq composite rose 599.55 points, or 2.3%, to a closing level of 27122.09.",
+"method": "Read the index line verbatim from the syndicated Associated Press close report and recorded the point change, the stated percentage and the closing level as printed.",
+"evidence": [
+{
+"referenceRef": "us:ref.ap-close-20260921-wtop",
+"role": "primary-anchor",
+"locator": {
+"kind": "section",
+"value": "On Monday"
+},
+"excerpt": "The Nasdaq composite rose 599.55 points, or 2.3%, to 27,122.09."
+}
+],
+"derivedFrom": []
+},
+{
+"id": "us:prov.ext.ixic.prev",
+"kind": "source-extract",
+"statement": "The Associated Press daily close report for the prior session, Friday 2026-09-18, states a Nasdaq composite closing level of 26522.55.",
+"method": "Read the index line verbatim from the prior session's Associated Press close report to obtain the source-bound previous closing level used as the percent-change base.",
+"evidence": [
+{
+"referenceRef": "us:ref.ap-close-20260918-motherlode",
+"role": "primary-anchor",
+"locator": {
+"kind": "section",
+"value": "On Friday"
+},
+"excerpt": "The Nasdaq composite rose 104.25 points, or 0.4%, to 26,522.55."
+}
+],
+"derivedFrom": []
+},
+{
+"id": "us:prov.ext.rut.close",
+"kind": "source-extract",
+"statement": "The Associated Press daily close report for Monday 2026-09-21 states that the Russell 2000 rose 14.96 points, or 0.5%, to a closing level of 2875.36.",
+"method": "Read the index line verbatim from the syndicated Associated Press close report and recorded the point change, the stated percentage and the closing level as printed.",
+"evidence": [
+{
+"referenceRef": "us:ref.ap-close-20260921-wtop",
+"role": "primary-anchor",
+"locator": {
+"kind": "section",
+"value": "On Monday"
+},
+"excerpt": "The Russell 2000 index of smaller companies rose 14.96 points, or 0.5%, to 2,875.36."
+}
+],
+"derivedFrom": []
+},
+{
+"id": "us:prov.ext.rut.prev",
+"kind": "source-extract",
+"statement": "The Associated Press daily close report for the prior session, Friday 2026-09-18, states a Russell 2000 closing level of 2860.40.",
+"method": "Read the index line verbatim from the prior session's Associated Press close report to obtain the source-bound previous closing level used as the percent-change base.",
+"evidence": [
+{
+"referenceRef": "us:ref.ap-close-20260918-motherlode",
+"role": "primary-anchor",
+"locator": {
+"kind": "section",
+"value": "On Friday"
+},
+"excerpt": "The Russell 2000 index of smaller companies fell 14.23 points, or 0.5%, to 2,860.40."
+}
+],
+"derivedFrom": []
+},
+{
+"id": "us:prov.ext.report-instant",
+"kind": "source-extract",
+"statement": "The Yahoo Finance syndication of the same Associated Press close report carries the wire item's own publication stamp, Mon, September 21, 2026 at 4:34 PM EDT, and its embedded structured data states datePublished 2026-09-21T20:34:54Z; the closing levels were therefore stated at 2026-09-21T20:34:54Z, after the 20:00:00Z regular-session close.",
+"method": "Fetched the Yahoo Finance rendering of the close report and read its byline publication stamp and the matching machine-readable publication instant. The stamp is rendered by the publisher's own page furniture rather than in the article body, so this edge is submitted as a typed timestamp locator without an excerpt and the reading is carried here.",
+"evidence": [
+{
+"referenceRef": "us:ref.ap-close-20260921-yahoo",
+"role": "corroboration",
+"locator": {
+"kind": "timestamp",
+"value": "2026-09-21T20:34:54Z"
+}
+}
+],
+"derivedFrom": []
+},
+{
+"id": "us:prov.ext.ap-lead",
+"kind": "source-extract",
+"statement": "The Associated Press close report's narrative lead states that Wall Street climbed to the edge of its all-time high, that the S&P 500 pulled within 0.4% of its record, that chip stocks led the way, and that the advance followed a drop for Brent oil back toward $100 per barrel while the 10-year Treasury yield fell to 4.95%.",
+"method": "Read the report's opening three paragraphs and recorded the drivers and the record-proximity statement.",
+"evidence": [
+{
+"referenceRef": "us:ref.ap-close-20260921-wtop",
+"role": "primary-anchor",
+"locator": {
+"kind": "paragraph",
+"value": "lead"
+},
+"excerpt": "Wall Street climbed to the edge of its all-time high, and stocks rallied worldwide after oil prices and yields in the bond market surrendered their market-rattling gains from last week."
+},
+{
+"referenceRef": "us:ref.ap-close-20260921-wtop",
+"role": "primary-anchor",
+"locator": {
+"kind": "paragraph",
+"value": "index summary"
+},
+"excerpt": "pulled within 0.4% of its record"
+},
+{
+"referenceRef": "us:ref.ap-close-20260921-wtop",
+"role": "primary-anchor",
+"locator": {
+"kind": "paragraph",
+"value": "index summary"
+},
+"excerpt": "as chip stocks led the way"
+},
+{
+"referenceRef": "us:ref.ap-close-20260921-wtop",
+"role": "primary-anchor",
+"locator": {
+"kind": "paragraph",
+"value": "drivers"
+},
+"excerpt": "Stocks benefited from a drop for Brent oil back toward $100 per barrel, while the 10-year Treasury yield fell to 4.95%."
+}
+],
+"derivedFrom": []
+},
+{
+"id": "us:prov.ext.ytd",
+"kind": "source-extract",
+"statement": "The Associated Press close report's For the year block states year-to-date gains of 919.20 points or 13.4% for the S&P 500, 3,985.54 points or 8.2% for the Dow, 3,880.10 points or 16.7% for the Nasdaq, and 393.45 points or 15.9% for the Russell 2000.",
+"method": "Read the four year-to-date lines verbatim from the close report's closing block.",
+"evidence": [
+{
+"referenceRef": "us:ref.ap-close-20260921-wtop",
+"role": "primary-anchor",
+"locator": {
+"kind": "section",
+"value": "For the year"
+},
+"excerpt": "The S&P 500 is up 919.20 points, or 13.4%."
+},
+{
+"referenceRef": "us:ref.ap-close-20260921-wtop",
+"role": "primary-anchor",
+"locator": {
+"kind": "section",
+"value": "For the year"
+},
+"excerpt": "The Nasdaq is up 3,880.10 points, or 16.7%."
+},
+{
+"referenceRef": "us:ref.ap-close-20260921-wtop",
+"role": "primary-anchor",
+"locator": {
+"kind": "section",
+"value": "For the year"
+},
+"excerpt": "The Russell 2000 is up 393.45 points, or 15.9%."
+}
+],
+"derivedFrom": []
+},
+{
+"id": "us:prov.ext.cnbc-record",
+"kind": "source-extract",
+"statement": "CNBC's Monday session wrap states that the Nasdaq Composite gained 2.26% for a record close of 27,122.09, its first record close since June, and reports the same S&P 500 and Dow closing levels as the wire close report. The artifact was retrieved at 2026-09-21T22:08:26Z and states a last modification of 2026-09-21T20:26:04Z, after the regular-session close.",
+"method": "Fetched the dated CNBC session page and read the opening summary paragraph; the record framing is a settled post-close statement rather than an intraday line.",
+"evidence": [
+{
+"referenceRef": "us:ref.cnbc-20260921",
+"role": "corroboration",
+"locator": {
+"kind": "paragraph",
+"value": "session summary"
+},
+"excerpt": "The S&P 500 climbed 1.49% to end at 7,764.70, while the Nasdaq Composite gained 2.26% for a record close of 27,122.09"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "us:prov.ext.cnbc-movers",
+"kind": "source-extract",
+"statement": "CNBC's Monday session wrap attributes the advance to artificial-intelligence-related stocks and names Intel up 12%, Advanced Micro Devices up about 10% and reaching $1 trillion in market capitalisation, and Qualcomm up more than 9%.",
+"method": "Read the wrap's movers paragraph and recorded the named single-stock moves as printed.",
+"evidence": [
+{
+"referenceRef": "us:ref.cnbc-20260921",
+"role": "context",
+"locator": {
+"kind": "paragraph",
+"value": "movers"
+},
+"excerpt": "Shares of Intel popped 12%, while Advanced Micro Devices added about 10% and hit $1 trillion in market cap."
+},
+{
+"referenceRef": "us:ref.cnbc-20260921",
+"role": "context",
+"locator": {
+"kind": "paragraph",
+"value": "movers"
+},
+"excerpt": "Others such as Qualcomm increased more than 9% as well."
+}
+],
+"derivedFrom": []
+},
+{
+"id": "us:prov.ext.cnbc-yield",
+"kind": "source-extract",
+"statement": "CNBC's Monday session wrap states that the 10-year Treasury note yield shed more than 4 basis points to 4.951% and the 30-year Treasury bond yield fell to 5.284%.",
+"method": "Read the wrap's rates paragraph and recorded both stated yields as printed.",
+"evidence": [
+{
+"referenceRef": "us:ref.cnbc-20260921",
+"role": "context",
+"locator": {
+"kind": "paragraph",
+"value": "rates"
+},
+"excerpt": "The 10-year Treasury note yield shed more than 4 basis points to 4.951%, as did the yield on the 30-year Treasury bond to 5.284%."
+}
+],
+"derivedFrom": []
+},
+{
+"id": "us:prov.calc.spx.level",
+"kind": "calculation",
+"statement": "The S&P 500 closing level for 2026-09-21 is carried at reporting precision as 7764.70.",
+"method": "Identity carrier over the closing level read from the Associated Press close report, reported at the two decimals the anchor prints.",
+"evidence": [],
+"derivedFrom": [
+"us:prov.ext.spx.close"
+],
+"calculation": {
+"operationId": "idao-mip.identity/v1",
+"inputs": [
+{
+"name": "current",
+"provenanceRef": "us:prov.ext.spx.close",
+"value": {
+"value": "7764.70",
+"unit": "ucum:1"
+}
+}
+],
+"rounding": {
+"mode": "half-up",
+"scale": 2
+},
+"result": {
+"value": "7764.70",
+"unit": "ucum:1"
+}
+}
+},
+{
+"id": "us:prov.calc.spx.pct",
+"kind": "calculation",
+"statement": "The S&P 500 day-over-day change from the 2026-09-18 close of 7650.50 to the 2026-09-21 close of 7764.70 is 1.5 percent at the one decimal the anchor prints, reproducing the wire's own stated 1.5%.",
+"method": "Registered percent-change over the two source-bound closing levels, at the anchor's own one-decimal reporting precision with half-up rounding; the reproduction equals the percentage the close report states.",
+"evidence": [],
+"derivedFrom": [
+"us:prov.ext.spx.prev",
+"us:prov.ext.spx.close"
+],
+"calculation": {
+"operationId": "idao-mip.percent-change/v1",
+"inputs": [
+{
+"name": "previous",
+"provenanceRef": "us:prov.ext.spx.prev",
+"value": {
+"value": "7650.50",
+"unit": "ucum:1"
+}
+},
+{
+"name": "current",
+"provenanceRef": "us:prov.ext.spx.close",
+"value": {
+"value": "7764.70",
+"unit": "ucum:1"
+}
+}
+],
+"rounding": {
+"mode": "half-up",
+"scale": 1
+},
+"result": {
+"value": "1.5",
+"unit": "ucum:%"
+}
+}
+},
+{
+"id": "us:prov.calc.dji.level",
+"kind": "calculation",
+"statement": "The Dow Jones Industrial Average closing level for 2026-09-21 is carried at reporting precision as 52048.83.",
+"method": "Identity carrier over the closing level read from the Associated Press close report, reported at the two decimals the anchor prints.",
+"evidence": [],
+"derivedFrom": [
+"us:prov.ext.dji.close"
+],
+"calculation": {
+"operationId": "idao-mip.identity/v1",
+"inputs": [
+{
+"name": "current",
+"provenanceRef": "us:prov.ext.dji.close",
+"value": {
+"value": "52048.83",
+"unit": "ucum:1"
+}
+}
+],
+"rounding": {
+"mode": "half-up",
+"scale": 2
+},
+"result": {
+"value": "52048.83",
+"unit": "ucum:1"
+}
+}
+},
+{
+"id": "us:prov.calc.dji.pct",
+"kind": "calculation",
+"statement": "The Dow Jones Industrial Average day-over-day change from the 2026-09-18 close of 51682.64 to the 2026-09-21 close of 52048.83 is 0.7 percent at the one decimal the anchor prints, reproducing the wire's own stated 0.7%.",
+"method": "Registered percent-change over the two source-bound closing levels, at the anchor's own one-decimal reporting precision with half-up rounding; the reproduction equals the percentage the close report states.",
+"evidence": [],
+"derivedFrom": [
+"us:prov.ext.dji.prev",
+"us:prov.ext.dji.close"
+],
+"calculation": {
+"operationId": "idao-mip.percent-change/v1",
+"inputs": [
+{
+"name": "previous",
+"provenanceRef": "us:prov.ext.dji.prev",
+"value": {
+"value": "51682.64",
+"unit": "ucum:1"
+}
+},
+{
+"name": "current",
+"provenanceRef": "us:prov.ext.dji.close",
+"value": {
+"value": "52048.83",
+"unit": "ucum:1"
+}
+}
+],
+"rounding": {
+"mode": "half-up",
+"scale": 1
+},
+"result": {
+"value": "0.7",
+"unit": "ucum:%"
+}
+}
+},
+{
+"id": "us:prov.calc.ixic.level",
+"kind": "calculation",
+"statement": "The Nasdaq composite closing level for 2026-09-21 is carried at reporting precision as 27122.09.",
+"method": "Identity carrier over the closing level read from the Associated Press close report, reported at the two decimals the anchor prints.",
+"evidence": [],
+"derivedFrom": [
+"us:prov.ext.ixic.close"
+],
+"calculation": {
+"operationId": "idao-mip.identity/v1",
+"inputs": [
+{
+"name": "current",
+"provenanceRef": "us:prov.ext.ixic.close",
+"value": {
+"value": "27122.09",
+"unit": "ucum:1"
+}
+}
+],
+"rounding": {
+"mode": "half-up",
+"scale": 2
+},
+"result": {
+"value": "27122.09",
+"unit": "ucum:1"
+}
+}
+},
+{
+"id": "us:prov.calc.ixic.pct",
+"kind": "calculation",
+"statement": "The Nasdaq composite day-over-day change from the 2026-09-18 close of 26522.55 to the 2026-09-21 close of 27122.09 is 2.3 percent at the one decimal the anchor prints, reproducing the wire's own stated 2.3%.",
+"method": "Registered percent-change over the two source-bound closing levels, at the anchor's own one-decimal reporting precision with half-up rounding; the reproduction equals the percentage the close report states.",
+"evidence": [],
+"derivedFrom": [
+"us:prov.ext.ixic.prev",
+"us:prov.ext.ixic.close"
+],
+"calculation": {
+"operationId": "idao-mip.percent-change/v1",
+"inputs": [
+{
+"name": "previous",
+"provenanceRef": "us:prov.ext.ixic.prev",
+"value": {
+"value": "26522.55",
+"unit": "ucum:1"
+}
+},
+{
+"name": "current",
+"provenanceRef": "us:prov.ext.ixic.close",
+"value": {
+"value": "27122.09",
+"unit": "ucum:1"
+}
+}
+],
+"rounding": {
+"mode": "half-up",
+"scale": 1
+},
+"result": {
+"value": "2.3",
+"unit": "ucum:%"
+}
+}
+},
+{
+"id": "us:prov.calc.rut.level",
+"kind": "calculation",
+"statement": "The Russell 2000 closing level for 2026-09-21 is carried at reporting precision as 2875.36.",
+"method": "Identity carrier over the closing level read from the Associated Press close report, reported at the two decimals the anchor prints.",
+"evidence": [],
+"derivedFrom": [
+"us:prov.ext.rut.close"
+],
+"calculation": {
+"operationId": "idao-mip.identity/v1",
+"inputs": [
+{
+"name": "current",
+"provenanceRef": "us:prov.ext.rut.close",
+"value": {
+"value": "2875.36",
+"unit": "ucum:1"
+}
+}
+],
+"rounding": {
+"mode": "half-up",
+"scale": 2
+},
+"result": {
+"value": "2875.36",
+"unit": "ucum:1"
+}
+}
+},
+{
+"id": "us:prov.calc.rut.pct",
+"kind": "calculation",
+"statement": "The Russell 2000 day-over-day change from the 2026-09-18 close of 2860.40 to the 2026-09-21 close of 2875.36 is 0.5 percent at the one decimal the anchor prints, reproducing the wire's own stated 0.5%.",
+"method": "Registered percent-change over the two source-bound closing levels, at the anchor's own one-decimal reporting precision with half-up rounding; the reproduction equals the percentage the close report states.",
+"evidence": [],
+"derivedFrom": [
+"us:prov.ext.rut.prev",
+"us:prov.ext.rut.close"
+],
+"calculation": {
+"operationId": "idao-mip.percent-change/v1",
+"inputs": [
+{
+"name": "previous",
+"provenanceRef": "us:prov.ext.rut.prev",
+"value": {
+"value": "2860.40",
+"unit": "ucum:1"
+}
+},
+{
+"name": "current",
+"provenanceRef": "us:prov.ext.rut.close",
+"value": {
+"value": "2875.36",
+"unit": "ucum:1"
+}
+}
+],
+"rounding": {
+"mode": "half-up",
+"scale": 1
+},
+"result": {
+"value": "0.5",
+"unit": "ucum:%"
+}
+}
+},
+{
+"id": "us:prov.inf.pair-arithmetic",
+"kind": "inference",
+"statement": "Reconciling each index against the prior session's close report closes exactly for the S&P 500 (7650.50 + 114.20 = 7764.70), the Dow (51682.64 + 366.19 = 52048.83) and the Russell 2000 (2860.40 + 14.96 = 2875.36). The Nasdaq composite leaves a residual of 0.01 index points: 26522.55 + 599.55 = 27122.10 against a published close of 27122.09. That residual is one unit in the last published decimal and is the wire computing its point change on unrounded index levels, so both published levels are carried exactly as printed and the percent-change is taken from the two closing levels rather than from the point change.",
+"method": "Added each prior close to the stated point change in the build script and compared the result against the stated closing level, then classified the single non-zero residual by its size against the anchor's published precision.",
+"evidence": [],
+"derivedFrom": [
+"us:prov.ext.spx.close",
+"us:prov.ext.dji.close",
+"us:prov.ext.ixic.close",
+"us:prov.ext.rut.close",
+"us:prov.ext.spx.prev",
+"us:prov.ext.dji.prev",
+"us:prov.ext.ixic.prev",
+"us:prov.ext.rut.prev"
+]
+},
+{
+"id": "us:prov.inf.session-held",
+"kind": "inference",
+"statement": "A full regular trading session was held on Monday 2026-09-21: the wire close report publishes complete closing levels, point changes and percentage changes for all four benchmarks, which a full US market holiday could not carry, so the reporting day is a trading day rather than a no-session day.",
+"method": "Derived from the four per-index close extracts. A published set of full closing levels for the reporting day excludes the holiday branch without a separate exchange-calendar fetch.",
+"evidence": [],
+"derivedFrom": [
+"us:prov.ext.spx.close",
+"us:prov.ext.dji.close",
+"us:prov.ext.ixic.close",
+"us:prov.ext.rut.close"
+]
+},
+{
+"id": "us:prov.syn.session-character",
+"kind": "synthesis",
+"statement": "The session was a risk-on reversal led by semiconductors rather than a broad advance: all four benchmarks rose, but the reproduced moves spread from 0.5 percent on the small-cap Russell 2000 to 2.3 percent on the Nasdaq composite, and the named single-stock leaders are all chip or artificial-intelligence names. The wire attributes the move to oil and bond yields surrendering the previous week's gains rather than to new domestic data.",
+"method": "Synthesised from the reproduced percent-change results, the wire's own narrative lead and the session wrap's movers paragraph; the dispersion statement is read off the four reproduced figures.",
+"evidence": [],
+"derivedFrom": [
+"us:prov.ext.ap-lead",
+"us:prov.ext.cnbc-movers",
+"us:prov.calc.spx.pct",
+"us:prov.calc.dji.pct",
+"us:prov.calc.ixic.pct",
+"us:prov.calc.rut.pct"
+]
+}
+],
+"claims": [
+{
+"id": "us:clm.spx.close",
+"kind": "quantitative",
+"statement": "The S&P 500 finished the 2026-09-21 regular session at a closing level of 7764.70 index points.",
+"provenanceRefs": [
+"us:prov.ext.spx.close",
+"us:prov.calc.spx.level"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-21T20:34:54Z"
+},
+"quantity": {
+"value": "7764.70",
+"unit": "ucum:1",
+"basis": "close",
+"direction": "up"
+}
+},
+{
+"id": "us:clm.spx.pct",
+"kind": "quantitative",
+"statement": "The S&P 500 gained 1.5 percent on the day, measured from its 2026-09-18 close of 7650.50 to its 2026-09-21 close of 7764.70.",
+"provenanceRefs": [
+"us:prov.ext.spx.close",
+"us:prov.ext.spx.prev",
+"us:prov.calc.spx.pct"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-21T20:34:54Z"
+},
+"quantity": {
+"value": "1.5",
+"unit": "ucum:%",
+"basis": "calculated",
+"direction": "up"
+}
+},
+{
+"id": "us:clm.dji.close",
+"kind": "quantitative",
+"statement": "The Dow Jones Industrial Average finished the 2026-09-21 regular session at a closing level of 52048.83 index points.",
+"provenanceRefs": [
+"us:prov.ext.dji.close",
+"us:prov.calc.dji.level"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-21T20:34:54Z"
+},
+"quantity": {
+"value": "52048.83",
+"unit": "ucum:1",
+"basis": "close",
+"direction": "up"
+}
+},
+{
+"id": "us:clm.dji.pct",
+"kind": "quantitative",
+"statement": "The Dow Jones Industrial Average gained 0.7 percent on the day, measured from its 2026-09-18 close of 51682.64 to its 2026-09-21 close of 52048.83.",
+"provenanceRefs": [
+"us:prov.ext.dji.close",
+"us:prov.ext.dji.prev",
+"us:prov.calc.dji.pct"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-21T20:34:54Z"
+},
+"quantity": {
+"value": "0.7",
+"unit": "ucum:%",
+"basis": "calculated",
+"direction": "up"
+}
+},
+{
+"id": "us:clm.ixic.close",
+"kind": "quantitative",
+"statement": "The Nasdaq composite finished the 2026-09-21 regular session at a closing level of 27122.09 index points.",
+"provenanceRefs": [
+"us:prov.ext.ixic.close",
+"us:prov.calc.ixic.level"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-21T20:34:54Z"
+},
+"quantity": {
+"value": "27122.09",
+"unit": "ucum:1",
+"basis": "close",
+"direction": "up"
+}
+},
+{
+"id": "us:clm.ixic.pct",
+"kind": "quantitative",
+"statement": "The Nasdaq composite gained 2.3 percent on the day, measured from its 2026-09-18 close of 26522.55 to its 2026-09-21 close of 27122.09.",
+"provenanceRefs": [
+"us:prov.ext.ixic.close",
+"us:prov.ext.ixic.prev",
+"us:prov.calc.ixic.pct"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-21T20:34:54Z"
+},
+"quantity": {
+"value": "2.3",
+"unit": "ucum:%",
+"basis": "calculated",
+"direction": "up"
+}
+},
+{
+"id": "us:clm.rut.close",
+"kind": "quantitative",
+"statement": "The Russell 2000 finished the 2026-09-21 regular session at a closing level of 2875.36 index points.",
+"provenanceRefs": [
+"us:prov.ext.rut.close",
+"us:prov.calc.rut.level"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-21T20:34:54Z"
+},
+"quantity": {
+"value": "2875.36",
+"unit": "ucum:1",
+"basis": "close",
+"direction": "up"
+}
+},
+{
+"id": "us:clm.rut.pct",
+"kind": "quantitative",
+"statement": "The Russell 2000 gained 0.5 percent on the day, measured from its 2026-09-18 close of 2860.40 to its 2026-09-21 close of 2875.36.",
+"provenanceRefs": [
+"us:prov.ext.rut.close",
+"us:prov.ext.rut.prev",
+"us:prov.calc.rut.pct"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-21T20:34:54Z"
+},
+"quantity": {
+"value": "0.5",
+"unit": "ucum:%",
+"basis": "calculated",
+"direction": "up"
+}
+},
+{
+"id": "us:clm.point-changes",
+"kind": "factual",
+"statement": "The Associated Press close report states the session's point changes as 114.20 for the S&P 500, 366.19 for the Dow Jones Industrial Average, 599.55 for the Nasdaq composite and 14.96 for the Russell 2000.",
+"provenanceRefs": [
+"us:prov.ext.spx.close",
+"us:prov.ext.dji.close",
+"us:prov.ext.ixic.close",
+"us:prov.ext.rut.close"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-21T20:34:54Z"
+}
+},
+{
+"id": "us:clm.session-held",
+"kind": "factual",
+"statement": "A full regular US equity trading session was held on Monday 2026-09-21; the reporting day is a trading day and not a market holiday.",
+"provenanceRefs": [
+"us:prov.inf.session-held"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "interval",
+"startInclusive": "2026-09-21T13:30:00Z",
+"endExclusive": "2026-09-21T20:00:00Z"
+}
+},
+{
+"id": "us:clm.close-instant",
+"kind": "factual",
+"statement": "The four closing levels reported here were first stated by the wire close report at 2026-09-21T20:34:54Z, after the 20:00:00Z regular-session close.",
+"provenanceRefs": [
+"us:prov.ext.report-instant"
+],
+"authorConfidence": "medium",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-21T20:34:54Z"
+}
+},
+{
+"id": "us:clm.record-proximity",
+"kind": "factual",
+"statement": "The wire close report states that Wall Street climbed to the edge of its all-time high and that the benchmark index pulled within 0.4 percent of its own record.",
+"provenanceRefs": [
+"us:prov.ext.ap-lead"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-21T20:34:54Z"
+}
+},
+{
+"id": "us:clm.nasdaq-record",
+"kind": "factual",
+"statement": "The session wrap reports the Nasdaq composite's finish as a record close and as its first record close since June.",
+"provenanceRefs": [
+"us:prov.ext.cnbc-record"
+],
+"authorConfidence": "medium",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-21T20:26:04Z"
+}
+},
+{
+"id": "us:clm.movers",
+"kind": "factual",
+"statement": "The named single-stock leaders were Intel, up 12 percent, Advanced Micro Devices, up about 10 percent and reaching a trillion-dollar market capitalisation, and Qualcomm, up more than 9 percent.",
+"provenanceRefs": [
+"us:prov.ext.cnbc-movers"
+],
+"authorConfidence": "medium",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-21T20:26:04Z"
+}
+},
+{
+"id": "us:clm.drivers",
+"kind": "factual",
+"statement": "The wire attributes the advance to a drop for Brent oil back toward 100 dollars per barrel and to the 10-year Treasury yield falling to 4.95 percent, reversing the previous week's pressure.",
+"provenanceRefs": [
+"us:prov.ext.ap-lead"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-21T20:34:54Z"
+}
+},
+{
+"id": "us:clm.yields",
+"kind": "factual",
+"statement": "The session wrap puts the 10-year Treasury note yield down more than 4 basis points at 4.951 percent and the 30-year Treasury bond yield at 5.284 percent.",
+"provenanceRefs": [
+"us:prov.ext.cnbc-yield"
+],
+"authorConfidence": "medium",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-21T20:26:04Z"
+}
+},
+{
+"id": "us:clm.ytd",
+"kind": "factual",
+"statement": "On the wire's own year-to-date reckoning the S&P 500 stands up 919.20 points or 13.4 percent, the Nasdaq up 3,880.10 points or 16.7 percent and the Russell 2000 up 393.45 points or 15.9 percent.",
+"provenanceRefs": [
+"us:prov.ext.ytd"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-21T20:34:54Z"
+}
+},
+{
+"id": "us:clm.pair-arithmetic",
+"kind": "factual",
+"statement": "Three of the four benchmarks reconcile exactly against the prior session's published close plus the stated point change, while the Nasdaq composite leaves a residual of 0.01 index points that is one unit in the last published decimal and reflects the wire rounding a point change computed on unrounded levels.",
+"provenanceRefs": [
+"us:prov.inf.pair-arithmetic"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-21T20:34:54Z"
+}
+},
+{
+"id": "us:clm.character",
+"kind": "interpretive",
+"statement": "The session reads as a semiconductor-led risk-on reversal rather than a uniform advance: every benchmark rose, but the reproduced moves spread from 0.5 percent on small caps to 2.3 percent on the Nasdaq composite, and the move is attributed to relief in oil and bond yields rather than to new domestic data.",
+"provenanceRefs": [
+"us:prov.syn.session-character"
+],
+"authorConfidence": "medium",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-21T20:34:54Z"
+}
+}
+],
+"report": {
+"title": "US segment - 2026-09-21",
+"language": "en",
+"markdown": "# US equities - Monday 2026-09-21\n\n## Session outcome\n\nA full regular US equity trading session was held on Monday 2026-09-21, so the reporting day is a trading day rather than a market holiday {{claim:us:clm.session-held}}. All four headline benchmarks finished higher, and the wire close report first stated those closing levels at 20:34:54 UTC, after the regular-session bell had passed {{claim:us:clm.close-instant}}.\n\n| Benchmark | Close | Day change |\n|---|---|---|\n| S&P 500 | 7,764.70 | +1.5% |\n| Dow Jones Industrial Average | 52,048.83 | +0.7% |\n| Nasdaq composite | 27,122.09 | +2.3% |\n| Russell 2000 | 2,875.36 | +0.5% |\n\nThe S&P 500 finished the regular session at 7,764.70 on the wire's own close report {{claim:us:clm.spx.close}}. Measured against the previous session that is a gain of 1.5 percent for the broad benchmark {{claim:us:clm.spx.pct}}.\n\nThe Dow Jones Industrial Average finished at 52,048.83 on the same report {{claim:us:clm.dji.close}}. That is the narrowest advance of the large-capitalisation gauges at 0.7 percent on the day {{claim:us:clm.dji.pct}}.\n\nThe Nasdaq composite finished at 27,122.09 and led the four benchmarks {{claim:us:clm.ixic.close}}. Its day-over-day move reproduces at 2.3 percent from the two published closing levels {{claim:us:clm.ixic.pct}}.\n\nThe small-capitalisation Russell 2000 finished at 2,875.36 on the same report {{claim:us:clm.rut.close}}. That is the smallest gain of the four at 0.5 percent for the domestic small-cap gauge {{claim:us:clm.rut.pct}}.\n\nThe wire states the session in point terms as well, at 114.20 for the S&P 500, 366.19 for the Dow, 599.55 for the Nasdaq composite and 14.96 points for the Russell 2000 index of smaller companies {{claim:us:clm.point-changes}}.\n\n## Drivers\n\nThe close report attributes the advance to oil and bond yields surrendering the previous week's market-rattling gains, naming a drop for Brent oil back toward 100 dollars per barrel and a 10-year Treasury yield easing to 4.95 percent as the session's two relief valves {{claim:us:clm.drivers}}. The session wrap puts the 10-year note down more than four basis points at 4.951 percent and the 30-year bond at 5.284 percent on the same afternoon {{claim:us:clm.yields}}.\n\nLeadership was concentrated in semiconductors and adjacent artificial-intelligence names, with Intel up 12 percent, Advanced Micro Devices up about 10 percent and through a trillion-dollar market capitalisation, and Qualcomm up more than 9 percent among the names the wrap singles out {{claim:us:clm.movers}}.\n\n## Records and position\n\nThe wire frames the day as Wall Street climbing to the edge of its all-time high, with the benchmark index left within 0.4 percent of its own previous record high {{claim:us:clm.record-proximity}}. The session wrap goes further for the technology benchmark and calls its finish a record close, the first such close since June {{claim:us:clm.nasdaq-record}}. On the wire's own year-to-date reckoning the S&P 500 stands up 13.4 percent, the Nasdaq up 16.7 percent and the Russell 2000 up 15.9 percent since the start of the year {{claim:us:clm.ytd}}.\n\n## Reading\n\nTaken together the day reads as a semiconductor-led risk-on reversal rather than a uniform advance, with the reproduced moves spreading from 0.5 percent on small caps to 2.3 percent on the technology benchmark and the impulse coming from relief in oil and rates rather than from fresh domestic data {{claim:us:clm.character}}.\n\n## Evidence notes\n\nEvery index move was reconciled against the prior session's published close plus the stated point change. Three of the four reconciled exactly, while the Nasdaq composite left a residual of one unit in the last published decimal, which is the wire rounding a point change computed on unrounded index levels {{claim:us:clm.pair-arithmetic}}. Both published Nasdaq levels are carried exactly as printed, and the percent-change is taken from the two closing levels rather than from the point change.\n\nKnown gaps for this segment:\n\n- No advance-decline breadth or new-high and new-low statistics were retrieved, so no issue-level breadth is asserted.\n- No per-date sector performance table was retrieved; sector colour is limited to the leadership named in prose.\n- The single-stock moves and the yield readings come from a continuously updated session page rather than a per-date artifact, and are scoped to that artifact's stated last modification rather than to the session as a whole.\n"
+},
+"gaps": [
+{
+"id": "us:gap.nasdaq-residual",
+"reason": "conflicting-evidence",
+"description": "The wire close report is internally inconsistent for the Nasdaq composite by 0.01 index points: the prior session's published close of 26,522.55 plus the stated point change of 599.55 gives 27,122.10, against the published close of 27,122.09. The residual is one unit in the last published decimal, consistent with the wire computing the point change on unrounded levels and printing it to two decimals. Both published levels are carried exactly as printed, the percent-change is taken from the two closing levels rather than from the point change, and no level is adjusted to force the subtraction to close.",
+"section": "Index closes",
+"referenceRefs": [
+"us:ref.ap-close-20260921-wtop",
+"us:ref.ap-close-20260918-motherlode"
+],
+"provenanceRefs": [
+"us:prov.inf.pair-arithmetic",
+"us:prov.ext.ixic.close",
+"us:prov.ext.ixic.prev"
+]
+},
+{
+"id": "us:gap.breadth",
+"reason": "missing-source",
+"description": "No admissible source carrying advance-decline breadth or new-high and new-low counts for the 2026-09-21 session was retrieved, so no market-breadth statistic is asserted. The dispersion statement in this report rests only on the four reproduced index moves, not on issue-level breadth.",
+"section": "Market internals",
+"referenceRefs": [],
+"provenanceRefs": []
+},
+{
+"id": "us:gap.sectors",
+"reason": "missing-source",
+"description": "No per-date sector performance table was retrieved for the reporting day. Sector colour in this report is limited to the leadership the wire and the session wrap name in prose, and no sector return is quantified.",
+"section": "Sector detail",
+"referenceRefs": [],
+"provenanceRefs": []
+},
+{
+"id": "us:gap.mover-anchoring",
+"reason": "unavailable-value",
+"description": "The named single-stock moves and the Treasury yield readings come from a continuously updated session page rather than from a per-date artifact, so they are scoped to that artifact's own stated last modification of 2026-09-21T20:26:04Z rather than to the session as a whole. No single-stock closing price is carried as a quantity, and no independent per-date confirmation of those percentages was retrieved.",
+"section": "Leadership and rates",
+"referenceRefs": [
+"us:ref.cnbc-20260921"
+],
+"provenanceRefs": [
+"us:prov.ext.cnbc-movers",
+"us:prov.ext.cnbc-yield",
+"us:prov.ext.cnbc-record"
+]
+}
+]
+}

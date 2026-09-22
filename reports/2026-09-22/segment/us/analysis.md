@@ -8,9 +8,9 @@ The New York Stock Exchange and Nasdaq held a full regular session on Tuesday, 2
 
 The S&P 500 finished at 7,764.64, essentially unchanged against its prior close {{claim:us:clm.sp500-close}}. The Associated Press reports the index down 0.06 points, a move its own copy renders as less than one tenth of a percent rather than as a figure {{claim:us:clm.sp500-move}}. It ended the day just 0.4% below the all-time high it set in the preceding month {{claim:us:clm.sp500-below-high}}.
 
-The Dow Jones Industrial Average closed at 51,863.69, the weakest of the four benchmarks on the day {{claim:us:clm.dow-close}}. Measured against the prior close, the day-over-day change is -0.4 percent on the blue-chip average {{claim:us:clm.dow-pct}}.
+The Dow Jones Industrial Average closed at 51,863.69, the reporting-day closing level of the blue-chip average {{claim:us:clm.dow-close}}. Measured against the prior close, the day-over-day change is -0.4 percent on the blue-chip average {{claim:us:clm.dow-pct}}.
 
-The Nasdaq composite closed at 27,244.28, the strongest of the four benchmarks in the session {{claim:us:clm.nasdaq-close}}. Measured against the prior close, the day-over-day change is 0.5 percent on the composite index {{claim:us:clm.nasdaq-pct}}. Both the wire close report and the CNBC session page describe that print as a record close for the index {{claim:us:clm.nasdaq-record}}.
+The Nasdaq composite closed at 27,244.28, the reporting-day closing level of the technology-heavy benchmark {{claim:us:clm.nasdaq-close}}. Measured against the prior close, the day-over-day change is 0.5 percent on the composite index {{claim:us:clm.nasdaq-pct}}. Both the wire close report and the CNBC session page describe that print as a record close for the index {{claim:us:clm.nasdaq-record}}.
 
 The Russell 2000 index of smaller companies closed at 2,889.92, up 14.56 points across the session {{claim:us:clm.russell-close}}. That is a day-over-day change of 0.5 percent on the small-cap benchmark {{claim:us:clm.russell-pct}}.
 

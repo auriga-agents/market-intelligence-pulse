@@ -1,0 +1,1144 @@
+{
+"claims": [
+{
+"authorConfidence": "medium",
+"id": "analysis-1:c-thesis",
+"kind": "interpretive",
+"provenanceRefs": [
+"analysis-1:p-thesis"
+],
+"statement": "Over 2026-09-21T22:29:00Z to 2026-10-03T00:00:00Z, Micron Technology, Inc. common stock, an equity quoted in US dollars and traded on Nasdaq under the ticker MU, carries a two-sided repricing case whose driver is the fiscal fourth quarter results event the issuer has scheduled for 30 September 2026 inside that window, with a strong move set at an absolute 8% change in the Nasdaq official closing price.",
+"temporalScope": {
+"endExclusive": "2026-10-03T00:00:00Z",
+"kind": "interval",
+"startInclusive": "2026-09-21T22:29:00Z"
+}
+},
+{
+"authorConfidence": "high",
+"id": "analysis-1:c-close-20260918",
+"kind": "quantitative",
+"provenanceRefs": [
+"analysis-1:p-close-20260918",
+"analysis-1:p-close-20260918-id"
+],
+"quantity": {
+"basis": "close",
+"unit": "idao-mip:currency-usd",
+"value": "1015.80"
+},
+"statement": "Micron Technology, Inc. common stock had a Nasdaq official closing price of 1,015.80 US dollars in the completed UTC daily bucket that opened 2026-09-18T00:00:00Z and ended 2026-09-19T00:00:00Z, the most recent completed session the venue's own historical quote service publishes for this instrument.",
+"temporalScope": {
+"endExclusive": "2026-09-19T00:00:00Z",
+"kind": "interval",
+"startInclusive": "2026-09-18T00:00:00Z"
+}
+},
+{
+"authorConfidence": "high",
+"id": "analysis-1:c-close-20260917",
+"kind": "quantitative",
+"provenanceRefs": [
+"analysis-1:p-close-20260917",
+"analysis-1:p-close-20260917-id"
+],
+"quantity": {
+"basis": "close",
+"unit": "idao-mip:currency-usd",
+"value": "977.50"
+},
+"statement": "The bucket immediately before it, opening 2026-09-17T00:00:00Z and ending 2026-09-18T00:00:00Z, closed at 977.50 US dollars, and that is the prior close the latest daily move is measured against.",
+"temporalScope": {
+"endExclusive": "2026-09-18T00:00:00Z",
+"kind": "interval",
+"startInclusive": "2026-09-17T00:00:00Z"
+}
+},
+{
+"authorConfidence": "high",
+"id": "analysis-1:c-move-20260918",
+"kind": "quantitative",
+"provenanceRefs": [
+"analysis-1:p-close-20260917",
+"analysis-1:p-close-20260918",
+"analysis-1:p-move-20260918"
+],
+"quantity": {
+"basis": "calculated",
+"direction": "up",
+"unit": "ucum:%",
+"value": "3.92"
+},
+"statement": "Measured from that prior close, the official closing price rose 3.92 percent over the completed bucket that opened 2026-09-18T00:00:00Z and ended 2026-09-19T00:00:00Z, which is below the 8% threshold this case is stated at.",
+"temporalScope": {
+"endExclusive": "2026-09-19T00:00:00Z",
+"kind": "interval",
+"startInclusive": "2026-09-18T00:00:00Z"
+}
+},
+{
+"authorConfidence": "medium",
+"id": "analysis-1:c-mechanism",
+"kind": "interpretive",
+"provenanceRefs": [
+"analysis-1:p-mechanism"
+],
+"statement": "The repricing mechanism for this security is the scheduled results release itself, which restates the revenue and margin trajectory and issues the forward guidance band that the next quarter will be read against.",
+"temporalScope": {
+"asOf": "2026-09-21T22:29:00Z",
+"kind": "as-of"
+}
+},
+{
+"authorConfidence": "medium",
+"id": "analysis-1:c-mechanism-condition",
+"kind": "interpretive",
+"provenanceRefs": [
+"analysis-1:p-mechanism-condition"
+],
+"statement": "The condition for the mechanism is therefore a material gap between what the company reports or guides and the band it published on 24 June 2026, which is what makes this a conditional case rather than a calendar one.",
+"temporalScope": {
+"asOf": "2026-09-21T22:29:00Z",
+"kind": "as-of"
+}
+},
+{
+"authorConfidence": "high",
+"id": "analysis-1:c-rev-q3",
+"kind": "quantitative",
+"provenanceRefs": [
+"analysis-1:p-rev-q3",
+"analysis-1:p-rev-q3-id"
+],
+"quantity": {
+"basis": "release",
+"unit": "idao-mip:currency-usd",
+"value": "41456"
+},
+"statement": "In the results exhibit it filed on 24 June 2026, Micron reported revenue of 41,456 million US dollars for its third quarter of fiscal 2026, which is the most recent quarter the company has reported.",
+"temporalScope": {
+"asOf": "2026-09-21T22:29:00Z",
+"kind": "as-of"
+}
+},
+{
+"authorConfidence": "high",
+"id": "analysis-1:c-rev-q2",
+"kind": "quantitative",
+"provenanceRefs": [
+"analysis-1:p-rev-q2",
+"analysis-1:p-rev-q2-id"
+],
+"quantity": {
+"basis": "release",
+"unit": "idao-mip:currency-usd",
+"value": "23860"
+},
+"statement": "The same exhibit carries revenue of 23,860 million US dollars for the second quarter of fiscal 2026 in its prior-quarter column, which is the comparison the sequential change is taken over.",
+"temporalScope": {
+"asOf": "2026-09-21T22:29:00Z",
+"kind": "as-of"
+}
+},
+{
+"authorConfidence": "high",
+"id": "analysis-1:c-rev-pct",
+"kind": "quantitative",
+"provenanceRefs": [
+"analysis-1:p-rev-q2",
+"analysis-1:p-rev-q3",
+"analysis-1:p-rev-pct"
+],
+"quantity": {
+"basis": "calculated",
+"direction": "up",
+"unit": "ucum:%",
+"value": "73.75"
+},
+"statement": "Between those two filed quarters revenue rose 73.75 percent, derived from the two revenue figures the exhibit reports.",
+"temporalScope": {
+"asOf": "2026-09-21T22:29:00Z",
+"kind": "as-of"
+}
+},
+{
+"authorConfidence": "high",
+"id": "analysis-1:c-fq4-guidance",
+"kind": "factual",
+"provenanceRefs": [
+"analysis-1:p-fq4-guidance"
+],
+"statement": "In that same exhibit Micron guided fiscal fourth quarter 2026 revenue to 50.0 billion US dollars plus or minus 1.0 billion US dollars, which is the reference level the release scheduled for 30 September 2026 will be measured against.",
+"temporalScope": {
+"kind": "not-applicable",
+"rationale": "Guidance published on 24 June 2026, before the reporting window opened."
+}
+},
+{
+"authorConfidence": "high",
+"id": "analysis-1:c-close-20260624",
+"kind": "quantitative",
+"provenanceRefs": [
+"analysis-1:p-close-20260624",
+"analysis-1:p-close-20260624-id"
+],
+"quantity": {
+"basis": "close",
+"unit": "idao-mip:currency-usd",
+"value": "1048.51"
+},
+"statement": "The last completed session before that release closed at 1,048.51 US dollars, in the UTC daily bucket that opened 2026-06-24T00:00:00Z and ended 2026-06-25T00:00:00Z, which is the level the market carried into the print.",
+"temporalScope": {
+"endExclusive": "2026-06-25T00:00:00Z",
+"kind": "interval",
+"startInclusive": "2026-06-24T00:00:00Z"
+}
+},
+{
+"authorConfidence": "high",
+"id": "analysis-1:c-close-20260625",
+"kind": "quantitative",
+"provenanceRefs": [
+"analysis-1:p-close-20260625",
+"analysis-1:p-close-20260625-id"
+],
+"quantity": {
+"basis": "close",
+"unit": "idao-mip:currency-usd",
+"value": "1213.56"
+},
+"statement": "The first completed session after that release closed at 1,213.56 US dollars, in the UTC daily bucket that opened 2026-06-25T00:00:00Z and ended 2026-06-26T00:00:00Z, the session in which the market absorbed that print.",
+"temporalScope": {
+"endExclusive": "2026-06-26T00:00:00Z",
+"kind": "interval",
+"startInclusive": "2026-06-25T00:00:00Z"
+}
+},
+{
+"authorConfidence": "high",
+"id": "analysis-1:c-move-20260625",
+"kind": "quantitative",
+"provenanceRefs": [
+"analysis-1:p-close-20260624",
+"analysis-1:p-close-20260625",
+"analysis-1:p-move-20260625"
+],
+"quantity": {
+"basis": "calculated",
+"direction": "up",
+"unit": "ucum:%",
+"value": "15.74"
+},
+"statement": "Measured from that prior close of 1,048.51 US dollars, the official closing price rose 15.74 percent over the completed bucket that opened 2026-06-25T00:00:00Z and ended 2026-06-26T00:00:00Z, so the most recent comparable release produced a single-session move above the threshold stated here.",
+"temporalScope": {
+"endExclusive": "2026-06-26T00:00:00Z",
+"kind": "interval",
+"startInclusive": "2026-06-25T00:00:00Z"
+}
+},
+{
+"authorConfidence": "high",
+"id": "analysis-1:c-call-date",
+"kind": "factual",
+"provenanceRefs": [
+"analysis-1:p-call-date"
+],
+"statement": "Micron Technology announced the 30 September 2026 conference call date in its own investor-relations release of 26 August 2026, which also states that the call will be webcast live.",
+"temporalScope": {
+"kind": "not-applicable",
+"rationale": "Scheduled-event fact published on 26 August 2026, before the reporting window opened."
+}
+},
+{
+"authorConfidence": "medium",
+"id": "analysis-1:c-catalyst",
+"kind": "interpretive",
+"provenanceRefs": [
+"analysis-1:p-catalyst"
+],
+"statement": "The guidance band issued alongside the results is a second catalyst inside the same window, since the company published its fourth quarter revenue band in the same exhibit that carried its third quarter results.",
+"temporalScope": {
+"asOf": "2026-09-21T22:29:00Z",
+"kind": "as-of"
+}
+},
+{
+"authorConfidence": "high",
+"id": "analysis-1:c-counter-anticipation",
+"kind": "interpretive",
+"provenanceRefs": [
+"analysis-1:p-counter-anticipation"
+],
+"statement": "Because the date was published more than three weeks before the window opened, the timing of the event is anticipated and only its content can carry new information.",
+"temporalScope": {
+"asOf": "2026-09-21T22:29:00Z",
+"kind": "as-of"
+}
+},
+{
+"authorConfidence": "medium",
+"id": "analysis-1:c-counter-beat",
+"kind": "interpretive",
+"provenanceRefs": [
+"analysis-1:p-counter-beat"
+],
+"statement": "A result above the published guidance band is the pattern the most recent quarter already set, so the bar a strong fourth quarter print has to clear before it counts as news is correspondingly higher.",
+"temporalScope": {
+"asOf": "2026-09-21T22:29:00Z",
+"kind": "as-of"
+}
+},
+{
+"authorConfidence": "high",
+"id": "analysis-1:c-fq3-guidance",
+"kind": "factual",
+"provenanceRefs": [
+"analysis-1:p-guidance-q3",
+"analysis-1:p-rev-q3"
+],
+"statement": "That guidance was published in the second quarter results exhibit of 18 March 2026, which set fiscal third quarter revenue at 33.5 billion US dollars plus or minus 750 million US dollars, a band the reported quarter then cleared by a wide margin.",
+"temporalScope": {
+"kind": "not-applicable",
+"rationale": "Guidance published on 18 March 2026, before the reporting window opened."
+}
+},
+{
+"authorConfidence": "high",
+"id": "analysis-1:c-counter-recent",
+"kind": "interpretive",
+"provenanceRefs": [
+"analysis-1:p-counter-recent"
+],
+"statement": "Daily movement observed in the sessions immediately before the window does not on its own reach the threshold this case is stated at.",
+"temporalScope": {
+"asOf": "2026-09-21T22:29:00Z",
+"kind": "as-of"
+}
+},
+{
+"authorConfidence": "high",
+"id": "analysis-1:c-falsifier-observable",
+"kind": "interpretive",
+"provenanceRefs": [
+"analysis-1:p-falsifier"
+],
+"statement": "Each of the stated falsifiers is checkable from the issuer's own publications and from the venue's official closing prices.",
+"temporalScope": {
+"asOf": "2026-09-21T22:29:00Z",
+"kind": "as-of"
+}
+},
+{
+"authorConfidence": "high",
+"id": "analysis-1:c-upstream-driver",
+"kind": "interpretive",
+"provenanceRefs": [
+"analysis-1:p-upstream-driver"
+],
+"statement": "The screen that selected this security did so on a single identifiable driver, a scheduled issuer results event carried by a per-date primary-official publication and falling inside the stated window, and it fixed the case as two-sided with a strong move set at an absolute 8% change in the Nasdaq official closing price.",
+"temporalScope": {
+"asOf": "2026-09-21T22:29:00Z",
+"kind": "as-of"
+}
+},
+{
+"authorConfidence": "high",
+"id": "analysis-1:c-method",
+"kind": "interpretive",
+"provenanceRefs": [
+"analysis-1:p-method"
+],
+"statement": "That screen admits a candidate only on an identifiable, citable driver carried by a per-date primary-official artifact, requires a dated two-sided scenario with an explicit percentage threshold, and requires counter-evidence drawn from a retrieved source rather than from assumption.",
+"temporalScope": {
+"asOf": "2026-09-21T22:29:00Z",
+"kind": "as-of"
+}
+}
+],
+"gaps": [
+{
+"description": "No official closing price is asserted for the trading session of 2026-09-21, because its UTC daily bucket had not completed at this assessment's as-of instant and the venue's own historical quote service had not published it.",
+"id": "analysis-1:gap-running-session",
+"provenanceRefs": [
+"analysis-1:p-close-20260918"
+],
+"reason": "unavailable-value",
+"referenceRefs": [
+"analysis-1:ref-nasdaq-mu-historical"
+],
+"section": "Gaps"
+},
+{
+"description": "No reaction figure is stated for any results release before 24 June 2026, because the venue's historical quote service returned no daily rows earlier than 2026-06-01 on this retrieval.",
+"id": "analysis-1:gap-earlier-history",
+"provenanceRefs": [
+"analysis-1:p-close-20260624"
+],
+"reason": "unreachable-source",
+"referenceRefs": [
+"analysis-1:ref-nasdaq-mu-historical"
+],
+"section": "Gaps"
+}
+],
+"provenances": [
+{
+"derivedFrom": [],
+"evidence": [
+{
+"excerpt": "announced today that it will hold its fiscal fourth quarter earnings conference call on Wednesday, Sep. 30, 2026, at 2:30 p.m. Mountain time. The call will be webcast live at",
+"locator": {
+"kind": "paragraph",
+"value": "Opening paragraph of the release"
+},
+"referenceRef": "analysis-1:ref-micron-call-20260826",
+"role": "primary-anchor"
+}
+],
+"id": "analysis-1:p-call-date",
+"kind": "source-extract",
+"method": "Direct extraction of the dated announcement sentence from the issuer's dedicated investor-relations press-release page, retrieved and stored for this analysis.",
+"statement": "Micron Technology's own investor-relations release of 26 August 2026 states that the company will hold its fiscal fourth quarter earnings conference call on Wednesday, 30 September 2026, at 2:30 p.m. Mountain time, and that the call will be webcast live."
+},
+{
+"derivedFrom": [
+"analysis-1:p-call-date"
+],
+"evidence": [],
+"id": "analysis-1:p-upstream-driver",
+"kind": "inference",
+"method": "Carried forward from the approved upstream screening's driver record for this security (its thesis record screening:c-mu-thesis over the inference record screening:p-mu-thesis, which rests on the extract screening:p-mu-call-date), and re-rooted in the issuer release retrieved independently for this analysis.",
+"statement": "The approved qualitative screening admitted this security on one dated driver, the issuer's scheduled fiscal fourth quarter results event, and fixed the case as two-sided with a strong move set at an absolute 8 percent change in the Nasdaq official closing price."
+},
+{
+"derivedFrom": [],
+"evidence": [
+{
+"excerpt": "Revenue of $41.46 billion versus $23.86 billion for the prior quarter",
+"locator": {
+"kind": "table",
+"value": "Quarterly Financial Results, Revenue, FQ3-26"
+},
+"referenceRef": "analysis-1:ref-micron-q3-ex991",
+"role": "primary-anchor"
+}
+],
+"id": "analysis-1:p-rev-q3",
+"kind": "source-extract",
+"method": "Direct extraction of the consolidated quarterly financial results cell from the SEC-filed Exhibit 99.1 twin of the results release, cross-read against the prose highlight in the same document.",
+"statement": "Micron reported revenue of 41,456 million US dollars for the third quarter of fiscal 2026, which ended 28 May 2026."
+},
+{
+"derivedFrom": [],
+"evidence": [
+{
+"excerpt": "Revenue of $41.46 billion versus $23.86 billion for the prior quarter",
+"locator": {
+"kind": "table",
+"value": "Quarterly Financial Results, Revenue, FQ2-26"
+},
+"referenceRef": "analysis-1:ref-micron-q3-ex991",
+"role": "primary-anchor"
+}
+],
+"id": "analysis-1:p-rev-q2",
+"kind": "source-extract",
+"method": "Direct extraction of the prior-quarter column of the consolidated quarterly financial results table in the same SEC-filed Exhibit 99.1.",
+"statement": "Micron reported revenue of 23,860 million US dollars for the second quarter of fiscal 2026, carried in the prior-quarter column of the same exhibit."
+},
+{
+"calculation": {
+"inputs": [
+{
+"name": "current",
+"provenanceRef": "analysis-1:p-rev-q3",
+"value": {
+"unit": "idao-mip:currency-usd",
+"value": "41456"
+}
+}
+],
+"operationId": "idao-mip.identity/v1",
+"result": {
+"unit": "idao-mip:currency-usd",
+"value": "41456"
+},
+"rounding": {
+"mode": "unnecessary",
+"scale": 0
+}
+},
+"derivedFrom": [
+"analysis-1:p-rev-q3"
+],
+"evidence": [],
+"id": "analysis-1:p-rev-q3-id",
+"kind": "calculation",
+"method": "Registered identity operation carrying the extracted value unchanged into a quantitative claim.",
+"statement": "Micron's fiscal third quarter 2026 revenue of 41,456 million US dollars carried unchanged from the filed exhibit."
+},
+{
+"calculation": {
+"inputs": [
+{
+"name": "current",
+"provenanceRef": "analysis-1:p-rev-q2",
+"value": {
+"unit": "idao-mip:currency-usd",
+"value": "23860"
+}
+}
+],
+"operationId": "idao-mip.identity/v1",
+"result": {
+"unit": "idao-mip:currency-usd",
+"value": "23860"
+},
+"rounding": {
+"mode": "unnecessary",
+"scale": 0
+}
+},
+"derivedFrom": [
+"analysis-1:p-rev-q2"
+],
+"evidence": [],
+"id": "analysis-1:p-rev-q2-id",
+"kind": "calculation",
+"method": "Registered identity operation carrying the extracted value unchanged into a quantitative claim.",
+"statement": "Micron's fiscal second quarter 2026 revenue of 23,860 million US dollars carried unchanged from the filed exhibit."
+},
+{
+"calculation": {
+"inputs": [
+{
+"name": "previous",
+"provenanceRef": "analysis-1:p-rev-q2",
+"value": {
+"unit": "idao-mip:currency-usd",
+"value": "23860"
+}
+},
+{
+"name": "current",
+"provenanceRef": "analysis-1:p-rev-q3",
+"value": {
+"unit": "idao-mip:currency-usd",
+"value": "41456"
+}
+}
+],
+"operationId": "idao-mip.percent-change/v1",
+"result": {
+"unit": "ucum:%",
+"value": "73.75"
+},
+"rounding": {
+"mode": "half-up",
+"scale": 2
+}
+},
+"derivedFrom": [
+"analysis-1:p-rev-q2",
+"analysis-1:p-rev-q3"
+],
+"evidence": [],
+"id": "analysis-1:p-rev-pct",
+"kind": "calculation",
+"method": "Registered percent-change operation over the two filed sequential-quarter revenue figures, rounded half-up to two decimals.",
+"statement": "Micron's revenue rose 73.75 percent between the second and third quarters of fiscal 2026."
+},
+{
+"derivedFrom": [],
+"evidence": [
+{
+"excerpt": "FQ4-26 GAAP (1) Outlook Non-GAAP (2) Outlook Revenue $50.0 billion",
+"locator": {
+"kind": "table",
+"value": "Business Outlook, FQ4-26 GAAP Outlook, Revenue"
+},
+"referenceRef": "analysis-1:ref-micron-q3-ex991",
+"role": "primary-anchor"
+}
+],
+"id": "analysis-1:p-fq4-guidance",
+"kind": "source-extract",
+"method": "Direct extraction of the published business-outlook table from the SEC-filed Exhibit 99.1 of the most recent results release.",
+"statement": "In the same exhibit Micron guided fiscal fourth quarter 2026 revenue to 50.0 billion US dollars plus or minus 1.0 billion US dollars."
+},
+{
+"derivedFrom": [],
+"evidence": [
+{
+"excerpt": "FQ3-26 GAAP (1) Outlook Non-GAAP (2) Outlook Revenue $33.5 billion",
+"locator": {
+"kind": "table",
+"value": "Business Outlook, FQ3-26 GAAP Outlook, Revenue"
+},
+"referenceRef": "analysis-1:ref-micron-q2-ex991",
+"role": "primary-anchor"
+}
+],
+"id": "analysis-1:p-guidance-q3",
+"kind": "source-extract",
+"method": "Direct extraction of the published business-outlook table from the SEC-filed Exhibit 99.1 of the prior quarter's results release.",
+"statement": "In its second quarter fiscal 2026 results exhibit of 18 March 2026 Micron guided fiscal third quarter revenue to 33.5 billion US dollars plus or minus 750 million US dollars."
+},
+{
+"derivedFrom": [],
+"evidence": [
+{
+"excerpt": "$1,015.80",
+"locator": {
+"kind": "table",
+"value": "Historical quotes, MU, row 09/18/2026, Close/Last"
+},
+"referenceRef": "analysis-1:ref-nasdaq-mu-historical",
+"role": "primary-anchor"
+}
+],
+"id": "analysis-1:p-close-20260918",
+"kind": "source-extract",
+"method": "Direct extraction of the Close/Last cell of the 09/18/2026 row from the venue's own historical quote service for this symbol.",
+"statement": "The Nasdaq official closing price of Micron Technology common stock in the completed UTC daily bucket that opened 2026-09-18T00:00:00Z and ended 2026-09-19T00:00:00Z was 1015.80 US dollars, the most recent completed daily session the service publishes."
+},
+{
+"calculation": {
+"inputs": [
+{
+"name": "current",
+"provenanceRef": "analysis-1:p-close-20260918",
+"value": {
+"unit": "idao-mip:currency-usd",
+"value": "1015.80"
+}
+}
+],
+"operationId": "idao-mip.identity/v1",
+"result": {
+"unit": "idao-mip:currency-usd",
+"value": "1015.80"
+},
+"rounding": {
+"mode": "unnecessary",
+"scale": 2
+}
+},
+"derivedFrom": [
+"analysis-1:p-close-20260918"
+],
+"evidence": [],
+"id": "analysis-1:p-close-20260918-id",
+"kind": "calculation",
+"method": "Registered identity operation carrying the extracted value unchanged into a quantitative claim.",
+"statement": "The official closing price of 1015.80 US dollars carried unchanged from the venue's historical quote service."
+},
+{
+"derivedFrom": [],
+"evidence": [
+{
+"excerpt": "$977.50",
+"locator": {
+"kind": "table",
+"value": "Historical quotes, MU, row 09/17/2026, Close/Last"
+},
+"referenceRef": "analysis-1:ref-nasdaq-mu-historical",
+"role": "primary-anchor"
+}
+],
+"id": "analysis-1:p-close-20260917",
+"kind": "source-extract",
+"method": "Direct extraction of the Close/Last cell of the 09/17/2026 row from the venue's own historical quote service for this symbol.",
+"statement": "The Nasdaq official closing price of Micron Technology common stock in the completed UTC daily bucket that opened 2026-09-17T00:00:00Z and ended 2026-09-18T00:00:00Z was 977.50 US dollars, the completed daily session immediately before it."
+},
+{
+"calculation": {
+"inputs": [
+{
+"name": "current",
+"provenanceRef": "analysis-1:p-close-20260917",
+"value": {
+"unit": "idao-mip:currency-usd",
+"value": "977.50"
+}
+}
+],
+"operationId": "idao-mip.identity/v1",
+"result": {
+"unit": "idao-mip:currency-usd",
+"value": "977.50"
+},
+"rounding": {
+"mode": "unnecessary",
+"scale": 2
+}
+},
+"derivedFrom": [
+"analysis-1:p-close-20260917"
+],
+"evidence": [],
+"id": "analysis-1:p-close-20260917-id",
+"kind": "calculation",
+"method": "Registered identity operation carrying the extracted value unchanged into a quantitative claim.",
+"statement": "The official closing price of 977.50 US dollars carried unchanged from the venue's historical quote service."
+},
+{
+"derivedFrom": [],
+"evidence": [
+{
+"excerpt": "$1,048.51",
+"locator": {
+"kind": "table",
+"value": "Historical quotes, MU, row 06/24/2026, Close/Last"
+},
+"referenceRef": "analysis-1:ref-nasdaq-mu-historical",
+"role": "primary-anchor"
+}
+],
+"id": "analysis-1:p-close-20260624",
+"kind": "source-extract",
+"method": "Direct extraction of the Close/Last cell of the 06/24/2026 row from the venue's own historical quote service for this symbol.",
+"statement": "The Nasdaq official closing price of Micron Technology common stock in the completed UTC daily bucket that opened 2026-06-24T00:00:00Z and ended 2026-06-25T00:00:00Z was 1048.51 US dollars, the last completed daily session before the 24 June 2026 results release."
+},
+{
+"calculation": {
+"inputs": [
+{
+"name": "current",
+"provenanceRef": "analysis-1:p-close-20260624",
+"value": {
+"unit": "idao-mip:currency-usd",
+"value": "1048.51"
+}
+}
+],
+"operationId": "idao-mip.identity/v1",
+"result": {
+"unit": "idao-mip:currency-usd",
+"value": "1048.51"
+},
+"rounding": {
+"mode": "unnecessary",
+"scale": 2
+}
+},
+"derivedFrom": [
+"analysis-1:p-close-20260624"
+],
+"evidence": [],
+"id": "analysis-1:p-close-20260624-id",
+"kind": "calculation",
+"method": "Registered identity operation carrying the extracted value unchanged into a quantitative claim.",
+"statement": "The official closing price of 1048.51 US dollars carried unchanged from the venue's historical quote service."
+},
+{
+"derivedFrom": [],
+"evidence": [
+{
+"excerpt": "$1,213.56",
+"locator": {
+"kind": "table",
+"value": "Historical quotes, MU, row 06/25/2026, Close/Last"
+},
+"referenceRef": "analysis-1:ref-nasdaq-mu-historical",
+"role": "primary-anchor"
+}
+],
+"id": "analysis-1:p-close-20260625",
+"kind": "source-extract",
+"method": "Direct extraction of the Close/Last cell of the 06/25/2026 row from the venue's own historical quote service for this symbol.",
+"statement": "The Nasdaq official closing price of Micron Technology common stock in the completed UTC daily bucket that opened 2026-06-25T00:00:00Z and ended 2026-06-26T00:00:00Z was 1213.56 US dollars, the first completed daily session after the 24 June 2026 results release."
+},
+{
+"calculation": {
+"inputs": [
+{
+"name": "current",
+"provenanceRef": "analysis-1:p-close-20260625",
+"value": {
+"unit": "idao-mip:currency-usd",
+"value": "1213.56"
+}
+}
+],
+"operationId": "idao-mip.identity/v1",
+"result": {
+"unit": "idao-mip:currency-usd",
+"value": "1213.56"
+},
+"rounding": {
+"mode": "unnecessary",
+"scale": 2
+}
+},
+"derivedFrom": [
+"analysis-1:p-close-20260625"
+],
+"evidence": [],
+"id": "analysis-1:p-close-20260625-id",
+"kind": "calculation",
+"method": "Registered identity operation carrying the extracted value unchanged into a quantitative claim.",
+"statement": "The official closing price of 1213.56 US dollars carried unchanged from the venue's historical quote service."
+},
+{
+"calculation": {
+"inputs": [
+{
+"name": "previous",
+"provenanceRef": "analysis-1:p-close-20260917",
+"value": {
+"unit": "idao-mip:currency-usd",
+"value": "977.50"
+}
+},
+{
+"name": "current",
+"provenanceRef": "analysis-1:p-close-20260918",
+"value": {
+"unit": "idao-mip:currency-usd",
+"value": "1015.80"
+}
+}
+],
+"operationId": "idao-mip.percent-change/v1",
+"result": {
+"unit": "ucum:%",
+"value": "3.92"
+},
+"rounding": {
+"mode": "half-up",
+"scale": 2
+}
+},
+"derivedFrom": [
+"analysis-1:p-close-20260917",
+"analysis-1:p-close-20260918"
+],
+"evidence": [],
+"id": "analysis-1:p-move-20260918",
+"kind": "calculation",
+"method": "Registered percent-change operation over the prior close and the close of the completed bucket, rounded half-up to two decimals.",
+"statement": "The official closing price rose 3.92 percent over the completed UTC daily bucket that opened 2026-09-18T00:00:00Z and ended 2026-09-19T00:00:00Z, measured against the prior close."
+},
+{
+"calculation": {
+"inputs": [
+{
+"name": "previous",
+"provenanceRef": "analysis-1:p-close-20260624",
+"value": {
+"unit": "idao-mip:currency-usd",
+"value": "1048.51"
+}
+},
+{
+"name": "current",
+"provenanceRef": "analysis-1:p-close-20260625",
+"value": {
+"unit": "idao-mip:currency-usd",
+"value": "1213.56"
+}
+}
+],
+"operationId": "idao-mip.percent-change/v1",
+"result": {
+"unit": "ucum:%",
+"value": "15.74"
+},
+"rounding": {
+"mode": "half-up",
+"scale": 2
+}
+},
+"derivedFrom": [
+"analysis-1:p-close-20260624",
+"analysis-1:p-close-20260625"
+],
+"evidence": [],
+"id": "analysis-1:p-move-20260625",
+"kind": "calculation",
+"method": "Registered percent-change operation over the prior close and the close of the completed bucket, rounded half-up to two decimals.",
+"statement": "The official closing price rose 15.74 percent over the completed UTC daily bucket that opened 2026-06-25T00:00:00Z and ended 2026-06-26T00:00:00Z, measured against the prior close."
+},
+{
+"derivedFrom": [
+"analysis-1:p-upstream-driver",
+"analysis-1:p-rev-pct",
+"analysis-1:p-fq4-guidance"
+],
+"evidence": [],
+"id": "analysis-1:p-mechanism",
+"kind": "inference",
+"method": "Reasoning over the retrieved results-date announcement, the filed sequential revenue pair and the published fourth quarter guidance band.",
+"statement": "The repricing mechanism is the scheduled results release itself, because it restates the revenue and margin trajectory and issues the forward guidance band the following quarter is read against."
+},
+{
+"derivedFrom": [
+"analysis-1:p-fq4-guidance",
+"analysis-1:p-rev-pct"
+],
+"evidence": [],
+"id": "analysis-1:p-mechanism-condition",
+"kind": "inference",
+"method": "Reasoning over the published guidance band and the magnitude of the most recent sequential revenue step, stating the condition under which the mechanism operates.",
+"statement": "The mechanism is conditional on a material gap between what the company reports or guides and the band it published on 24 June 2026."
+},
+{
+"derivedFrom": [
+"analysis-1:p-upstream-driver",
+"analysis-1:p-mechanism",
+"analysis-1:p-move-20260625",
+"analysis-1:p-move-20260918"
+],
+"evidence": [],
+"id": "analysis-1:p-thesis",
+"kind": "synthesis",
+"method": "Synthesis of the driver, the mechanism, the realized reaction to the most recent comparable release and the evidence against the case, with no calibrated probability assigned to either direction.",
+"statement": "A scheduled issuer results event inside the window, read against the company's own published guidance band and against a business whose last two filed quarters moved by a large sequential percentage, carries a two-sided repricing case at the stated threshold rather than a directional call."
+},
+{
+"derivedFrom": [
+"analysis-1:p-call-date",
+"analysis-1:p-fq4-guidance"
+],
+"evidence": [],
+"id": "analysis-1:p-catalyst",
+"kind": "inference",
+"method": "Reasoning over the dated call announcement and the business-outlook table of the same results exhibit.",
+"statement": "The guidance band issued alongside the results is a second catalyst inside the same window, because the company published its fourth quarter band in the same exhibit that carried its third quarter results."
+},
+{
+"derivedFrom": [
+"analysis-1:p-call-date"
+],
+"evidence": [],
+"id": "analysis-1:p-counter-anticipation",
+"kind": "inference",
+"method": "Reasoning over the publication date of the issuer's own results-date announcement against the start of the stated event window.",
+"statement": "Because the date was published more than three weeks before the window opened, the timing of the event is anticipated and only its content can carry new information."
+},
+{
+"derivedFrom": [
+"analysis-1:p-guidance-q3",
+"analysis-1:p-rev-q3"
+],
+"evidence": [],
+"id": "analysis-1:p-counter-beat",
+"kind": "inference",
+"method": "Comparison of the filed third quarter revenue against the guidance band the company had published for that quarter.",
+"statement": "A result above the published guidance band is the pattern the most recent quarter already set, so the bar a strong fourth quarter print has to clear before it counts as news is correspondingly higher."
+},
+{
+"derivedFrom": [
+"analysis-1:p-move-20260918"
+],
+"evidence": [],
+"id": "analysis-1:p-counter-recent",
+"kind": "inference",
+"method": "Comparison of the realized move over the last completed daily bucket against the strong-move threshold carried from the approved screening.",
+"statement": "Daily movement observed in the sessions immediately before the window does not on its own reach the threshold this case is stated at."
+},
+{
+"derivedFrom": [
+"analysis-1:p-call-date",
+"analysis-1:p-close-20260918"
+],
+"evidence": [],
+"id": "analysis-1:p-falsifier",
+"kind": "inference",
+"method": "Statement of the observables that would settle the case against itself, bound to the two publishers this analysis already rests on.",
+"statement": "Each of the stated falsifiers is checkable from the issuer's own publications and from the venue's official closing prices."
+},
+{
+"derivedFrom": [
+"analysis-1:p-upstream-driver"
+],
+"evidence": [],
+"id": "analysis-1:p-method",
+"kind": "synthesis",
+"method": "Restatement in publishable terms of the selection systematics recorded in the approved screening (its method record screening:c-method over the synthesis screening:p-method), bound to the driver record this analysis carries forward.",
+"statement": "The screen that selected this security admits a candidate only on an identifiable, citable driver carried by a per-date primary-official artifact, requires a dated two-sided scenario with an explicit percentage threshold, and requires counter-evidence drawn from a retrieved source rather than from assumption."
+}
+],
+"references": [
+{
+"URL": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-Fourth-Quarter-Results-on-September-30-2026/default.aspx",
+"accessed": {
+"date-parts": [
+[
+2026,
+9,
+21
+]
+]
+},
+"author": [
+{
+"literal": "Micron Technology, Inc."
+}
+],
+"id": "analysis-1:ref-micron-call-20260826",
+"issued": {
+"date-parts": [
+[
+2026,
+8,
+26
+]
+]
+},
+"title": "Micron Technology to Report Fiscal Fourth Quarter Results on September 30, 2026",
+"type": "webpage"
+},
+{
+"URL": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000013/a2026q3ex991-pressrelease.htm",
+"accessed": {
+"date-parts": [
+[
+2026,
+9,
+21
+]
+]
+},
+"author": [
+{
+"literal": "Micron Technology, Inc."
+}
+],
+"id": "analysis-1:ref-micron-q3-ex991",
+"issued": {
+"date-parts": [
+[
+2026,
+6,
+24
+]
+]
+},
+"publisher": "U.S. Securities and Exchange Commission, EDGAR",
+"title": "Micron Technology, Inc. - Third Quarter of Fiscal 2026 results (Form 8-K, Exhibit 99.1)",
+"type": "report"
+},
+{
+"URL": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000004/a2026q2ex991-pressrelease.htm",
+"accessed": {
+"date-parts": [
+[
+2026,
+9,
+21
+]
+]
+},
+"author": [
+{
+"literal": "Micron Technology, Inc."
+}
+],
+"id": "analysis-1:ref-micron-q2-ex991",
+"issued": {
+"date-parts": [
+[
+2026,
+3,
+18
+]
+]
+},
+"publisher": "U.S. Securities and Exchange Commission, EDGAR",
+"title": "Micron Technology, Inc. - Second Quarter of Fiscal 2026 results (Form 8-K, Exhibit 99.1)",
+"type": "report"
+},
+{
+"URL": "https://api.nasdaq.com/api/quote/MU/historical?assetclass=stocks&fromdate=2026-06-01&todate=2026-09-22&limit=200",
+"accessed": {
+"date-parts": [
+[
+2026,
+9,
+21
+]
+]
+},
+"author": [
+{
+"literal": "Nasdaq, Inc."
+}
+],
+"id": "analysis-1:ref-nasdaq-mu-historical",
+"title": "Micron Technology, Inc. (MU) daily historical quotes, Nasdaq official closing prices",
+"type": "dataset"
+}
+],
+"report": {
+"language": "en",
+"markdown": "# Micron's 30 September print against its own $50.0 billion guide: a two-sided repricing test as of 2026-09-21\n\nQualitative repricing-risk assessment: this analysis states a dated, evidence-bound repricing scenario and carries no calibrated probability estimates. Over 2026-09-21T22:29:00Z to 2026-10-03T00:00:00Z, Micron Technology, Inc. common stock, an equity quoted in US dollars and traded on Nasdaq under the ticker MU, carries a two-sided repricing case whose driver is the fiscal fourth quarter results event the issuer has scheduled for 30 September 2026 inside that window, with a strong move set at an absolute 8% change in the Nasdaq official closing price {{claim:analysis-1:c-thesis}}.\n\n## Where the instrument stands\n\nThis assessment is stated as of 2026-09-21T22:29:00Z. Micron Technology, Inc. common stock had a Nasdaq official closing price of 1,015.80 US dollars in the completed UTC daily bucket that opened 2026-09-18T00:00:00Z and ended 2026-09-19T00:00:00Z, the most recent completed session the venue's own historical quote service publishes for this instrument {{claim:analysis-1:c-close-20260918}}.\n\nThe bucket immediately before it, opening 2026-09-17T00:00:00Z and ending 2026-09-18T00:00:00Z, closed at 977.50 US dollars, and that is the prior close the latest daily move is measured against {{claim:analysis-1:c-close-20260917}}.\n\nMeasured from that prior close, the official closing price rose 3.92 percent over the completed bucket that opened 2026-09-18T00:00:00Z and ended 2026-09-19T00:00:00Z, which is below the 8% threshold this case is stated at {{claim:analysis-1:c-move-20260918}}.\n\n## Why the scheduled print can move the price\n\nMicron's quarterly results release resets the revenue and margin trajectory of a memory cycle that is currently moving in very large steps, so the fiscal fourth quarter print scheduled for 30 September 2026 is read against the company's own published revenue guidance of 50.0 billion US dollars plus or minus 1.0 billion US dollars, and a result or a forward outlook that lands away from that band re-rates the shares in whichever direction it misses. The repricing mechanism for this security is the scheduled results release itself, which restates the revenue and margin trajectory and issues the forward guidance band that the next quarter will be read against {{claim:analysis-1:c-mechanism}}.\n\nThe mechanism fires when the released quarter or the guidance issued with it differs materially from the 50.0 billion US dollars plus or minus 1.0 billion US dollars the company published on 24 June 2026, and it does not fire when the release merely confirms that band. The condition for the mechanism is therefore a material gap between what the company reports or guides and the band it published on 24 June 2026, which is what makes this a conditional case rather than a calendar one {{claim:analysis-1:c-mechanism-condition}}.\n\nIn the results exhibit it filed on 24 June 2026, Micron reported revenue of 41,456 million US dollars for its third quarter of fiscal 2026, which is the most recent quarter the company has reported {{claim:analysis-1:c-rev-q3}}.\n\nThe same exhibit carries revenue of 23,860 million US dollars for the second quarter of fiscal 2026 in its prior-quarter column, which is the comparison the sequential change is taken over {{claim:analysis-1:c-rev-q2}}.\n\nBetween those two filed quarters revenue rose 73.75 percent, derived from the two revenue figures the exhibit reports {{claim:analysis-1:c-rev-pct}}.\n\nIn that same exhibit Micron guided fiscal fourth quarter 2026 revenue to 50.0 billion US dollars plus or minus 1.0 billion US dollars, which is the reference level the release scheduled for 30 September 2026 will be measured against {{claim:analysis-1:c-fq4-guidance}}.\n\nThe last completed session before that release closed at 1,048.51 US dollars, in the UTC daily bucket that opened 2026-06-24T00:00:00Z and ended 2026-06-25T00:00:00Z, which is the level the market carried into the print {{claim:analysis-1:c-close-20260624}}.\n\nThe first completed session after that release closed at 1,213.56 US dollars, in the UTC daily bucket that opened 2026-06-25T00:00:00Z and ended 2026-06-26T00:00:00Z, the session in which the market absorbed that print {{claim:analysis-1:c-close-20260625}}.\n\nMeasured from that prior close of 1,048.51 US dollars, the official closing price rose 15.74 percent over the completed bucket that opened 2026-06-25T00:00:00Z and ended 2026-06-26T00:00:00Z, so the most recent comparable release produced a single-session move above the threshold stated here {{claim:analysis-1:c-move-20260625}}.\n\nThe completed daily buckets this assessment rests on, with the prior close each move is measured from, are set out in Table 1.\n\nTable 1: Completed UTC daily buckets, the prior close each move is measured from, and the realized move in the official closing price.\n| Bucket start (UTC) | Bucket end (UTC) | Prior close (USD) | Close (USD) | Realized move |\n| --- | --- | --- | --- | --- |\n| 2026-06-25T00:00:00Z | 2026-06-26T00:00:00Z | 1,048.51 | 1,213.56 | 15.74 percent |\n| 2026-09-18T00:00:00Z | 2026-09-19T00:00:00Z | 977.50 | 1,015.80 | 3.92 percent |\n\n## What would set it off\n\nThe scheduled catalyst is Micron's fiscal fourth quarter earnings conference call on Wednesday, 30 September 2026 at 2:30 p.m. Mountain time, which falls inside the stated window. Micron Technology announced the 30 September 2026 conference call date in its own investor-relations release of 26 August 2026, which also states that the call will be webcast live {{claim:analysis-1:c-call-date}}.\n\nThe second catalyst is the forward guidance issued with that release, because the band the company sets for the following quarter becomes the reference level against which the next print is read. The guidance band issued alongside the results is a second catalyst inside the same window, since the company published its fourth quarter revenue band in the same exhibit that carried its third quarter results {{claim:analysis-1:c-catalyst}}.\n\n## Evidence against the case\n\nThe results date itself has been public since 26 August 2026, so the calendar carries no surprise and the event is fully anticipated by the window's start. Because the date was published more than three weeks before the window opened, the timing of the event is anticipated and only its content can carry new information {{claim:analysis-1:c-counter-anticipation}}.\n\nMicron's own fiscal third quarter revenue of 41,456 million US dollars already exceeded the 33.5 billion US dollars plus or minus 750 million US dollars it had guided to, so a further strong result is closer to the standing expectation than to new information. A result above the published guidance band is the pattern the most recent quarter already set, so the bar a strong fourth quarter print has to clear before it counts as news is correspondingly higher {{claim:analysis-1:c-counter-beat}}.\n\nThat guidance was published in the second quarter results exhibit of 18 March 2026, which set fiscal third quarter revenue at 33.5 billion US dollars plus or minus 750 million US dollars, a band the reported quarter then cleared by a wide margin {{claim:analysis-1:c-fq3-guidance}}.\n\nThe most recently completed daily session produced a move of 3.92 percent in the Nasdaq official closing price, below the 8% threshold this case is stated at, so the tape immediately before the window is not by itself delivering moves of the stated size. Daily movement observed in the sessions immediately before the window does not on its own reach the threshold this case is stated at {{claim:analysis-1:c-counter-recent}}.\n\n## What would prove this wrong\n\nThree observables would settle this case against itself. The case is falsified if Micron does not release fiscal fourth quarter results inside the stated window, because the driver then lies outside it entirely. It is falsified if the absolute change in the Nasdaq official closing price between the last completed session before 2026-09-21T22:29:00Z and the last completed session before 2026-10-03T00:00:00Z stays below 8%. It is weakened, and on repetition falsified, if the company pre-releases its revenue and its guidance ahead of the scheduled call, because the scheduled event then carries no undisclosed information. Each of the stated falsifiers is checkable from the issuer's own publications and from the venue's official closing prices {{claim:analysis-1:c-falsifier-observable}}.\n\n## How this security was selected\n\nThe screen that selected this security did so on a single identifiable driver, a scheduled issuer results event carried by a per-date primary-official publication and falling inside the stated window, and it fixed the case as two-sided with a strong move set at an absolute 8% change in the Nasdaq official closing price {{claim:analysis-1:c-upstream-driver}}.\n\nThat screen admits a candidate only on an identifiable, citable driver carried by a per-date primary-official artifact, requires a dated two-sided scenario with an explicit percentage threshold, and requires counter-evidence drawn from a retrieved source rather than from assumption {{claim:analysis-1:c-method}}.\n\nThe method carried here is idao-mip.security-screening.qualitative-driver-screen, version 1.0.0, and the repricing metric is the absolute percentage change in the Nasdaq official closing price of Micron Technology common stock, measured from the last completed session before the event window to the last completed session inside it. The screened population was a bounded set of named candidates drawn from listed equities, United Kingdom government bonds and crypto assets, each admitted or rejected against a per-date primary-official artifact, and the driver class that carried this security into the case is a scheduled issuer results event.\n\n## Gaps\n\nNo official closing price is asserted for the trading session of 2026-09-21, because its UTC daily bucket had not completed at this assessment's as-of instant and the venue's own historical quote service had not published it.\n\nNo reaction figure is stated for any results release before 24 June 2026, because the venue's historical quote service returned no daily rows earlier than 2026-06-01 on this retrieval.\n\n## What it means\n\nThree findings carry this case. The scheduled release is the only dated driver inside the window, and it is read against a revenue band the company published itself; the most recent comparable release moved the shares by 15.74 percent in a single completed session; and the business behind the print stepped by 73.75 percent between its last two filed quarters.\n\nWhat would change the verdict is a change in the event itself. A postponed release, or a pre-announcement that moves the information out of the scheduled call, removes the driver before any price has moved.\n\nThe single observable to watch next is the fiscal fourth quarter release scheduled for 30 September 2026 and, with it, the revenue and the guidance the company states against its own band of 50.0 billion US dollars plus or minus 1.0 billion US dollars.\n\nThis is a dated repricing scenario stated with its evidence. It is not investment advice, and it states no target level for this security.\n",
+"title": "Micron's 30 September print against its own $50.0 billion guide: a two-sided repricing test as of 2026-09-21"
+},
+"reportingWindow": {
+"asOf": "2026-09-21T22:29:00Z",
+"endExclusive": "2026-09-22T00:00:00Z",
+"startInclusive": "2026-09-21T00:00:00Z"
+},
+"securityAnalysis": {
+"asOf": "2026-09-21T22:29:00Z",
+"catalysts": [
+"The scheduled catalyst is Micron's fiscal fourth quarter earnings conference call on Wednesday, 30 September 2026 at 2:30 p.m. Mountain time, which falls inside the stated window.",
+"The second catalyst is the forward guidance issued with that release, because the band the company sets for the following quarter becomes the reference level against which the next print is read."
+],
+"counterEvidence": [
+"The results date itself has been public since 26 August 2026, so the calendar carries no surprise and the event is fully anticipated by the window's start.",
+"Micron's own fiscal third quarter revenue of 41,456 million US dollars already exceeded the 33.5 billion US dollars plus or minus 750 million US dollars it had guided to, so a further strong result is closer to the standing expectation than to new information.",
+"The most recently completed daily session produced a move of 3.92 percent in the Nasdaq official closing price, below the 8% threshold this case is stated at, so the tape immediately before the window is not by itself delivering moves of the stated size."
+],
+"counterEvidenceClaimRefs": [
+"analysis-1:c-counter-anticipation",
+"analysis-1:c-counter-beat",
+"analysis-1:c-counter-recent"
+],
+"dataGaps": [
+"No official closing price is asserted for the trading session of 2026-09-21, because its UTC daily bucket had not completed at this assessment's as-of instant and the venue's own historical quote service had not published it.",
+"No reaction figure is stated for any results release before 24 June 2026, because the venue's historical quote service returned no daily rows earlier than 2026-06-01 on this retrieval."
+],
+"direction": "two-sided",
+"eventWindow": {
+"endExclusive": "2026-10-03T00:00:00Z",
+"startInclusive": "2026-09-21T22:29:00Z"
+},
+"falsifiers": [
+"The case is falsified if Micron does not release fiscal fourth quarter results inside the stated window, because the driver then lies outside it entirely.",
+"It is falsified if the absolute change in the Nasdaq official closing price between the last completed session before 2026-09-21T22:29:00Z and the last completed session before 2026-10-03T00:00:00Z stays below 8%.",
+"It is weakened, and on repetition falsified, if the company pre-releases its revenue and its guidance ahead of the scheduled call, because the scheduled event then carries no undisclosed information."
+],
+"horizon": "short-term",
+"instrument": {
+"assetClass": "stock",
+"canonicalId": "stock:ticker:XNAS:MU",
+"identifiers": {
+"ticker": "MU",
+"venue": "XNAS"
+},
+"name": "Micron Technology, Inc. common stock",
+"quoteCurrency": "USD"
+},
+"mechanisms": [
+"Micron's quarterly results release resets the revenue and margin trajectory of a memory cycle that is currently moving in very large steps, so the fiscal fourth quarter print scheduled for 30 September 2026 is read against the company's own published revenue guidance of 50.0 billion US dollars plus or minus 1.0 billion US dollars, and a result or a forward outlook that lands away from that band re-rates the shares in whichever direction it misses.",
+"The mechanism fires when the released quarter or the guidance issued with it differs materially from the 50.0 billion US dollars plus or minus 1.0 billion US dollars the company published on 24 June 2026, and it does not fire when the release merely confirms that band."
+],
+"method": {
+"description": "This case is developed as a qualitative, evidence-bound repricing assessment: the driver, its mechanism, its catalysts, the evidence against it and its falsifiers are stated from primary-official publications and from the venue's own official closing prices, and no calibrated probability is attached to either direction.",
+"id": "idao-mip.security-screening.qualitative-driver-screen",
+"selectionRule": "Admit a candidate only where a per-date primary-official artifact states an identifiable repricing driver that falls inside the stated event window; state that driver as a two-sided scenario with an explicit absolute percentage threshold and an explicit UTC horizon; require at least one item of counter-evidence taken from a retrieved source rather than from assumption; and record every examined candidate that was not admitted together with the reason it was not.",
+"version": "1.0.0"
+},
+"metric": "Absolute percentage change in the Nasdaq official closing price of Micron Technology common stock, measured from the last completed session before the event window to the last completed session inside it.",
+"mode": "qualitative",
+"screeningSlot": 1,
+"strongThreshold": {
+"absoluteMovePercent": "8",
+"basis": "Absolute percentage change in the Nasdaq official closing price between the last completed session before the event window and the last completed session inside it."
+},
+"thesisClaimRef": "analysis-1:c-thesis"
+}
+}

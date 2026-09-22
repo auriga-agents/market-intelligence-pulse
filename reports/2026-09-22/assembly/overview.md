@@ -1,0 +1,21 @@
+# 2026-09-22: Tokyo dark, London alone lower, and a Nasdaq record inside a flat tape
+
+## Asia: a narrow tape with one venue missing
+
+Across the two Asian venues that traded, no benchmark moved as much as half a percent in either direction, leaving the regional session narrow and mixed to modestly higher with Tokyo absent {{claim:asia:clm.session-character}}. The Tokyo equity market held no trading session at all, a closure the exchange operator lists under the Act on National Holidays {{claim:asia:clm.tokyo.closed}}. On the mainland the session was a narrow split, three of the four gauges finishing above their prior close and only the Shenzhen Component Index below it {{claim:asia:clm.cn.split}}. The Shanghai Composite Index recorded a day-over-day change of 0.06 percent on the session {{claim:asia:clm.sse.pct}}. Hong Kong was the firmer venue, all three benchmarks finishing above their prior close with the Hang Seng Tech Index the strongest of them {{claim:asia:clm.hk.breadth}}. The Hang Seng Index itself recorded a day-over-day change of 0.18 percent {{claim:asia:clm.hsi.pct}}.
+
+## Europe: an advance the continent did not share evenly
+
+Europe showed the same narrow shape, a pan-European advance with London pulling the other way. The STOXX Europe 600 closed the cash session at 642.78 index points {{claim:eu:clm.sxxp.close}}. That is a day-over-day change of 0.13 percent against the preceding close {{claim:eu:clm.sxxp.pct}}. The FTSE 100 closed at 10708.33 index points {{claim:eu:clm.ftse.close}}. Its day-over-day change was -0.29 percent against the preceding close {{claim:eu:clm.ftse.pct}}.
+
+## United States: the index that set a record and the one that fell
+
+The US session was divergent rather than directional, with the technology-heavy composite at a record while the blue-chip average declined and the broad market finished within a fraction of a point of its prior close {{claim:us:clm.divergence}}. The Nasdaq composite's day-over-day change was 0.5 percent {{claim:us:clm.nasdaq-pct}}. That close was a record close for the index, as stated by the wire close report and by the CNBC session page {{claim:us:clm.nasdaq-record}}. The Dow Jones Industrial Average moved the opposite way, its day-over-day change being -0.4 percent {{claim:us:clm.dow-pct}}. Between them the S&P 500 closed the regular session at 7,764.64 index points {{claim:us:clm.sp500-close}}. The commodity backdrop was easing rather than tightening, Brent crude settling at 99.25 US dollars per barrel after oil prices trimmed an earlier decline {{claim:us:clm.brent-settle}}.
+
+## Rates: one repricing, recorded twice
+
+The day's rate news was a repricing rather than a decision, and the cash curve and the futures-implied distribution recorded the same move. The lower front end and the 3.4 percentage point fall in October hike pricing are best read as one repricing rather than two, the same shift seen on the cash curve and in the futures-implied distribution {{claim:macro:clm.interp-easing}}. On the curve, the two-year yield fell five basis points from 4.76 percent while the ten-year and thirty-year tenors were unchanged, widening the two-year to ten-year spread from 0.20 to 0.25 percentage point {{claim:macro:clm.front-end-shift}}. In futures, CME FedWatch put the probability of a higher target range after the 28 October 2026 meeting at 54.2 percent in its morning reading of the reporting day {{claim:macro:clm.fedwatch-hike}}.
+
+## Sentiment: protection got cheaper while the mood stayed poor
+
+Implied volatility fell across every tenor of the exchange's volatility complex, with the shortest-dated gauge falling hardest and the volatility-of-volatility gauge least, which reads as a broad easing of hedging demand into the close {{claim:sentiment:clm.vol-complex}}. The Cboe Volatility Index closed the session at 14.21 index points {{claim:sentiment:clm.vix-close}}. Surveyed mood did not follow that pricing down: the CNN Business Fear and Greed composite read 35.26 on the reporting day, a level the publisher labels as fear {{claim:sentiment:clm.cnn-score}}. The composite improved against both its previous close and its one-week comparator while sitting far below where it stood a month earlier, so the reporting day reads as a partial recovery inside a still-fearful regime {{claim:sentiment:clm.composite-position}}.

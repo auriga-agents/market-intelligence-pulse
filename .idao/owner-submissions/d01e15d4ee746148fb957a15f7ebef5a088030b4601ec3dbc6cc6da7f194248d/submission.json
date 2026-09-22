@@ -1,0 +1,1194 @@
+{
+"securityScreening": {
+"mode": "qualitative",
+"selectionInstant": "2026-09-22T22:24:00Z",
+"population": {
+"description": "Candidates examined on 22 September 2026 from three per-date publisher indices: the United Kingdom Debt Management Office gilt operation notices, United States issuer disclosures reached through the registrant submissions index and the issuer newsroom, and the Ethereum Foundation protocol announcement index. The screen examined 5 instruments across equities, government bonds and crypto assets; it is deliberately bounded and is neither a global sweep nor a ranked universe.",
+"assetClasses": [
+"stock",
+"bond",
+"crypto"
+],
+"candidateCount": 5,
+"inclusionRules": [
+"The candidate has an identifiable repricing driver that is dated and citable from a primary-official publisher retrieved in this run.",
+"The driver date falls at or after the selection instant and inside the stated event window.",
+"Counter-evidence for the candidate is available in an artifact retrieved in the same run."
+],
+"exclusionRules": [
+"A candidate whose driver had already elapsed at the selection instant is excluded and recorded as a near miss.",
+"A candidate whose driver could be evidenced only from an aggregator or an undated page is excluded.",
+"A crypto candidate is excluded where the protocol publisher's own announcement index states no dated mainnet activation inside the horizon."
+]
+},
+"populationClaimRef": "screening:clm.population",
+"method": {
+"id": "idao-mip.qualitative-repricing-screen",
+"version": "1.0.0",
+"selectionRule": "Admit a candidate only on a dated repricing driver retrieved from a primary-official publisher, require at least one piece of counter-evidence from the same retrieval, and then state one two-sided scenario per instrument with an explicit percentage threshold and an explicit UTC event window. The rule assigns no probability, no ranking and no percentile, and it is not a recommendation to buy or sell."
+},
+"methodClaimRef": "screening:clm.method",
+"selections": [
+{
+"slot": 1,
+"instrument": {
+"canonicalId": "stock:ticker:XNAS:MU",
+"assetClass": "stock",
+"name": "Micron Technology, Inc. common stock",
+"quoteCurrency": "USD",
+"identifiers": {
+"ticker": "MU",
+"venue": "XNAS"
+}
+},
+"horizon": "short-term",
+"eventWindow": {
+"startInclusive": "2026-09-22T22:24:00Z",
+"endExclusive": "2026-10-02T00:00:00Z"
+},
+"direction": "two-sided",
+"metric": "Absolute percentage change in the Nasdaq official closing price of the common stock between consecutive completed daily UTC buckets spanning the scheduled results release.",
+"strongThreshold": {
+"absoluteMovePercent": "8",
+"basis": "Absolute change in the Nasdaq official closing price between consecutive completed daily UTC buckets, measured against the prior close."
+},
+"rationale": "The driver is a scheduled corporate event with a known date: the issuer announced on 26 August 2026 that its fiscal fourth quarter results call falls on 30 September 2026, inside the stated horizon. The magnitude is not asserted from theory but from the same issuer's last comparable event, where the completed daily bucket opening 2026-06-25T00:00:00Z closed 15.74% above the prior close of 1048.51 US dollars, nearly twice the threshold used here. The scenario is two-sided because a memory-cycle result of that size has moved the shares sharply in both directions, and this screen assigns no direction.",
+"counterEvidence": [
+"The 30 September 2026 results date has been public since the issuer announced it on 26 August 2026, so the calendar event itself carries no surprise.",
+"The last completed daily bucket before this screen moved 2.77% against its prior close, well below the 8% strong-move threshold."
+],
+"counterEvidenceClaimRefs": [
+"screening:clm.mu-event",
+"screening:clm.mu-move-recent"
+],
+"thesisClaimRef": "screening:clm.thesis-mu"
+},
+{
+"slot": 2,
+"instrument": {
+"canonicalId": "bond:isin:GB00BWBR1N39",
+"assetClass": "bond",
+"name": "4 7/8% Treasury Gilt 2036",
+"quoteCurrency": "GBP",
+"identifiers": {
+"isin": "GB00BWBR1N39"
+}
+},
+"horizon": "short-term",
+"eventWindow": {
+"startInclusive": "2026-09-22T22:24:00Z",
+"endExclusive": "2026-10-01T00:00:00Z"
+},
+"direction": "two-sided",
+"metric": "Absolute percentage change in the gilt clean price, quoted in pounds per 100 pounds nominal, between the last official price published before the auction and the first published after settlement.",
+"strongThreshold": {
+"absoluteMovePercent": "1.5",
+"basis": "Absolute change in the clean price in pounds per 100 pounds nominal, measured against the last official price published before the auction."
+},
+"rationale": "The driver is a dated supply operation: the debt office announced on 22 September 2026 an auction of 4250 million pounds nominal of this line for 29 September 2026 with settlement the following day, lifting the stated nominal outstanding of the line to 37156.8 million pounds. A conventional gilt auction concentrates price discovery for one line into a single morning, and the clean price can gap when cover or the tail disappoints. The scenario is two-sided because a well-covered auction removes an overhang as readily as a poorly covered one adds to it, and this screen assigns no direction. A 1.5% clean-price move is large for a conventional gilt of this maturity, which is why the case is stated as a scenario and not as an expectation.",
+"counterEvidence": [
+"The most recent completed conventional gilt auction, held on 22 September 2026, was covered 3.07 times by total bids, which is evidence of orderly demand rather than a failing operation.",
+"The entire accepted price band of that auction spanned 0.04% of its lowest accepted price, far below the 1.5% strong-move threshold used here."
+],
+"counterEvidenceClaimRefs": [
+"screening:clm.gilt-cover",
+"screening:clm.gilt-band"
+],
+"thesisClaimRef": "screening:clm.thesis-gilt"
+},
+{
+"slot": 3,
+"instrument": {
+"canonicalId": "stock:ticker:XNAS:CAPR",
+"assetClass": "stock",
+"name": "Capricor Therapeutics, Inc. common stock",
+"quoteCurrency": "USD",
+"identifiers": {
+"ticker": "CAPR",
+"venue": "XNAS"
+}
+},
+"horizon": "short-term",
+"eventWindow": {
+"startInclusive": "2026-09-22T22:24:00Z",
+"endExclusive": "2026-11-23T00:00:00Z"
+},
+"direction": "two-sided",
+"metric": "Absolute percentage change in the Nasdaq official closing price of the common stock between consecutive completed daily UTC buckets spanning the regulatory decision.",
+"strongThreshold": {
+"absoluteMovePercent": "25",
+"basis": "Absolute change in the Nasdaq official closing price between consecutive completed daily UTC buckets, measured against the prior close."
+},
+"rationale": "The driver is a disclosed regulatory action date: the issuer disclosed on 24 August 2026 that the regulator extended the target action date for its deramiocel biologics licence application to 22 November 2026 and classified the submission as a major amendment, placing a binary decision inside the stated horizon. A decision on a single lead programme is the classic binary repricing setup, and the 25% threshold reflects that the outcome is a licence rather than a level. The scenario is two-sided because an approval and a refusal sit on opposite sides of the same dated decision, and this screen assigns no direction.",
+"counterEvidence": [
+"The advisory committee already voted 3 for, 9 against and 0 abstaining on 29 July 2026, so the adverse expert reading has been public for nearly two months.",
+"The action date has already been extended once, from 22 August 2026 to 22 November 2026, so a decision inside the stated horizon is not assured."
+],
+"counterEvidenceClaimRefs": [
+"screening:clm.capr-adcom",
+"screening:clm.capr-pdufa"
+],
+"thesisClaimRef": "screening:clm.thesis-capr"
+}
+]
+},
+"reportingWindow": {
+"startInclusive": "2026-09-22T00:00:00Z",
+"endExclusive": "2026-09-23T00:00:00Z",
+"asOf": "2026-09-22T22:24:00Z"
+},
+"references": [
+{
+"id": "screening:ref.dmo-notice-20260922",
+"type": "report",
+"title": "Press notice: auction of British government stock, 4 7/8% Treasury Gilt 2036, 22 September 2026",
+"author": [
+{
+"literal": "United Kingdom Debt Management Office"
+}
+],
+"issued": {
+"date-parts": [
+[
+2026,
+9,
+22
+]
+]
+},
+"accessed": {
+"date-parts": [
+[
+2026,
+9,
+22
+]
+]
+},
+"publisher": "United Kingdom Debt Management Office",
+"URL": "https://www.dmo.gov.uk/media/eandpa2s/pr220926.pdf"
+},
+{
+"id": "screening:ref.dmo-result-20260922",
+"type": "report",
+"title": "Press notice: result of the sale by auction of 4 5/8% Treasury Gilt 2032, 22 September 2026",
+"author": [
+{
+"literal": "United Kingdom Debt Management Office"
+}
+],
+"issued": {
+"date-parts": [
+[
+2026,
+9,
+22
+]
+]
+},
+"accessed": {
+"date-parts": [
+[
+2026,
+9,
+22
+]
+]
+},
+"publisher": "United Kingdom Debt Management Office",
+"URL": "https://www.dmo.gov.uk/media/uoxnltg1/220926conventional.pdf"
+},
+{
+"id": "screening:ref.micron-q4-date",
+"type": "post-weblog",
+"title": "Micron Technology to Report Fiscal Fourth Quarter Results on September 30, 2026",
+"author": [
+{
+"literal": "Micron Technology, Inc."
+}
+],
+"issued": {
+"date-parts": [
+[
+2026,
+8,
+26
+]
+]
+},
+"accessed": {
+"date-parts": [
+[
+2026,
+9,
+22
+]
+]
+},
+"container-title": "Micron Technology Investor Relations newsroom",
+"URL": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-Fourth-Quarter-Results-on-September-30-2026/default.aspx"
+},
+{
+"id": "screening:ref.nasdaq-mu-historical",
+"type": "dataset",
+"title": "Historical daily quotes for MU, 1 June 2026 to 22 September 2026",
+"author": [
+{
+"literal": "Nasdaq, Inc."
+}
+],
+"accessed": {
+"date-parts": [
+[
+2026,
+9,
+22
+]
+]
+},
+"URL": "https://api.nasdaq.com/api/quote/MU/historical?assetclass=stocks&fromdate=2026-06-01&todate=2026-09-22&limit=200"
+},
+{
+"id": "screening:ref.capr-8k-20260824",
+"type": "report",
+"title": "Capricor Therapeutics, Inc., Current Report on Form 8-K dated 24 August 2026",
+"author": [
+{
+"literal": "Capricor Therapeutics, Inc."
+}
+],
+"issued": {
+"date-parts": [
+[
+2026,
+8,
+24
+]
+]
+},
+"accessed": {
+"date-parts": [
+[
+2026,
+9,
+22
+]
+]
+},
+"publisher": "United States Securities and Exchange Commission, EDGAR",
+"URL": "https://www.sec.gov/Archives/edgar/data/1133869/000110465926100071/capr-20260824x8k.htm"
+},
+{
+"id": "screening:ref.capr-8k-20260730",
+"type": "report",
+"title": "Capricor Therapeutics, Inc., Current Report on Form 8-K dated 30 July 2026",
+"author": [
+{
+"literal": "Capricor Therapeutics, Inc."
+}
+],
+"issued": {
+"date-parts": [
+[
+2026,
+7,
+30
+]
+]
+},
+"accessed": {
+"date-parts": [
+[
+2026,
+9,
+22
+]
+]
+},
+"publisher": "United States Securities and Exchange Commission, EDGAR",
+"URL": "https://www.sec.gov/Archives/edgar/data/1133869/000110465926088667/capr-20260729x8k.htm"
+},
+{
+"id": "screening:ref.eth-protocol-index",
+"type": "webpage",
+"title": "Protocol announcements index",
+"author": [
+{
+"literal": "Ethereum Foundation"
+}
+],
+"accessed": {
+"date-parts": [
+[
+2026,
+9,
+22
+]
+]
+},
+"container-title": "Ethereum Foundation Blog",
+"URL": "https://blog.ethereum.org/category/protocol"
+}
+],
+"provenances": [
+{
+"id": "screening:prov.src.gilt-notice",
+"kind": "source-extract",
+"statement": "The United Kingdom Debt Management Office press notice of 22 September 2026 announces an auction of the 4 7/8% Treasury Gilt 2036, ISIN GB00BWBR1N39, for Tuesday 29 September 2026 with issue and settlement on Wednesday 30 September 2026, offering 4250 million pounds nominal and stating 37156.8 million pounds nominal outstanding after the auction.",
+"method": "Direct extraction from the per-date auction press notice PDF published by the debt office.",
+"evidence": [
+{
+"referenceRef": "screening:ref.dmo-notice-20260922",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "Auction Details, Auction Date"
+},
+"excerpt": "Tuesday, 29 September 2026"
+},
+{
+"referenceRef": "screening:ref.dmo-notice-20260922",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "Details of Security, ISIN Code"
+},
+"excerpt": "GB00BWBR1N39"
+},
+{
+"referenceRef": "screening:ref.dmo-notice-20260922",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "Details of Security, Amount (nominal) for auction"
+},
+"excerpt": "4,250 million (fungible with previous issues)"
+},
+{
+"referenceRef": "screening:ref.dmo-notice-20260922",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "Details of Security, Nominal outstanding after auction"
+},
+"excerpt": "37,156.8 million"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "screening:prov.src.gilt-result",
+"kind": "source-extract",
+"statement": "The debt office result notice for the auction held on 22 September 2026 reports the sale of the 4 5/8% Treasury Gilt 2032, ISIN GB00BWGDRG14, covered 3.07 times, with a highest accepted price of 98.969, a rounded average accepted price of 98.953 and a lowest accepted price of 98.934 pounds per 100 pounds nominal, and a tail of 0.4 basis points.",
+"method": "Direct extraction from the per-date auction result notice PDF published by the debt office.",
+"evidence": [
+{
+"referenceRef": "screening:ref.dmo-result-20260922",
+"role": "primary-anchor",
+"locator": {
+"kind": "paragraph",
+"value": "Allocation announcement"
+},
+"excerpt": "(ISIN Code: GB00BWGDRG14)"
+},
+{
+"referenceRef": "screening:ref.dmo-result-20260922",
+"role": "corroboration",
+"locator": {
+"kind": "table",
+"value": "Total amounts allotted and bids received, Times covered"
+},
+"excerpt": "3.07 x"
+},
+{
+"referenceRef": "screening:ref.dmo-result-20260922",
+"role": "corroboration",
+"locator": {
+"kind": "table",
+"value": "Range of bids accepted, Highest Accepted"
+},
+"excerpt": "98.969"
+},
+{
+"referenceRef": "screening:ref.dmo-result-20260922",
+"role": "corroboration",
+"locator": {
+"kind": "table",
+"value": "Range of bids accepted, Lowest Accepted"
+},
+"excerpt": "98.934"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "screening:prov.src.micron-date",
+"kind": "source-extract",
+"statement": "The Micron Technology investor-relations release of 26 August 2026 states that the issuer will hold its fiscal fourth quarter earnings conference call on Wednesday 30 September 2026 and identifies the security as Nasdaq-listed under the ticker MU.",
+"method": "Direct extraction from the dedicated per-release page in the issuer newsroom.",
+"evidence": [
+{
+"referenceRef": "screening:ref.micron-q4-date",
+"role": "primary-anchor",
+"locator": {
+"kind": "paragraph",
+"value": "Release lead paragraph"
+},
+"excerpt": "it will hold its fiscal fourth quarter earnings conference call on Wednesday, Sep. 30, 2026"
+},
+{
+"referenceRef": "screening:ref.micron-q4-date",
+"role": "corroboration",
+"locator": {
+"kind": "paragraph",
+"value": "Release lead paragraph"
+},
+"excerpt": "(Nasdaq: MU)"
+},
+{
+"referenceRef": "screening:ref.micron-q4-date",
+"role": "context",
+"locator": {
+"kind": "paragraph",
+"value": "Release dateline"
+},
+"excerpt": "August 26, 2026"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "screening:prov.src.mu-closes",
+"kind": "source-extract",
+"statement": "The Nasdaq historical quote service returns official daily closes for MU of 1015.80 US dollars for the session dated 18 September 2026 and 1043.96 US dollars for the session dated 21 September 2026, and of 1048.51 US dollars for 24 June 2026 and 1213.56 US dollars for 25 June 2026, the newest row published at retrieval being the session dated 21 September 2026.",
+"method": "Direct extraction of the venue historical quote JSON retrieved over a wide date range so that an absent row reads as evidence rather than as a filter artefact.",
+"evidence": [
+{
+"referenceRef": "screening:ref.nasdaq-mu-historical",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "tradesTable row 09/21/2026, close"
+},
+"excerpt": "$1,043.96"
+},
+{
+"referenceRef": "screening:ref.nasdaq-mu-historical",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "tradesTable row 09/18/2026, close"
+},
+"excerpt": "$1,015.80"
+},
+{
+"referenceRef": "screening:ref.nasdaq-mu-historical",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "tradesTable row 06/24/2026, close"
+},
+"excerpt": "$1,048.51"
+},
+{
+"referenceRef": "screening:ref.nasdaq-mu-historical",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "tradesTable row 06/25/2026, close"
+},
+"excerpt": "$1,213.56"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "screening:prov.src.capr-pdufa",
+"kind": "source-extract",
+"statement": "The Capricor Therapeutics current report of 24 August 2026 states that the FDA extended the target action date for the deramiocel biologics licence application from 22 August 2026 to 22 November 2026 and classified the submission as a major amendment extending the review period by three months.",
+"method": "Direct extraction from the issuer current report located through the registrant submissions index.",
+"evidence": [
+{
+"referenceRef": "screening:ref.capr-8k-20260824",
+"role": "primary-anchor",
+"locator": {
+"kind": "section",
+"value": "Item 8.01 Other Events"
+},
+"excerpt": "from August 22, 2026 to November 22, 2026"
+},
+{
+"referenceRef": "screening:ref.capr-8k-20260824",
+"role": "corroboration",
+"locator": {
+"kind": "section",
+"value": "Item 8.01 Other Events"
+},
+"excerpt": "classified the submission as a major amendment"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "screening:prov.src.capr-identity",
+"kind": "source-extract",
+"statement": "The cover page of the same current report registers the security as common stock, par value 0.001 US dollars per share, trading under the symbol CAPR on the Nasdaq Global Select Market.",
+"method": "Direct extraction from the immutable per-accession cover page of the issuer current report.",
+"evidence": [
+{
+"referenceRef": "screening:ref.capr-8k-20260824",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "Securities registered pursuant to Section 12(b) of the Act"
+},
+"excerpt": "Common Stock, par value $0.001 per share CAPR The Nasdaq Global Select Market"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "screening:prov.src.capr-adcom",
+"kind": "source-extract",
+"statement": "The Capricor Therapeutics current report of 30 July 2026 states that the FDA Cellular, Tissue and Gene Therapies Advisory Committee voted 3 for, 9 against and 0 abstaining on 29 July 2026 and that the committee recommendation is non-binding.",
+"method": "Direct extraction from the issuer current report located through the registrant submissions index.",
+"evidence": [
+{
+"referenceRef": "screening:ref.capr-8k-20260730",
+"role": "primary-anchor",
+"locator": {
+"kind": "section",
+"value": "Item 8.01 Other Events"
+},
+"excerpt": "(3 for, 9 against, 0 abstain)"
+},
+{
+"referenceRef": "screening:ref.capr-8k-20260730",
+"role": "corroboration",
+"locator": {
+"kind": "section",
+"value": "Item 8.01 Other Events"
+},
+"excerpt": "recommendation is non-binding"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "screening:prov.src.eth-index",
+"kind": "source-extract",
+"statement": "The retrieved Ethereum Foundation protocol announcement index carries the Fusaka mainnet activation dated 3 December 2025 as its most recent dated mainnet activation and describes the following upgrade only through an early testnet, with no mainnet activation date stated.",
+"method": "Direct extraction of the protocol announcement category index, read as the protocol publisher's own record of dated activations.",
+"evidence": [
+{
+"referenceRef": "screening:ref.eth-protocol-index",
+"role": "primary-anchor",
+"locator": {
+"kind": "paragraph",
+"value": "Fusaka mainnet announcement entry"
+},
+"excerpt": "The Fusaka network upgrade is scheduled to activate on the Ethereum mainnet at slot 13,164,544 (December 3, 2025, 21:49:11 UTC)"
+},
+{
+"referenceRef": "screening:ref.eth-protocol-index",
+"role": "context",
+"locator": {
+"kind": "paragraph",
+"value": "Early testnet announcement entry"
+},
+"excerpt": "before Glamsterdam goes live on Ethereum's longer-lived testnets"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "screening:prov.calc.gilt-offered",
+"kind": "calculation",
+"statement": "Identity carrier for the nominal amount offered at the announced auction, in millions of pounds nominal.",
+"method": "Registered identity carrier restating the retrieved published value at reporting precision.",
+"evidence": [],
+"derivedFrom": [
+"screening:prov.src.gilt-notice"
+],
+"calculation": {
+"operationId": "idao-mip.identity/v1",
+"inputs": [
+{
+"name": "current",
+"provenanceRef": "screening:prov.src.gilt-notice",
+"value": {
+"value": "4250",
+"unit": "ucum:1"
+}
+}
+],
+"rounding": {
+"mode": "unnecessary",
+"scale": 0
+},
+"result": {
+"value": "4250",
+"unit": "ucum:1"
+}
+}
+},
+{
+"id": "screening:prov.calc.gilt-outstanding",
+"kind": "calculation",
+"statement": "Identity carrier for the nominal outstanding of the line after the announced auction, in millions of pounds nominal.",
+"method": "Registered identity carrier restating the retrieved published value at reporting precision.",
+"evidence": [],
+"derivedFrom": [
+"screening:prov.src.gilt-notice"
+],
+"calculation": {
+"operationId": "idao-mip.identity/v1",
+"inputs": [
+{
+"name": "current",
+"provenanceRef": "screening:prov.src.gilt-notice",
+"value": {
+"value": "37156.8",
+"unit": "ucum:1"
+}
+}
+],
+"rounding": {
+"mode": "unnecessary",
+"scale": 1
+},
+"result": {
+"value": "37156.8",
+"unit": "ucum:1"
+}
+}
+},
+{
+"id": "screening:prov.calc.gilt-cover",
+"kind": "calculation",
+"statement": "Identity carrier for the times-covered ratio of the auction held on 22 September 2026.",
+"method": "Registered identity carrier restating the retrieved published value at reporting precision.",
+"evidence": [],
+"derivedFrom": [
+"screening:prov.src.gilt-result"
+],
+"calculation": {
+"operationId": "idao-mip.identity/v1",
+"inputs": [
+{
+"name": "current",
+"provenanceRef": "screening:prov.src.gilt-result",
+"value": {
+"value": "3.07",
+"unit": "ucum:1"
+}
+}
+],
+"rounding": {
+"mode": "unnecessary",
+"scale": 2
+},
+"result": {
+"value": "3.07",
+"unit": "ucum:1"
+}
+}
+},
+{
+"id": "screening:prov.calc.gilt-band",
+"kind": "calculation",
+"statement": "Percent-change carrier deriving the width of the accepted price band of the auction held on 22 September 2026, from the lowest accepted price to the highest accepted price.",
+"method": "Registered percent-change carrier over two retrieved published values, positional inputs previous then current.",
+"evidence": [],
+"derivedFrom": [
+"screening:prov.src.gilt-result"
+],
+"calculation": {
+"operationId": "idao-mip.percent-change/v1",
+"inputs": [
+{
+"name": "previous",
+"provenanceRef": "screening:prov.src.gilt-result",
+"value": {
+"value": "98.934",
+"unit": "ucum:1"
+}
+},
+{
+"name": "current",
+"provenanceRef": "screening:prov.src.gilt-result",
+"value": {
+"value": "98.969",
+"unit": "ucum:1"
+}
+}
+],
+"rounding": {
+"mode": "half-up",
+"scale": 2
+},
+"result": {
+"value": "0.04",
+"unit": "ucum:%"
+}
+}
+},
+{
+"id": "screening:prov.calc.mu-move-recent",
+"kind": "calculation",
+"statement": "Percent-change carrier deriving the move of the completed daily bucket opening 2026-09-21T00:00:00Z against the prior close of the bucket opening 2026-09-18T00:00:00Z.",
+"method": "Registered percent-change carrier over two retrieved published values, positional inputs previous then current.",
+"evidence": [],
+"derivedFrom": [
+"screening:prov.src.mu-closes"
+],
+"calculation": {
+"operationId": "idao-mip.percent-change/v1",
+"inputs": [
+{
+"name": "previous",
+"provenanceRef": "screening:prov.src.mu-closes",
+"value": {
+"value": "1015.80",
+"unit": "idao-mip:currency-usd"
+}
+},
+{
+"name": "current",
+"provenanceRef": "screening:prov.src.mu-closes",
+"value": {
+"value": "1043.96",
+"unit": "idao-mip:currency-usd"
+}
+}
+],
+"rounding": {
+"mode": "half-up",
+"scale": 2
+},
+"result": {
+"value": "2.77",
+"unit": "ucum:%"
+}
+}
+},
+{
+"id": "screening:prov.calc.mu-move-june",
+"kind": "calculation",
+"statement": "Percent-change carrier deriving the move of the completed daily bucket opening 2026-06-25T00:00:00Z against the prior close of the bucket opening 2026-06-24T00:00:00Z, the session bracketing the issuer's previous quarterly results.",
+"method": "Registered percent-change carrier over two retrieved published values, positional inputs previous then current.",
+"evidence": [],
+"derivedFrom": [
+"screening:prov.src.mu-closes"
+],
+"calculation": {
+"operationId": "idao-mip.percent-change/v1",
+"inputs": [
+{
+"name": "previous",
+"provenanceRef": "screening:prov.src.mu-closes",
+"value": {
+"value": "1048.51",
+"unit": "idao-mip:currency-usd"
+}
+},
+{
+"name": "current",
+"provenanceRef": "screening:prov.src.mu-closes",
+"value": {
+"value": "1213.56",
+"unit": "idao-mip:currency-usd"
+}
+}
+],
+"rounding": {
+"mode": "half-up",
+"scale": 2
+},
+"result": {
+"value": "15.74",
+"unit": "ucum:%"
+}
+}
+},
+{
+"id": "screening:prov.inf.thesis-mu",
+"kind": "inference",
+"statement": "A results date fixed inside the event window, together with a same-issuer precedent in which the session after the previous results print moved 15.74%, supports a two-sided scenario of at least 8% in this instrument without any directional or probabilistic claim.",
+"method": "Qualitative reasoning over the retrieved scheduled-event disclosure and the venue close series; no probability, ranking or percentile is derived.",
+"evidence": [],
+"derivedFrom": [
+"screening:prov.src.micron-date",
+"screening:prov.calc.mu-move-june"
+]
+},
+{
+"id": "screening:prov.inf.thesis-gilt",
+"kind": "inference",
+"statement": "A dated auction inside the event window, sized at 4250 million pounds nominal into a line whose stated outstanding afterwards is 37156.8 million pounds, supports a two-sided clean-price scenario of at least 1.5%, while the orderly demand observed at the most recent auction argues against a move of that size.",
+"method": "Qualitative reasoning over the retrieved auction notice and the most recent retrieved auction result; no probability, ranking or percentile is derived.",
+"evidence": [],
+"derivedFrom": [
+"screening:prov.src.gilt-notice",
+"screening:prov.src.gilt-result"
+]
+},
+{
+"id": "screening:prov.inf.thesis-capr",
+"kind": "inference",
+"statement": "A binary regulatory decision dated inside the event window on a single lead programme supports a two-sided scenario of at least 25%, while the already public adverse committee vote and the earlier extension of the action date both argue against a move of that size arriving inside the window.",
+"method": "Qualitative reasoning over the two retrieved issuer current reports; no probability, ranking or percentile is derived.",
+"evidence": [],
+"derivedFrom": [
+"screening:prov.src.capr-pdufa",
+"screening:prov.src.capr-adcom"
+]
+},
+{
+"id": "screening:prov.syn.population",
+"kind": "synthesis",
+"statement": "The screened population is the bounded candidate set of 5 instruments actually examined in this run across equities, government bonds and crypto assets, assembled from the debt office operation notices, United States issuer disclosures and the protocol announcement index, and it is not a global universe.",
+"method": "Enumeration of the candidates actually retrieved in this run, with each exclusion recorded against the artifact that decided it.",
+"evidence": [],
+"derivedFrom": [
+"screening:prov.src.gilt-notice",
+"screening:prov.src.gilt-result",
+"screening:prov.src.micron-date",
+"screening:prov.src.capr-pdufa",
+"screening:prov.src.eth-index"
+]
+},
+{
+"id": "screening:prov.syn.method",
+"kind": "synthesis",
+"statement": "The method admits a candidate only on a dated repricing driver retrieved from a primary-official publisher with counter-evidence from the same retrieval, and states one two-sided scenario per instrument with an explicit percentage threshold and an explicit UTC event window.",
+"method": "Statement of the selection systematics actually applied to the enumerated population.",
+"evidence": [],
+"derivedFrom": [
+"screening:prov.syn.population"
+]
+}
+],
+"claims": [
+{
+"id": "screening:clm.population",
+"kind": "interpretive",
+"statement": "This screen examined 5 candidate instruments drawn from three per-date publisher indices covering equities, government bonds and crypto assets, and it claims no global exhaustiveness.",
+"provenanceRefs": [
+"screening:prov.syn.population"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-22T22:24:00Z"
+}
+},
+{
+"id": "screening:clm.method",
+"kind": "interpretive",
+"statement": "The method applied here, idao-mip.qualitative-repricing-screen at version 1.0.0, admits a candidate only on a dated repricing driver retrieved from a primary-official publisher and states each case as a dated scenario rather than an estimate.",
+"provenanceRefs": [
+"screening:prov.syn.method"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-22T22:24:00Z"
+}
+},
+{
+"id": "screening:clm.thesis-mu",
+"kind": "interpretive",
+"statement": "Micron Technology common stock faces a two-sided repricing scenario over 2026-09-22T22:24:00Z to 2026-10-02T00:00:00Z, with a strong move defined as an absolute change of at least 8% in the Nasdaq official closing price across the scheduled fiscal fourth quarter results call of 30 September 2026 and the session that follows it.",
+"provenanceRefs": [
+"screening:prov.inf.thesis-mu"
+],
+"authorConfidence": "medium",
+"temporalScope": {
+"kind": "interval",
+"startInclusive": "2026-09-22T22:24:00Z",
+"endExclusive": "2026-10-02T00:00:00Z"
+}
+},
+{
+"id": "screening:clm.thesis-gilt",
+"kind": "interpretive",
+"statement": "The 4 7/8% Treasury Gilt 2036, ISIN GB00BWBR1N39, faces a two-sided repricing scenario over 2026-09-22T22:24:00Z to 2026-10-01T00:00:00Z, with a strong move defined as an absolute change of at least 1.5% in the clean price across the scheduled auction of 29 September 2026 and its settlement the following day.",
+"provenanceRefs": [
+"screening:prov.inf.thesis-gilt"
+],
+"authorConfidence": "medium",
+"temporalScope": {
+"kind": "interval",
+"startInclusive": "2026-09-22T22:24:00Z",
+"endExclusive": "2026-10-01T00:00:00Z"
+}
+},
+{
+"id": "screening:clm.thesis-capr",
+"kind": "interpretive",
+"statement": "Capricor Therapeutics common stock faces a two-sided repricing scenario over 2026-09-22T22:24:00Z to 2026-11-23T00:00:00Z, with a strong move defined as an absolute change of at least 25% in the Nasdaq official closing price around the extended regulatory action date of 22 November 2026 for its lead biologics licence application.",
+"provenanceRefs": [
+"screening:prov.inf.thesis-capr"
+],
+"authorConfidence": "medium",
+"temporalScope": {
+"kind": "interval",
+"startInclusive": "2026-09-22T22:24:00Z",
+"endExclusive": "2026-11-23T00:00:00Z"
+}
+},
+{
+"id": "screening:clm.mu-event",
+"kind": "factual",
+"statement": "Micron Technology announced on 26 August 2026 that it will hold its fiscal fourth quarter earnings conference call on Wednesday, 30 September 2026, which is the dated driver selected for this instrument.",
+"provenanceRefs": [
+"screening:prov.src.micron-date"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "not-applicable",
+"rationale": "The results-date announcement was published on 26 August 2026, before the reporting window opened."
+}
+},
+{
+"id": "screening:clm.mu-identity",
+"kind": "factual",
+"statement": "The same issuer release identifies Micron Technology, Inc. as trading under the ticker MU on Nasdaq.",
+"provenanceRefs": [
+"screening:prov.src.micron-date"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "not-applicable",
+"rationale": "Instrument identity stated in an issuer release of 26 August 2026 and not tied to a session."
+}
+},
+{
+"id": "screening:clm.mu-move-recent",
+"kind": "quantitative",
+"statement": "The last completed daily bucket for this instrument before the screen, opening 2026-09-21T00:00:00Z and ending 2026-09-22T00:00:00Z, closed 2.77% above the prior close of 1015.80 US dollars recorded for the preceding session.",
+"provenanceRefs": [
+"screening:prov.src.mu-closes",
+"screening:prov.calc.mu-move-recent"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "interval",
+"startInclusive": "2026-09-18T00:00:00Z",
+"endExclusive": "2026-09-22T00:00:00Z"
+},
+"quantity": {
+"value": "2.77",
+"unit": "ucum:%",
+"basis": "calculated",
+"direction": "up"
+}
+},
+{
+"id": "screening:clm.mu-move-june",
+"kind": "quantitative",
+"statement": "At the issuer's previous quarterly results the completed daily bucket opening 2026-06-25T00:00:00Z and ending 2026-06-26T00:00:00Z closed 15.74% above the prior close of 1048.51 US dollars set in the bucket that opened the day before.",
+"provenanceRefs": [
+"screening:prov.src.mu-closes",
+"screening:prov.calc.mu-move-june"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "interval",
+"startInclusive": "2026-06-24T00:00:00Z",
+"endExclusive": "2026-06-26T00:00:00Z"
+},
+"quantity": {
+"value": "15.74",
+"unit": "ucum:%",
+"basis": "calculated",
+"direction": "up"
+}
+},
+{
+"id": "screening:clm.gilt-auction",
+"kind": "factual",
+"statement": "The United Kingdom Debt Management Office announced on 22 September 2026 an auction of the 4 7/8% Treasury Gilt 2036, ISIN GB00BWBR1N39, for Tuesday 29 September 2026 with issue and settlement on the following day.",
+"provenanceRefs": [
+"screening:prov.src.gilt-notice"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-22T22:24:00Z"
+}
+},
+{
+"id": "screening:clm.gilt-offered",
+"kind": "quantitative",
+"statement": "That notice puts the nominal amount offered at the auction at 4250 million pounds, fungible with previous issues of the same line.",
+"provenanceRefs": [
+"screening:prov.src.gilt-notice",
+"screening:prov.calc.gilt-offered"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-22T22:24:00Z"
+},
+"quantity": {
+"value": "4250",
+"unit": "ucum:1",
+"basis": "release",
+"direction": "not-applicable"
+}
+},
+{
+"id": "screening:clm.gilt-outstanding",
+"kind": "quantitative",
+"statement": "The same notice states the nominal outstanding of the line after the auction as 37156.8 million pounds of stock in issue.",
+"provenanceRefs": [
+"screening:prov.src.gilt-notice",
+"screening:prov.calc.gilt-outstanding"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-22T22:24:00Z"
+},
+"quantity": {
+"value": "37156.8",
+"unit": "ucum:1",
+"basis": "release",
+"direction": "not-applicable"
+}
+},
+{
+"id": "screening:clm.gilt-cover",
+"kind": "quantitative",
+"statement": "The auction of the 4 5/8% Treasury Gilt 2032 held on 22 September 2026 was covered 3.07 times by total bids received.",
+"provenanceRefs": [
+"screening:prov.src.gilt-result",
+"screening:prov.calc.gilt-cover"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-22T22:24:00Z"
+},
+"quantity": {
+"value": "3.07",
+"unit": "ucum:1",
+"basis": "release",
+"direction": "not-applicable"
+}
+},
+{
+"id": "screening:clm.gilt-band",
+"kind": "quantitative",
+"statement": "Across that auction the highest accepted price of 98.969 pounds per 100 pounds nominal stood 0.04% above the lowest accepted price of 98.934 pounds per 100 pounds nominal.",
+"provenanceRefs": [
+"screening:prov.src.gilt-result",
+"screening:prov.calc.gilt-band"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-22T22:24:00Z"
+},
+"quantity": {
+"value": "0.04",
+"unit": "ucum:%",
+"basis": "calculated",
+"direction": "up"
+}
+},
+{
+"id": "screening:clm.capr-pdufa",
+"kind": "factual",
+"statement": "Capricor Therapeutics disclosed on 24 August 2026 that the regulator extended the target action date for its deramiocel biologics licence application from 22 August 2026 to 22 November 2026 and classified the submission as a major amendment.",
+"provenanceRefs": [
+"screening:prov.src.capr-pdufa"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "not-applicable",
+"rationale": "The extension was disclosed on 24 August 2026, before the reporting window opened."
+}
+},
+{
+"id": "screening:clm.capr-adcom",
+"kind": "factual",
+"statement": "The Cellular, Tissue and Gene Therapies Advisory Committee voted 3 for, 9 against and 0 abstaining on 29 July 2026, and that committee recommendation is non-binding.",
+"provenanceRefs": [
+"screening:prov.src.capr-adcom"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "not-applicable",
+"rationale": "The advisory committee vote was disclosed on 30 July 2026, before the reporting window opened."
+}
+},
+{
+"id": "screening:clm.capr-identity",
+"kind": "factual",
+"statement": "The issuer current report cover page registers the security as common stock, par value 0.001 US dollars per share, trading as CAPR on the Nasdaq Global Select Market.",
+"provenanceRefs": [
+"screening:prov.src.capr-identity"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "not-applicable",
+"rationale": "Instrument identity stated on a current report cover page of 24 August 2026 and not tied to a session."
+}
+},
+{
+"id": "screening:clm.eth-exclusion",
+"kind": "factual",
+"statement": "The retrieved protocol announcement index carries no dated mainnet activation inside this horizon, its most recent dated mainnet activation being the Fusaka upgrade dated 3 December 2025 in that index.",
+"provenanceRefs": [
+"screening:prov.src.eth-index"
+],
+"authorConfidence": "medium",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-22T22:24:00Z"
+}
+}
+],
+"report": {
+"title": "Qualitative repricing-risk screening for 22 September 2026",
+"language": "en",
+"markdown": "# Three dated repricing cases for 22 September 2026\n\nQualitative repricing-risk screening: this screen states evidence-based repricing scenarios and carries no calibrated probability estimates. Micron Technology common stock faces a two-sided repricing scenario over 2026-09-22T22:24:00Z to 2026-10-02T00:00:00Z, with a strong move defined as an absolute change of at least 8% in the Nasdaq official closing price across the scheduled fiscal fourth quarter results call of 30 September 2026 and the session that follows it {{claim:screening:clm.thesis-mu}}.\n\nThe 4 7/8% Treasury Gilt 2036, ISIN GB00BWBR1N39, faces a two-sided repricing scenario over 2026-09-22T22:24:00Z to 2026-10-01T00:00:00Z, with a strong move defined as an absolute change of at least 1.5% in the clean price across the scheduled auction of 29 September 2026 and its settlement the following day {{claim:screening:clm.thesis-gilt}}.\n\nCapricor Therapeutics common stock faces a two-sided repricing scenario over 2026-09-22T22:24:00Z to 2026-11-23T00:00:00Z, with a strong move defined as an absolute change of at least 25% in the Nasdaq official closing price around the extended regulatory action date of 22 November 2026 for its lead biologics licence application {{claim:screening:clm.thesis-capr}}.\n\n## Screened population and selection systematics\n\nThis screen examined 5 candidate instruments drawn from three per-date publisher indices covering equities, government bonds and crypto assets, and it claims no global exhaustiveness {{claim:screening:clm.population}}.\n\nThe method applied here, idao-mip.qualitative-repricing-screen at version 1.0.0, admits a candidate only on a dated repricing driver retrieved from a primary-official publisher and states each case as a dated scenario rather than an estimate {{claim:screening:clm.method}}.\n\nThe population was assembled on 22 September 2026 from three per-date publisher indices: the United Kingdom Debt Management Office gilt operation notices, United States issuer disclosures reached through the registrant submissions index and the issuer newsroom, and the Ethereum Foundation protocol announcement index. Candidates were admitted under these rules:\n\n- The candidate has an identifiable repricing driver that is dated and citable from a primary-official publisher retrieved in this run.\n- The driver date falls at or after the selection instant and inside the stated event window.\n- Counter-evidence for the candidate is available in an artifact retrieved in the same run.\n\nCandidates were excluded under these rules:\n\n- A candidate whose driver had already elapsed at the selection instant is excluded and recorded as a near miss.\n- A candidate whose driver could be evidenced only from an aggregator or an undated page is excluded.\n- A crypto candidate is excluded where the protocol publisher's own announcement index states no dated mainnet activation inside the horizon.\n\nAdmissible driver classes are a scheduled event with a known date, a structural condition, a disclosed idiosyncratic condition, and a documented dislocation against a stated fundamental anchor. A driver that cannot be cited from a retrieved artifact is not a driver here, and nothing in this report is a recommendation to buy or sell or a price target.\n\nTable 1 lists the three selected instruments with their dated horizons, directions and strong-move thresholds.\n\nTable 1: Selected instruments, dated horizons and strong-move thresholds\n| Instrument | Asset class | Dated horizon in UTC | Direction | Strong-move threshold | Dated driver |\n| --- | --- | --- | --- | --- | --- |\n| Micron Technology, Inc. common stock | stock | 2026-09-22T22:24:00Z to 2026-10-02T00:00:00Z | two-sided | 8% | Fiscal fourth quarter results call of 30 September 2026 |\n| 4 7/8% Treasury Gilt 2036 | bond | 2026-09-22T22:24:00Z to 2026-10-01T00:00:00Z | two-sided | 1.5% | Auction of 29 September 2026, settlement 30 September 2026 |\n| Capricor Therapeutics, Inc. common stock | stock | 2026-09-22T22:24:00Z to 2026-11-23T00:00:00Z | two-sided | 25% | Extended regulatory action date of 22 November 2026 |\n\n## Micron Technology, Inc.\n\nMicron Technology announced on 26 August 2026 that it will hold its fiscal fourth quarter earnings conference call on Wednesday, 30 September 2026, which is the dated driver selected for this instrument {{claim:screening:clm.mu-event}}.\n\nThe same issuer release identifies Micron Technology, Inc. as trading under the ticker MU on Nasdaq {{claim:screening:clm.mu-identity}}.\n\nAt the issuer's previous quarterly results the completed daily bucket opening 2026-06-25T00:00:00Z and ending 2026-06-26T00:00:00Z closed 15.74% above the prior close of 1048.51 US dollars set in the bucket that opened the day before {{claim:screening:clm.mu-move-june}}.\n\nEvidence against a move of that size:\n\nThe 30 September 2026 results date has been public since the issuer announced it on 26 August 2026, so the calendar event itself carries no surprise.\n\nThe last completed daily bucket for this instrument before the screen, opening 2026-09-21T00:00:00Z and ending 2026-09-22T00:00:00Z, closed 2.77% above the prior close of 1015.80 US dollars recorded for the preceding session {{claim:screening:clm.mu-move-recent}}.\n\nThe last completed daily bucket before this screen moved 2.77% against its prior close, well below the 8% strong-move threshold.\n\n## 4 7/8% Treasury Gilt 2036\n\nThe United Kingdom Debt Management Office announced on 22 September 2026 an auction of the 4 7/8% Treasury Gilt 2036, ISIN GB00BWBR1N39, for Tuesday 29 September 2026 with issue and settlement on the following day {{claim:screening:clm.gilt-auction}}.\n\nThat notice puts the nominal amount offered at the auction at 4250 million pounds, fungible with previous issues of the same line {{claim:screening:clm.gilt-offered}}.\n\nThe same notice states the nominal outstanding of the line after the auction as 37156.8 million pounds of stock in issue {{claim:screening:clm.gilt-outstanding}}.\n\nEvidence against a move of that size:\n\nThe auction of the 4 5/8% Treasury Gilt 2032 held on 22 September 2026 was covered 3.07 times by total bids received {{claim:screening:clm.gilt-cover}}.\n\nThe most recent completed conventional gilt auction, held on 22 September 2026, was covered 3.07 times by total bids, which is evidence of orderly demand rather than a failing operation.\n\nAcross that auction the highest accepted price of 98.969 pounds per 100 pounds nominal stood 0.04% above the lowest accepted price of 98.934 pounds per 100 pounds nominal {{claim:screening:clm.gilt-band}}.\n\nThe entire accepted price band of that auction spanned 0.04% of its lowest accepted price, far below the 1.5% strong-move threshold used here.\n\n## Capricor Therapeutics, Inc.\n\nThe issuer current report cover page registers the security as common stock, par value 0.001 US dollars per share, trading as CAPR on the Nasdaq Global Select Market {{claim:screening:clm.capr-identity}}.\n\nCapricor Therapeutics disclosed on 24 August 2026 that the regulator extended the target action date for its deramiocel biologics licence application from 22 August 2026 to 22 November 2026 and classified the submission as a major amendment {{claim:screening:clm.capr-pdufa}}.\n\nEvidence against a move of that size:\n\nThe Cellular, Tissue and Gene Therapies Advisory Committee voted 3 for, 9 against and 0 abstaining on 29 July 2026, and that committee recommendation is non-binding {{claim:screening:clm.capr-adcom}}.\n\nThe advisory committee already voted 3 for, 9 against and 0 abstaining on 29 July 2026, so the adverse expert reading has been public for nearly two months.\n\nThe action date has already been extended once, from 22 August 2026 to 22 November 2026, so a decision inside the stated horizon is not assured.\n\n## Observed values behind the cases\n\nTable 2 collects every observed value this screen relies on, with the completed UTC bucket and the prior close where a daily move is stated.\n\nTable 2: Observed values, completed buckets and prior closes\n| Value | Unit or denomination | Bucket start in UTC | Bucket end in UTC | Prior close | Source |\n| --- | --- | --- | --- | --- | --- |\n| 1043.96 | US dollars | 2026-09-21T00:00:00Z | 2026-09-22T00:00:00Z | 1015.80 US dollars | Venue historical quote service |\n| 2.77 | percent | 2026-09-21T00:00:00Z | 2026-09-22T00:00:00Z | 1015.80 US dollars | Derived from the two closes |\n| 1213.56 | US dollars | 2026-06-25T00:00:00Z | 2026-06-26T00:00:00Z | 1048.51 US dollars | Venue historical quote service |\n| 15.74 | percent | 2026-06-25T00:00:00Z | 2026-06-26T00:00:00Z | 1048.51 US dollars | Derived from the two closes |\n| 4250 | million pounds nominal offered | not applicable | not applicable | not applicable | Auction press notice of 22 September 2026 |\n| 37156.8 | million pounds nominal outstanding after the auction | not applicable | not applicable | not applicable | Auction press notice of 22 September 2026 |\n| 3.07 | times covered | not applicable | not applicable | not applicable | Auction result notice of 22 September 2026 |\n| 98.969 | pounds per 100 pounds nominal, highest accepted | not applicable | not applicable | not applicable | Auction result notice of 22 September 2026 |\n| 98.934 | pounds per 100 pounds nominal, lowest accepted | not applicable | not applicable | not applicable | Auction result notice of 22 September 2026 |\n| 0.04 | percent, width of the accepted band | not applicable | not applicable | not applicable | Derived from the two accepted prices |\n\n## Rejected and near-miss candidates\n\nTable 3 records what this screen examined and did not select, which is what lets a reader test it for selection bias.\n\nTable 3: Rejected and near-miss candidates\n| Candidate | Asset class | Reason for rejection |\n| --- | --- | --- |\n| 4 5/8% Treasury Gilt 2032, ISIN GB00BWGDRG14 | bond | Near miss: its auction was held on 22 September 2026 and had already elapsed at the selection instant, so its driver lies outside the event window |\n| Ether | crypto | No dated mainnet activation inside the horizon is stated in the protocol publisher's own announcement index |\n\nThe retrieved protocol announcement index carries no dated mainnet activation inside this horizon, its most recent dated mainnet activation being the Fusaka upgrade dated 3 December 2025 in that index {{claim:screening:clm.eth-exclusion}}.\n\n## Gaps\n\n- No per-date official price artifact was retrieved for the selected gilt line or for Capricor Therapeutics common stock, so this screen states no current market level for them.\n- The venue historical quote service had not published the running session of 22 September 2026 at retrieval, so no completed daily move is asserted over that session.\n- The crypto class was examined only through the protocol publisher's own announcement index, so the population is weighted towards equities and one gilt line.\n\nAll values in this report are stated as of 2026-09-22T22:24:00Z, which is also the selection instant of this screen."
+},
+"gaps": [
+{
+"id": "screening:gap.no-current-level",
+"reason": "unavailable-value",
+"description": "No per-date official price artifact was retrieved for the selected gilt line or for Capricor Therapeutics common stock, so this screen asserts no current market level for either instrument.",
+"section": "Observed values behind the cases",
+"referenceRefs": [],
+"provenanceRefs": []
+},
+{
+"id": "screening:gap.running-session",
+"reason": "unavailable-value",
+"description": "The venue historical quote service had not published the running session of 22 September 2026 at retrieval, its newest row being the session dated 21 September 2026, so no completed daily move is asserted over the running session.",
+"section": "Observed values behind the cases",
+"referenceRefs": [
+"screening:ref.nasdaq-mu-historical"
+],
+"provenanceRefs": [
+"screening:prov.src.mu-closes"
+]
+},
+{
+"id": "screening:gap.crypto-coverage",
+"reason": "missing-source",
+"description": "The crypto asset class was examined only through the protocol publisher's own announcement index, which states no dated mainnet activation inside the horizon, so no crypto candidate could be supported and the examined population is weighted towards equities and one gilt line.",
+"section": "Rejected and near-miss candidates",
+"referenceRefs": [
+"screening:ref.eth-protocol-index"
+],
+"provenanceRefs": [
+"screening:prov.src.eth-index"
+]
+}
+]
+}

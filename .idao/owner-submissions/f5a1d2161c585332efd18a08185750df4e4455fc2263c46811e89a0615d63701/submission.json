@@ -1,0 +1,1679 @@
+{
+  "reportingWindow": {
+    "startInclusive": "2026-09-23T00:00:00Z",
+    "endExclusive": "2026-09-24T00:00:00Z",
+    "asOf": "2026-09-23T22:31:00Z"
+  },
+  "references": [
+    {
+      "id": "us:ref-spdj",
+      "type": "webpage",
+      "title": "S&P 500®",
+      "publisher": "S&P Dow Jones Indices",
+      "URL": "https://www.spglobal.com/spdji/en/indices/equity/sp-500/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            23
+          ]
+        ]
+      }
+    },
+    {
+      "id": "us:ref-nasdaq",
+      "type": "webpage",
+      "title": "NASDAQ Composite Index (COMP) Latest Quotes, Charts, Data & News",
+      "publisher": "Nasdaq",
+      "URL": "https://www.nasdaq.com/market-activity/index/comp",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            23
+          ]
+        ]
+      }
+    },
+    {
+      "id": "us:ref-ap-close",
+      "type": "article-newspaper",
+      "title": "How major US stock indexes fared Wednesday 9/23/2026",
+      "author": [
+        {
+          "literal": "The Associated Press"
+        }
+      ],
+      "publisher": "The Associated Press",
+      "URL": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-2625f87993578025820f4572e0ea0c0b",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            23
+          ]
+        ]
+      },
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            23
+          ]
+        ]
+      }
+    },
+    {
+      "id": "us:ref-ap-wrap",
+      "type": "article-newspaper",
+      "title": "Pressure from the bond market hits a new level, and US stocks slide on worries about inflation",
+      "author": [
+        {
+          "family": "Choe",
+          "given": "Stan"
+        }
+      ],
+      "publisher": "The Associated Press",
+      "URL": "https://apnews.com/article/stocks-markets-trump-iran-us-6a3b530d3c1df18029956016203ae52e",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            23
+          ]
+        ]
+      },
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            23
+          ]
+        ]
+      }
+    },
+    {
+      "id": "us:ref-reuters",
+      "type": "article-newspaper",
+      "title": "Wall Street ends down as oil prices, Treasury yields rise",
+      "publisher": "Reuters",
+      "URL": "https://www.reuters.com/world/china/wall-st-futures-steady-with-focus-mideast-talks-us-china-summit-2026-09-23/",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            23
+          ]
+        ]
+      },
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            23
+          ]
+        ]
+      }
+    },
+    {
+      "id": "us:ref-yahoo",
+      "type": "article-newspaper",
+      "title": "Stock market today: Dow, S&P 500, Nasdaq tumble as 10-year Treasury yield surges to 2007 high",
+      "author": [
+        {
+          "family": "O'Donnell",
+          "given": "Grace"
+        },
+        {
+          "family": "Hollerith",
+          "given": "David"
+        },
+        {
+          "family": "Ferré",
+          "given": "Ines"
+        }
+      ],
+      "publisher": "Yahoo Finance",
+      "URL": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-september-23-dow-sp-500-nasdaq-080556640.html",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            23
+          ]
+        ]
+      },
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            23
+          ]
+        ]
+      }
+    }
+  ],
+  "provenances": [
+    {
+      "id": "us:prov-spdj-close",
+      "kind": "source-extract",
+      "statement": "The S&P 500 price-return index closed at 7706.03 on September 23, 2026, with a one-day change of -0.75%.",
+      "method": "Read the dated price-return row under Latest Close; preserve the publisher's displayed precision.",
+      "evidence": [
+        {
+          "referenceRef": "us:ref-spdj",
+          "role": "primary-anchor",
+          "locator": {
+            "kind": "table",
+            "value": "Latest Close, As of Sep 23, 2026; S&P 500 Price Return"
+          },
+          "excerpt": "Index Level7,706.03\n\n1 Day-0.75%"
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "us:prov-ap-spx",
+      "kind": "source-extract",
+      "statement": "AP reports the September 23 S&P 500 close as 7706.03, down 58.61 points and 0.8% at its one-decimal reporting precision.",
+      "method": "Read the S&P 500 sentence under On Wednesday; distinguish the close from the rounded percentage change.",
+      "evidence": [
+        {
+          "referenceRef": "us:ref-ap-close",
+          "role": "primary-anchor",
+          "locator": {
+            "kind": "section",
+            "value": "On Wednesday — S&P 500"
+          },
+          "excerpt": "The S&P 500 fell 58.61 points, or 0.8%, to 7,706.03."
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "us:prov-reuters-spx",
+      "kind": "source-extract",
+      "statement": "Reuters reports a September 23 S&P 500 session-end value of 7706.05 and a decline of 0.75%.",
+      "method": "Extract the Reuters session-end figure solely to identify and resolve its disagreement with the index publisher.",
+      "evidence": [
+        {
+          "referenceRef": "us:ref-reuters",
+          "role": "context",
+          "locator": {
+            "kind": "paragraph",
+            "value": "Paragraph beginning The S&P 500 declined 0.75%"
+          },
+          "excerpt": "The S&P 500 declined 0.75% to end the session at 7,706.05 points."
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "us:prov-spx-reconciliation",
+      "kind": "synthesis",
+      "statement": "The S&P 500 close is taken from its index publisher, corroborated by AP, rather than the differing Reuters figure.",
+      "method": "Resolve the conflicting end-of-session levels by preferring the index publisher's explicitly dated latest close; AP independently agrees. Retain Reuters only as the documented alternative, not as support for the adopted level.",
+      "evidence": [],
+      "derivedFrom": [
+        "us:prov-spdj-close",
+        "us:prov-ap-spx",
+        "us:prov-reuters-spx"
+      ]
+    },
+    {
+      "id": "us:prov-nasdaq-close",
+      "kind": "source-extract",
+      "statement": "The Nasdaq Composite closed at 26936.04 on September 23, 2026, down 1.13%.",
+      "method": "Read the official COMP summary for September 23 in its After-Hours state and reconcile the level against the AP closing summary.",
+      "evidence": [
+        {
+          "referenceRef": "us:ref-nasdaq",
+          "role": "primary-anchor",
+          "locator": {
+            "kind": "section",
+            "value": "COMP Summary, Sep 23, 2026; Market: After-Hours"
+          },
+          "excerpt": "26,936.04\n26,936.04\n\n-308.24\n -308.24\n\n-1.13%"
+        },
+        {
+          "referenceRef": "us:ref-ap-close",
+          "role": "corroboration",
+          "locator": {
+            "kind": "section",
+            "value": "On Wednesday — Nasdaq composite"
+          },
+          "excerpt": "The Nasdaq composite fell 308.24 points, or 1.1%, to 26,936.04."
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "us:prov-dow-close",
+      "kind": "source-extract",
+      "statement": "The Dow Jones Industrial Average closed at 51511.59 on September 23, 2026, down 0.68% at Reuters' reported precision.",
+      "method": "Read the final index-closing paragraphs in the AP and Reuters close reports; the AP percentage is rounded to one decimal place.",
+      "evidence": [
+        {
+          "referenceRef": "us:ref-ap-close",
+          "role": "primary-anchor",
+          "locator": {
+            "kind": "section",
+            "value": "On Wednesday — Dow Jones Industrial Average"
+          },
+          "excerpt": "The Dow Jones Industrial Average fell 352.10 points, or 0.7%, to 51,511.59."
+        },
+        {
+          "referenceRef": "us:ref-reuters",
+          "role": "primary-anchor",
+          "locator": {
+            "kind": "paragraph",
+            "value": "Nasdaq and Dow closing paragraph"
+          },
+          "excerpt": "the Dow Jones Industrial Average declined 0.68% to 51,511.59 points."
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "us:prov-russell-close",
+      "kind": "source-extract",
+      "statement": "The Russell 2000 closed at 2838.66 on September 23, 2026, down 1.8% at AP's reported precision.",
+      "method": "Read the small-company index closing sentence in the AP close report; retain its one-decimal percentage precision.",
+      "evidence": [
+        {
+          "referenceRef": "us:ref-ap-close",
+          "role": "primary-anchor",
+          "locator": {
+            "kind": "section",
+            "value": "On Wednesday — Russell 2000"
+          },
+          "excerpt": "The Russell 2000 index of smaller companies fell 51.26 points, or 1.8%, to 2,838.66."
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "us:prov-rates-oil-activity",
+      "kind": "source-extract",
+      "statement": "AP describes stronger business-activity data and renewed inflation concerns alongside higher bond yields and rising oil prices during the September 23 stock-market decline.",
+      "method": "Extract the AP session narrative and corroborate the same-day co-movement against the Reuters and Yahoo close wraps; do not claim that these observations establish exclusive causation.",
+      "evidence": [
+        {
+          "referenceRef": "us:ref-ap-wrap",
+          "role": "context",
+          "locator": {
+            "kind": "paragraph",
+            "value": "Opening NEW YORK (AP) paragraph and paragraphs on business activity, costs and oil"
+          },
+          "excerpt": "Pressure from the U.S. bond market hit a new level on Wall Street Wednesday after a surprisingly strong report on the economy raised worries about inflation, while oil prices halted their slide."
+        },
+        {
+          "referenceRef": "us:ref-reuters",
+          "role": "context",
+          "locator": {
+            "kind": "paragraph",
+            "value": "Opening market narrative and paragraph beginning A survey showed"
+          }
+        },
+        {
+          "referenceRef": "us:ref-yahoo",
+          "role": "corroboration",
+          "locator": {
+            "kind": "section",
+            "value": "Dow, S&P 500, Nasdaq fall as bond yields surge"
+          },
+          "excerpt": "Stocks fell on Wednesday as long-dated bond yields rose, with higher oil prices sparking renewed inflation worries."
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "us:prov-sector-decliners",
+      "kind": "source-extract",
+      "statement": "Nine S&P 500 sector indexes declined during the September 23 session.",
+      "method": "Read the sector-count and leadership paragraph in the Reuters closing report.",
+      "evidence": [
+        {
+          "referenceRef": "us:ref-reuters",
+          "role": "primary-anchor",
+          "locator": {
+            "kind": "paragraph",
+            "value": "Sector performance paragraph"
+          },
+          "excerpt": "Nine of the 11 S&P 500 sector indexes declined"
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "us:prov-utilities",
+      "kind": "source-extract",
+      "statement": "The S&P 500 utilities sector index declined 1.72% during the September 23 session.",
+      "method": "Read the final utilities sector percentage in the Reuters closing report.",
+      "evidence": [
+        {
+          "referenceRef": "us:ref-reuters",
+          "role": "primary-anchor",
+          "locator": {
+            "kind": "paragraph",
+            "value": "Sector performance paragraph — utilities"
+          },
+          "excerpt": "down 1.72%"
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "us:prov-communications",
+      "kind": "source-extract",
+      "statement": "The S&P 500 communication-services sector index declined 1.49% during the September 23 session.",
+      "method": "Read the final communication-services sector percentage in the Reuters closing report.",
+      "evidence": [
+        {
+          "referenceRef": "us:ref-reuters",
+          "role": "primary-anchor",
+          "locator": {
+            "kind": "paragraph",
+            "value": "Sector performance paragraph — communication services"
+          },
+          "excerpt": "a 1.49% loss in communication services"
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "us:prov-energy",
+      "kind": "source-extract",
+      "statement": "Reuters reports that the S&P 500 energy sector rallied as oil prices rose following the Iranian president's UN speech.",
+      "method": "Extract the reported direction of energy stocks and the associated oil-market context, without adding an unsourced sector percentage.",
+      "evidence": [
+        {
+          "referenceRef": "us:ref-reuters",
+          "role": "context",
+          "locator": {
+            "kind": "paragraph",
+            "value": "Paragraph beginning Oil prices rose almost 4%"
+          }
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "us:prov-breadth",
+      "kind": "source-extract",
+      "statement": "Declining stocks outnumbered rising stocks within the S&P 500 by 1.9 to one on September 23.",
+      "method": "Read the S&P 500 advance/decline statistic in the Reuters closing report; do not extend it to all exchange-listed stocks.",
+      "evidence": [
+        {
+          "referenceRef": "us:ref-reuters",
+          "role": "primary-anchor",
+          "locator": {
+            "kind": "paragraph",
+            "value": "S&P 500 advancing/declining issues paragraph"
+          },
+          "excerpt": "by a 1.9-to-one ratio."
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "us:prov-volume",
+      "kind": "source-extract",
+      "statement": "Reuters reports 17.0 billion shares traded on US exchanges, compared with a previous-20-session daily average of 16.5 billion.",
+      "method": "Read the consolidated exchange-volume paragraph in the Reuters closing report.",
+      "evidence": [
+        {
+          "referenceRef": "us:ref-reuters",
+          "role": "primary-anchor",
+          "locator": {
+            "kind": "paragraph",
+            "value": "Paragraph beginning Volume on U.S. exchanges"
+          }
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "us:prov-volume-comparison",
+      "kind": "inference",
+      "statement": "US share-trading volume exceeded its recent daily average.",
+      "method": "Compare the reported current-session volume with the reported previous-20-session daily average; no calculated percentage or new numerical result is asserted.",
+      "evidence": [],
+      "derivedFrom": [
+        "us:prov-volume"
+      ]
+    },
+    {
+      "id": "us:prov-alphabet",
+      "kind": "source-extract",
+      "statement": "Alphabet shares declined 3.8% in the September 23 session.",
+      "method": "Read the Alphabet share-price move in the Reuters end-of-session report.",
+      "evidence": [
+        {
+          "referenceRef": "us:ref-reuters",
+          "role": "primary-anchor",
+          "locator": {
+            "kind": "paragraph",
+            "value": "Paragraph beginning Google parent Alphabet"
+          },
+          "excerpt": "fell 3.8%."
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "us:prov-amazon",
+      "kind": "source-extract",
+      "statement": "Amazon shares declined 2.2% in the September 23 session.",
+      "method": "Read the Amazon share-price move in the Reuters end-of-session report.",
+      "evidence": [
+        {
+          "referenceRef": "us:ref-reuters",
+          "role": "primary-anchor",
+          "locator": {
+            "kind": "paragraph",
+            "value": "Alphabet and Amazon paragraph"
+          },
+          "excerpt": "dropped 2.2%."
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "us:prov-meta",
+      "kind": "source-extract",
+      "statement": "Meta Platforms shares rose 1% in the September 23 session.",
+      "method": "Read Meta's session move in the Reuters closing report; do not substitute its separately stated week-to-date move.",
+      "evidence": [
+        {
+          "referenceRef": "us:ref-reuters",
+          "role": "primary-anchor",
+          "locator": {
+            "kind": "paragraph",
+            "value": "Paragraph beginning Meta Platforms"
+          },
+          "excerpt": "rose 1%"
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "us:prov-nvidia",
+      "kind": "source-extract",
+      "statement": "Nvidia shares declined 1.5% in the September 23 session.",
+      "method": "Read Nvidia's share-price change in the Reuters closing report, distinct from the PHLX semiconductor-index change.",
+      "evidence": [
+        {
+          "referenceRef": "us:ref-reuters",
+          "role": "primary-anchor",
+          "locator": {
+            "kind": "paragraph",
+            "value": "PHLX chip index and Nvidia paragraph"
+          },
+          "excerpt": "down 1.5%."
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "us:prov-paychex",
+      "kind": "source-extract",
+      "statement": "Paychex shares declined 8.8% in the September 23 session, and Reuters linked the move to a revenue miss against estimates in its largest segment.",
+      "method": "Read the stock move and the reported earnings-related explanation in the Reuters closing wrap.",
+      "evidence": [
+        {
+          "referenceRef": "us:ref-reuters",
+          "role": "primary-anchor",
+          "locator": {
+            "kind": "paragraph",
+            "value": "Paragraph beginning Paychex"
+          },
+          "excerpt": "dropped 8.8%"
+        },
+        {
+          "referenceRef": "us:ref-reuters",
+          "role": "context",
+          "locator": {
+            "kind": "paragraph",
+            "value": "Paragraph beginning Paychex"
+          },
+          "excerpt": "its largest segment missed first-quarter revenue estimates."
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "us:prov-cracker-barrel",
+      "kind": "source-extract",
+      "statement": "Cracker Barrel shares rose 4.5% in the September 23 session after fourth-quarter sales exceeded estimates, according to Reuters.",
+      "method": "Read the stock move and the reported sales-related explanation in the Reuters closing wrap.",
+      "evidence": [
+        {
+          "referenceRef": "us:ref-reuters",
+          "role": "primary-anchor",
+          "locator": {
+            "kind": "paragraph",
+            "value": "Paragraph beginning Casual dining chain Cracker Barrel"
+          },
+          "excerpt": "rallied 4.5%"
+        },
+        {
+          "referenceRef": "us:ref-reuters",
+          "role": "context",
+          "locator": {
+            "kind": "paragraph",
+            "value": "Paragraph beginning Casual dining chain Cracker Barrel"
+          },
+          "excerpt": "after beating fourth-quarter sales estimates."
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "us:prov-ai-dispersion",
+      "kind": "source-extract",
+      "statement": "Reuters describes enthusiasm for Meta's Muse AI assistant alongside concerns about disruption to online shopping and travel businesses.",
+      "method": "Synthesize the Reuters headline summary, Meta paragraph, Amazon paragraph and travel-stock paragraph; frame this as reported investor concerns, not a proven effect on future earnings.",
+      "evidence": [
+        {
+          "referenceRef": "us:ref-reuters",
+          "role": "context",
+          "locator": {
+            "kind": "section",
+            "value": "Summary and company paragraphs covering Meta, Amazon, Expedia and Airbnb"
+          },
+          "excerpt": "Worries about AI hit travel stocks"
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "us:prov-smallcap-lag",
+      "kind": "inference",
+      "statement": "Small caps underperformed the S&P 500, Dow and Nasdaq Composite in the September 23 session.",
+      "method": "Compare the reported Russell 2000 percentage decline with the reported declines in the three large-cap benchmarks; this is an ordinal comparison, not a newly calculated spread.",
+      "evidence": [],
+      "derivedFrom": [
+        "us:prov-russell-close",
+        "us:prov-spdj-close",
+        "us:prov-dow-close",
+        "us:prov-nasdaq-close"
+      ]
+    },
+    {
+      "id": "us:prov-assessment",
+      "kind": "synthesis",
+      "statement": "The closing evidence indicates broad selling pressure despite selective strength in energy and Meta.",
+      "method": "Synthesize declining-sector participation, negative S&P 500 breadth, small-cap underperformance, energy's advance and Meta's gain. Treat the assessment as a session description, not a forecast.",
+      "evidence": [],
+      "derivedFrom": [
+        "us:prov-sector-decliners",
+        "us:prov-breadth",
+        "us:prov-smallcap-lag",
+        "us:prov-energy",
+        "us:prov-meta"
+      ]
+    },
+    {
+      "id": "us:calc-spx-level",
+      "kind": "calculation",
+      "statement": "Identity reproduction of the S&P 500 closing level 7706.03 from the index publisher extract.",
+      "method": "Apply the installed idao-mip.identity/v1 operation to the extracted measured value; the result reproduces the claim quantity exactly with no transformation.",
+      "evidence": [],
+      "derivedFrom": [
+        "us:prov-spdj-close"
+      ],
+      "calculation": {
+        "operationId": "idao-mip.identity/v1",
+        "inputs": [
+          {
+            "name": "current",
+            "provenanceRef": "us:prov-spdj-close",
+            "value": {
+              "value": "7706.03",
+              "unit": "ucum:1"
+            }
+          }
+        ],
+        "rounding": {
+          "mode": "unnecessary",
+          "scale": 2
+        },
+        "result": {
+          "value": "7706.03",
+          "unit": "ucum:1"
+        }
+      }
+    },
+    {
+      "id": "us:calc-spx-change",
+      "kind": "calculation",
+      "statement": "Identity reproduction of the S&P 500 one-day change of -0.75% from the index publisher extract.",
+      "method": "Apply the installed idao-mip.identity/v1 operation to the extracted measured value; the result reproduces the claim quantity exactly with no transformation.",
+      "evidence": [],
+      "derivedFrom": [
+        "us:prov-spdj-close"
+      ],
+      "calculation": {
+        "operationId": "idao-mip.identity/v1",
+        "inputs": [
+          {
+            "name": "current",
+            "provenanceRef": "us:prov-spdj-close",
+            "value": {
+              "value": "-0.75",
+              "unit": "ucum:%"
+            }
+          }
+        ],
+        "rounding": {
+          "mode": "unnecessary",
+          "scale": 2
+        },
+        "result": {
+          "value": "-0.75",
+          "unit": "ucum:%"
+        }
+      }
+    },
+    {
+      "id": "us:calc-dow-level",
+      "kind": "calculation",
+      "statement": "Identity reproduction of the Dow Jones Industrial Average closing level 51511.59 from the close-report extracts.",
+      "method": "Apply the installed idao-mip.identity/v1 operation to the extracted measured value; the result reproduces the claim quantity exactly with no transformation.",
+      "evidence": [],
+      "derivedFrom": [
+        "us:prov-dow-close"
+      ],
+      "calculation": {
+        "operationId": "idao-mip.identity/v1",
+        "inputs": [
+          {
+            "name": "current",
+            "provenanceRef": "us:prov-dow-close",
+            "value": {
+              "value": "51511.59",
+              "unit": "ucum:1"
+            }
+          }
+        ],
+        "rounding": {
+          "mode": "unnecessary",
+          "scale": 2
+        },
+        "result": {
+          "value": "51511.59",
+          "unit": "ucum:1"
+        }
+      }
+    },
+    {
+      "id": "us:calc-dow-change",
+      "kind": "calculation",
+      "statement": "Identity reproduction of the Dow one-day change of -0.68% from the Reuters close report.",
+      "method": "Apply the installed idao-mip.identity/v1 operation to the extracted measured value; the result reproduces the claim quantity exactly with no transformation.",
+      "evidence": [],
+      "derivedFrom": [
+        "us:prov-dow-close"
+      ],
+      "calculation": {
+        "operationId": "idao-mip.identity/v1",
+        "inputs": [
+          {
+            "name": "current",
+            "provenanceRef": "us:prov-dow-close",
+            "value": {
+              "value": "-0.68",
+              "unit": "ucum:%"
+            }
+          }
+        ],
+        "rounding": {
+          "mode": "unnecessary",
+          "scale": 2
+        },
+        "result": {
+          "value": "-0.68",
+          "unit": "ucum:%"
+        }
+      }
+    },
+    {
+      "id": "us:calc-nasdaq-level",
+      "kind": "calculation",
+      "statement": "Identity reproduction of the Nasdaq Composite closing level 26936.04 from the official Nasdaq extract.",
+      "method": "Apply the installed idao-mip.identity/v1 operation to the extracted measured value; the result reproduces the claim quantity exactly with no transformation.",
+      "evidence": [],
+      "derivedFrom": [
+        "us:prov-nasdaq-close"
+      ],
+      "calculation": {
+        "operationId": "idao-mip.identity/v1",
+        "inputs": [
+          {
+            "name": "current",
+            "provenanceRef": "us:prov-nasdaq-close",
+            "value": {
+              "value": "26936.04",
+              "unit": "ucum:1"
+            }
+          }
+        ],
+        "rounding": {
+          "mode": "unnecessary",
+          "scale": 2
+        },
+        "result": {
+          "value": "26936.04",
+          "unit": "ucum:1"
+        }
+      }
+    },
+    {
+      "id": "us:calc-nasdaq-change",
+      "kind": "calculation",
+      "statement": "Identity reproduction of the Nasdaq Composite one-day change of -1.13% from the official Nasdaq extract.",
+      "method": "Apply the installed idao-mip.identity/v1 operation to the extracted measured value; the result reproduces the claim quantity exactly with no transformation.",
+      "evidence": [],
+      "derivedFrom": [
+        "us:prov-nasdaq-close"
+      ],
+      "calculation": {
+        "operationId": "idao-mip.identity/v1",
+        "inputs": [
+          {
+            "name": "current",
+            "provenanceRef": "us:prov-nasdaq-close",
+            "value": {
+              "value": "-1.13",
+              "unit": "ucum:%"
+            }
+          }
+        ],
+        "rounding": {
+          "mode": "unnecessary",
+          "scale": 2
+        },
+        "result": {
+          "value": "-1.13",
+          "unit": "ucum:%"
+        }
+      }
+    },
+    {
+      "id": "us:calc-russell-level",
+      "kind": "calculation",
+      "statement": "Identity reproduction of the Russell 2000 closing level 2838.66 from the AP close report.",
+      "method": "Apply the installed idao-mip.identity/v1 operation to the extracted measured value; the result reproduces the claim quantity exactly with no transformation.",
+      "evidence": [],
+      "derivedFrom": [
+        "us:prov-russell-close"
+      ],
+      "calculation": {
+        "operationId": "idao-mip.identity/v1",
+        "inputs": [
+          {
+            "name": "current",
+            "provenanceRef": "us:prov-russell-close",
+            "value": {
+              "value": "2838.66",
+              "unit": "ucum:1"
+            }
+          }
+        ],
+        "rounding": {
+          "mode": "unnecessary",
+          "scale": 2
+        },
+        "result": {
+          "value": "2838.66",
+          "unit": "ucum:1"
+        }
+      }
+    },
+    {
+      "id": "us:calc-russell-change",
+      "kind": "calculation",
+      "statement": "Identity reproduction of the Russell 2000 one-day change of -1.8% from the AP close report.",
+      "method": "Apply the installed idao-mip.identity/v1 operation to the extracted measured value; the result reproduces the claim quantity exactly with no transformation.",
+      "evidence": [],
+      "derivedFrom": [
+        "us:prov-russell-close"
+      ],
+      "calculation": {
+        "operationId": "idao-mip.identity/v1",
+        "inputs": [
+          {
+            "name": "current",
+            "provenanceRef": "us:prov-russell-close",
+            "value": {
+              "value": "-1.8",
+              "unit": "ucum:%"
+            }
+          }
+        ],
+        "rounding": {
+          "mode": "unnecessary",
+          "scale": 1
+        },
+        "result": {
+          "value": "-1.8",
+          "unit": "ucum:%"
+        }
+      }
+    },
+    {
+      "id": "us:calc-sector-count",
+      "kind": "calculation",
+      "statement": "Identity reproduction of the count of nine declining S&P 500 sector indexes from the Reuters extract.",
+      "method": "Apply the installed idao-mip.identity/v1 operation to the extracted measured value; the result reproduces the claim quantity exactly with no transformation.",
+      "evidence": [],
+      "derivedFrom": [
+        "us:prov-sector-decliners"
+      ],
+      "calculation": {
+        "operationId": "idao-mip.identity/v1",
+        "inputs": [
+          {
+            "name": "current",
+            "provenanceRef": "us:prov-sector-decliners",
+            "value": {
+              "value": "9",
+              "unit": "ucum:1"
+            }
+          }
+        ],
+        "rounding": {
+          "mode": "unnecessary",
+          "scale": 0
+        },
+        "result": {
+          "value": "9",
+          "unit": "ucum:1"
+        }
+      }
+    },
+    {
+      "id": "us:calc-utilities-change",
+      "kind": "calculation",
+      "statement": "Identity reproduction of the utilities sector decline of -1.72% from the Reuters extract.",
+      "method": "Apply the installed idao-mip.identity/v1 operation to the extracted measured value; the result reproduces the claim quantity exactly with no transformation.",
+      "evidence": [],
+      "derivedFrom": [
+        "us:prov-utilities"
+      ],
+      "calculation": {
+        "operationId": "idao-mip.identity/v1",
+        "inputs": [
+          {
+            "name": "current",
+            "provenanceRef": "us:prov-utilities",
+            "value": {
+              "value": "-1.72",
+              "unit": "ucum:%"
+            }
+          }
+        ],
+        "rounding": {
+          "mode": "unnecessary",
+          "scale": 2
+        },
+        "result": {
+          "value": "-1.72",
+          "unit": "ucum:%"
+        }
+      }
+    },
+    {
+      "id": "us:calc-communications-change",
+      "kind": "calculation",
+      "statement": "Identity reproduction of the communication-services sector decline of -1.49% from the Reuters extract.",
+      "method": "Apply the installed idao-mip.identity/v1 operation to the extracted measured value; the result reproduces the claim quantity exactly with no transformation.",
+      "evidence": [],
+      "derivedFrom": [
+        "us:prov-communications"
+      ],
+      "calculation": {
+        "operationId": "idao-mip.identity/v1",
+        "inputs": [
+          {
+            "name": "current",
+            "provenanceRef": "us:prov-communications",
+            "value": {
+              "value": "-1.49",
+              "unit": "ucum:%"
+            }
+          }
+        ],
+        "rounding": {
+          "mode": "unnecessary",
+          "scale": 2
+        },
+        "result": {
+          "value": "-1.49",
+          "unit": "ucum:%"
+        }
+      }
+    },
+    {
+      "id": "us:calc-breadth-ratio",
+      "kind": "calculation",
+      "statement": "Identity reproduction of the S&P 500 decliner-to-advancer ratio of 1.9 from the Reuters extract.",
+      "method": "Apply the installed idao-mip.identity/v1 operation to the extracted measured value; the result reproduces the claim quantity exactly with no transformation.",
+      "evidence": [],
+      "derivedFrom": [
+        "us:prov-breadth"
+      ],
+      "calculation": {
+        "operationId": "idao-mip.identity/v1",
+        "inputs": [
+          {
+            "name": "current",
+            "provenanceRef": "us:prov-breadth",
+            "value": {
+              "value": "1.9",
+              "unit": "ucum:1"
+            }
+          }
+        ],
+        "rounding": {
+          "mode": "unnecessary",
+          "scale": 1
+        },
+        "result": {
+          "value": "1.9",
+          "unit": "ucum:1"
+        }
+      }
+    },
+    {
+      "id": "us:calc-alphabet-change",
+      "kind": "calculation",
+      "statement": "Identity reproduction of the Alphabet session decline of -3.8% from the Reuters extract.",
+      "method": "Apply the installed idao-mip.identity/v1 operation to the extracted measured value; the result reproduces the claim quantity exactly with no transformation.",
+      "evidence": [],
+      "derivedFrom": [
+        "us:prov-alphabet"
+      ],
+      "calculation": {
+        "operationId": "idao-mip.identity/v1",
+        "inputs": [
+          {
+            "name": "current",
+            "provenanceRef": "us:prov-alphabet",
+            "value": {
+              "value": "-3.8",
+              "unit": "ucum:%"
+            }
+          }
+        ],
+        "rounding": {
+          "mode": "unnecessary",
+          "scale": 1
+        },
+        "result": {
+          "value": "-3.8",
+          "unit": "ucum:%"
+        }
+      }
+    },
+    {
+      "id": "us:calc-amazon-change",
+      "kind": "calculation",
+      "statement": "Identity reproduction of the Amazon session decline of -2.2% from the Reuters extract.",
+      "method": "Apply the installed idao-mip.identity/v1 operation to the extracted measured value; the result reproduces the claim quantity exactly with no transformation.",
+      "evidence": [],
+      "derivedFrom": [
+        "us:prov-amazon"
+      ],
+      "calculation": {
+        "operationId": "idao-mip.identity/v1",
+        "inputs": [
+          {
+            "name": "current",
+            "provenanceRef": "us:prov-amazon",
+            "value": {
+              "value": "-2.2",
+              "unit": "ucum:%"
+            }
+          }
+        ],
+        "rounding": {
+          "mode": "unnecessary",
+          "scale": 1
+        },
+        "result": {
+          "value": "-2.2",
+          "unit": "ucum:%"
+        }
+      }
+    },
+    {
+      "id": "us:calc-nvidia-change",
+      "kind": "calculation",
+      "statement": "Identity reproduction of the Nvidia session decline of -1.5% from the Reuters extract.",
+      "method": "Apply the installed idao-mip.identity/v1 operation to the extracted measured value; the result reproduces the claim quantity exactly with no transformation.",
+      "evidence": [],
+      "derivedFrom": [
+        "us:prov-nvidia"
+      ],
+      "calculation": {
+        "operationId": "idao-mip.identity/v1",
+        "inputs": [
+          {
+            "name": "current",
+            "provenanceRef": "us:prov-nvidia",
+            "value": {
+              "value": "-1.5",
+              "unit": "ucum:%"
+            }
+          }
+        ],
+        "rounding": {
+          "mode": "unnecessary",
+          "scale": 1
+        },
+        "result": {
+          "value": "-1.5",
+          "unit": "ucum:%"
+        }
+      }
+    },
+    {
+      "id": "us:calc-meta-change",
+      "kind": "calculation",
+      "statement": "Identity reproduction of the Meta Platforms session gain of 1.0% from the Reuters extract.",
+      "method": "Apply the installed idao-mip.identity/v1 operation to the extracted measured value; the result reproduces the claim quantity exactly with no transformation.",
+      "evidence": [],
+      "derivedFrom": [
+        "us:prov-meta"
+      ],
+      "calculation": {
+        "operationId": "idao-mip.identity/v1",
+        "inputs": [
+          {
+            "name": "current",
+            "provenanceRef": "us:prov-meta",
+            "value": {
+              "value": "1.0",
+              "unit": "ucum:%"
+            }
+          }
+        ],
+        "rounding": {
+          "mode": "unnecessary",
+          "scale": 1
+        },
+        "result": {
+          "value": "1.0",
+          "unit": "ucum:%"
+        }
+      }
+    },
+    {
+      "id": "us:calc-paychex-change",
+      "kind": "calculation",
+      "statement": "Identity reproduction of the Paychex session decline of -8.8% from the Reuters extract.",
+      "method": "Apply the installed idao-mip.identity/v1 operation to the extracted measured value; the result reproduces the claim quantity exactly with no transformation.",
+      "evidence": [],
+      "derivedFrom": [
+        "us:prov-paychex"
+      ],
+      "calculation": {
+        "operationId": "idao-mip.identity/v1",
+        "inputs": [
+          {
+            "name": "current",
+            "provenanceRef": "us:prov-paychex",
+            "value": {
+              "value": "-8.8",
+              "unit": "ucum:%"
+            }
+          }
+        ],
+        "rounding": {
+          "mode": "unnecessary",
+          "scale": 1
+        },
+        "result": {
+          "value": "-8.8",
+          "unit": "ucum:%"
+        }
+      }
+    },
+    {
+      "id": "us:calc-cracker-barrel-change",
+      "kind": "calculation",
+      "statement": "Identity reproduction of the Cracker Barrel session gain of 4.5% from the Reuters extract.",
+      "method": "Apply the installed idao-mip.identity/v1 operation to the extracted measured value; the result reproduces the claim quantity exactly with no transformation.",
+      "evidence": [],
+      "derivedFrom": [
+        "us:prov-cracker-barrel"
+      ],
+      "calculation": {
+        "operationId": "idao-mip.identity/v1",
+        "inputs": [
+          {
+            "name": "current",
+            "provenanceRef": "us:prov-cracker-barrel",
+            "value": {
+              "value": "4.5",
+              "unit": "ucum:%"
+            }
+          }
+        ],
+        "rounding": {
+          "mode": "unnecessary",
+          "scale": 1
+        },
+        "result": {
+          "value": "4.5",
+          "unit": "ucum:%"
+        }
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "us:claim-spx-level",
+      "kind": "quantitative",
+      "statement": "The S&P 500 closed at 7,706.03.",
+      "provenanceRefs": [
+        "us:calc-spx-level",
+        "us:prov-spdj-close"
+      ],
+      "authorConfidence": "high",
+      "temporalScope": {
+        "kind": "as-of",
+        "asOf": "2026-09-23T20:00:00Z"
+      },
+      "quantity": {
+        "value": "7706.03",
+        "unit": "ucum:1",
+        "basis": "close",
+        "direction": "not-applicable"
+      }
+    },
+    {
+      "id": "us:claim-spx-change",
+      "kind": "quantitative",
+      "statement": "The S&P 500 fell 0.75%.",
+      "provenanceRefs": [
+        "us:calc-spx-change",
+        "us:prov-spdj-close"
+      ],
+      "authorConfidence": "high",
+      "temporalScope": {
+        "kind": "as-of",
+        "asOf": "2026-09-23T20:00:00Z"
+      },
+      "quantity": {
+        "value": "-0.75",
+        "unit": "ucum:%",
+        "basis": "close",
+        "direction": "down"
+      }
+    },
+    {
+      "id": "us:claim-dow-level",
+      "kind": "quantitative",
+      "statement": "The Dow Jones Industrial Average closed at 51,511.59.",
+      "provenanceRefs": [
+        "us:calc-dow-level",
+        "us:prov-dow-close"
+      ],
+      "authorConfidence": "high",
+      "temporalScope": {
+        "kind": "as-of",
+        "asOf": "2026-09-23T20:00:00Z"
+      },
+      "quantity": {
+        "value": "51511.59",
+        "unit": "ucum:1",
+        "basis": "close",
+        "direction": "not-applicable"
+      }
+    },
+    {
+      "id": "us:claim-dow-change",
+      "kind": "quantitative",
+      "statement": "The Dow fell 0.68%.",
+      "provenanceRefs": [
+        "us:calc-dow-change",
+        "us:prov-dow-close"
+      ],
+      "authorConfidence": "high",
+      "temporalScope": {
+        "kind": "as-of",
+        "asOf": "2026-09-23T20:00:00Z"
+      },
+      "quantity": {
+        "value": "-0.68",
+        "unit": "ucum:%",
+        "basis": "close",
+        "direction": "down"
+      }
+    },
+    {
+      "id": "us:claim-nasdaq-level",
+      "kind": "quantitative",
+      "statement": "The Nasdaq Composite closed at 26,936.04.",
+      "provenanceRefs": [
+        "us:calc-nasdaq-level",
+        "us:prov-nasdaq-close"
+      ],
+      "authorConfidence": "high",
+      "temporalScope": {
+        "kind": "as-of",
+        "asOf": "2026-09-23T20:00:00Z"
+      },
+      "quantity": {
+        "value": "26936.04",
+        "unit": "ucum:1",
+        "basis": "close",
+        "direction": "not-applicable"
+      }
+    },
+    {
+      "id": "us:claim-nasdaq-change",
+      "kind": "quantitative",
+      "statement": "The Nasdaq Composite fell 1.13%.",
+      "provenanceRefs": [
+        "us:calc-nasdaq-change",
+        "us:prov-nasdaq-close"
+      ],
+      "authorConfidence": "high",
+      "temporalScope": {
+        "kind": "as-of",
+        "asOf": "2026-09-23T20:00:00Z"
+      },
+      "quantity": {
+        "value": "-1.13",
+        "unit": "ucum:%",
+        "basis": "close",
+        "direction": "down"
+      }
+    },
+    {
+      "id": "us:claim-russell-level",
+      "kind": "quantitative",
+      "statement": "The Russell 2000 closed at 2,838.66.",
+      "provenanceRefs": [
+        "us:calc-russell-level",
+        "us:prov-russell-close"
+      ],
+      "authorConfidence": "high",
+      "temporalScope": {
+        "kind": "as-of",
+        "asOf": "2026-09-23T20:00:00Z"
+      },
+      "quantity": {
+        "value": "2838.66",
+        "unit": "ucum:1",
+        "basis": "close",
+        "direction": "not-applicable"
+      }
+    },
+    {
+      "id": "us:claim-russell-change",
+      "kind": "quantitative",
+      "statement": "The Russell 2000 fell 1.8%.",
+      "provenanceRefs": [
+        "us:calc-russell-change",
+        "us:prov-russell-close"
+      ],
+      "authorConfidence": "high",
+      "temporalScope": {
+        "kind": "as-of",
+        "asOf": "2026-09-23T20:00:00Z"
+      },
+      "quantity": {
+        "value": "-1.8",
+        "unit": "ucum:%",
+        "basis": "close",
+        "direction": "down"
+      }
+    },
+    {
+      "id": "us:claim-drivers",
+      "kind": "interpretive",
+      "statement": "The session wraps linked the selloff to rising bond yields, renewed oil-price pressure and stronger business-activity data that revived inflation concerns.",
+      "provenanceRefs": [
+        "us:prov-rates-oil-activity"
+      ],
+      "authorConfidence": "medium",
+      "temporalScope": {
+        "kind": "interval",
+        "startInclusive": "2026-09-23T00:00:00Z",
+        "endExclusive": "2026-09-23T22:31:00Z"
+      }
+    },
+    {
+      "id": "us:claim-sector-count",
+      "kind": "quantitative",
+      "statement": "Nine S&P 500 sectors declined.",
+      "provenanceRefs": [
+        "us:calc-sector-count",
+        "us:prov-sector-decliners"
+      ],
+      "authorConfidence": "high",
+      "temporalScope": {
+        "kind": "as-of",
+        "asOf": "2026-09-23T20:00:00Z"
+      },
+      "quantity": {
+        "value": "9",
+        "unit": "ucum:1",
+        "basis": "close",
+        "direction": "not-applicable"
+      }
+    },
+    {
+      "id": "us:claim-utilities-change",
+      "kind": "quantitative",
+      "statement": "The S&P 500 utilities sector fell 1.72%.",
+      "provenanceRefs": [
+        "us:calc-utilities-change",
+        "us:prov-utilities"
+      ],
+      "authorConfidence": "high",
+      "temporalScope": {
+        "kind": "as-of",
+        "asOf": "2026-09-23T20:00:00Z"
+      },
+      "quantity": {
+        "value": "-1.72",
+        "unit": "ucum:%",
+        "basis": "close",
+        "direction": "down"
+      }
+    },
+    {
+      "id": "us:claim-communications-change",
+      "kind": "quantitative",
+      "statement": "The S&P 500 communication-services sector fell 1.49%.",
+      "provenanceRefs": [
+        "us:calc-communications-change",
+        "us:prov-communications"
+      ],
+      "authorConfidence": "high",
+      "temporalScope": {
+        "kind": "as-of",
+        "asOf": "2026-09-23T20:00:00Z"
+      },
+      "quantity": {
+        "value": "-1.49",
+        "unit": "ucum:%",
+        "basis": "close",
+        "direction": "down"
+      }
+    },
+    {
+      "id": "us:claim-energy-direction",
+      "kind": "factual",
+      "statement": "Energy stocks advanced as oil prices rose.",
+      "provenanceRefs": [
+        "us:prov-energy"
+      ],
+      "authorConfidence": "high",
+      "temporalScope": {
+        "kind": "interval",
+        "startInclusive": "2026-09-23T00:00:00Z",
+        "endExclusive": "2026-09-23T22:31:00Z"
+      }
+    },
+    {
+      "id": "us:claim-breadth-ratio",
+      "kind": "quantitative",
+      "statement": "S&P 500 decliners outnumbered advancers by 1.9 to one.",
+      "provenanceRefs": [
+        "us:calc-breadth-ratio",
+        "us:prov-breadth"
+      ],
+      "authorConfidence": "high",
+      "temporalScope": {
+        "kind": "as-of",
+        "asOf": "2026-09-23T20:00:00Z"
+      },
+      "quantity": {
+        "value": "1.9",
+        "unit": "ucum:1",
+        "basis": "close",
+        "direction": "not-applicable"
+      }
+    },
+    {
+      "id": "us:claim-volume-above-average",
+      "kind": "interpretive",
+      "statement": "US share-trading volume exceeded its recent daily average.",
+      "provenanceRefs": [
+        "us:prov-volume-comparison"
+      ],
+      "authorConfidence": "high",
+      "temporalScope": {
+        "kind": "interval",
+        "startInclusive": "2026-09-23T00:00:00Z",
+        "endExclusive": "2026-09-23T22:31:00Z"
+      }
+    },
+    {
+      "id": "us:claim-alphabet-change",
+      "kind": "quantitative",
+      "statement": "Alphabet fell 3.8%.",
+      "provenanceRefs": [
+        "us:calc-alphabet-change",
+        "us:prov-alphabet"
+      ],
+      "authorConfidence": "high",
+      "temporalScope": {
+        "kind": "as-of",
+        "asOf": "2026-09-23T20:00:00Z"
+      },
+      "quantity": {
+        "value": "-3.8",
+        "unit": "ucum:%",
+        "basis": "close",
+        "direction": "down"
+      }
+    },
+    {
+      "id": "us:claim-amazon-change",
+      "kind": "quantitative",
+      "statement": "Amazon fell 2.2%.",
+      "provenanceRefs": [
+        "us:calc-amazon-change",
+        "us:prov-amazon"
+      ],
+      "authorConfidence": "high",
+      "temporalScope": {
+        "kind": "as-of",
+        "asOf": "2026-09-23T20:00:00Z"
+      },
+      "quantity": {
+        "value": "-2.2",
+        "unit": "ucum:%",
+        "basis": "close",
+        "direction": "down"
+      }
+    },
+    {
+      "id": "us:claim-nvidia-change",
+      "kind": "quantitative",
+      "statement": "Nvidia fell 1.5%.",
+      "provenanceRefs": [
+        "us:calc-nvidia-change",
+        "us:prov-nvidia"
+      ],
+      "authorConfidence": "high",
+      "temporalScope": {
+        "kind": "as-of",
+        "asOf": "2026-09-23T20:00:00Z"
+      },
+      "quantity": {
+        "value": "-1.5",
+        "unit": "ucum:%",
+        "basis": "close",
+        "direction": "down"
+      }
+    },
+    {
+      "id": "us:claim-meta-change",
+      "kind": "quantitative",
+      "statement": "Meta Platforms rose 1.0%.",
+      "provenanceRefs": [
+        "us:calc-meta-change",
+        "us:prov-meta"
+      ],
+      "authorConfidence": "high",
+      "temporalScope": {
+        "kind": "as-of",
+        "asOf": "2026-09-23T20:00:00Z"
+      },
+      "quantity": {
+        "value": "1.0",
+        "unit": "ucum:%",
+        "basis": "close",
+        "direction": "up"
+      }
+    },
+    {
+      "id": "us:claim-ai-dispersion",
+      "kind": "interpretive",
+      "statement": "Reuters described enthusiasm for Meta's Muse AI assistant alongside worries about disruption to online shopping and travel businesses.",
+      "provenanceRefs": [
+        "us:prov-ai-dispersion"
+      ],
+      "authorConfidence": "medium",
+      "temporalScope": {
+        "kind": "interval",
+        "startInclusive": "2026-09-23T00:00:00Z",
+        "endExclusive": "2026-09-23T22:31:00Z"
+      }
+    },
+    {
+      "id": "us:claim-paychex-change",
+      "kind": "quantitative",
+      "statement": "Paychex fell 8.8%.",
+      "provenanceRefs": [
+        "us:calc-paychex-change",
+        "us:prov-paychex"
+      ],
+      "authorConfidence": "high",
+      "temporalScope": {
+        "kind": "as-of",
+        "asOf": "2026-09-23T20:00:00Z"
+      },
+      "quantity": {
+        "value": "-8.8",
+        "unit": "ucum:%",
+        "basis": "close",
+        "direction": "down"
+      }
+    },
+    {
+      "id": "us:claim-paychex-driver",
+      "kind": "factual",
+      "statement": "Reuters linked Paychex's decline to a revenue miss against estimates in its largest segment.",
+      "provenanceRefs": [
+        "us:prov-paychex"
+      ],
+      "authorConfidence": "high",
+      "temporalScope": {
+        "kind": "interval",
+        "startInclusive": "2026-09-23T00:00:00Z",
+        "endExclusive": "2026-09-23T22:31:00Z"
+      }
+    },
+    {
+      "id": "us:claim-cracker-barrel-change",
+      "kind": "quantitative",
+      "statement": "Cracker Barrel rose 4.5%.",
+      "provenanceRefs": [
+        "us:calc-cracker-barrel-change",
+        "us:prov-cracker-barrel"
+      ],
+      "authorConfidence": "high",
+      "temporalScope": {
+        "kind": "as-of",
+        "asOf": "2026-09-23T20:00:00Z"
+      },
+      "quantity": {
+        "value": "4.5",
+        "unit": "ucum:%",
+        "basis": "close",
+        "direction": "up"
+      }
+    },
+    {
+      "id": "us:claim-cracker-barrel-driver",
+      "kind": "factual",
+      "statement": "Reuters linked Cracker Barrel's gain to quarterly sales that exceeded estimates.",
+      "provenanceRefs": [
+        "us:prov-cracker-barrel"
+      ],
+      "authorConfidence": "high",
+      "temporalScope": {
+        "kind": "interval",
+        "startInclusive": "2026-09-23T00:00:00Z",
+        "endExclusive": "2026-09-23T22:31:00Z"
+      }
+    },
+    {
+      "id": "us:claim-smallcap-lag",
+      "kind": "interpretive",
+      "statement": "Small caps underperformed the S&P 500, Dow and Nasdaq Composite.",
+      "provenanceRefs": [
+        "us:prov-smallcap-lag"
+      ],
+      "authorConfidence": "high",
+      "temporalScope": {
+        "kind": "interval",
+        "startInclusive": "2026-09-23T00:00:00Z",
+        "endExclusive": "2026-09-23T22:31:00Z"
+      }
+    },
+    {
+      "id": "us:claim-assessment",
+      "kind": "interpretive",
+      "statement": "The closing evidence indicates broad selling pressure despite selective strength in energy and Meta.",
+      "provenanceRefs": [
+        "us:prov-assessment"
+      ],
+      "authorConfidence": "medium",
+      "temporalScope": {
+        "kind": "interval",
+        "startInclusive": "2026-09-23T00:00:00Z",
+        "endExclusive": "2026-09-23T22:31:00Z"
+      }
+    },
+    {
+      "id": "us:claim-spx-reconciliation",
+      "kind": "factual",
+      "statement": "The S&P 500 closing level follows the index publisher, corroborated by AP, rather than Reuters' differing figure.",
+      "provenanceRefs": [
+        "us:prov-spx-reconciliation"
+      ],
+      "authorConfidence": "high",
+      "temporalScope": {
+        "kind": "as-of",
+        "asOf": "2026-09-23T22:31:00Z"
+      }
+    }
+  ],
+  "report": {
+    "title": "US segment — 2026-09-23",
+    "language": "en",
+    "markdown": "# US equities — 2026-09-23\n\n## Closing snapshot\n\n- The S&P 500 closed at 7,706.03 index points.{{claim:us:claim-spx-level}}\n- The S&P 500 fell 0.75% on the day.{{claim:us:claim-spx-change}}\n- The Dow Jones Industrial Average closed at 51,511.59 index points.{{claim:us:claim-dow-level}}\n- The Dow fell 0.68% on the day.{{claim:us:claim-dow-change}}\n- The Nasdaq Composite closed at 26,936.04 index points.{{claim:us:claim-nasdaq-level}}\n- The Nasdaq Composite fell 1.13% on the day.{{claim:us:claim-nasdaq-change}}\n- The Russell 2000 closed at 2,838.66 index points.{{claim:us:claim-russell-level}}\n- The Russell 2000 fell 1.8% on the day.{{claim:us:claim-russell-change}}\n\nSmall caps underperformed the S&P 500, Dow and Nasdaq Composite.{{claim:us:claim-smallcap-lag}}\n\n## Session drivers\n\nThe session wraps linked the selloff to rising bond yields, renewed oil-price pressure and stronger business-activity data that revived inflation concerns.{{claim:us:claim-drivers}}\n\n## Sectors and market breadth\n\nNine S&P 500 sector indexes declined.{{claim:us:claim-sector-count}}\n\nThe S&P 500 utilities sector fell 1.72% on the day.{{claim:us:claim-utilities-change}}\n\nThe S&P 500 communication-services sector fell 1.49% on the day.{{claim:us:claim-communications-change}}\n\nEnergy stocks advanced as oil prices rose.{{claim:us:claim-energy-direction}}\n\nS&P 500 decliners outnumbered advancers by 1.9 to one.{{claim:us:claim-breadth-ratio}}\n\nUS share-trading volume exceeded its recent daily average.{{claim:us:claim-volume-above-average}}\n\n## Notable movers\n\nAlphabet fell 3.8% on the day.{{claim:us:claim-alphabet-change}}\n\nAmazon fell 2.2% on the day.{{claim:us:claim-amazon-change}}\n\nNvidia fell 1.5% on the day.{{claim:us:claim-nvidia-change}}\n\nMeta Platforms rose 1.0% on the day.{{claim:us:claim-meta-change}}\n\nReuters described enthusiasm for Meta's Muse AI assistant alongside worries about disruption to online shopping and travel businesses.{{claim:us:claim-ai-dispersion}}\n\nPaychex fell 8.8% on the day.{{claim:us:claim-paychex-change}}\n\nReuters linked Paychex's decline to a revenue miss against estimates in its largest segment.{{claim:us:claim-paychex-driver}}\n\nCracker Barrel rose 4.5% on the day.{{claim:us:claim-cracker-barrel-change}}\n\nReuters linked Cracker Barrel's gain to quarterly sales that exceeded estimates.{{claim:us:claim-cracker-barrel-driver}}\n\n## Assessment\n\nThe closing evidence indicates broad selling pressure despite selective strength in energy and Meta.{{claim:us:claim-assessment}}\n\n## Closing-price reconciliation\n\nThe S&P 500 closing level follows the index publisher, corroborated by AP, rather than Reuters' differing figure.{{claim:us:claim-spx-reconciliation}}"
+  },
+  "gaps": []
+}

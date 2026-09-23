@@ -18,13 +18,13 @@ A single dated regulatory decision on the issuer's only late-stage programme con
 
 The public advisory vote tested effectiveness for cardiomyopathy, while the amendment now under review asks the agency to judge a refined indication focused on upper limb function, so the market has to price an outcome that the visible expert verdict did not address {{claim:analysis-3:clm.mechanism-indication}}.
 
-This line has repriced by more than a third in a single completed daily session on regulatory news twice in the past three months, which is evidence that the order book absorbs a decision on this programme by gapping rather than by trading through it {{claim:analysis-3:clm.mechanism-gapping}}.
+Across the 78 daily rows the venue published for the sessions dated 1 June 2026 to 21 September 2026, three completed sessions repriced this line by more than a third against the prior close, and only the session after the advisory committee vote is tied to a disclosed regulatory event by a retrieved filing, which is evidence that this order book absorbs news on this programme by gapping rather than by trading through it {{claim:analysis-3:clm.mechanism-gapping}}.
 
 ## How this security has actually repriced
 
 The last completed daily bucket before this assessment, opening 2026-09-21T00:00:00Z and ending 2026-09-22T00:00:00Z, closed at 8.90 US dollars {{claim:analysis-3:clm.close-latest}}. That close stood 1.77% below the prior close of 9.06 US dollars recorded for the bucket opening 2026-09-18T00:00:00Z {{claim:analysis-3:clm.move-latest}}.
 
-Two sessions before the committee met, the completed daily bucket opening 2026-07-27T00:00:00Z and ending 2026-07-28T00:00:00Z closed 64.49% below the prior close of 19.70 US dollars recorded for the bucket opening 2026-07-24T00:00:00Z {{claim:analysis-3:clm.move-briefing}}. The completed daily bucket after the vote, opening 2026-07-30T00:00:00Z and ending 2026-07-31T00:00:00Z, closed 36.23% below the prior close of 6.57 US dollars {{claim:analysis-3:clm.move-adcom}}. On the disclosure of the extended action date, the completed daily bucket opening 2026-08-24T00:00:00Z and ending 2026-08-25T00:00:00Z closed 8.11% above the prior close of 6.29 US dollars {{claim:analysis-3:clm.move-extension}}. Measured across the whole episode, the close of 8.90 US dollars in the bucket ending 2026-09-22T00:00:00Z stood 54.82% below the close of 19.70 US dollars in the bucket opening 2026-07-24T00:00:00Z {{claim:analysis-3:clm.drawdown}}.
+Two sessions before the committee met, the completed daily bucket opening 2026-07-27T00:00:00Z and ending 2026-07-28T00:00:00Z closed 64.49% below the prior close of 19.70 US dollars recorded for the bucket opening 2026-07-24T00:00:00Z {{claim:analysis-3:clm.move-briefing}}. The completed daily bucket after the vote, opening 2026-07-30T00:00:00Z and ending 2026-07-31T00:00:00Z, closed 36.23% below the prior close of 6.57 US dollars {{claim:analysis-3:clm.move-adcom}}. The completed daily bucket opening 2026-08-14T00:00:00Z and ending 2026-08-15T00:00:00Z, the first completed session after the issuer's quarterly results release of 13 August 2026, closed 57.96% above the prior close of 4.21 US dollars set in the session that preceded it {{claim:analysis-3:clm.move-results}}. On the disclosure of the extended action date, the completed daily bucket opening 2026-08-24T00:00:00Z and ending 2026-08-25T00:00:00Z closed 8.11% above the prior close of 6.29 US dollars {{claim:analysis-3:clm.move-extension}}. Measured across the whole episode, the close of 8.90 US dollars in the bucket ending 2026-09-22T00:00:00Z stood 54.82% below the close of 19.70 US dollars in the bucket opening 2026-07-24T00:00:00Z {{claim:analysis-3:clm.drawdown}}.
 
 Table 1 collects those completed buckets.
 
@@ -33,6 +33,7 @@ Table 1: Completed daily UTC buckets for CAPR around the regulatory disclosures,
 | --- | --- | --- | --- | --- |
 | 2026-07-27T00:00:00Z | 2026-07-28T00:00:00Z | 19.70 | 6.995 | -64.49% |
 | 2026-07-30T00:00:00Z | 2026-07-31T00:00:00Z | 6.57 | 4.19 | -36.23% |
+| 2026-08-14T00:00:00Z | 2026-08-15T00:00:00Z | 4.21 | 6.65 | +57.96% |
 | 2026-08-24T00:00:00Z | 2026-08-25T00:00:00Z | 6.29 | 6.80 | +8.11% |
 | 2026-09-21T00:00:00Z | 2026-09-22T00:00:00Z | 9.06 | 8.90 | -1.77% |
 
@@ -99,9 +100,11 @@ No cash figure later than 30 June 2026 was retrieved, so the financing position 
 
 The Lancet publication of the HOPE-3 dataset is described here only through the issuer's own summary of it; the journal article itself was not retrieved.
 
+No retrieved source attributes the completed daily session dated 27 July 2026 to a regulatory disclosure, so that session is stated here by its dated magnitude and by its position two sessions before the advisory committee met, without causal attribution.
+
 ## What it means
 
-Three findings carry this case. The value of the equity is concentrated in one dated licence decision on one programme; the visible expert verdict of July 2026 answered a narrower question than the one now in front of the agency; and this order book has twice repriced the security by more than a third in a single completed daily session on regulatory news.
+Three findings carry this case. The value of the equity is concentrated in one dated licence decision on one programme; the visible expert verdict of July 2026 answered a narrower question than the one now in front of the agency; and this order book has three times repriced the security by more than a third in a single completed daily session since 1 June 2026, once immediately after the advisory committee vote.
 
 What would change the verdict is an agency action that is neither an approval nor a refusal, or a disclosure that the refined upper-limb indication is not under review. Either one removes the dated binary that makes a move of at least 25% plausible in the first place.
 

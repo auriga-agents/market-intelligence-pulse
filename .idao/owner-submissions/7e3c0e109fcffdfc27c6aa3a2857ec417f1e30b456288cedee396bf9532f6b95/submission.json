@@ -1,0 +1,1761 @@
+{
+"reportingWindow":{
+"startInclusive":"2026-09-24T00:00:00Z",
+"endExclusive":"2026-09-25T00:00:00Z",
+"asOf":"2026-09-24T22:18:00Z"
+},
+"references":[
+{
+"id":"eu:ref-reuters-eu-close-wrap",
+"type":"article-newspaper",
+"title":"European shares slip as rising oil, bond yield weigh; Trump-Xi talks eyed",
+"author":[
+{
+"family":"Ghoshal",
+"given":"Sudeshna"
+},
+{
+"family":"Agarwal",
+"given":"Purvi"
+}
+],
+"container-title":"LSE.co.uk",
+"publisher":"Reuters",
+"issued":{
+"date-parts":[
+[
+2026,
+9,
+24
+]
+]
+},
+"accessed":{
+"date-parts":[
+[
+2026,
+9,
+24
+]
+]
+},
+"URL":"https://www.lse.co.uk/news/european-shares-slip-as-rising-oil-bond-yield-weigh-trump-xi-talks-eyed-vsc07si2bdubn7j.html"
+},
+{
+"id":"eu:ref-te-euro-area-stock-market",
+"type":"webpage",
+"title":"Euro Area Stock Market Index (EU50) - Quote - Chart - Historical Data - News",
+"container-title":"Trading Economics",
+"publisher":"Trading Economics",
+"accessed":{
+"date-parts":[
+[
+2026,
+9,
+24
+]
+]
+},
+"URL":"https://tradingeconomics.com/euro-area/stock-market"
+},
+{
+"id":"eu:ref-te-germany-stock-market",
+"type":"webpage",
+"title":"Germany Stock Market Index (DE40) - Quote - Chart - Historical Data - News",
+"container-title":"Trading Economics",
+"publisher":"Trading Economics",
+"accessed":{
+"date-parts":[
+[
+2026,
+9,
+24
+]
+]
+},
+"URL":"https://tradingeconomics.com/germany/stock-market"
+},
+{
+"id":"eu:ref-dt-sxxp-0924",
+"type":"article",
+"title":"STOXX Europe 600 Index Ends 0.54% Lower at 636.43 — Data Talk",
+"container-title":"Morningstar",
+"publisher":"Dow Jones Newswires",
+"issued":{
+"date-parts":[
+[
+2026,
+9,
+24
+]
+]
+},
+"accessed":{
+"date-parts":[
+[
+2026,
+9,
+24
+]
+]
+},
+"URL":"https://www.morningstar.com/news/dow-jones/202609246268/stoxx-europe-600-index-ends-054-lower-at-63643-data-talk"
+},
+{
+"id":"eu:ref-dt-sxxp-0923",
+"type":"article",
+"title":"STOXX Europe 600 Index Ends 0.44% Lower at 639.92 — Data Talk",
+"container-title":"Morningstar",
+"publisher":"Dow Jones Newswires",
+"issued":{
+"date-parts":[
+[
+2026,
+9,
+23
+]
+]
+},
+"accessed":{
+"date-parts":[
+[
+2026,
+9,
+24
+]
+]
+},
+"URL":"https://www.morningstar.com/news/dow-jones/202609235967/stoxx-europe-600-index-ends-044-lower-at-63992-data-talk"
+},
+{
+"id":"eu:ref-dt-es50-0924",
+"type":"article",
+"title":"EURO STOXX 50 Index Ends 0.43% Lower at 6272.50 — Data Talk",
+"container-title":"Morningstar",
+"publisher":"Dow Jones Newswires",
+"issued":{
+"date-parts":[
+[
+2026,
+9,
+24
+]
+]
+},
+"accessed":{
+"date-parts":[
+[
+2026,
+9,
+24
+]
+]
+},
+"URL":"https://www.morningstar.com/news/dow-jones/202609246262/euro-stoxx-50-index-ends-043-lower-at-627250-data-talk"
+},
+{
+"id":"eu:ref-dt-es50-0923",
+"type":"article",
+"title":"EURO STOXX 50 Index Ends 0.39% Lower at 6299.82 — Data Talk",
+"container-title":"Morningstar",
+"publisher":"Dow Jones Newswires",
+"issued":{
+"date-parts":[
+[
+2026,
+9,
+23
+]
+]
+},
+"accessed":{
+"date-parts":[
+[
+2026,
+9,
+24
+]
+]
+},
+"URL":"https://www.morningstar.com/news/dow-jones/202609235957/euro-stoxx-50-index-ends-039-lower-at-629982-data-talk"
+},
+{
+"id":"eu:ref-dt-dax-0924",
+"type":"article",
+"title":"DAX Ends 0.57% Lower at 25266.53 — Data Talk",
+"container-title":"Morningstar",
+"publisher":"Dow Jones Newswires",
+"issued":{
+"date-parts":[
+[
+2026,
+9,
+24
+]
+]
+},
+"accessed":{
+"date-parts":[
+[
+2026,
+9,
+24
+]
+]
+},
+"URL":"https://www.morningstar.com/news/dow-jones/202609246266/dax-ends-057-lower-at-2526653-data-talk"
+},
+{
+"id":"eu:ref-dt-dax-0923",
+"type":"article",
+"title":"DAX Ends 0.66% Lower at 25410.63 — Data Talk",
+"container-title":"Morningstar",
+"publisher":"Dow Jones Newswires",
+"issued":{
+"date-parts":[
+[
+2026,
+9,
+23
+]
+]
+},
+"accessed":{
+"date-parts":[
+[
+2026,
+9,
+24
+]
+]
+},
+"URL":"https://www.morningstar.com/news/dow-jones/202609235964/dax-ends-066-lower-at-2541063-data-talk"
+},
+{
+"id":"eu:ref-dt-cac-0924",
+"type":"article",
+"title":"CAC 40 Index Ends 0.52% Lower at 8081.43 — Data Talk",
+"container-title":"Morningstar",
+"publisher":"Dow Jones Newswires",
+"issued":{
+"date-parts":[
+[
+2026,
+9,
+24
+]
+]
+},
+"accessed":{
+"date-parts":[
+[
+2026,
+9,
+24
+]
+]
+},
+"URL":"https://www.morningstar.com/news/dow-jones/202609246265/cac-40-index-ends-052-lower-at-808143-data-talk"
+},
+{
+"id":"eu:ref-dt-cac-0923",
+"type":"article",
+"title":"CAC 40 Index Ends 0.39% Lower at 8123.41 — Data Talk",
+"container-title":"Morningstar",
+"publisher":"Dow Jones Newswires",
+"issued":{
+"date-parts":[
+[
+2026,
+9,
+23
+]
+]
+},
+"accessed":{
+"date-parts":[
+[
+2026,
+9,
+24
+]
+]
+},
+"URL":"https://www.morningstar.com/news/dow-jones/202609235960/cac-40-index-ends-039-lower-at-812341-data-talk"
+},
+{
+"id":"eu:ref-dt-ftse-0924",
+"type":"article",
+"title":"FTSE 100 Index Ends 0.24% Lower at 10679.99 — Data Talk",
+"container-title":"Morningstar",
+"publisher":"Dow Jones Newswires",
+"issued":{
+"date-parts":[
+[
+2026,
+9,
+24
+]
+]
+},
+"accessed":{
+"date-parts":[
+[
+2026,
+9,
+24
+]
+]
+},
+"URL":"https://www.morningstar.com/news/dow-jones/202609246267/ftse-100-index-ends-024-lower-at-1067999-data-talk"
+},
+{
+"id":"eu:ref-dt-ftse-0923",
+"type":"article",
+"title":"FTSE 100 Index Ends Flat at 10705.26 — Data Talk",
+"container-title":"Morningstar",
+"publisher":"Dow Jones Newswires",
+"issued":{
+"date-parts":[
+[
+2026,
+9,
+23
+]
+]
+},
+"accessed":{
+"date-parts":[
+[
+2026,
+9,
+24
+]
+]
+},
+"URL":"https://www.morningstar.com/news/dow-jones/202609235966/ftse-100-index-ends-flat-at-1070526-data-talk"
+}
+],
+"provenances":[
+{
+"id":"eu:prov-sxxp-0924",
+"kind":"source-extract",
+"statement":"Dow Jones Data Talk close item for the STOXX Europe 600, filed after the session at 16:46 GMT on 24 September 2026 as stated at its end: the index was down 3.49 points or 0.54% on the day at a close of 636.43.",
+"method":"Read the lead line and the closing publication stamp of the per-date wire item; closing level taken as printed.",
+"evidence":[
+{
+"referenceRef":"eu:ref-dt-sxxp-0924",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"lead line"
+},
+"excerpt":"The STOXX Europe 600 Index is down 3.49 points or 0.54% today to 636.43"
+},
+{
+"referenceRef":"eu:ref-dt-sxxp-0924",
+"role":"primary-anchor",
+"locator":{
+"kind":"timestamp",
+"value":"closing publication stamp"
+},
+"excerpt":"September 24, 2026 12:46 ET (16:46 GMT)"
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"eu:prov-sxxp-0923",
+"kind":"source-extract",
+"statement":"Dow Jones Data Talk close item for the STOXX Europe 600 for the prior session, 23 September 2026: close of 639.92.",
+"method":"Read the lead line and closing stamp of the prior-session per-date wire item; used only as the previous level.",
+"evidence":[
+{
+"referenceRef":"eu:ref-dt-sxxp-0923",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"lead line"
+},
+"excerpt":"The STOXX Europe 600 Index is down 2.86 points or 0.44% today to 639.92"
+},
+{
+"referenceRef":"eu:ref-dt-sxxp-0923",
+"role":"primary-anchor",
+"locator":{
+"kind":"timestamp",
+"value":"closing publication stamp"
+},
+"excerpt":"September 23, 2026 12:28 ET (16:28 GMT)"
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"eu:prov-sxxp-close-carrier",
+"kind":"calculation",
+"statement":"The STOXX Europe 600 closing level of 636.43 index points on 24 September 2026, carried at the precision the anchor prints.",
+"method":"Identity carrier over the closing level read from the per-date close item.",
+"evidence":[],
+"derivedFrom":[
+"eu:prov-sxxp-0924"
+],
+"calculation":{
+"operationId":"idao-mip.identity/v1",
+"inputs":[
+{
+"name":"current",
+"provenanceRef":"eu:prov-sxxp-0924",
+"value":{
+"value":"636.43",
+"unit":"ucum:1"
+}
+}
+],
+"rounding":{
+"mode":"half-up",
+"scale":2
+},
+"result":{
+"value":"636.43",
+"unit":"ucum:1"
+}
+}
+},
+{
+"id":"eu:prov-es50-0924",
+"kind":"source-extract",
+"statement":"Dow Jones Data Talk close item for the EURO STOXX 50, filed after the session at 16:45 GMT on 24 September 2026 as stated at its end: the index was down 27.32 points or 0.43% on the day at a close of 6272.50.",
+"method":"Read the lead line and the closing publication stamp of the per-date wire item; closing level taken as printed.",
+"evidence":[
+{
+"referenceRef":"eu:ref-dt-es50-0924",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"lead line"
+},
+"excerpt":"The EURO STOXX 50 Index is down 27.32 points or 0.43% today to 6272.50"
+},
+{
+"referenceRef":"eu:ref-dt-es50-0924",
+"role":"primary-anchor",
+"locator":{
+"kind":"timestamp",
+"value":"closing publication stamp"
+},
+"excerpt":"September 24, 2026 12:45 ET (16:45 GMT)"
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"eu:prov-es50-0923",
+"kind":"source-extract",
+"statement":"Dow Jones Data Talk close item for the EURO STOXX 50 for the prior session, 23 September 2026: close of 6299.82.",
+"method":"Read the lead line and closing stamp of the prior-session per-date wire item; used only as the previous level.",
+"evidence":[
+{
+"referenceRef":"eu:ref-dt-es50-0923",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"lead line"
+},
+"excerpt":"The EURO STOXX 50 Index is down 24.90 points or 0.39% today to 6299.82"
+},
+{
+"referenceRef":"eu:ref-dt-es50-0923",
+"role":"primary-anchor",
+"locator":{
+"kind":"timestamp",
+"value":"closing publication stamp"
+},
+"excerpt":"September 23, 2026 12:27 ET (16:27 GMT)"
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"eu:prov-es50-close-carrier",
+"kind":"calculation",
+"statement":"The EURO STOXX 50 closing level of 6272.50 index points on 24 September 2026, carried at the precision the anchor prints.",
+"method":"Identity carrier over the closing level read from the per-date close item.",
+"evidence":[],
+"derivedFrom":[
+"eu:prov-es50-0924"
+],
+"calculation":{
+"operationId":"idao-mip.identity/v1",
+"inputs":[
+{
+"name":"current",
+"provenanceRef":"eu:prov-es50-0924",
+"value":{
+"value":"6272.50",
+"unit":"ucum:1"
+}
+}
+],
+"rounding":{
+"mode":"half-up",
+"scale":2
+},
+"result":{
+"value":"6272.50",
+"unit":"ucum:1"
+}
+}
+},
+{
+"id":"eu:prov-es50-pct",
+"kind":"calculation",
+"statement":"The day-over-day change in the EURO STOXX 50 from the prior close of 6299.82 to the 24 September 2026 close of 6272.50 is -0.43 percent at two decimals, equal to the percentage the close item states.",
+"method":"Registered percent-change over the two per-date closing levels, previous first, rounded half-up to two decimals to match the anchor's precision.",
+"evidence":[],
+"derivedFrom":[
+"eu:prov-es50-0923",
+"eu:prov-es50-0924"
+],
+"calculation":{
+"operationId":"idao-mip.percent-change/v1",
+"inputs":[
+{
+"name":"previous",
+"provenanceRef":"eu:prov-es50-0923",
+"value":{
+"value":"6299.82",
+"unit":"ucum:1"
+}
+},
+{
+"name":"current",
+"provenanceRef":"eu:prov-es50-0924",
+"value":{
+"value":"6272.50",
+"unit":"ucum:1"
+}
+}
+],
+"rounding":{
+"mode":"half-up",
+"scale":2
+},
+"result":{
+"value":"-0.43",
+"unit":"ucum:%"
+}
+}
+},
+{
+"id":"eu:prov-dax-0924",
+"kind":"source-extract",
+"statement":"Dow Jones Data Talk close item for the DAX, filed after the session at 16:46 GMT on 24 September 2026 as stated at its end: the index was down 144.10 points or 0.57% on the day at a close of 25266.53.",
+"method":"Read the lead line and the closing publication stamp of the per-date wire item; closing level taken as printed.",
+"evidence":[
+{
+"referenceRef":"eu:ref-dt-dax-0924",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"lead line"
+},
+"excerpt":"The DAX is down 144.10 points or 0.57% today to 25266.53"
+},
+{
+"referenceRef":"eu:ref-dt-dax-0924",
+"role":"primary-anchor",
+"locator":{
+"kind":"timestamp",
+"value":"closing publication stamp"
+},
+"excerpt":"September 24, 2026 12:46 ET (16:46 GMT)"
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"eu:prov-dax-0923",
+"kind":"source-extract",
+"statement":"Dow Jones Data Talk close item for the DAX for the prior session, 23 September 2026: close of 25410.63.",
+"method":"Read the lead line and closing stamp of the prior-session per-date wire item; used only as the previous level.",
+"evidence":[
+{
+"referenceRef":"eu:ref-dt-dax-0923",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"lead line"
+},
+"excerpt":"The DAX is down 168.22 points or 0.66% today to 25410.63"
+},
+{
+"referenceRef":"eu:ref-dt-dax-0923",
+"role":"primary-anchor",
+"locator":{
+"kind":"timestamp",
+"value":"closing publication stamp"
+},
+"excerpt":"September 23, 2026 12:28 ET (16:28 GMT)"
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"eu:prov-dax-close-carrier",
+"kind":"calculation",
+"statement":"The DAX closing level of 25266.53 index points on 24 September 2026, carried at the precision the anchor prints.",
+"method":"Identity carrier over the closing level read from the per-date close item.",
+"evidence":[],
+"derivedFrom":[
+"eu:prov-dax-0924"
+],
+"calculation":{
+"operationId":"idao-mip.identity/v1",
+"inputs":[
+{
+"name":"current",
+"provenanceRef":"eu:prov-dax-0924",
+"value":{
+"value":"25266.53",
+"unit":"ucum:1"
+}
+}
+],
+"rounding":{
+"mode":"half-up",
+"scale":2
+},
+"result":{
+"value":"25266.53",
+"unit":"ucum:1"
+}
+}
+},
+{
+"id":"eu:prov-dax-pct",
+"kind":"calculation",
+"statement":"The day-over-day change in the DAX from the prior close of 25410.63 to the 24 September 2026 close of 25266.53 is -0.57 percent at two decimals, equal to the percentage the close item states.",
+"method":"Registered percent-change over the two per-date closing levels, previous first, rounded half-up to two decimals to match the anchor's precision.",
+"evidence":[],
+"derivedFrom":[
+"eu:prov-dax-0923",
+"eu:prov-dax-0924"
+],
+"calculation":{
+"operationId":"idao-mip.percent-change/v1",
+"inputs":[
+{
+"name":"previous",
+"provenanceRef":"eu:prov-dax-0923",
+"value":{
+"value":"25410.63",
+"unit":"ucum:1"
+}
+},
+{
+"name":"current",
+"provenanceRef":"eu:prov-dax-0924",
+"value":{
+"value":"25266.53",
+"unit":"ucum:1"
+}
+}
+],
+"rounding":{
+"mode":"half-up",
+"scale":2
+},
+"result":{
+"value":"-0.57",
+"unit":"ucum:%"
+}
+}
+},
+{
+"id":"eu:prov-cac-0924",
+"kind":"source-extract",
+"statement":"Dow Jones Data Talk close item for the CAC 40, filed after the session at 16:45 GMT on 24 September 2026 as stated at its end: the index was down 41.98 points or 0.52% on the day at a close of 8081.43.",
+"method":"Read the lead line and the closing publication stamp of the per-date wire item; closing level taken as printed.",
+"evidence":[
+{
+"referenceRef":"eu:ref-dt-cac-0924",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"lead line"
+},
+"excerpt":"The CAC 40 Index is down 41.98 points or 0.52% today to 8081.43"
+},
+{
+"referenceRef":"eu:ref-dt-cac-0924",
+"role":"primary-anchor",
+"locator":{
+"kind":"timestamp",
+"value":"closing publication stamp"
+},
+"excerpt":"September 24, 2026 12:45 ET (16:45 GMT)"
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"eu:prov-cac-0923",
+"kind":"source-extract",
+"statement":"Dow Jones Data Talk close item for the CAC 40 for the prior session, 23 September 2026: close of 8123.41.",
+"method":"Read the lead line and closing stamp of the prior-session per-date wire item; used only as the previous level.",
+"evidence":[
+{
+"referenceRef":"eu:ref-dt-cac-0923",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"lead line"
+},
+"excerpt":"The CAC 40 Index is down 31.50 points or 0.39% today to 8123.41"
+},
+{
+"referenceRef":"eu:ref-dt-cac-0923",
+"role":"primary-anchor",
+"locator":{
+"kind":"timestamp",
+"value":"closing publication stamp"
+},
+"excerpt":"September 23, 2026 12:27 ET (16:27 GMT)"
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"eu:prov-cac-close-carrier",
+"kind":"calculation",
+"statement":"The CAC 40 closing level of 8081.43 index points on 24 September 2026, carried at the precision the anchor prints.",
+"method":"Identity carrier over the closing level read from the per-date close item.",
+"evidence":[],
+"derivedFrom":[
+"eu:prov-cac-0924"
+],
+"calculation":{
+"operationId":"idao-mip.identity/v1",
+"inputs":[
+{
+"name":"current",
+"provenanceRef":"eu:prov-cac-0924",
+"value":{
+"value":"8081.43",
+"unit":"ucum:1"
+}
+}
+],
+"rounding":{
+"mode":"half-up",
+"scale":2
+},
+"result":{
+"value":"8081.43",
+"unit":"ucum:1"
+}
+}
+},
+{
+"id":"eu:prov-cac-pct",
+"kind":"calculation",
+"statement":"The day-over-day change in the CAC 40 from the prior close of 8123.41 to the 24 September 2026 close of 8081.43 is -0.52 percent at two decimals, equal to the percentage the close item states.",
+"method":"Registered percent-change over the two per-date closing levels, previous first, rounded half-up to two decimals to match the anchor's precision.",
+"evidence":[],
+"derivedFrom":[
+"eu:prov-cac-0923",
+"eu:prov-cac-0924"
+],
+"calculation":{
+"operationId":"idao-mip.percent-change/v1",
+"inputs":[
+{
+"name":"previous",
+"provenanceRef":"eu:prov-cac-0923",
+"value":{
+"value":"8123.41",
+"unit":"ucum:1"
+}
+},
+{
+"name":"current",
+"provenanceRef":"eu:prov-cac-0924",
+"value":{
+"value":"8081.43",
+"unit":"ucum:1"
+}
+}
+],
+"rounding":{
+"mode":"half-up",
+"scale":2
+},
+"result":{
+"value":"-0.52",
+"unit":"ucum:%"
+}
+}
+},
+{
+"id":"eu:prov-ftse-0924",
+"kind":"source-extract",
+"statement":"Dow Jones Data Talk close item for the FTSE 100, filed after the session at 16:46 GMT on 24 September 2026 as stated at its end: the index was down 25.27 points or 0.24% on the day at a close of 10679.99.",
+"method":"Read the lead line and the closing publication stamp of the per-date wire item; closing level taken as printed.",
+"evidence":[
+{
+"referenceRef":"eu:ref-dt-ftse-0924",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"lead line"
+},
+"excerpt":"The FTSE 100 Index is down 25.27 points or 0.24% today to 10679.99"
+},
+{
+"referenceRef":"eu:ref-dt-ftse-0924",
+"role":"primary-anchor",
+"locator":{
+"kind":"timestamp",
+"value":"closing publication stamp"
+},
+"excerpt":"September 24, 2026 12:46 ET (16:46 GMT)"
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"eu:prov-ftse-0923",
+"kind":"source-extract",
+"statement":"Dow Jones Data Talk close item for the FTSE 100 for the prior session, 23 September 2026: close of 10705.26.",
+"method":"Read the lead line and closing stamp of the prior-session per-date wire item; used only as the previous level.",
+"evidence":[
+{
+"referenceRef":"eu:ref-dt-ftse-0923",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"lead line"
+},
+"excerpt":"The FTSE 100 Index is down 3.07 points or 0.03% today to 10705.26"
+},
+{
+"referenceRef":"eu:ref-dt-ftse-0923",
+"role":"primary-anchor",
+"locator":{
+"kind":"timestamp",
+"value":"closing publication stamp"
+},
+"excerpt":"September 23, 2026 12:28 ET (16:28 GMT)"
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"eu:prov-ftse-close-carrier",
+"kind":"calculation",
+"statement":"The FTSE 100 closing level of 10679.99 index points on 24 September 2026, carried at the precision the anchor prints.",
+"method":"Identity carrier over the closing level read from the per-date close item.",
+"evidence":[],
+"derivedFrom":[
+"eu:prov-ftse-0924"
+],
+"calculation":{
+"operationId":"idao-mip.identity/v1",
+"inputs":[
+{
+"name":"current",
+"provenanceRef":"eu:prov-ftse-0924",
+"value":{
+"value":"10679.99",
+"unit":"ucum:1"
+}
+}
+],
+"rounding":{
+"mode":"half-up",
+"scale":2
+},
+"result":{
+"value":"10679.99",
+"unit":"ucum:1"
+}
+}
+},
+{
+"id":"eu:prov-ftse-pct",
+"kind":"calculation",
+"statement":"The day-over-day change in the FTSE 100 from the prior close of 10705.26 to the 24 September 2026 close of 10679.99 is -0.24 percent at two decimals, equal to the percentage the close item states.",
+"method":"Registered percent-change over the two per-date closing levels, previous first, rounded half-up to two decimals to match the anchor's precision.",
+"evidence":[],
+"derivedFrom":[
+"eu:prov-ftse-0923",
+"eu:prov-ftse-0924"
+],
+"calculation":{
+"operationId":"idao-mip.percent-change/v1",
+"inputs":[
+{
+"name":"previous",
+"provenanceRef":"eu:prov-ftse-0923",
+"value":{
+"value":"10705.26",
+"unit":"ucum:1"
+}
+},
+{
+"name":"current",
+"provenanceRef":"eu:prov-ftse-0924",
+"value":{
+"value":"10679.99",
+"unit":"ucum:1"
+}
+}
+],
+"rounding":{
+"mode":"half-up",
+"scale":2
+},
+"result":{
+"value":"-0.24",
+"unit":"ucum:%"
+}
+}
+},
+{
+"id":"eu:prov-sxxp-pct-carrier",
+"kind":"calculation",
+"statement":"The STOXX Europe 600 day-over-day change on 24 September 2026 as stated by the close item: -0.54 percent.",
+"method":"Identity carrier over the percentage printed in the per-date close item; no percent-change is filed because the printed levels do not reproduce it at two decimals.",
+"evidence":[],
+"derivedFrom":[
+"eu:prov-sxxp-0924"
+],
+"calculation":{
+"operationId":"idao-mip.identity/v1",
+"inputs":[
+{
+"name":"current",
+"provenanceRef":"eu:prov-sxxp-0924",
+"value":{
+"value":"-0.54",
+"unit":"ucum:%"
+}
+}
+],
+"rounding":{
+"mode":"half-up",
+"scale":2
+},
+"result":{
+"value":"-0.54",
+"unit":"ucum:%"
+}
+}
+},
+{
+"id":"eu:prov-session-held",
+"kind":"inference",
+"statement":"Per-date Dow Jones close items exist for 24 September 2026 for the STOXX Europe 600, EURO STOXX 50, DAX, CAC 40 and FTSE 100, each stating a closing level and a change against the prior session, so the European cash markets traded a regular session that day; a full market holiday would carry no such closes.",
+"method":"Inference from the five reporting-day close extracts.",
+"evidence":[],
+"derivedFrom":[
+"eu:prov-sxxp-0924",
+"eu:prov-es50-0924",
+"eu:prov-dax-0924",
+"eu:prov-cac-0924",
+"eu:prov-ftse-0924"
+]
+},
+{
+"id":"eu:prov-streaks",
+"kind":"source-extract",
+"statement":"The 24 September 2026 close items state that the STOXX Europe 600, EURO STOXX 50, DAX and CAC 40 were down for two consecutive trading days and the FTSE 100 for three.",
+"method":"Read the streak bullet of each per-date close item.",
+"evidence":[
+{
+"referenceRef":"eu:ref-dt-sxxp-0924",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"statistics bullets"
+},
+"excerpt":"--Down for two consecutive trading days"
+},
+{
+"referenceRef":"eu:ref-dt-es50-0924",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"statistics bullets"
+},
+"excerpt":"--Down for two consecutive trading days"
+},
+{
+"referenceRef":"eu:ref-dt-dax-0924",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"statistics bullets"
+},
+"excerpt":"--Down for two consecutive trading days"
+},
+{
+"referenceRef":"eu:ref-dt-cac-0924",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"statistics bullets"
+},
+"excerpt":"--Down for two consecutive trading days"
+},
+{
+"referenceRef":"eu:ref-dt-ftse-0924",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"statistics bullets"
+},
+"excerpt":"--Down for three consecutive trading days"
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"eu:prov-dax-lowest-close",
+"kind":"source-extract",
+"statement":"The DAX close item of 24 September 2026 states the close was the lowest closing value since Friday, July 24, 2026.",
+"method":"Read the statistics bullet of the per-date close item.",
+"evidence":[
+{
+"referenceRef":"eu:ref-dt-dax-0924",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"statistics bullets"
+},
+"excerpt":"--Lowest closing value since Friday, July 24, 2026"
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"eu:prov-sxxp-mtd-ytd",
+"kind":"source-extract",
+"statement":"The STOXX Europe 600 close item of 24 September 2026 states the index was down 2.25% month to date and up 44.24 points or 7.47% year to date.",
+"method":"Read the month-to-date and year-to-date bullets of the per-date close item.",
+"evidence":[
+{
+"referenceRef":"eu:ref-dt-sxxp-0924",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"statistics bullets"
+},
+"excerpt":"--Month-to-date it is down 2.25%"
+},
+{
+"referenceRef":"eu:ref-dt-sxxp-0924",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"statistics bullets"
+},
+"excerpt":"--Year-to-date it is up 44.24 points or 7.47%"
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"eu:prov-wrap-drivers",
+"kind":"source-extract",
+"statement":"The Reuters European close wrap (LSE.co.uk syndication, stamped Thu, 24th Sep 2026 17:39 with no time zone) reports that European shares closed lower on Thursday as oil prices resumed their rise.",
+"method":"Read the lead paragraph of the syndicated wrap; the version is post-close by its own wording.",
+"evidence":[
+{
+"referenceRef":"eu:ref-reuters-eu-close-wrap",
+"role":"context",
+"locator":{
+"kind":"paragraph",
+"value":"lead paragraph"
+},
+"excerpt":"European shares closed lower on Thursday as oil prices resumed their rise"
+},
+{
+"referenceRef":"eu:ref-reuters-eu-close-wrap",
+"role":"context",
+"locator":{
+"kind":"timestamp",
+"value":"article stamp"
+},
+"excerpt":"Thu, 24th Sep 2026 17:39"
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"eu:prov-wrap-sxxp",
+"kind":"source-extract",
+"statement":"The Reuters European close wrap states that the pan-European STOXX 600 ended 0.6% lower.",
+"method":"Read the second paragraph of the syndicated wrap.",
+"evidence":[
+{
+"referenceRef":"eu:ref-reuters-eu-close-wrap",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"second paragraph"
+},
+"excerpt":"The pan-European STOXX 600 ended 0.6% lower"
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"eu:prov-wrap-sector-gainers",
+"kind":"source-extract",
+"statement":"The Reuters wrap reports European energy shares as the top gainers, up 1.1%, and food and beverages and personal and household goods with modest gains of 0.7% and 0.2%.",
+"method":"Read the sector paragraphs of the syndicated wrap.",
+"evidence":[
+{
+"referenceRef":"eu:ref-reuters-eu-close-wrap",
+"role":"context",
+"locator":{
+"kind":"paragraph",
+"value":"sector paragraph"
+},
+"excerpt":"European energy shares were the top gainers, up 1.1%"
+},
+{
+"referenceRef":"eu:ref-reuters-eu-close-wrap",
+"role":"context",
+"locator":{
+"kind":"paragraph",
+"value":"sector paragraph"
+},
+"excerpt":"Consumer-facing food and beverages and personal and household goods saw modest gains of 0.7% and 0.2%"
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"eu:prov-wrap-sector-decliners",
+"kind":"source-extract",
+"statement":"The Reuters wrap reports technology shares among the biggest sectoral decliners, down 1.6%, and industrial goods, which house defence stocks, down 1.4%.",
+"method":"Read the sector paragraph in the second half of the syndicated wrap.",
+"evidence":[
+{
+"referenceRef":"eu:ref-reuters-eu-close-wrap",
+"role":"context",
+"locator":{
+"kind":"paragraph",
+"value":"sector paragraph"
+},
+"excerpt":"technology shares were among the biggest sectoral decliners, down 1.6%"
+},
+{
+"referenceRef":"eu:ref-reuters-eu-close-wrap",
+"role":"context",
+"locator":{
+"kind":"paragraph",
+"value":"sector paragraph"
+},
+"excerpt":"Industrial goods, that house defence stocks, lost 1.4%"
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"eu:prov-wrap-bund",
+"kind":"source-extract",
+"statement":"The Reuters wrap reports Germany's 10-year government bond yield steady at 3.611%, just below a 17-year high reached the previous week.",
+"method":"Read the bond paragraph of the syndicated wrap; the excerpt stops short of an invisible-character span in the same sentence.",
+"evidence":[
+{
+"referenceRef":"eu:ref-reuters-eu-close-wrap",
+"role":"context",
+"locator":{
+"kind":"paragraph",
+"value":"bond paragraph"
+},
+"excerpt":"Germany's 10-year government bond yield"
+},
+{
+"referenceRef":"eu:ref-reuters-eu-close-wrap",
+"role":"context",
+"locator":{
+"kind":"paragraph",
+"value":"bond paragraph"
+},
+"excerpt":"was steady at 3.611%, just below a 17-year high reached last week"
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"eu:prov-wrap-schnabel",
+"kind":"source-extract",
+"statement":"The Reuters wrap reports that ECB board member Isabel Schnabel resigned to take on a senior role at the International Monetary Fund.",
+"method":"Read the central-bank paragraph of the syndicated wrap.",
+"evidence":[
+{
+"referenceRef":"eu:ref-reuters-eu-close-wrap",
+"role":"context",
+"locator":{
+"kind":"paragraph",
+"value":"central-bank paragraph"
+},
+"excerpt":"ECB board member Isabel Schnabel resigned to take on a senior role at the International Monetary Fund"
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"eu:prov-wrap-hm",
+"kind":"source-extract",
+"statement":"The Reuters wrap reports that shares in H&M fell 2% despite a bigger-than-expected rise in June-August operating profit.",
+"method":"Read the single-stock paragraph at the end of the syndicated wrap.",
+"evidence":[
+{
+"referenceRef":"eu:ref-reuters-eu-close-wrap",
+"role":"context",
+"locator":{
+"kind":"paragraph",
+"value":"final paragraph"
+},
+"excerpt":"Shares in H&M fell 2% despite the Swedish fashion retailer reporting a bigger-than-expected rise in June-August operating profit"
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"eu:prov-sxxp-pct-reconcile",
+"kind":"inference",
+"statement":"For the STOXX Europe 600 on 24 September 2026 the Dow Jones item states a decline of 0.54% and the Reuters wrap 0.6%. The printed closing levels 639.92 and 636.43 imply a decline of 0.5454 percent, which rounds half-up to 0.5 at one decimal and 0.55 at two decimals, so neither published percentage is the half-up rounding of the level arithmetic; both agree the index fell.",
+"method":"Compared both published percentages with the change computed from the two per-date closing levels.",
+"evidence":[],
+"derivedFrom":[
+"eu:prov-sxxp-0924",
+"eu:prov-sxxp-0923",
+"eu:prov-wrap-sxxp"
+]
+},
+{
+"id":"eu:prov-te-readings",
+"kind":"source-extract",
+"statement":"Read at about 22:08 UTC on 24 September 2026 with the cache bypassed: the euro-area page's quote panel showed 6273 with a daily change of -26.87 (-0.43%), and its dated summary headed European Stocks Fall Further said the Euro STOXX 50 fell 0.4% to 6,275 and the STOXX Europe 600 fell 0.5% to 637; the Germany page's panel showed 25267 with a daily change of -144.10 (-0.57%), its summary said the DAX finished about 0.6% down at 25,256, and no cross-index table naming the STOXX 600 or EURO STOXX 50 was present in the extraction.",
+"method":"Cache-bypassed scrape of both quote pages; the pages regenerate in place, so the readings are carried in this statement with section locators and no excerpts.",
+"evidence":[
+{
+"referenceRef":"eu:ref-te-euro-area-stock-market",
+"role":"corroboration",
+"locator":{
+"kind":"section",
+"value":"Summary quote panel and daily summary"
+}
+},
+{
+"referenceRef":"eu:ref-te-germany-stock-market",
+"role":"corroboration",
+"locator":{
+"kind":"section",
+"value":"Summary quote panel and daily summary"
+}
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"eu:prov-wrap-ftse-level",
+"kind":"source-extract",
+"statement":"The Reuters wrap says Britain's FTSE was a shade lower at 10,689.83 points, a level that differs from the Dow Jones FTSE 100 close of 10679.99, which itself reconciles as the prior close 10705.26 less 25.27 points.",
+"method":"Read the single-stock paragraph of the syndicated wrap and compared its FTSE line with the per-date close pair.",
+"evidence":[
+{
+"referenceRef":"eu:ref-reuters-eu-close-wrap",
+"role":"context",
+"locator":{
+"kind":"paragraph",
+"value":"single-stock paragraph"
+},
+"excerpt":"FTSE was a shade lower, at 10,689.83 points"
+}
+],
+"derivedFrom":[
+"eu:prov-ftse-0924",
+"eu:prov-ftse-0923"
+]
+},
+{
+"id":"eu:prov-wrap-vistry",
+"kind":"source-extract",
+"statement":"The Reuters wrap carries two figures for Vistry: a summary bullet reading Vistry sheds 9% after lowering annual profit expectations, and a body sentence saying Vistry shed 3% after the homebuilder lowered its annual profit expectations.",
+"method":"Read the summary bullet and the single-stock paragraph of the syndicated wrap; the body sentence carries an invisible-character span, so it is located by paragraph without an excerpt.",
+"evidence":[
+{
+"referenceRef":"eu:ref-reuters-eu-close-wrap",
+"role":"context",
+"locator":{
+"kind":"paragraph",
+"value":"summary bullets"
+},
+"excerpt":"Vistry sheds 9% after lowering annual profit expectations"
+},
+{
+"referenceRef":"eu:ref-reuters-eu-close-wrap",
+"role":"context",
+"locator":{
+"kind":"paragraph",
+"value":"single-stock paragraph on Vistry"
+}
+}
+],
+"derivedFrom":[]
+}
+],
+"claims":[
+{
+"id":"eu:clm-sxxp-close",
+"kind":"quantitative",
+"statement":"The STOXX Europe 600 closed at 636.43 index points on 24 September 2026, down 3.49 points on the day.",
+"provenanceRefs":[
+"eu:prov-sxxp-0924",
+"eu:prov-sxxp-close-carrier"
+],
+"authorConfidence":"high",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-09-24T16:46:00Z"
+},
+"quantity":{
+"value":"636.43",
+"unit":"ucum:1",
+"basis":"close",
+"direction":"down"
+}
+},
+{
+"id":"eu:clm-es50-close",
+"kind":"quantitative",
+"statement":"The EURO STOXX 50 closed at 6272.50 index points on 24 September 2026, down 27.32 points on the day.",
+"provenanceRefs":[
+"eu:prov-es50-0924",
+"eu:prov-es50-close-carrier"
+],
+"authorConfidence":"high",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-09-24T16:45:00Z"
+},
+"quantity":{
+"value":"6272.50",
+"unit":"ucum:1",
+"basis":"close",
+"direction":"down"
+}
+},
+{
+"id":"eu:clm-es50-pct",
+"kind":"quantitative",
+"statement":"The day-over-day change in the EURO STOXX 50 on 24 September 2026 is -0.43 percent, from a prior close of 6299.82 to a close of 6272.50 index points, equal to the percentage stated in the Dow Jones close item.",
+"provenanceRefs":[
+"eu:prov-es50-pct",
+"eu:prov-es50-0924"
+],
+"authorConfidence":"high",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-09-24T16:45:00Z"
+},
+"quantity":{
+"value":"-0.43",
+"unit":"ucum:%",
+"basis":"calculated",
+"direction":"down"
+}
+},
+{
+"id":"eu:clm-dax-close",
+"kind":"quantitative",
+"statement":"The DAX closed at 25266.53 index points on 24 September 2026, down 144.10 points on the day.",
+"provenanceRefs":[
+"eu:prov-dax-0924",
+"eu:prov-dax-close-carrier"
+],
+"authorConfidence":"high",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-09-24T16:46:00Z"
+},
+"quantity":{
+"value":"25266.53",
+"unit":"ucum:1",
+"basis":"close",
+"direction":"down"
+}
+},
+{
+"id":"eu:clm-dax-pct",
+"kind":"quantitative",
+"statement":"The day-over-day change in the DAX on 24 September 2026 is -0.57 percent, from a prior close of 25410.63 to a close of 25266.53 index points, equal to the percentage stated in the Dow Jones close item.",
+"provenanceRefs":[
+"eu:prov-dax-pct",
+"eu:prov-dax-0924"
+],
+"authorConfidence":"high",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-09-24T16:46:00Z"
+},
+"quantity":{
+"value":"-0.57",
+"unit":"ucum:%",
+"basis":"calculated",
+"direction":"down"
+}
+},
+{
+"id":"eu:clm-cac-close",
+"kind":"quantitative",
+"statement":"The CAC 40 closed at 8081.43 index points on 24 September 2026, down 41.98 points on the day.",
+"provenanceRefs":[
+"eu:prov-cac-0924",
+"eu:prov-cac-close-carrier"
+],
+"authorConfidence":"high",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-09-24T16:45:00Z"
+},
+"quantity":{
+"value":"8081.43",
+"unit":"ucum:1",
+"basis":"close",
+"direction":"down"
+}
+},
+{
+"id":"eu:clm-cac-pct",
+"kind":"quantitative",
+"statement":"The day-over-day change in the CAC 40 on 24 September 2026 is -0.52 percent, from a prior close of 8123.41 to a close of 8081.43 index points, equal to the percentage stated in the Dow Jones close item.",
+"provenanceRefs":[
+"eu:prov-cac-pct",
+"eu:prov-cac-0924"
+],
+"authorConfidence":"high",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-09-24T16:45:00Z"
+},
+"quantity":{
+"value":"-0.52",
+"unit":"ucum:%",
+"basis":"calculated",
+"direction":"down"
+}
+},
+{
+"id":"eu:clm-ftse-close",
+"kind":"quantitative",
+"statement":"The FTSE 100 closed at 10679.99 index points on 24 September 2026, down 25.27 points on the day.",
+"provenanceRefs":[
+"eu:prov-ftse-0924",
+"eu:prov-ftse-close-carrier"
+],
+"authorConfidence":"high",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-09-24T16:46:00Z"
+},
+"quantity":{
+"value":"10679.99",
+"unit":"ucum:1",
+"basis":"close",
+"direction":"down"
+}
+},
+{
+"id":"eu:clm-ftse-pct",
+"kind":"quantitative",
+"statement":"The day-over-day change in the FTSE 100 on 24 September 2026 is -0.24 percent, from a prior close of 10705.26 to a close of 10679.99 index points, equal to the percentage stated in the Dow Jones close item.",
+"provenanceRefs":[
+"eu:prov-ftse-pct",
+"eu:prov-ftse-0924"
+],
+"authorConfidence":"high",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-09-24T16:46:00Z"
+},
+"quantity":{
+"value":"-0.24",
+"unit":"ucum:%",
+"basis":"calculated",
+"direction":"down"
+}
+},
+{
+"id":"eu:clm-sxxp-pct",
+"kind":"quantitative",
+"statement":"The day-over-day change in the STOXX Europe 600 on 24 September 2026 is -0.54 percent as stated by Dow Jones.",
+"provenanceRefs":[
+"eu:prov-sxxp-0924",
+"eu:prov-sxxp-pct-carrier"
+],
+"authorConfidence":"high",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-09-24T16:46:00Z"
+},
+"quantity":{
+"value":"-0.54",
+"unit":"ucum:%",
+"basis":"close",
+"direction":"down"
+}
+},
+{
+"id":"eu:clm-session",
+"kind":"factual",
+"statement":"European cash equity markets held a regular trading session on Thursday 24 September 2026, with per-date closing reports for all five benchmarks covered here.",
+"provenanceRefs":[
+"eu:prov-session-held"
+],
+"authorConfidence":"high",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-09-24T16:46:00Z"
+}
+},
+{
+"id":"eu:clm-streaks",
+"kind":"factual",
+"statement":"On 24 September 2026 the STOXX Europe 600, EURO STOXX 50, DAX and CAC 40 each fell for a second consecutive trading day and the FTSE 100 for a third, according to the Dow Jones close items.",
+"provenanceRefs":[
+"eu:prov-streaks"
+],
+"authorConfidence":"high",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-09-24T16:46:00Z"
+}
+},
+{
+"id":"eu:clm-dax-lowest-close",
+"kind":"factual",
+"statement":"The DAX close of 25266.53 on 24 September 2026 was its lowest closing value since Friday 24 July 2026, according to the Dow Jones close item.",
+"provenanceRefs":[
+"eu:prov-dax-lowest-close",
+"eu:prov-dax-0924"
+],
+"authorConfidence":"high",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-09-24T16:46:00Z"
+}
+},
+{
+"id":"eu:clm-sxxp-mtd-ytd",
+"kind":"factual",
+"statement":"As of the 24 September 2026 close, the STOXX Europe 600 was down 2.25% month to date and up 7.47% (44.24 points) year to date, according to the Dow Jones close item.",
+"provenanceRefs":[
+"eu:prov-sxxp-mtd-ytd"
+],
+"authorConfidence":"high",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-09-24T16:46:00Z"
+}
+},
+{
+"id":"eu:clm-wrap-drivers",
+"kind":"factual",
+"statement":"According to Reuters' closing wrap, European shares closed lower on Thursday 24 September 2026 as oil prices resumed their rise.",
+"provenanceRefs":[
+"eu:prov-wrap-drivers"
+],
+"authorConfidence":"medium",
+"temporalScope":{
+"kind":"interval",
+"startInclusive":"2026-09-24T07:00:00Z",
+"endExclusive":"2026-09-24T15:40:00Z"
+}
+},
+{
+"id":"eu:clm-wrap-sxxp",
+"kind":"factual",
+"statement":"Reuters' closing wrap states that the pan-European STOXX 600 ended 0.6% lower on 24 September 2026.",
+"provenanceRefs":[
+"eu:prov-wrap-sxxp"
+],
+"authorConfidence":"high",
+"temporalScope":{
+"kind":"interval",
+"startInclusive":"2026-09-24T07:00:00Z",
+"endExclusive":"2026-09-24T15:40:00Z"
+}
+},
+{
+"id":"eu:clm-wrap-sector-gainers",
+"kind":"factual",
+"statement":"According to the Reuters wrap, European energy shares were the top gainers on 24 September 2026, up 1.1%, while food and beverages and personal and household goods posted modest gains of 0.7% and 0.2%.",
+"provenanceRefs":[
+"eu:prov-wrap-sector-gainers"
+],
+"authorConfidence":"medium",
+"temporalScope":{
+"kind":"interval",
+"startInclusive":"2026-09-24T07:00:00Z",
+"endExclusive":"2026-09-24T15:40:00Z"
+}
+},
+{
+"id":"eu:clm-wrap-sector-decliners",
+"kind":"factual",
+"statement":"According to the Reuters wrap, technology shares were among the biggest sectoral decliners on 24 September 2026, down 1.6%, and industrial goods, which house defence stocks, lost 1.4%.",
+"provenanceRefs":[
+"eu:prov-wrap-sector-decliners"
+],
+"authorConfidence":"medium",
+"temporalScope":{
+"kind":"interval",
+"startInclusive":"2026-09-24T07:00:00Z",
+"endExclusive":"2026-09-24T15:40:00Z"
+}
+},
+{
+"id":"eu:clm-wrap-bund",
+"kind":"factual",
+"statement":"According to the Reuters wrap, Germany's 10-year government bond yield was steady at 3.611% on 24 September 2026, just below a 17-year high reached the previous week.",
+"provenanceRefs":[
+"eu:prov-wrap-bund"
+],
+"authorConfidence":"medium",
+"temporalScope":{
+"kind":"interval",
+"startInclusive":"2026-09-24T07:00:00Z",
+"endExclusive":"2026-09-24T15:40:00Z"
+}
+},
+{
+"id":"eu:clm-wrap-schnabel",
+"kind":"factual",
+"statement":"According to the Reuters wrap of 24 September 2026, ECB board member Isabel Schnabel resigned to take on a senior role at the International Monetary Fund.",
+"provenanceRefs":[
+"eu:prov-wrap-schnabel"
+],
+"authorConfidence":"medium",
+"temporalScope":{
+"kind":"interval",
+"startInclusive":"2026-09-24T07:00:00Z",
+"endExclusive":"2026-09-24T15:40:00Z"
+}
+},
+{
+"id":"eu:clm-wrap-hm",
+"kind":"factual",
+"statement":"According to the Reuters wrap, shares in H&M fell 2% on 24 September 2026 despite the Swedish fashion retailer reporting a bigger-than-expected rise in June-August operating profit.",
+"provenanceRefs":[
+"eu:prov-wrap-hm"
+],
+"authorConfidence":"medium",
+"temporalScope":{
+"kind":"interval",
+"startInclusive":"2026-09-24T07:00:00Z",
+"endExclusive":"2026-09-24T15:40:00Z"
+}
+},
+{
+"id":"eu:clm-sxxp-pct-conflict",
+"kind":"interpretive",
+"statement":"Reuters' 0.6% and Dow Jones' 0.54% for the STOXX Europe 600 decline on 24 September 2026 disagree at their stated precision; the closing levels 639.92 and 636.43 imply a decline of 0.5454 percent, which rounds half-up to 0.5 at one decimal and 0.55 at two, so neither figure is the half-up rounding of the level arithmetic.",
+"provenanceRefs":[
+"eu:prov-sxxp-pct-reconcile"
+],
+"authorConfidence":"medium",
+"temporalScope":{
+"kind":"interval",
+"startInclusive":"2026-09-24T07:00:00Z",
+"endExclusive":"2026-09-24T15:40:00Z"
+}
+}
+],
+"report":{
+"title":"EU segment — 2026-09-24",
+"language":"en",
+"markdown":"# EU segment — 2026-09-24\n\nReporting window: 24 September 2026, 00:00 UTC to 25 September 2026, 00:00 UTC. This report is asserted as of 22:18 UTC on 24 September 2026. Closing levels come from the per-date Dow Jones Data Talk close items, and session colour from the Reuters European close wrap as syndicated by LSE.co.uk.\n\n## Session status\n\nEuropean cash equity markets held a regular trading session on Thursday, with per-date closing reports for all five benchmarks covered here {{claim:eu:clm-session}}.\n\n## Benchmark closes\n\nThe STOXX Europe 600 closed at 636.43 index points, down 3.49 points on the day according to the Dow Jones close item {{claim:eu:clm-sxxp-close}}. Dow Jones states that decline as 0.54 percent, which this report carries as the publisher's own figure {{claim:eu:clm-sxxp-pct}}. Month to date the broad benchmark is down 2.25 percent and year to date it is up 7.47 percent, per the same close item {{claim:eu:clm-sxxp-mtd-ytd}}.\n\nThe EURO STOXX 50 closed at 6272.50 index points, down 27.32 points on the day according to the Dow Jones close item {{claim:eu:clm-es50-close}}. Against the prior close of 6299.82 points that is a decline of 0.43 percent, matching the percentage Dow Jones states {{claim:eu:clm-es50-pct}}.\n\nGermany's DAX closed at 25266.53 index points, down 144.10 points on the day according to the Dow Jones close item {{claim:eu:clm-dax-close}}. Against the prior close of 25410.63 points that is a decline of 0.57 percent, matching the percentage Dow Jones states {{claim:eu:clm-dax-pct}}. Dow Jones notes this was the lowest DAX closing value since 24 July, according to the same close item {{claim:eu:clm-dax-lowest-close}}.\n\nFrance's CAC 40 closed at 8081.43 index points, down 41.98 points on the day according to the Dow Jones close item {{claim:eu:clm-cac-close}}. Against the prior close of 8123.41 points that is a decline of 0.52 percent, matching the percentage Dow Jones states {{claim:eu:clm-cac-pct}}.\n\nBritain's FTSE 100 closed at 10679.99 index points, down 25.27 points on the day according to the Dow Jones close item {{claim:eu:clm-ftse-close}}. Against the prior close of 10705.26 points that is a decline of 0.24 percent, matching the percentage Dow Jones states {{claim:eu:clm-ftse-pct}}.\n\nThe STOXX Europe 600, EURO STOXX 50, DAX and CAC 40 each fell for a second consecutive session, while the FTSE 100 fell for a third, per the Dow Jones items {{claim:eu:clm-streaks}}.\n\n## Drivers and sectors\n\nEuropean shares closed lower on Thursday as oil prices resumed their rise, according to Reuters' closing wrap {{claim:eu:clm-wrap-drivers}}.\n\nEnergy shares led the sector gainers, up 1.1 percent, with food and beverages up 0.7 percent and personal and household goods up 0.2 percent, both described as modest gains in the wrap {{claim:eu:clm-wrap-sector-gainers}}. Technology shares were among the biggest sectoral decliners, down 1.6 percent, and industrial goods, which include defence stocks, lost 1.4 percent over the session per the wrap {{claim:eu:clm-wrap-sector-decliners}}.\n\nIn rates, Germany's 10-year government bond yield was steady at 3.611 percent, just below a 17-year high reached the previous week, as reported in the wrap {{claim:eu:clm-wrap-bund}}. The wrap also reported that ECB board member Isabel Schnabel resigned to take on a senior role at the International Monetary Fund {{claim:eu:clm-wrap-schnabel}}.\n\nAmong single stocks, H&M shares fell 2 percent despite the Swedish fashion retailer reporting a bigger-than-expected rise in June-August operating profit {{claim:eu:clm-wrap-hm}}.\n\n## Cross-checks and contradictions\n\nReuters' closing wrap reported that the STOXX 600 ended 0.6 percent lower on the session {{claim:eu:clm-wrap-sxxp}}. The closing levels of 639.92 and 636.43 imply a decline of 0.5454 percent, which rounds half-up to 0.5 at one decimal and 0.55 at two, so neither the wrap's 0.6 nor the Dow Jones 0.54 is the half-up rounding of the level arithmetic {{claim:eu:clm-sxxp-pct-conflict}}.\n\n## Gaps\n\n- The rest of the UTC reporting day after the as-of instant is unobserved; no value is reported for it.\n- STOXX Europe 600 percentage: the two publishers disagree (0.54 against 0.6) and neither reproduces from the levels at half-up rounding, so no computed percentage is filed for this index.\n- Anchor deviation: TradingEconomics was consulted, but its regenerated pages print rounded summary levels that do not equal the per-date closes, so levels are anchored on the Dow Jones close items and TradingEconomics serves as corroboration only.\n- The Reuters wrap syndication carries a stamp without a time zone, so its claims are scoped over the cash session rather than to a publication instant.\n- The Reuters wrap gives Vistry two different falls (9 and 3 percent), so no Vistry move is reported.\n- The Reuters wrap's FTSE line (10,689.83) does not match the reconciled Dow Jones FTSE 100 close and is not carried.\n"
+},
+"gaps":[
+{
+"id":"eu:gap-window-tail",
+"reason":"unavailable-value",
+"description":"The reporting window runs to 2026-09-25T00:00:00Z while this report is asserted at 2026-09-24T22:18:00Z; the interval from that instant to the window end is unobserved and carries no reported value.",
+"section":"Reporting window",
+"referenceRefs":[],
+"provenanceRefs":[]
+},
+{
+"id":"eu:gap-sxxp-pct",
+"reason":"conflicting-evidence",
+"description":"STOXX Europe 600 percentage: Dow Jones states 0.54% and the Reuters wrap 0.6%, while the printed levels 639.92 and 636.43 imply 0.5454 percent (0.55 at two decimals). No percent-change calculation is filed for this index; the Dow Jones figure is carried on an identity carrier and both published figures are shown.",
+"section":"Benchmark closes",
+"referenceRefs":[
+"eu:ref-dt-sxxp-0924",
+"eu:ref-reuters-eu-close-wrap"
+],
+"provenanceRefs":[
+"eu:prov-sxxp-pct-reconcile"
+]
+},
+{
+"id":"eu:gap-anchor-te",
+"reason":"other",
+"description":"Anchor deviation: TradingEconomics, the first-listed anchor, was consulted but not used for levels. Its pages regenerate in place, its euro-area summary rounds the EURO STOXX 50 and STOXX 600 to 6,275 and 637, which are not the per-date closes 6272.50 and 636.43, its euro-area panel shows a -26.87 point change against -27.32 in the wire item, and no cross-index table was retrievable. Closes are anchored on the per-date Dow Jones Data Talk items, whose levels reconcile against the prior closes; the TradingEconomics Germany panel (-144.10, -0.57%) agrees with the DAX item.",
+"section":"Benchmark closes",
+"referenceRefs":[
+"eu:ref-te-euro-area-stock-market",
+"eu:ref-te-germany-stock-market"
+],
+"provenanceRefs":[
+"eu:prov-te-readings"
+]
+},
+{
+"id":"eu:gap-wrap-stamp",
+"reason":"other",
+"description":"The LSE.co.uk syndication of the Reuters close wrap is stamped Thu, 24th Sep 2026 17:39 with no time zone, so no publication instant is asserted; its own wording that shares closed lower places the version after the close, and wrap-derived claims are scoped over the cash session rather than at an instant.",
+"section":"Drivers and sectors",
+"referenceRefs":[
+"eu:ref-reuters-eu-close-wrap"
+],
+"provenanceRefs":[
+"eu:prov-wrap-drivers"
+]
+},
+{
+"id":"eu:gap-wrap-vistry",
+"reason":"conflicting-evidence",
+"description":"The Reuters wrap gives Vistry a 9% fall in its summary bullet and a 3% fall in its body, so no Vistry move is reported here.",
+"section":"Drivers and sectors",
+"referenceRefs":[
+"eu:ref-reuters-eu-close-wrap"
+],
+"provenanceRefs":[
+"eu:prov-wrap-vistry"
+]
+},
+{
+"id":"eu:gap-wrap-ftse-level",
+"reason":"conflicting-evidence",
+"description":"The Reuters wrap puts the FTSE at 10,689.83, which is not the Dow Jones FTSE 100 close of 10679.99; the Dow Jones pair reconciles exactly (10705.26 less 25.27), so the wrap's FTSE level is not carried.",
+"section":"Benchmark closes",
+"referenceRefs":[
+"eu:ref-reuters-eu-close-wrap",
+"eu:ref-dt-ftse-0924"
+],
+"provenanceRefs":[
+"eu:prov-wrap-ftse-level"
+]
+}
+]
+}

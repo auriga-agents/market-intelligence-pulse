@@ -1,0 +1,55 @@
+# Market Intelligence Pulse 2026-09-23: Yields above 5% met firm growth -- equities fell across the US and Europe
+
+Reporting window: September 23, 2026, 00:00 UTC to September 24, 2026, 00:00 UTC, end exclusive. Information cutoff: September 23 at 22:31 UTC, the latest of the five segment cutoffs; later events are not covered.
+
+September 23 shaped up as a rates-led risk-off session in the West. Stronger US activity and renewed inflation pressure coincided with higher Treasury yields, a firmer dollar and a higher VIX snapshot{{claim:macro:20260923-c-summary}}. US equities sold off broadly. Europe reversed early gains. Asia split along regional lines. Same-day sentiment stayed cautious but mixed.
+
+## Macro
+
+The September flash US Composite PMI Output Index was 58.4{{claim:macro:20260923-c-pmi-composite}}. The September flash US Manufacturing PMI was 57.0{{claim:macro:20260923-c-pmi-manufacturing}}. The flash survey reported faster input-cost inflation, partly reflecting fuel and transport costs, and an increase in selling-price inflation{{claim:macro:20260923-c-pmi-prices}}.
+
+The official September 23 Treasury 2-year par yield was 4.85%{{claim:macro:20260923-c-treasury-2}}. The official September 23 Treasury 10-year par yield was 5.11%{{claim:macro:20260923-c-treasury-10}}. The official September 23 Treasury 30-year par yield was 5.40%{{claim:macro:20260923-c-treasury-30}}. All three reported Treasury maturities rose relative to the previous day's published par yields{{claim:macro:20260923-c-treasury-trend}}. Treasury par yields use indicative bid-side prices rather than actual transaction prices{{claim:macro:20260923-c-treasury-method}}.
+
+Reuters' same-day Trading Day column reported a stronger dollar{{claim:macro:20260923-c-dollar}}. Governor Michael Barr said further policy adjustments would likely be needed in his base case to return inflation to target in a timely fashion{{claim:macro:20260923-c-barr}}. At 10:07:30 UTC on September 23, CME FedWatch assigned a 69.7% probability to a rate hike at the October 28 meeting{{claim:macro:20260923-c-fedwatch-hike}}. The same snapshot assigned a 30.3% probability to no change{{claim:macro:20260923-c-fedwatch-hold}}.
+
+Cboe's September 23 market-data snapshot showed VIX at 15.18{{claim:macro:20260923-c-vix-quote}}. That VIX snapshot was 6.83% above the September 22 close{{claim:macro:20260923-c-vix-change}}.
+
+Coverage gaps: no verified official ICE US Dollar Index closing level is supplied and dollar coverage is directional; the CME FedWatch probabilities are an early-day snapshot, not closing odds; the September 23 historical-series VIX close is not verified, so the quoted level is not presented as a close.
+
+## US equities
+
+The closing evidence indicates broad selling pressure despite selective strength in energy and Meta{{claim:us:claim-assessment}}. The session wraps linked the selloff to rising bond yields, renewed oil-price pressure and stronger business-activity data that revived inflation concerns{{claim:us:claim-drivers}}. The S&P 500 closed at 7,706.03{{claim:us:claim-spx-level}}. The S&P 500 fell 0.75%{{claim:us:claim-spx-change}}. The Dow Jones Industrial Average closed at 51,511.59{{claim:us:claim-dow-level}}. The Dow fell 0.68%{{claim:us:claim-dow-change}}. The Nasdaq Composite closed at 26,936.04{{claim:us:claim-nasdaq-level}}. The Nasdaq Composite fell 1.13%{{claim:us:claim-nasdaq-change}}. The Russell 2000 closed at 2,838.66{{claim:us:claim-russell-level}}. The Russell 2000 fell 1.8%{{claim:us:claim-russell-change}}. Small caps underperformed the S&P 500, Dow and Nasdaq Composite{{claim:us:claim-smallcap-lag}}.
+
+The S&P 500 closing level follows the index publisher, corroborated by AP, rather than Reuters' differing figure{{claim:us:claim-spx-reconciliation}}.
+
+Nine S&P 500 sector indexes declined{{claim:us:claim-sector-count}}. The S&P 500 utilities sector fell 1.72%{{claim:us:claim-utilities-change}}. The S&P 500 communication-services sector fell 1.49%{{claim:us:claim-communications-change}}. Energy stocks advanced as oil prices rose{{claim:us:claim-energy-direction}}. S&P 500 decliners outnumbered advancers by 1.9 to one{{claim:us:claim-breadth-ratio}}. US share-trading volume exceeded its recent daily average{{claim:us:claim-volume-above-average}}.
+
+Alphabet fell 3.8%{{claim:us:claim-alphabet-change}}. Amazon fell 2.2%{{claim:us:claim-amazon-change}}. Nvidia fell 1.5%{{claim:us:claim-nvidia-change}}. Meta Platforms rose 1.0%{{claim:us:claim-meta-change}}. Reuters described enthusiasm for Meta's Muse AI assistant alongside worries about disruption to online shopping and travel businesses{{claim:us:claim-ai-dispersion}}. Paychex fell 8.8%{{claim:us:claim-paychex-change}}. Reuters linked the decline to a revenue miss against estimates in its largest segment{{claim:us:claim-paychex-driver}}. Cracker Barrel rose 4.5%{{claim:us:claim-cracker-barrel-change}}. Reuters linked the gain to quarterly sales that exceeded estimates{{claim:us:claim-cracker-barrel-driver}}.
+
+## Europe
+
+European shares reversed early gains and finished broadly lower{{claim:eu:2026-09-23-claim-reversal}}. Reuters linked the reversal to rebounding oil prices and higher government-bond yields as hopes for an end to the Iran conflict failed to advance{{claim:eu:2026-09-23-claim-drivers}}.
+
+The STOXX Europe 600 closed at 639.92 index points{{claim:eu:2026-09-23-claim-sxxp-level}}. The STOXX Europe 600 close-to-close change was -0.44%{{claim:eu:2026-09-23-claim-sxxp-change}}. The EURO STOXX 50 closed at 6,299.82 index points{{claim:eu:2026-09-23-claim-sx5e-level}}. The EURO STOXX 50 close-to-close change was -0.39%{{claim:eu:2026-09-23-claim-sx5e-change}}. The DAX closed at 25,410.63 index points{{claim:eu:2026-09-23-claim-dax-level}}. The DAX close-to-close change was -0.66%{{claim:eu:2026-09-23-claim-dax-change}}. The CAC 40 closed at 8,123.41 index points{{claim:eu:2026-09-23-claim-cac-level}}. The CAC 40 close-to-close change was -0.39%{{claim:eu:2026-09-23-claim-cac-change}}. The FTSE 100 closed at 10,705.26 index points{{claim:eu:2026-09-23-claim-ftse-level}}. The FTSE 100 close-to-close change was -0.03%{{claim:eu:2026-09-23-claim-ftse-change}}.
+
+The September flash eurozone composite output PMI was 53.1{{claim:eu:2026-09-23-claim-pmi-composite}}. The September flash eurozone services business activity PMI was 53.0{{claim:eu:2026-09-23-claim-pmi-services}}. The September flash eurozone manufacturing PMI was 52.7{{claim:eu:2026-09-23-claim-pmi-manufacturing}}. The flash survey also showed intensifying input-cost and output-price inflation{{claim:eu:2026-09-23-claim-pmi-prices}}. Firmer activity alongside renewed price pressures was consistent with a hawkish policy backdrop rather than uncomplicated growth relief{{claim:eu:2026-09-23-claim-policy-backdrop}}.
+
+Energy was a positive outlier; banks declined, while insurance and construction and materials led sector losses{{claim:eu:2026-09-23-claim-sectors}}. Arcadis shares fell after WSP Global dropped its takeover bid{{claim:eu:2026-09-23-claim-arcadis}}. KWS shares also fell after annual sales missed analyst expectations{{claim:eu:2026-09-23-claim-kws}}.
+
+## Asia
+
+The session was mixed: Hong Kong and mainland China declined, South Korea, Taiwan and India advanced, and Japan was closed{{claim:asia:2026-09-23-claim-regional-split}}. Japan's cash-equity market was closed for the Autumnal Equinox holiday; there was no new Nikkei 225 or TOPIX cash-session close{{claim:asia:2026-09-23-claim-japan-holiday}}.
+
+The Hang Seng Index closed at 24,834.12{{claim:asia:2026-09-23-claim-hsi-close}}. The Hang Seng Index fell 1.01% from its previous close{{claim:asia:2026-09-23-claim-hsi-return}}. The Shanghai Composite closed at 3,936.52{{claim:asia:2026-09-23-claim-sse-close}}. The Shanghai Composite fell 0.39% from its previous close{{claim:asia:2026-09-23-claim-sse-return}}. The CSI 300 closed at 4,517.28{{claim:asia:2026-09-23-claim-csi300-close}}. The CSI 300 fell 0.60% from its previous close{{claim:asia:2026-09-23-claim-csi300-return}}. The KOSPI closed at 7,080.92{{claim:asia:2026-09-23-claim-kospi-close}}. The KOSPI's published daily change was +0.90%{{claim:asia:2026-09-23-claim-kospi-return}}. Taiwan's TAIEX closed at 48,157.29{{claim:asia:2026-09-23-claim-taiex-close}}. The TAIEX's published daily change was +0.75%{{claim:asia:2026-09-23-claim-taiex-return}}. India's Nifty 50 closed at 23,446.80{{claim:asia:2026-09-23-claim-nifty-close}}. The Nifty 50's published daily change was +0.50%{{claim:asia:2026-09-23-claim-nifty-return}}.
+
+Taiwan's semiconductor index gained 1.25%{{claim:asia:2026-09-23-claim-taiwan-semiconductor}}. Nifty Metal rose 2.40%{{claim:asia:2026-09-23-claim-nifty-metal}}. Nifty IT fell 0.87%{{claim:asia:2026-09-23-claim-nifty-it}}. The KOSPI's headline gain masked weaker market breadth: declining issues outnumbered advancing issues{{claim:asia:2026-09-23-claim-korea-breadth}}. Sector divergence and Korea's weak breadth point to selective participation rather than a uniformly broad regional rally{{claim:asia:2026-09-23-claim-selective-leadership}}.
+
+AP framed the Hong Kong and Shanghai declines against Xi Jinping's state visit to Washington beginning on Wednesday{{claim:asia:2026-09-23-claim-summit-context}}.
+
+## Sentiment
+
+The same-day CNN sentiment picture is cautious but mixed, rather than uniformly defensive{{claim:sentiment:2026-09-23-c-assessment}}. CNN's Fear & Greed Index reads 35, classified as Fear, at 21:57:57 UTC on September 23; this is a timestamped publisher reading, not an asserted fixed close{{claim:sentiment:2026-09-23-c-cnn-score}}. CNN classifies market momentum as Fear and both stock-price strength and stock-price breadth as Extreme Fear{{claim:sentiment:2026-09-23-c-cnn-fear-components}}. CNN classifies put-and-call options, market volatility and junk-bond demand as Neutral, while safe-haven demand is Greed{{claim:sentiment:2026-09-23-c-cnn-other-components}}.
+
+The AAII results cover the week ending September 16 and were released September 17, 2026; they are prior-week context outside the reporting window{{claim:sentiment:2026-09-23-c-aaii-period}}. In that release, 28.8% of respondents were bullish{{claim:sentiment:2026-09-23-c-aaii-bullish}}. The neutral share was 17.9%{{claim:sentiment:2026-09-23-c-aaii-neutral}}. The bearish share was 53.3%{{claim:sentiment:2026-09-23-c-aaii-bearish}}. AAII voting runs Thursday through Wednesday, with aggregated results published Thursday morning{{claim:sentiment:2026-09-23-c-aaii-cadence}}.
+
+Evidence gaps: Cboe's official VIX daily-history series contains observations only through September 22 at the cutoff, leaving the September 23 close unverified{{claim:sentiment:2026-09-23-c-vix-coverage}}. Cboe's September 23 daily market-statistics page reports no data for the selected date, leaving same-day put/call ratios unavailable{{claim:sentiment:2026-09-23-c-options-coverage}}. NAAIM's public Exposure Index series is delayed and cannot establish current professional-manager positioning for September 23{{claim:sentiment:2026-09-23-c-naaim-coverage}}.

@@ -1,0 +1,2020 @@
+{
+"reportingWindow":{
+"startInclusive":"2026-09-28T00:00:00Z",
+"endExclusive":"2026-09-29T00:00:00Z",
+"asOf":"2026-09-28T22:20:15Z"
+},
+"references":[
+{
+"id":"asia:ref.jiji.close-20260928",
+"type":"article-newspaper",
+"title":"Nikkei Average/TOPIX Index (Closing)",
+"container-title":"JIJI PRESS",
+"author":[
+{
+"literal":"Jiji Press"
+}
+],
+"publisher":"Jiji Press",
+"issued":{
+"date-parts":[
+[
+2026,
+9,
+28
+]
+]
+},
+"accessed":{
+"date-parts":[
+[
+2026,
+9,
+28
+]
+]
+},
+"URL":"https://jen.jiji.com/jc/eng?g=mkt&k=2026092800581",
+"language":"en"
+},
+{
+"id":"asia:ref.jiji.close-20260925",
+"type":"article-newspaper",
+"title":"Nikkei Average/TOPIX Index (Closing)",
+"container-title":"JIJI PRESS",
+"author":[
+{
+"literal":"Jiji Press"
+}
+],
+"publisher":"Jiji Press",
+"issued":{
+"date-parts":[
+[
+2026,
+9,
+25
+]
+]
+},
+"accessed":{
+"date-parts":[
+[
+2026,
+9,
+28
+]
+]
+},
+"URL":"https://jen.jiji.com/jc/eng?g=mkt&k=2026092500747",
+"language":"en"
+},
+{
+"id":"asia:ref.xinhua.cn-close-20260928",
+"type":"article-newspaper",
+"title":"Chinese shares close lower Monday",
+"container-title":"Xinhua",
+"author":[
+{
+"literal":"Xinhua"
+}
+],
+"publisher":"Xinhua News Agency",
+"issued":{
+"date-parts":[
+[
+2026,
+9,
+28
+]
+]
+},
+"accessed":{
+"date-parts":[
+[
+2026,
+9,
+28
+]
+]
+},
+"URL":"https://english.news.cn/20260928/d8deb0a507b14e4eb8817e5588167a42/c.html",
+"language":"en"
+},
+{
+"id":"asia:ref.xinhua.cn-close-20260924",
+"type":"article-newspaper",
+"title":"Chinese shares close lower Thursday",
+"container-title":"Xinhua",
+"author":[
+{
+"literal":"Xinhua"
+}
+],
+"publisher":"Xinhua News Agency",
+"issued":{
+"date-parts":[
+[
+2026,
+9,
+24
+]
+]
+},
+"accessed":{
+"date-parts":[
+[
+2026,
+9,
+28
+]
+]
+},
+"URL":"https://english.news.cn/20260924/bc5b7bb9fa9d44b2a49cb10cf7343f4c/c.html",
+"language":"en"
+},
+{
+"id":"asia:ref.hkex.dayquot-20260928",
+"type":"dataset",
+"title":"Daily Quotations: Main Board and Trading Only Stocks, 28 Sep 2026",
+"author":[
+{
+"literal":"The Stock Exchange of Hong Kong Limited"
+}
+],
+"publisher":"Hong Kong Exchanges and Clearing Limited",
+"issued":{
+"date-parts":[
+[
+2026,
+9,
+28
+]
+]
+},
+"accessed":{
+"date-parts":[
+[
+2026,
+9,
+28
+]
+]
+},
+"URL":"https://www.hkex.com.hk/eng/stat/smstat/dayquot/d260928e.htm",
+"language":"en"
+},
+{
+"id":"asia:ref.xinhua.hk-close-20260928",
+"type":"article-newspaper",
+"title":"Hong Kong's Hang Seng Index closes 0.54 pct higher",
+"container-title":"Xinhua",
+"author":[
+{
+"literal":"Xinhua"
+}
+],
+"publisher":"Xinhua News Agency",
+"issued":{
+"date-parts":[
+[
+2026,
+9,
+28
+]
+]
+},
+"accessed":{
+"date-parts":[
+[
+2026,
+9,
+28
+]
+]
+},
+"URL":"https://english.news.cn/20260928/837a882ad52947c48a78421c844ffa34/c.html",
+"language":"en"
+},
+{
+"id":"asia:ref.xinhua.hk-close-20260925",
+"type":"article-newspaper",
+"title":"Hong Kong stocks close lower",
+"container-title":"Xinhua",
+"author":[
+{
+"literal":"Xinhua"
+}
+],
+"publisher":"Xinhua News Agency",
+"issued":{
+"date-parts":[
+[
+2026,
+9,
+25
+]
+]
+},
+"accessed":{
+"date-parts":[
+[
+2026,
+9,
+28
+]
+]
+},
+"URL":"https://english.news.cn/20260925/48f7c62e34724aefaf289bd7a14ceabb/c.html",
+"language":"en"
+},
+{
+"id":"asia:ref.sse.holidays-2026",
+"type":"document",
+"title":"关于上海证券交易所2026年部分节假日休市安排的通知",
+"number":"上证公告〔2025〕45号",
+"author":[
+{
+"literal":"Shanghai Stock Exchange"
+}
+],
+"publisher":"Shanghai Stock Exchange",
+"issued":{
+"date-parts":[
+[
+2025,
+12,
+22
+]
+]
+},
+"accessed":{
+"date-parts":[
+[
+2026,
+9,
+28
+]
+]
+},
+"URL":"https://www.sse.com.cn/disclosure/announcement/general/c/c_20251222_10802507.shtml",
+"language":"zh-CN"
+},
+{
+"id":"asia:ref.szse.calendar-202609",
+"type":"dataset",
+"title":"Trading calendar month list, September 2026",
+"author":[
+{
+"literal":"Shenzhen Stock Exchange"
+}
+],
+"publisher":"Shenzhen Stock Exchange",
+"accessed":{
+"date-parts":[
+[
+2026,
+9,
+28
+]
+]
+},
+"URL":"https://www.szse.cn/api/report/exchange/onepersistenthour/monthList?month=2026-09"
+}
+],
+"provenances":[
+{
+"id":"asia:prov.jp.nikkei-20260928",
+"kind":"source-extract",
+"statement":"The Jiji Press closing table dated Sept. 28 lists the Nikkei Average at 65,877.62 with a change of -486.58 points, and the item carries the stamp 2026/09/28-15:30 (15:30 JST, 06:30 UTC).",
+"method":"Read the date line and the Nikkei Average row of the pre-formatted closing table in the Jiji Press closing item, and the item stamp beneath it; the figure span is quoted without its label because the label is padded with no-break spaces.",
+"evidence":[
+{
+"referenceRef":"asia:ref.jiji.close-20260928",
+"role":"primary-anchor",
+"locator":{
+"kind":"table",
+"value":"Closing table date line"
+},
+"excerpt":"Sept. 28"
+},
+{
+"referenceRef":"asia:ref.jiji.close-20260928",
+"role":"primary-anchor",
+"locator":{
+"kind":"table",
+"value":"Closing table, Nikkei Average row"
+},
+"excerpt":"65,877.62 ( -486.58 )"
+},
+{
+"referenceRef":"asia:ref.jiji.close-20260928",
+"role":"primary-anchor",
+"locator":{
+"kind":"timestamp",
+"value":"Item stamp beneath the closing table"
+},
+"excerpt":"(2026/09/28-15:30)"
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"asia:prov.jp.topix-20260928",
+"kind":"source-extract",
+"statement":"The same Jiji Press closing table dated Sept. 28 lists TOPIX at 4,112.00 with a change of -16.59 points.",
+"method":"Read the TOPIX row of the pre-formatted closing table; level and change are quoted as separate figure spans because the row is padded with no-break and repeated spaces.",
+"evidence":[
+{
+"referenceRef":"asia:ref.jiji.close-20260928",
+"role":"primary-anchor",
+"locator":{
+"kind":"table",
+"value":"Closing table date line"
+},
+"excerpt":"Sept. 28"
+},
+{
+"referenceRef":"asia:ref.jiji.close-20260928",
+"role":"primary-anchor",
+"locator":{
+"kind":"table",
+"value":"Closing table, TOPIX row, level"
+},
+"excerpt":"4,112.00"
+},
+{
+"referenceRef":"asia:ref.jiji.close-20260928",
+"role":"primary-anchor",
+"locator":{
+"kind":"table",
+"value":"Closing table, TOPIX row, change in parentheses"
+},
+"excerpt":"-16.59"
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"asia:prov.jp.nikkei-20260925",
+"kind":"source-extract",
+"statement":"The Jiji Press closing table dated Sept. 25, the prior Tokyo session, lists the Nikkei Average at 66,364.20 with a change of +850.21 points.",
+"method":"Read the date line and the Nikkei Average row of the prior-session Jiji Press closing item.",
+"evidence":[
+{
+"referenceRef":"asia:ref.jiji.close-20260925",
+"role":"primary-anchor",
+"locator":{
+"kind":"table",
+"value":"Closing table date line"
+},
+"excerpt":"Sept. 25"
+},
+{
+"referenceRef":"asia:ref.jiji.close-20260925",
+"role":"primary-anchor",
+"locator":{
+"kind":"table",
+"value":"Closing table, Nikkei Average row"
+},
+"excerpt":"66,364.20 ( +850.21 )"
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"asia:prov.jp.topix-20260925",
+"kind":"source-extract",
+"statement":"The Jiji Press closing table dated Sept. 25 lists TOPIX at 4,128.59.",
+"method":"Read the TOPIX row of the prior-session Jiji Press closing item; the level is quoted alone.",
+"evidence":[
+{
+"referenceRef":"asia:ref.jiji.close-20260925",
+"role":"primary-anchor",
+"locator":{
+"kind":"table",
+"value":"Closing table date line"
+},
+"excerpt":"Sept. 25"
+},
+{
+"referenceRef":"asia:ref.jiji.close-20260925",
+"role":"primary-anchor",
+"locator":{
+"kind":"table",
+"value":"Closing table, TOPIX row, level"
+},
+"excerpt":"4,128.59"
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"asia:prov.jp.nikkei-level",
+"kind":"calculation",
+"statement":"Identity carrier: Nikkei Average close of 28 September 2026 at reporting precision, 65877.62 index points.",
+"method":"idao-mip.identity/v1 over the source extract, half-up at scale 2.",
+"evidence":[],
+"derivedFrom":[
+"asia:prov.jp.nikkei-20260928"
+],
+"calculation":{
+"operationId":"idao-mip.identity/v1",
+"inputs":[
+{
+"name":"current",
+"provenanceRef":"asia:prov.jp.nikkei-20260928",
+"value":{
+"value":"65877.62",
+"unit":"ucum:1"
+}
+}
+],
+"rounding":{
+"mode":"half-up",
+"scale":2
+},
+"result":{
+"value":"65877.62",
+"unit":"ucum:1"
+}
+}
+},
+{
+"id":"asia:prov.jp.topix-level",
+"kind":"calculation",
+"statement":"Identity carrier: TOPIX close of 28 September 2026 at reporting precision, 4112.00 index points.",
+"method":"idao-mip.identity/v1 over the source extract, half-up at scale 2.",
+"evidence":[],
+"derivedFrom":[
+"asia:prov.jp.topix-20260928"
+],
+"calculation":{
+"operationId":"idao-mip.identity/v1",
+"inputs":[
+{
+"name":"current",
+"provenanceRef":"asia:prov.jp.topix-20260928",
+"value":{
+"value":"4112.00",
+"unit":"ucum:1"
+}
+}
+],
+"rounding":{
+"mode":"half-up",
+"scale":2
+},
+"result":{
+"value":"4112.00",
+"unit":"ucum:1"
+}
+}
+},
+{
+"id":"asia:prov.jp.nikkei-pct",
+"kind":"calculation",
+"statement":"Percent change of the Nikkei Average from the prior close 66364.20 to the reporting-day close 65877.62: the day-over-day change is -0.73 percent.",
+"method":"idao-mip.percent-change/v1 with previous and current closing levels, half-up at scale 2.",
+"evidence":[],
+"derivedFrom":[
+"asia:prov.jp.nikkei-20260925",
+"asia:prov.jp.nikkei-20260928"
+],
+"calculation":{
+"operationId":"idao-mip.percent-change/v1",
+"inputs":[
+{
+"name":"previous",
+"provenanceRef":"asia:prov.jp.nikkei-20260925",
+"value":{
+"value":"66364.20",
+"unit":"ucum:1"
+}
+},
+{
+"name":"current",
+"provenanceRef":"asia:prov.jp.nikkei-20260928",
+"value":{
+"value":"65877.62",
+"unit":"ucum:1"
+}
+}
+],
+"rounding":{
+"mode":"half-up",
+"scale":2
+},
+"result":{
+"value":"-0.73",
+"unit":"ucum:%"
+}
+}
+},
+{
+"id":"asia:prov.jp.topix-pct",
+"kind":"calculation",
+"statement":"Percent change of the TOPIX from the prior close 4128.59 to the reporting-day close 4112.00: the day-over-day change is -0.40 percent.",
+"method":"idao-mip.percent-change/v1 with previous and current closing levels, half-up at scale 2.",
+"evidence":[],
+"derivedFrom":[
+"asia:prov.jp.topix-20260925",
+"asia:prov.jp.topix-20260928"
+],
+"calculation":{
+"operationId":"idao-mip.percent-change/v1",
+"inputs":[
+{
+"name":"previous",
+"provenanceRef":"asia:prov.jp.topix-20260925",
+"value":{
+"value":"4128.59",
+"unit":"ucum:1"
+}
+},
+{
+"name":"current",
+"provenanceRef":"asia:prov.jp.topix-20260928",
+"value":{
+"value":"4112.00",
+"unit":"ucum:1"
+}
+}
+],
+"rounding":{
+"mode":"half-up",
+"scale":2
+},
+"result":{
+"value":"-0.40",
+"unit":"ucum:%"
+}
+}
+},
+{
+"id":"asia:prov.cn.shcomp-20260928",
+"kind":"source-extract",
+"statement":"Xinhua reports from Beijing on Sept. 28 that Chinese stocks closed lower on Monday, with the Shanghai Composite Index down 1.67 percent at 3,823.62 points.",
+"method":"Quoted from the dateline and lead paragraph of the Xinhua mainland close report dated 2026-09-28.",
+"evidence":[
+{
+"referenceRef":"asia:ref.xinhua.cn-close-20260928",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"Lead paragraph dateline"
+},
+"excerpt":"BEIJING, Sept. 28 (Xinhua)"
+},
+{
+"referenceRef":"asia:ref.xinhua.cn-close-20260928",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"Lead paragraph"
+},
+"excerpt":"Chinese stocks closed lower on Monday, with the benchmark Shanghai Composite Index down 1.67 percent to 3,823.62 points"
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"asia:prov.cn.szcomp-20260928",
+"kind":"source-extract",
+"statement":"Xinhua reports the Shenzhen Component Index closed 3.44 percent lower at 12,858.75 points on Sept. 28.",
+"method":"Quoted from the second paragraph of the Xinhua mainland close report dated 2026-09-28.",
+"evidence":[
+{
+"referenceRef":"asia:ref.xinhua.cn-close-20260928",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"Second paragraph"
+},
+"excerpt":"The Shenzhen Component Index closed 3.44 percent lower at 12,858.75 points"
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"asia:prov.cn.chinext-20260928",
+"kind":"source-extract",
+"statement":"Xinhua reports the ChiNext Index lost 4.53 percent to close at 3,139.82 points on Sept. 28.",
+"method":"Quoted from the ChiNext paragraph of the Xinhua mainland close report dated 2026-09-28, index name and figures as separate spans.",
+"evidence":[
+{
+"referenceRef":"asia:ref.xinhua.cn-close-20260928",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"ChiNext paragraph"
+},
+"excerpt":"The ChiNext Index, tracking"
+},
+{
+"referenceRef":"asia:ref.xinhua.cn-close-20260928",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"ChiNext paragraph"
+},
+"excerpt":"lost 4.53 percent to close at 3,139.82 points"
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"asia:prov.cn.star-20260928",
+"kind":"source-extract",
+"statement":"Xinhua reports the STAR Composite Index closed 4.31 percent lower at 1,836.09 points on Sept. 28.",
+"method":"Quoted from the STAR Composite paragraph of the Xinhua mainland close report dated 2026-09-28, index name and figures as separate spans.",
+"evidence":[
+{
+"referenceRef":"asia:ref.xinhua.cn-close-20260928",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"STAR Composite paragraph"
+},
+"excerpt":"The STAR Composite Index, which reflects"
+},
+{
+"referenceRef":"asia:ref.xinhua.cn-close-20260928",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"STAR Composite paragraph"
+},
+"excerpt":"closed 4.31 percent lower at 1,836.09 points"
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"asia:prov.cn.turnover-20260928",
+"kind":"source-extract",
+"statement":"Xinhua reports turnover of stocks covered by the Shanghai and Shenzhen indices totaled about 1.7 trillion yuan (about 252.2 billion U.S. dollars) on Sept. 28, up from 1.65 trillion yuan on the previous trading day.",
+"method":"Quoted from the turnover paragraph of the Xinhua mainland close report dated 2026-09-28.",
+"evidence":[
+{
+"referenceRef":"asia:ref.xinhua.cn-close-20260928",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"Turnover paragraph"
+},
+"excerpt":"Turnover of stocks covered by the two indices totaled about 1.7 trillion yuan (about 252.2 billion U.S. dollars), up from 1.65 trillion yuan on the previous trading day"
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"asia:prov.cn.sectors-20260928",
+"kind":"source-extract",
+"statement":"Xinhua reports that on Sept. 28 auto and wind power equipment shares led the gains, while precious metals and consumer electronics stocks were among the biggest decliners.",
+"method":"Quoted from the sector paragraph of the Xinhua mainland close report dated 2026-09-28.",
+"evidence":[
+{
+"referenceRef":"asia:ref.xinhua.cn-close-20260928",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"Sector paragraph"
+},
+"excerpt":"Auto and wind power equipment shares led the gains, while precious metals and consumer electronics stocks were among the biggest decliners"
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"asia:prov.cn.shcomp-20260924",
+"kind":"source-extract",
+"statement":"Xinhua reports from Beijing on Sept. 24 that the Shanghai Composite Index closed down 1.22 percent at 3,888.37 points on Thursday.",
+"method":"Quoted from the dateline and lead paragraph of the Xinhua mainland close report dated 2026-09-24.",
+"evidence":[
+{
+"referenceRef":"asia:ref.xinhua.cn-close-20260924",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"Lead paragraph dateline"
+},
+"excerpt":"BEIJING, Sept. 24 (Xinhua)"
+},
+{
+"referenceRef":"asia:ref.xinhua.cn-close-20260924",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"Lead paragraph"
+},
+"excerpt":"Shanghai Composite Index down 1.22 percent to 3,888.37 points"
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"asia:prov.cn.szcomp-20260924",
+"kind":"source-extract",
+"statement":"Xinhua reports the Shenzhen Component Index closed 2.34 percent lower at 13,316.97 points on Sept. 24.",
+"method":"Quoted from the second paragraph of the Xinhua mainland close report dated 2026-09-24.",
+"evidence":[
+{
+"referenceRef":"asia:ref.xinhua.cn-close-20260924",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"Second paragraph"
+},
+"excerpt":"The Shenzhen Component Index closed 2.34 percent lower at 13,316.97 points"
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"asia:prov.cn.chinext-20260924",
+"kind":"source-extract",
+"statement":"Xinhua reports the ChiNext Index lost 2.68 percent to close at 3,288.95 points on Sept. 24.",
+"method":"Quoted from the ChiNext paragraph of the Xinhua mainland close report dated 2026-09-24, index name and figures as separate spans.",
+"evidence":[
+{
+"referenceRef":"asia:ref.xinhua.cn-close-20260924",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"ChiNext paragraph"
+},
+"excerpt":"The ChiNext Index, tracking"
+},
+{
+"referenceRef":"asia:ref.xinhua.cn-close-20260924",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"ChiNext paragraph"
+},
+"excerpt":"lost 2.68 percent to close at 3,288.95 points"
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"asia:prov.cn.star-20260924",
+"kind":"source-extract",
+"statement":"Xinhua reports the STAR Composite Index closed 2.52 percent lower at 1,918.87 points on Thursday, Sept. 24.",
+"method":"Quoted from the STAR Composite paragraph of the Xinhua mainland close report dated 2026-09-24, index name and figures as separate spans.",
+"evidence":[
+{
+"referenceRef":"asia:ref.xinhua.cn-close-20260924",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"STAR Composite paragraph"
+},
+"excerpt":"The STAR Composite Index, which reflects"
+},
+{
+"referenceRef":"asia:ref.xinhua.cn-close-20260924",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"STAR Composite paragraph"
+},
+"excerpt":"closed 2.52 percent lower at 1,918.87 points on Thursday"
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"asia:prov.cn.midautumn-closure",
+"kind":"source-extract",
+"statement":"The Shanghai Stock Exchange notice on 2026 holiday closures (dated 2025-12-22) closes the market for Mid-Autumn Festival from Friday 25 September to Sunday 27 September 2026, with normal trading from Monday 28 September; the Shenzhen Stock Exchange calendar file for 2026-09 flags 24 September and 28 September as trading days (jybz 1) and 25 September as a non-trading day (jybz 0).",
+"method":"Quoted the Mid-Autumn clause of the Shanghai notice and the per-date entries of the Shenzhen calendar file; the file-level nowdate field is not used.",
+"evidence":[
+{
+"referenceRef":"asia:ref.sse.holidays-2026",
+"role":"primary-anchor",
+"locator":{
+"kind":"section",
+"value":"Section 1 (closure arrangements), item 6"
+},
+"excerpt":"中秋节：9月25日（星期五）至9月27日（星期日）休市，9月28日（星期一）起照常开市"
+},
+{
+"referenceRef":"asia:ref.szse.calendar-202609",
+"role":"primary-anchor",
+"locator":{
+"kind":"table",
+"value":"data entry for 2026-09-24"
+},
+"excerpt":"\"jybz\":\"1\",\"jyrq\":\"2026-09-24\""
+},
+{
+"referenceRef":"asia:ref.szse.calendar-202609",
+"role":"primary-anchor",
+"locator":{
+"kind":"table",
+"value":"data entry for 2026-09-25"
+},
+"excerpt":"\"jybz\":\"0\",\"jyrq\":\"2026-09-25\""
+},
+{
+"referenceRef":"asia:ref.szse.calendar-202609",
+"role":"primary-anchor",
+"locator":{
+"kind":"table",
+"value":"data entry for 2026-09-28"
+},
+"excerpt":"\"jybz\":\"1\",\"jyrq\":\"2026-09-28\""
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"asia:prov.cn.nationalday-closure",
+"kind":"source-extract",
+"statement":"The same Shanghai notice closes the market for National Day from Thursday 1 October to Wednesday 7 October 2026, with normal trading from Thursday 8 October; the Shenzhen calendar file flags 29 and 30 September as trading days (jybz 1).",
+"method":"Quoted the National Day clause of the Shanghai notice and the per-date entries of the Shenzhen calendar file.",
+"evidence":[
+{
+"referenceRef":"asia:ref.sse.holidays-2026",
+"role":"primary-anchor",
+"locator":{
+"kind":"section",
+"value":"Section 1 (closure arrangements), item 7"
+},
+"excerpt":"国庆节：10月1日（星期四）至10月7日（星期三）休市，10月8日（星期四）起照常开市"
+},
+{
+"referenceRef":"asia:ref.szse.calendar-202609",
+"role":"primary-anchor",
+"locator":{
+"kind":"table",
+"value":"data entry for 2026-09-29"
+},
+"excerpt":"\"jybz\":\"1\",\"jyrq\":\"2026-09-29\""
+},
+{
+"referenceRef":"asia:ref.szse.calendar-202609",
+"role":"primary-anchor",
+"locator":{
+"kind":"table",
+"value":"data entry for 2026-09-30"
+},
+"excerpt":"\"jybz\":\"1\",\"jyrq\":\"2026-09-30\""
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"asia:prov.cn.shcomp-level",
+"kind":"calculation",
+"statement":"Identity carrier: Shanghai Composite Index close of 28 September 2026 at reporting precision, 3823.62 index points.",
+"method":"idao-mip.identity/v1 over the source extract, half-up at scale 2.",
+"evidence":[],
+"derivedFrom":[
+"asia:prov.cn.shcomp-20260928"
+],
+"calculation":{
+"operationId":"idao-mip.identity/v1",
+"inputs":[
+{
+"name":"current",
+"provenanceRef":"asia:prov.cn.shcomp-20260928",
+"value":{
+"value":"3823.62",
+"unit":"ucum:1"
+}
+}
+],
+"rounding":{
+"mode":"half-up",
+"scale":2
+},
+"result":{
+"value":"3823.62",
+"unit":"ucum:1"
+}
+}
+},
+{
+"id":"asia:prov.cn.szcomp-level",
+"kind":"calculation",
+"statement":"Identity carrier: Shenzhen Component Index close of 28 September 2026 at reporting precision, 12858.75 index points.",
+"method":"idao-mip.identity/v1 over the source extract, half-up at scale 2.",
+"evidence":[],
+"derivedFrom":[
+"asia:prov.cn.szcomp-20260928"
+],
+"calculation":{
+"operationId":"idao-mip.identity/v1",
+"inputs":[
+{
+"name":"current",
+"provenanceRef":"asia:prov.cn.szcomp-20260928",
+"value":{
+"value":"12858.75",
+"unit":"ucum:1"
+}
+}
+],
+"rounding":{
+"mode":"half-up",
+"scale":2
+},
+"result":{
+"value":"12858.75",
+"unit":"ucum:1"
+}
+}
+},
+{
+"id":"asia:prov.cn.shcomp-pct",
+"kind":"calculation",
+"statement":"Percent change of the Shanghai Composite Index from the prior close 3888.37 to the reporting-day close 3823.62: the day-over-day change is -1.67 percent.",
+"method":"idao-mip.percent-change/v1 with previous and current closing levels, half-up at scale 2.",
+"evidence":[],
+"derivedFrom":[
+"asia:prov.cn.shcomp-20260924",
+"asia:prov.cn.shcomp-20260928"
+],
+"calculation":{
+"operationId":"idao-mip.percent-change/v1",
+"inputs":[
+{
+"name":"previous",
+"provenanceRef":"asia:prov.cn.shcomp-20260924",
+"value":{
+"value":"3888.37",
+"unit":"ucum:1"
+}
+},
+{
+"name":"current",
+"provenanceRef":"asia:prov.cn.shcomp-20260928",
+"value":{
+"value":"3823.62",
+"unit":"ucum:1"
+}
+}
+],
+"rounding":{
+"mode":"half-up",
+"scale":2
+},
+"result":{
+"value":"-1.67",
+"unit":"ucum:%"
+}
+}
+},
+{
+"id":"asia:prov.cn.szcomp-pct",
+"kind":"calculation",
+"statement":"Percent change of the Shenzhen Component Index from the prior close 13316.97 to the reporting-day close 12858.75: the day-over-day change is -3.44 percent.",
+"method":"idao-mip.percent-change/v1 with previous and current closing levels, half-up at scale 2.",
+"evidence":[],
+"derivedFrom":[
+"asia:prov.cn.szcomp-20260924",
+"asia:prov.cn.szcomp-20260928"
+],
+"calculation":{
+"operationId":"idao-mip.percent-change/v1",
+"inputs":[
+{
+"name":"previous",
+"provenanceRef":"asia:prov.cn.szcomp-20260924",
+"value":{
+"value":"13316.97",
+"unit":"ucum:1"
+}
+},
+{
+"name":"current",
+"provenanceRef":"asia:prov.cn.szcomp-20260928",
+"value":{
+"value":"12858.75",
+"unit":"ucum:1"
+}
+}
+],
+"rounding":{
+"mode":"half-up",
+"scale":2
+},
+"result":{
+"value":"-3.44",
+"unit":"ucum:%"
+}
+}
+},
+{
+"id":"asia:prov.cn.chinext-pct",
+"kind":"calculation",
+"statement":"Percent change of the ChiNext Index from the prior close 3288.95 to the reporting-day close 3139.82: the day-over-day change is -4.53 percent.",
+"method":"idao-mip.percent-change/v1 with previous and current closing levels, half-up at scale 2.",
+"evidence":[],
+"derivedFrom":[
+"asia:prov.cn.chinext-20260924",
+"asia:prov.cn.chinext-20260928"
+],
+"calculation":{
+"operationId":"idao-mip.percent-change/v1",
+"inputs":[
+{
+"name":"previous",
+"provenanceRef":"asia:prov.cn.chinext-20260924",
+"value":{
+"value":"3288.95",
+"unit":"ucum:1"
+}
+},
+{
+"name":"current",
+"provenanceRef":"asia:prov.cn.chinext-20260928",
+"value":{
+"value":"3139.82",
+"unit":"ucum:1"
+}
+}
+],
+"rounding":{
+"mode":"half-up",
+"scale":2
+},
+"result":{
+"value":"-4.53",
+"unit":"ucum:%"
+}
+}
+},
+{
+"id":"asia:prov.cn.star-pct",
+"kind":"calculation",
+"statement":"Percent change of the STAR Composite Index from the prior close 1918.87 to the reporting-day close 1836.09: the day-over-day change is -4.31 percent.",
+"method":"idao-mip.percent-change/v1 with previous and current closing levels, half-up at scale 2.",
+"evidence":[],
+"derivedFrom":[
+"asia:prov.cn.star-20260924",
+"asia:prov.cn.star-20260928"
+],
+"calculation":{
+"operationId":"idao-mip.percent-change/v1",
+"inputs":[
+{
+"name":"previous",
+"provenanceRef":"asia:prov.cn.star-20260924",
+"value":{
+"value":"1918.87",
+"unit":"ucum:1"
+}
+},
+{
+"name":"current",
+"provenanceRef":"asia:prov.cn.star-20260928",
+"value":{
+"value":"1836.09",
+"unit":"ucum:1"
+}
+}
+],
+"rounding":{
+"mode":"half-up",
+"scale":2
+},
+"result":{
+"value":"-4.31",
+"unit":"ucum:%"
+}
+}
+},
+{
+"id":"asia:prov.hk.hsi-20260928",
+"kind":"source-extract",
+"statement":"The HKEX Daily Quotations dated 28 SEP 2026 (MONDAY) list the Hang Seng Index in MARKET HIGHLIGHTS with an afternoon close of 24642.51, a change of +132.42 and a %change of +0.54; Xinhua reports the index up 0.54 percent to close at 24,642.51 points.",
+"method":"Read the dated file header and the HANG SENG INDEX row of the pre-formatted MARKET HIGHLIGHTS table, each figure quoted alone under a row-and-column locator; Xinhua lead paragraph as corroboration.",
+"evidence":[
+{
+"referenceRef":"asia:ref.hkex.dayquot-20260928",
+"role":"primary-anchor",
+"locator":{
+"kind":"section",
+"value":"File header"
+},
+"excerpt":"DATE: 28 SEP 2026 (MONDAY)"
+},
+{
+"referenceRef":"asia:ref.hkex.dayquot-20260928",
+"role":"primary-anchor",
+"locator":{
+"kind":"table",
+"value":"MARKET HIGHLIGHTS, HANG SENG INDEX row, Afternoon Closing column"
+},
+"excerpt":"24642.51"
+},
+{
+"referenceRef":"asia:ref.hkex.dayquot-20260928",
+"role":"primary-anchor",
+"locator":{
+"kind":"table",
+"value":"MARKET HIGHLIGHTS, HANG SENG INDEX row, Change column"
+},
+"excerpt":"+132.42"
+},
+{
+"referenceRef":"asia:ref.hkex.dayquot-20260928",
+"role":"primary-anchor",
+"locator":{
+"kind":"table",
+"value":"MARKET HIGHLIGHTS, HANG SENG INDEX row, %change column"
+},
+"excerpt":"+0.54"
+},
+{
+"referenceRef":"asia:ref.xinhua.hk-close-20260928",
+"role":"corroboration",
+"locator":{
+"kind":"paragraph",
+"value":"Lead paragraph"
+},
+"excerpt":"Hang Seng Index up 0.54 percent to close at 24,642.51 points"
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"asia:prov.hk.hsi-prev",
+"kind":"source-extract",
+"statement":"The HKEX Daily Quotations list the Hang Seng Index previous close at 24510.09, and Xinhua reports from Hong Kong on Sept. 25 that the index closed at 24,510.09 points.",
+"method":"Read the Prev column of the HANG SENG INDEX row in the exchange file; the prior-day Xinhua Hong Kong close report corroborates the level and its date.",
+"evidence":[
+{
+"referenceRef":"asia:ref.hkex.dayquot-20260928",
+"role":"primary-anchor",
+"locator":{
+"kind":"table",
+"value":"MARKET HIGHLIGHTS, HANG SENG INDEX row, Prev column"
+},
+"excerpt":"24510.09"
+},
+{
+"referenceRef":"asia:ref.xinhua.hk-close-20260925",
+"role":"corroboration",
+"locator":{
+"kind":"paragraph",
+"value":"Lead paragraph dateline"
+},
+"excerpt":"HONG KONG, Sept. 25 (Xinhua)"
+},
+{
+"referenceRef":"asia:ref.xinhua.hk-close-20260925",
+"role":"corroboration",
+"locator":{
+"kind":"paragraph",
+"value":"Lead paragraph"
+},
+"excerpt":"Hang Seng Index down 1.01 percent to close at 24,510.09 points"
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"asia:prov.hk.hscei-20260928",
+"kind":"source-extract",
+"statement":"The HKEX Daily Quotations list the Hang Seng China Enterprises Index in MARKET HIGHLIGHTS with an afternoon close of 8216.84, a change of +51.06 and a %change of +0.625; Xinhua reports the index rose 0.63 percent to end at 8,216.84 points.",
+"method":"Read the HANG SENG CHINA ENTERPRISES INDEX row of the MARKET HIGHLIGHTS table, whose label wraps over two lines, each figure quoted alone; Xinhua second paragraph as corroboration.",
+"evidence":[
+{
+"referenceRef":"asia:ref.hkex.dayquot-20260928",
+"role":"primary-anchor",
+"locator":{
+"kind":"table",
+"value":"MARKET HIGHLIGHTS, HANG SENG CHINA ENTERPRISES INDEX row label"
+},
+"excerpt":"ENTERPRISES INDEX"
+},
+{
+"referenceRef":"asia:ref.hkex.dayquot-20260928",
+"role":"primary-anchor",
+"locator":{
+"kind":"table",
+"value":"MARKET HIGHLIGHTS, HANG SENG CHINA ENTERPRISES INDEX row, Afternoon Closing column"
+},
+"excerpt":"8216.84"
+},
+{
+"referenceRef":"asia:ref.hkex.dayquot-20260928",
+"role":"primary-anchor",
+"locator":{
+"kind":"table",
+"value":"MARKET HIGHLIGHTS, HANG SENG CHINA ENTERPRISES INDEX row, Change column"
+},
+"excerpt":"+51.06"
+},
+{
+"referenceRef":"asia:ref.hkex.dayquot-20260928",
+"role":"primary-anchor",
+"locator":{
+"kind":"table",
+"value":"MARKET HIGHLIGHTS, HANG SENG CHINA ENTERPRISES INDEX row, %change column"
+},
+"excerpt":"+0.625"
+},
+{
+"referenceRef":"asia:ref.xinhua.hk-close-20260928",
+"role":"corroboration",
+"locator":{
+"kind":"paragraph",
+"value":"Second paragraph"
+},
+"excerpt":"The Hang Seng China Enterprises Index rose 0.63 percent to end at 8,216.84 points"
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"asia:prov.hk.hscei-prev",
+"kind":"source-extract",
+"statement":"The HKEX Daily Quotations list the Hang Seng China Enterprises Index previous close at 8165.78, and Xinhua reports the index at 8,165.78 points on Sept. 25.",
+"method":"Read the Prev column of the HANG SENG CHINA ENTERPRISES INDEX row; the prior-day Xinhua Hong Kong close report corroborates the level.",
+"evidence":[
+{
+"referenceRef":"asia:ref.hkex.dayquot-20260928",
+"role":"primary-anchor",
+"locator":{
+"kind":"table",
+"value":"MARKET HIGHLIGHTS, HANG SENG CHINA ENTERPRISES INDEX row, Prev column"
+},
+"excerpt":"8165.78"
+},
+{
+"referenceRef":"asia:ref.xinhua.hk-close-20260925",
+"role":"corroboration",
+"locator":{
+"kind":"paragraph",
+"value":"Second paragraph"
+},
+"excerpt":"The Hang Seng China Enterprises Index slumped 1.21 percent to 8,165.78 points"
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"asia:prov.hk.hstech-20260928",
+"kind":"source-extract",
+"statement":"Xinhua reports from Hong Kong on Sept. 28 that the Hang Seng Tech Index fell 0.37 percent to end at 4,296 points.",
+"method":"Quoted from the dateline and second paragraph of the Xinhua Hong Kong close report dated 2026-09-28; the exchange file carries no Hang Seng Tech row.",
+"evidence":[
+{
+"referenceRef":"asia:ref.xinhua.hk-close-20260928",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"Lead paragraph dateline"
+},
+"excerpt":"HONG KONG, Sept. 28 (Xinhua)"
+},
+{
+"referenceRef":"asia:ref.xinhua.hk-close-20260928",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"Second paragraph"
+},
+"excerpt":"the Hang Seng Tech Index fell 0.37 percent to end at 4,296 points"
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"asia:prov.hk.hstech-20260925",
+"kind":"source-extract",
+"statement":"Xinhua reports the Hang Seng Tech Index shed 1.13 percent to 4,311.78 points on Sept. 25.",
+"method":"Quoted from the second paragraph of the Xinhua Hong Kong close report dated 2026-09-25.",
+"evidence":[
+{
+"referenceRef":"asia:ref.xinhua.hk-close-20260925",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"Second paragraph"
+},
+"excerpt":"the Hang Seng Tech Index shed 1.13 percent to 4,311.78 points"
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"asia:prov.hk.hsi-level",
+"kind":"calculation",
+"statement":"Identity carrier: Hang Seng Index close of 28 September 2026 at reporting precision, 24642.51 index points.",
+"method":"idao-mip.identity/v1 over the source extract, half-up at scale 2.",
+"evidence":[],
+"derivedFrom":[
+"asia:prov.hk.hsi-20260928"
+],
+"calculation":{
+"operationId":"idao-mip.identity/v1",
+"inputs":[
+{
+"name":"current",
+"provenanceRef":"asia:prov.hk.hsi-20260928",
+"value":{
+"value":"24642.51",
+"unit":"ucum:1"
+}
+}
+],
+"rounding":{
+"mode":"half-up",
+"scale":2
+},
+"result":{
+"value":"24642.51",
+"unit":"ucum:1"
+}
+}
+},
+{
+"id":"asia:prov.hk.hscei-level",
+"kind":"calculation",
+"statement":"Identity carrier: Hang Seng China Enterprises Index close of 28 September 2026 at reporting precision, 8216.84 index points.",
+"method":"idao-mip.identity/v1 over the source extract, half-up at scale 2.",
+"evidence":[],
+"derivedFrom":[
+"asia:prov.hk.hscei-20260928"
+],
+"calculation":{
+"operationId":"idao-mip.identity/v1",
+"inputs":[
+{
+"name":"current",
+"provenanceRef":"asia:prov.hk.hscei-20260928",
+"value":{
+"value":"8216.84",
+"unit":"ucum:1"
+}
+}
+],
+"rounding":{
+"mode":"half-up",
+"scale":2
+},
+"result":{
+"value":"8216.84",
+"unit":"ucum:1"
+}
+}
+},
+{
+"id":"asia:prov.hk.hsi-pct",
+"kind":"calculation",
+"statement":"Percent change of the Hang Seng Index from the prior close 24510.09 to the reporting-day close 24642.51: the day-over-day change is 0.54 percent.",
+"method":"idao-mip.percent-change/v1 with previous and current closing levels, half-up at scale 2.",
+"evidence":[],
+"derivedFrom":[
+"asia:prov.hk.hsi-prev",
+"asia:prov.hk.hsi-20260928"
+],
+"calculation":{
+"operationId":"idao-mip.percent-change/v1",
+"inputs":[
+{
+"name":"previous",
+"provenanceRef":"asia:prov.hk.hsi-prev",
+"value":{
+"value":"24510.09",
+"unit":"ucum:1"
+}
+},
+{
+"name":"current",
+"provenanceRef":"asia:prov.hk.hsi-20260928",
+"value":{
+"value":"24642.51",
+"unit":"ucum:1"
+}
+}
+],
+"rounding":{
+"mode":"half-up",
+"scale":2
+},
+"result":{
+"value":"0.54",
+"unit":"ucum:%"
+}
+}
+},
+{
+"id":"asia:prov.hk.hscei-pct",
+"kind":"calculation",
+"statement":"Percent change of the Hang Seng China Enterprises Index from the prior close 8165.78 to the reporting-day close 8216.84: the day-over-day change is 0.625 percent.",
+"method":"idao-mip.percent-change/v1 with previous and current closing levels, half-up at scale 3.",
+"evidence":[],
+"derivedFrom":[
+"asia:prov.hk.hscei-prev",
+"asia:prov.hk.hscei-20260928"
+],
+"calculation":{
+"operationId":"idao-mip.percent-change/v1",
+"inputs":[
+{
+"name":"previous",
+"provenanceRef":"asia:prov.hk.hscei-prev",
+"value":{
+"value":"8165.78",
+"unit":"ucum:1"
+}
+},
+{
+"name":"current",
+"provenanceRef":"asia:prov.hk.hscei-20260928",
+"value":{
+"value":"8216.84",
+"unit":"ucum:1"
+}
+}
+],
+"rounding":{
+"mode":"half-up",
+"scale":3
+},
+"result":{
+"value":"0.625",
+"unit":"ucum:%"
+}
+}
+},
+{
+"id":"asia:prov.hk.hstech-pct",
+"kind":"calculation",
+"statement":"Percent change of the Hang Seng Tech Index from the prior close 4311.78 to the reporting-day close 4296: the day-over-day change is -0.37 percent.",
+"method":"idao-mip.percent-change/v1 with previous and current closing levels, half-up at scale 2.",
+"evidence":[],
+"derivedFrom":[
+"asia:prov.hk.hstech-20260925",
+"asia:prov.hk.hstech-20260928"
+],
+"calculation":{
+"operationId":"idao-mip.percent-change/v1",
+"inputs":[
+{
+"name":"previous",
+"provenanceRef":"asia:prov.hk.hstech-20260925",
+"value":{
+"value":"4311.78",
+"unit":"ucum:1"
+}
+},
+{
+"name":"current",
+"provenanceRef":"asia:prov.hk.hstech-20260928",
+"value":{
+"value":"4296",
+"unit":"ucum:1"
+}
+}
+],
+"rounding":{
+"mode":"half-up",
+"scale":2
+},
+"result":{
+"value":"-0.37",
+"unit":"ucum:%"
+}
+}
+},
+{
+"id":"asia:prov.sessions-held",
+"kind":"inference",
+"statement":"Per-date close reports carry reporting-day closing levels for Tokyo (Jiji Press, stamped 2026/09/28-15:30), Shanghai and Shenzhen (Xinhua, Sept. 28) and Hong Kong (HKEX Daily Quotations dated 28 SEP 2026), and the Shanghai notice and Shenzhen calendar mark 28 September as a trading day, so each covered market held a regular session on 28 September 2026.",
+"method":"Inference: a published full closing level for the reporting day excludes a market holiday for that venue; the mainland calendar evidence confirms the reopening day.",
+"evidence":[],
+"derivedFrom":[
+"asia:prov.jp.nikkei-20260928",
+"asia:prov.cn.shcomp-20260928",
+"asia:prov.hk.hsi-20260928",
+"asia:prov.cn.midautumn-closure"
+]
+},
+{
+"id":"asia:prov.cn.growth-boards",
+"kind":"synthesis",
+"statement":"Computed session changes on the mainland: ChiNext -4.53 percent and STAR Composite -4.31 percent, both declines exceeding 4 percent, against -3.44 percent for the Shenzhen Component and -1.67 percent for the Shanghai Composite.",
+"method":"Comparison of the four mainland percent-change calculations.",
+"evidence":[],
+"derivedFrom":[
+"asia:prov.cn.shcomp-pct",
+"asia:prov.cn.szcomp-pct",
+"asia:prov.cn.chinext-pct",
+"asia:prov.cn.star-pct"
+]
+},
+{
+"id":"asia:prov.session-character",
+"kind":"synthesis",
+"statement":"Computed session changes on 28 September 2026: the Hang Seng Index (+0.54 percent) and the Hang Seng China Enterprises Index (+0.625 percent) rose; the Hang Seng Tech Index (-0.37), TOPIX (-0.40), the Nikkei Average (-0.73), the Shanghai Composite (-1.67), the Shenzhen Component (-3.44), the STAR Composite (-4.31) and ChiNext (-4.53 percent) fell. The four largest declines are the four mainland indices.",
+"method":"Comparison of the nine percent-change calculations across Tokyo, the mainland and Hong Kong.",
+"evidence":[],
+"derivedFrom":[
+"asia:prov.jp.nikkei-pct",
+"asia:prov.jp.topix-pct",
+"asia:prov.cn.shcomp-pct",
+"asia:prov.cn.szcomp-pct",
+"asia:prov.cn.chinext-pct",
+"asia:prov.cn.star-pct",
+"asia:prov.hk.hsi-pct",
+"asia:prov.hk.hscei-pct",
+"asia:prov.hk.hstech-pct"
+]
+}
+],
+"claims":[
+{
+"id":"asia:clm.sessions-held",
+"kind":"factual",
+"statement":"Tokyo, the Shanghai and Shenzhen exchanges and Hong Kong each held a regular trading session on Monday 28 September 2026.",
+"provenanceRefs":[
+"asia:prov.sessions-held"
+],
+"authorConfidence":"high",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-09-28T08:10:00Z"
+}
+},
+{
+"id":"asia:clm.session-character",
+"kind":"interpretive",
+"statement":"On 28 September 2026 Hong Kong's two main benchmarks rose while both Tokyo benchmarks and all four covered mainland indices fell, and the four largest declines were all on the mainland.",
+"provenanceRefs":[
+"asia:prov.session-character"
+],
+"authorConfidence":"high",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-09-28T08:10:00Z"
+}
+},
+{
+"id":"asia:clm.jp.nikkei-close",
+"kind":"quantitative",
+"statement":"The Nikkei Stock Average closed the 28 September 2026 Tokyo session at 65,877.62 points, down 486.58 points on the Jiji Press closing table.",
+"provenanceRefs":[
+"asia:prov.jp.nikkei-20260928",
+"asia:prov.jp.nikkei-level"
+],
+"authorConfidence":"high",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-09-28T06:30:00Z"
+},
+"quantity":{
+"value":"65877.62",
+"unit":"ucum:1",
+"basis":"close",
+"direction":"down"
+}
+},
+{
+"id":"asia:clm.jp.nikkei-pct",
+"kind":"quantitative",
+"statement":"The Nikkei Stock Average fell 0.73 percent from its 25 September close of 66,364.20 points to 65,877.62 points.",
+"provenanceRefs":[
+"asia:prov.jp.nikkei-pct",
+"asia:prov.jp.nikkei-20260925",
+"asia:prov.jp.nikkei-20260928"
+],
+"authorConfidence":"high",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-09-28T06:30:00Z"
+},
+"quantity":{
+"value":"-0.73",
+"unit":"ucum:%",
+"basis":"calculated",
+"direction":"down"
+}
+},
+{
+"id":"asia:clm.jp.topix-close",
+"kind":"quantitative",
+"statement":"TOPIX closed the 28 September 2026 Tokyo session at 4,112.00 points, down 16.59 points on the Jiji Press closing table.",
+"provenanceRefs":[
+"asia:prov.jp.topix-20260928",
+"asia:prov.jp.topix-level"
+],
+"authorConfidence":"high",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-09-28T06:30:00Z"
+},
+"quantity":{
+"value":"4112.00",
+"unit":"ucum:1",
+"basis":"close",
+"direction":"down"
+}
+},
+{
+"id":"asia:clm.jp.topix-pct",
+"kind":"quantitative",
+"statement":"TOPIX fell 0.40 percent from its 25 September close of 4,128.59 points to 4,112.00 points.",
+"provenanceRefs":[
+"asia:prov.jp.topix-pct",
+"asia:prov.jp.topix-20260925",
+"asia:prov.jp.topix-20260928"
+],
+"authorConfidence":"high",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-09-28T06:30:00Z"
+},
+"quantity":{
+"value":"-0.40",
+"unit":"ucum:%",
+"basis":"calculated",
+"direction":"down"
+}
+},
+{
+"id":"asia:clm.cn.reopen",
+"kind":"factual",
+"statement":"Mainland exchanges were closed from 25 to 27 September 2026 for Mid-Autumn Festival and reopened on Monday 28 September, so the previous mainland session was Thursday 24 September.",
+"provenanceRefs":[
+"asia:prov.cn.midautumn-closure"
+],
+"authorConfidence":"high",
+"temporalScope":{
+"kind":"interval",
+"startInclusive":"2026-09-23T16:00:00Z",
+"endExclusive":"2026-09-28T16:00:00Z"
+}
+},
+{
+"id":"asia:clm.cn.shcomp-close",
+"kind":"quantitative",
+"statement":"The Shanghai Composite Index closed at 3,823.62 points on 28 September 2026, according to the Xinhua mainland close report.",
+"provenanceRefs":[
+"asia:prov.cn.shcomp-20260928",
+"asia:prov.cn.shcomp-level"
+],
+"authorConfidence":"high",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-09-28T07:00:00Z"
+},
+"quantity":{
+"value":"3823.62",
+"unit":"ucum:1",
+"basis":"close",
+"direction":"down"
+}
+},
+{
+"id":"asia:clm.cn.shcomp-pct",
+"kind":"quantitative",
+"statement":"The Shanghai Composite Index fell 1.67 percent from its 24 September close of 3,888.37 points, the same percentage Xinhua reported.",
+"provenanceRefs":[
+"asia:prov.cn.shcomp-pct",
+"asia:prov.cn.shcomp-20260924",
+"asia:prov.cn.shcomp-20260928"
+],
+"authorConfidence":"high",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-09-28T07:00:00Z"
+},
+"quantity":{
+"value":"-1.67",
+"unit":"ucum:%",
+"basis":"calculated",
+"direction":"down"
+}
+},
+{
+"id":"asia:clm.cn.szcomp-close",
+"kind":"quantitative",
+"statement":"The Shenzhen Component Index closed at 12,858.75 points on 28 September 2026, according to the Xinhua mainland close report.",
+"provenanceRefs":[
+"asia:prov.cn.szcomp-20260928",
+"asia:prov.cn.szcomp-level"
+],
+"authorConfidence":"high",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-09-28T07:00:00Z"
+},
+"quantity":{
+"value":"12858.75",
+"unit":"ucum:1",
+"basis":"close",
+"direction":"down"
+}
+},
+{
+"id":"asia:clm.cn.szcomp-pct",
+"kind":"quantitative",
+"statement":"The Shenzhen Component Index fell 3.44 percent from its 24 September close of 13,316.97 points, the same percentage Xinhua reported.",
+"provenanceRefs":[
+"asia:prov.cn.szcomp-pct",
+"asia:prov.cn.szcomp-20260924",
+"asia:prov.cn.szcomp-20260928"
+],
+"authorConfidence":"high",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-09-28T07:00:00Z"
+},
+"quantity":{
+"value":"-3.44",
+"unit":"ucum:%",
+"basis":"calculated",
+"direction":"down"
+}
+},
+{
+"id":"asia:clm.cn.chinext-pct",
+"kind":"quantitative",
+"statement":"The ChiNext Index fell 4.53 percent to 3,139.82 points from its 24 September close of 3,288.95 points.",
+"provenanceRefs":[
+"asia:prov.cn.chinext-pct",
+"asia:prov.cn.chinext-20260924",
+"asia:prov.cn.chinext-20260928"
+],
+"authorConfidence":"high",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-09-28T07:00:00Z"
+},
+"quantity":{
+"value":"-4.53",
+"unit":"ucum:%",
+"basis":"calculated",
+"direction":"down"
+}
+},
+{
+"id":"asia:clm.cn.star-pct",
+"kind":"quantitative",
+"statement":"The STAR Composite Index fell 4.31 percent to 1,836.09 points from its 24 September close of 1,918.87 points.",
+"provenanceRefs":[
+"asia:prov.cn.star-pct",
+"asia:prov.cn.star-20260924",
+"asia:prov.cn.star-20260928"
+],
+"authorConfidence":"high",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-09-28T07:00:00Z"
+},
+"quantity":{
+"value":"-4.31",
+"unit":"ucum:%",
+"basis":"calculated",
+"direction":"down"
+}
+},
+{
+"id":"asia:clm.cn.growth-boards",
+"kind":"interpretive",
+"statement":"Mainland losses on 28 September 2026 were heaviest on the ChiNext and STAR Composite indices, each down more than 4 percent, against 3.44 percent for the Shenzhen Component and 1.67 percent for the Shanghai Composite Index.",
+"provenanceRefs":[
+"asia:prov.cn.growth-boards"
+],
+"authorConfidence":"high",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-09-28T07:00:00Z"
+}
+},
+{
+"id":"asia:clm.cn.turnover",
+"kind":"factual",
+"statement":"Turnover of stocks covered by the Shanghai and Shenzhen indices totaled about 1.7 trillion yuan (about 252.2 billion US dollars) on 28 September 2026, up from 1.65 trillion yuan on the previous trading day, according to Xinhua.",
+"provenanceRefs":[
+"asia:prov.cn.turnover-20260928"
+],
+"authorConfidence":"high",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-09-28T07:00:00Z"
+}
+},
+{
+"id":"asia:clm.cn.sectors",
+"kind":"factual",
+"statement":"On the mainland on 28 September 2026, auto and wind power equipment shares led the gains while precious metals and consumer electronics stocks were among the biggest decliners, according to Xinhua.",
+"provenanceRefs":[
+"asia:prov.cn.sectors-20260928"
+],
+"authorConfidence":"high",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-09-28T07:00:00Z"
+}
+},
+{
+"id":"asia:clm.cn.nationalday",
+"kind":"factual",
+"statement":"The Shenzhen Stock Exchange calendar lists 29 and 30 September 2026 as trading days, and the Shanghai Stock Exchange then closes for National Day from 1 to 7 October, reopening on Thursday 8 October.",
+"provenanceRefs":[
+"asia:prov.cn.nationalday-closure"
+],
+"authorConfidence":"high",
+"temporalScope":{
+"kind":"interval",
+"startInclusive":"2026-09-28T16:00:00Z",
+"endExclusive":"2026-10-08T16:00:00Z"
+}
+},
+{
+"id":"asia:clm.hk.hsi-close",
+"kind":"quantitative",
+"statement":"The Hang Seng Index closed at 24,642.51 points on 28 September 2026, up 132.42 points on the HKEX Daily Quotations.",
+"provenanceRefs":[
+"asia:prov.hk.hsi-20260928",
+"asia:prov.hk.hsi-level"
+],
+"authorConfidence":"high",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-09-28T08:10:00Z"
+},
+"quantity":{
+"value":"24642.51",
+"unit":"ucum:1",
+"basis":"close",
+"direction":"up"
+}
+},
+{
+"id":"asia:clm.hk.hsi-pct",
+"kind":"quantitative",
+"statement":"The Hang Seng Index rose 0.54 percent from its 25 September close of 24,510.09 points, the percentage printed by both the exchange file and Xinhua.",
+"provenanceRefs":[
+"asia:prov.hk.hsi-pct",
+"asia:prov.hk.hsi-prev",
+"asia:prov.hk.hsi-20260928"
+],
+"authorConfidence":"high",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-09-28T08:10:00Z"
+},
+"quantity":{
+"value":"0.54",
+"unit":"ucum:%",
+"basis":"calculated",
+"direction":"up"
+}
+},
+{
+"id":"asia:clm.hk.hscei-close",
+"kind":"quantitative",
+"statement":"The Hang Seng China Enterprises Index closed at 8,216.84 points on 28 September 2026, up 51.06 points on the HKEX Daily Quotations.",
+"provenanceRefs":[
+"asia:prov.hk.hscei-20260928",
+"asia:prov.hk.hscei-level"
+],
+"authorConfidence":"high",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-09-28T08:10:00Z"
+},
+"quantity":{
+"value":"8216.84",
+"unit":"ucum:1",
+"basis":"close",
+"direction":"up"
+}
+},
+{
+"id":"asia:clm.hk.hscei-pct",
+"kind":"quantitative",
+"statement":"The Hang Seng China Enterprises Index rose 0.625 percent from its 25 September close of 8,165.78 points, the exchange file's three-decimal figure, which Xinhua reported as 0.63 percent.",
+"provenanceRefs":[
+"asia:prov.hk.hscei-pct",
+"asia:prov.hk.hscei-prev",
+"asia:prov.hk.hscei-20260928"
+],
+"authorConfidence":"high",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-09-28T08:10:00Z"
+},
+"quantity":{
+"value":"0.625",
+"unit":"ucum:%",
+"basis":"calculated",
+"direction":"up"
+}
+},
+{
+"id":"asia:clm.hk.hstech-pct",
+"kind":"quantitative",
+"statement":"The Hang Seng Tech Index fell 0.37 percent to 4,296 points from its 25 September close of 4,311.78 points, according to Xinhua close reports.",
+"provenanceRefs":[
+"asia:prov.hk.hstech-pct",
+"asia:prov.hk.hstech-20260925",
+"asia:prov.hk.hstech-20260928"
+],
+"authorConfidence":"high",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-09-28T08:10:00Z"
+},
+"quantity":{
+"value":"-0.37",
+"unit":"ucum:%",
+"basis":"calculated",
+"direction":"down"
+}
+}
+],
+"report":{
+"title":"Asia segment — 2026-09-28",
+"language":"en",
+"markdown":"## Overview\n\nOn Monday 28 September 2026, Tokyo, the Shanghai and Shenzhen exchanges and Hong Kong each held a regular trading session {{claim:asia:clm.sessions-held}}. The region split during the session, with Hong Kong's two main benchmarks rising while both Tokyo benchmarks and all four covered mainland indices fell, and the four largest declines were all on the mainland {{claim:asia:clm.session-character}}.\n\n## Japan\n\nThe Nikkei Stock Average closed at 65,877.62 points, down 486.58 points according to the Jiji Press closing table {{claim:asia:clm.jp.nikkei-close}}. Measured against its close of 66,364.20 points on Friday 25 September, the Nikkei fell 0.73 percent over the Monday session in Tokyo {{claim:asia:clm.jp.nikkei-pct}}. The broader TOPIX closed at 4,112.00 points, down 16.59 points on the same closing table {{claim:asia:clm.jp.topix-close}}. Against its Friday close of 4,128.59 points, TOPIX fell 0.40 percent over the Monday session in Tokyo {{claim:asia:clm.jp.topix-pct}}.\n\n## Mainland China\n\nMainland exchanges were closed from 25 to 27 September for Mid-Autumn Festival and reopened on Monday, so the previous mainland session was Thursday 24 September {{claim:asia:clm.cn.reopen}}. The Shanghai Composite Index closed at 3,823.62 points, according to the Xinhua mainland close report {{claim:asia:clm.cn.shcomp-close}}. Against its Thursday close of 3,888.37 points, the Shanghai Composite fell 1.67 percent, the same percentage Xinhua reported {{claim:asia:clm.cn.shcomp-pct}}. The Shenzhen Component Index closed at 12,858.75 points in the same Xinhua report {{claim:asia:clm.cn.szcomp-close}}. Against its Thursday close of 13,316.97 points, the Shenzhen Component fell 3.44 percent, again matching the Xinhua figure {{claim:asia:clm.cn.szcomp-pct}}.\n\nThe ChiNext Index fell 4.53 percent to 3,139.82 points from its Thursday close of 3,288.95 points in the prior session {{claim:asia:clm.cn.chinext-pct}}. The STAR Composite Index fell 4.31 percent to 1,836.09 points from its Thursday close of 1,918.87 points in the prior session {{claim:asia:clm.cn.star-pct}}. Mainland losses were heaviest on these two boards, each down more than 4 percent, against 3.44 percent for the Shenzhen Component and 1.67 percent for the Shanghai Composite Index {{claim:asia:clm.cn.growth-boards}}.\n\nTurnover of stocks covered by the two mainland indices totaled about 1.7 trillion yuan, or about 252.2 billion US dollars, up from 1.65 trillion yuan in the previous trading session, according to Xinhua {{claim:asia:clm.cn.turnover}}. Auto and wind power equipment shares led the gains, while precious metals and consumer electronics stocks were among the biggest decliners, according to Xinhua {{claim:asia:clm.cn.sectors}}. The Shenzhen exchange calendar lists 29 and 30 September as trading days, after which the Shanghai exchange closes for National Day from 1 to 7 October and reopens on Thursday 8 October {{claim:asia:clm.cn.nationalday}}.\n\n## Hong Kong\n\nThe Hang Seng Index closed at 24,642.51 points, up 132.42 points according to the exchange's Daily Quotations {{claim:asia:clm.hk.hsi-close}}. Against its Friday close of 24,510.09 points, the Hang Seng Index rose 0.54 percent, the figure printed by both the exchange file and Xinhua {{claim:asia:clm.hk.hsi-pct}}. The Hang Seng China Enterprises Index closed at 8,216.84 points, up 51.06 points on the same exchange table {{claim:asia:clm.hk.hscei-close}}. Against its Friday close of 8,165.78 points, the Hang Seng China Enterprises Index rose 0.625 percent on the exchange's three-decimal figure, which Xinhua reported as 0.63 percent at two-decimal precision {{claim:asia:clm.hk.hscei-pct}}. The Hang Seng Tech Index fell 0.37 percent to 4,296 points from its Friday close of 4,311.78 points, according to Xinhua close reports {{claim:asia:clm.hk.hstech-pct}}.\n\n## Coverage and gaps\n\n- The report is asserted at 2026-09-28T22:20:15Z; the remainder of the UTC reporting day up to 2026-09-29T00:00:00Z was not observed. Every covered market had closed for the day before that instant.\n- Jiji Press prints Tokyo levels and point changes but no percentage, so the Nikkei and TOPIX changes are computed from the two closing tables at two decimals and reproduce no published figure.\n- Percentage changes use closes from before the window: Tokyo and Hong Kong from Friday 25 September, and the mainland from Thursday 24 September because mainland exchanges were closed from 25 to 27 September. These prior closes are calculation inputs, not window values; the National Day closure from 1 to 7 October is scheduled context.\n- No Reuters or AP Asia session wrap is cited, so no drivers are asserted for the Tokyo and Hong Kong moves; the Jiji closing item carries levels only, and the mainland sector detail rests on Xinhua alone.\n- Coverage is limited to Tokyo, Shanghai, Shenzhen and Hong Kong. No per-date close report was retrieved for Seoul, Taipei, Sydney, Singapore or Mumbai, and no session direction is asserted for those markets.\n- The HKEX file and the Xinhua reports print no exchange instant for their closes. Tokyo closes are stamped 06:30 UTC from the Jiji item stamp of 15:30 JST, mainland closes 07:00 UTC at the 15:00 Beijing-time close, and Hong Kong closes 08:10 UTC after the 16:00 Hong Kong close and its closing auction; the mainland and Hong Kong instants are not stated by the cited sources.\n"
+},
+"gaps":[
+{
+"id":"asia:gap.window-tail",
+"reason":"unavailable-value",
+"section":"Reporting window",
+"description":"The report is asserted at 2026-09-28T22:20:15Z; the remainder of the UTC reporting day up to 2026-09-29T00:00:00Z was not observed. Every covered market had closed for the day before that instant.",
+"referenceRefs":[],
+"provenanceRefs":[]
+},
+{
+"id":"asia:gap.jp-no-published-percentage",
+"reason":"unavailable-value",
+"section":"Japan",
+"description":"Jiji Press prints Tokyo levels and point changes but no percentage, so the Nikkei and TOPIX changes are computed from the two closing tables at two decimals and reproduce no published figure.",
+"referenceRefs":[
+"asia:ref.jiji.close-20260928",
+"asia:ref.jiji.close-20260925"
+],
+"provenanceRefs":[
+"asia:prov.jp.nikkei-pct",
+"asia:prov.jp.topix-pct"
+]
+},
+{
+"id":"asia:gap.prior-sessions",
+"reason":"out-of-window",
+"section":"All markets",
+"description":"Percentage changes use closes from before the window: Tokyo and Hong Kong from Friday 25 September, and the mainland from Thursday 24 September because mainland exchanges were closed from 25 to 27 September. These prior closes are calculation inputs, not window values; the National Day closure from 1 to 7 October is scheduled context.",
+"referenceRefs":[
+"asia:ref.jiji.close-20260925",
+"asia:ref.xinhua.cn-close-20260924",
+"asia:ref.xinhua.hk-close-20260925",
+"asia:ref.sse.holidays-2026",
+"asia:ref.szse.calendar-202609"
+],
+"provenanceRefs":[
+"asia:prov.jp.nikkei-20260925",
+"asia:prov.jp.topix-20260925",
+"asia:prov.cn.shcomp-20260924",
+"asia:prov.cn.szcomp-20260924",
+"asia:prov.cn.chinext-20260924",
+"asia:prov.cn.star-20260924",
+"asia:prov.hk.hsi-prev",
+"asia:prov.hk.hscei-prev",
+"asia:prov.hk.hstech-20260925",
+"asia:prov.cn.nationalday-closure"
+]
+},
+{
+"id":"asia:gap.no-session-wrap",
+"reason":"missing-source",
+"section":"Drivers",
+"description":"No Reuters or AP Asia session wrap is cited, so no drivers are asserted for the Tokyo and Hong Kong moves; the Jiji closing item carries levels only, and the mainland sector detail rests on Xinhua alone.",
+"referenceRefs":[],
+"provenanceRefs":[]
+},
+{
+"id":"asia:gap.markets-not-covered",
+"reason":"other",
+"section":"Coverage",
+"description":"Coverage is limited to Tokyo, Shanghai, Shenzhen and Hong Kong. No per-date close report was retrieved for Seoul, Taipei, Sydney, Singapore or Mumbai, and no session direction is asserted for those markets.",
+"referenceRefs":[],
+"provenanceRefs":[]
+},
+{
+"id":"asia:gap.close-instants",
+"reason":"other",
+"section":"Temporal scope",
+"description":"The HKEX file and the Xinhua reports print no exchange instant for their closes. Tokyo closes are stamped 06:30 UTC from the Jiji item stamp of 15:30 JST, mainland closes 07:00 UTC at the 15:00 Beijing-time close, and Hong Kong closes 08:10 UTC after the 16:00 Hong Kong close and its closing auction; the mainland and Hong Kong instants are not stated by the cited sources.",
+"referenceRefs":[
+"asia:ref.hkex.dayquot-20260928",
+"asia:ref.xinhua.cn-close-20260928",
+"asia:ref.xinhua.hk-close-20260928"
+],
+"provenanceRefs":[]
+}
+]
+}

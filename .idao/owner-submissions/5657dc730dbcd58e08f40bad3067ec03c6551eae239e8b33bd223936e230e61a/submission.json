@@ -1,0 +1,1578 @@
+{
+"reportingWindow": {
+"startInclusive": "2026-09-28T00:00:00Z",
+"endExclusive": "2026-09-29T00:00:00Z",
+"asOf": "2026-09-28T22:21:10Z"
+},
+"references": [
+{
+"id": "sentiment:ref.nyse-hours",
+"type": "webpage",
+"title": "Holidays & Trading Hours",
+"publisher": "New York Stock Exchange",
+"URL": "https://www.nyse.com/trade/hours-calendars",
+"accessed": {
+"date-parts": [
+[
+2026,
+9,
+28
+]
+]
+}
+},
+{
+"id": "sentiment:ref.cboe-vix-quote",
+"type": "dataset",
+"title": "Cboe Volatility Index (VIX) delayed quote",
+"publisher": "Cboe Global Markets",
+"URL": "https://cdn-api.cboe.com/api/global/delayed_quotes/quotes/_VIX.json",
+"accessed": {
+"date-parts": [
+[
+2026,
+9,
+28
+]
+]
+}
+},
+{
+"id": "sentiment:ref.cboe-vix9d-quote",
+"type": "dataset",
+"title": "Cboe S&P 500 9-Day Volatility Index (VIX9D) delayed quote",
+"publisher": "Cboe Global Markets",
+"URL": "https://cdn-api.cboe.com/api/global/delayed_quotes/quotes/_VIX9D.json",
+"accessed": {
+"date-parts": [
+[
+2026,
+9,
+28
+]
+]
+}
+},
+{
+"id": "sentiment:ref.cboe-vvix-quote",
+"type": "dataset",
+"title": "Cboe VVIX Index delayed quote",
+"publisher": "Cboe Global Markets",
+"URL": "https://cdn-api.cboe.com/api/global/delayed_quotes/quotes/_VVIX.json",
+"accessed": {
+"date-parts": [
+[
+2026,
+9,
+28
+]
+]
+}
+},
+{
+"id": "sentiment:ref.cboe-vix-hist",
+"type": "dataset",
+"title": "VIX daily price history (VIX_History.csv)",
+"publisher": "Cboe Global Markets",
+"URL": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+"accessed": {
+"date-parts": [
+[
+2026,
+9,
+28
+]
+]
+}
+},
+{
+"id": "sentiment:ref.cboe-vix9d-hist",
+"type": "dataset",
+"title": "VIX9D daily price history (VIX9D_History.csv)",
+"publisher": "Cboe Global Markets",
+"URL": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX9D_History.csv",
+"accessed": {
+"date-parts": [
+[
+2026,
+9,
+28
+]
+]
+}
+},
+{
+"id": "sentiment:ref.cboe-vvix-hist",
+"type": "dataset",
+"title": "VVIX daily price history (VVIX_History.csv)",
+"publisher": "Cboe Global Markets",
+"URL": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VVIX_History.csv",
+"accessed": {
+"date-parts": [
+[
+2026,
+9,
+28
+]
+]
+}
+},
+{
+"id": "sentiment:ref.cnn-fg",
+"type": "dataset",
+"title": "Fear & Greed Index graph data for 2026-09-28",
+"publisher": "CNN",
+"URL": "https://production.dataviz.cnn.io/index/fearandgreed/graphdata/2026-09-28",
+"accessed": {
+"date-parts": [
+[
+2026,
+9,
+28
+]
+]
+}
+},
+{
+"id": "sentiment:ref.cboe-pc-0928",
+"type": "webpage",
+"title": "U.S. Options Market Statistics: Daily, trade date 28 September 2026",
+"publisher": "Cboe Global Markets",
+"URL": "https://www.cboe.com/markets/us/options/market-statistics/daily?dt=2026-09-28",
+"accessed": {
+"date-parts": [
+[
+2026,
+9,
+28
+]
+]
+}
+},
+{
+"id": "sentiment:ref.cboe-pc-0925",
+"type": "webpage",
+"title": "U.S. Options Market Statistics: Daily, trade date 25 September 2026",
+"publisher": "Cboe Global Markets",
+"URL": "https://www.cboe.com/markets/us/options/market-statistics/daily?dt=2026-09-25",
+"accessed": {
+"date-parts": [
+[
+2026,
+9,
+28
+]
+]
+}
+},
+{
+"id": "sentiment:ref.aaii",
+"type": "webpage",
+"title": "AAII Investor Sentiment Survey",
+"publisher": "American Association of Individual Investors",
+"URL": "https://www.aaii.com/sentimentsurvey",
+"accessed": {
+"date-parts": [
+[
+2026,
+9,
+28
+]
+]
+}
+},
+{
+"id": "sentiment:ref.naaim",
+"type": "webpage",
+"title": "NAAIM Exposure Index",
+"publisher": "National Association of Active Investment Managers",
+"URL": "https://naaim.org/programs/naaim-exposure-index/",
+"accessed": {
+"date-parts": [
+[
+2026,
+9,
+28
+]
+]
+}
+}
+],
+"provenances": [
+{
+"id": "sentiment:prov.nyse-holidays",
+"kind": "source-extract",
+"statement": "The NYSE holiday table, whose first data column is 2026, lists Labor Day on Monday, September 7 followed directly by Thanksgiving Day on Thursday, November 26, so no 2026 NYSE market holiday falls between those two dates.",
+"method": "Read the server-rendered holiday table in the raw HTML of the NYSE holidays and trading hours page.",
+"evidence": [
+{
+"referenceRef": "sentiment:ref.nyse-hours",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "holiday table header row"
+},
+"excerpt": "<th>Holiday</th><th>2026</th><th>2027</th><th>2028</th>"
+},
+{
+"referenceRef": "sentiment:ref.nyse-hours",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "Labor Day and Thanksgiving Day rows"
+},
+"excerpt": "<tr><th>Labor Day</th><td>Monday, September 7</td><td>Monday, September 6</td><td>Monday, September 4</td></tr><tr><th>Thanksgiving Day</th><td>Thursday, November 26***</td>"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "sentiment:prov.vix-quote",
+"kind": "source-extract",
+"statement": "Cboe's delayed quote for VIX gives close 16.07 and prev_day_close 14.87 with price_change_percent 8.0699 and last_trade_time 2026-09-28T16:15:01 US Eastern, which is 20:15:01Z under EDT (UTC-4); read at 22:06:55 UTC on 28 September 2026.",
+"method": "Parsed the JSON quote resource fetched with a browser User-Agent and converted last_trade_time from US Eastern daylight time to UTC.",
+"evidence": [
+{
+"referenceRef": "sentiment:ref.cboe-vix-quote",
+"role": "primary-anchor",
+"locator": {
+"kind": "section",
+"value": "data.close and data.prev_day_close"
+},
+"excerpt": "\"close\": 16.07, \"prev_day_close\": 14.87"
+},
+{
+"referenceRef": "sentiment:ref.cboe-vix-quote",
+"role": "primary-anchor",
+"locator": {
+"kind": "section",
+"value": "data.price_change_percent"
+},
+"excerpt": "\"price_change_percent\": 8.0699"
+},
+{
+"referenceRef": "sentiment:ref.cboe-vix-quote",
+"role": "primary-anchor",
+"locator": {
+"kind": "section",
+"value": "data.last_trade_time"
+},
+"excerpt": "\"last_trade_time\": \"2026-09-28T16:15:01\""
+}
+],
+"derivedFrom": []
+},
+{
+"id": "sentiment:prov.vix-prior",
+"kind": "source-extract",
+"statement": "The final row of Cboe's VIX daily archive at retrieval is dated 09/25/2026, the session before the reporting day, with a closing value of 14.870000 (14.87); the archive held no row for 09/28/2026.",
+"method": "Read the last data row of the CSV archive from Cboe's daily-prices endpoint.",
+"evidence": [
+{
+"referenceRef": "sentiment:ref.cboe-vix-hist",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "row DATE 09/25/2026, CLOSE column"
+},
+"excerpt": "09/25/2026,15.610000,15.940000,14.680000,14.870000"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "sentiment:prov.vix-close",
+"kind": "calculation",
+"statement": "The VIX reporting-day close of 16.07 index points, carried at two decimals.",
+"method": "Registered identity operation over the extracted value, rounded half-up at scale 2.",
+"evidence": [],
+"derivedFrom": [
+"sentiment:prov.vix-quote"
+],
+"calculation": {
+"operationId": "idao-mip.identity/v1",
+"inputs": [
+{
+"name": "current",
+"provenanceRef": "sentiment:prov.vix-quote",
+"value": {
+"value": "16.07",
+"unit": "ucum:1"
+}
+}
+],
+"rounding": {
+"mode": "half-up",
+"scale": 2
+},
+"result": {
+"value": "16.07",
+"unit": "ucum:1"
+}
+}
+},
+{
+"id": "sentiment:prov.vix-pct",
+"kind": "calculation",
+"statement": "The VIX close of 16.07 is 8.0699 percent above the 25 September close of 14.87, reproducing the price_change_percent Cboe states on the quote.",
+"method": "Registered percent-change operation with previous = 25 September close from the Cboe archive and current = 28 September close from the Cboe quote, rounded half-up at scale 4.",
+"evidence": [],
+"derivedFrom": [
+"sentiment:prov.vix-prior",
+"sentiment:prov.vix-quote"
+],
+"calculation": {
+"operationId": "idao-mip.percent-change/v1",
+"inputs": [
+{
+"name": "previous",
+"provenanceRef": "sentiment:prov.vix-prior",
+"value": {
+"value": "14.87",
+"unit": "ucum:1"
+}
+},
+{
+"name": "current",
+"provenanceRef": "sentiment:prov.vix-quote",
+"value": {
+"value": "16.07",
+"unit": "ucum:1"
+}
+}
+],
+"rounding": {
+"mode": "half-up",
+"scale": 4
+},
+"result": {
+"value": "8.0699",
+"unit": "ucum:%"
+}
+}
+},
+{
+"id": "sentiment:prov.vix9d-quote",
+"kind": "source-extract",
+"statement": "Cboe's delayed quote for VIX9D gives close 14.39 and prev_day_close 12.76 with price_change_percent 12.7743 and last_trade_time 2026-09-28T16:15:01 US Eastern, which is 20:15:01Z under EDT (UTC-4); read at 22:06:55 UTC on 28 September 2026.",
+"method": "Parsed the JSON quote resource fetched with a browser User-Agent and converted last_trade_time from US Eastern daylight time to UTC.",
+"evidence": [
+{
+"referenceRef": "sentiment:ref.cboe-vix9d-quote",
+"role": "primary-anchor",
+"locator": {
+"kind": "section",
+"value": "data.close and data.prev_day_close"
+},
+"excerpt": "\"close\": 14.39, \"prev_day_close\": 12.76"
+},
+{
+"referenceRef": "sentiment:ref.cboe-vix9d-quote",
+"role": "primary-anchor",
+"locator": {
+"kind": "section",
+"value": "data.price_change_percent"
+},
+"excerpt": "\"price_change_percent\": 12.7743"
+},
+{
+"referenceRef": "sentiment:ref.cboe-vix9d-quote",
+"role": "primary-anchor",
+"locator": {
+"kind": "section",
+"value": "data.last_trade_time"
+},
+"excerpt": "\"last_trade_time\": \"2026-09-28T16:15:01\""
+}
+],
+"derivedFrom": []
+},
+{
+"id": "sentiment:prov.vix9d-prior",
+"kind": "source-extract",
+"statement": "The final row of Cboe's VIX9D daily archive at retrieval is dated 09/25/2026, the session before the reporting day, with a closing value of 12.760000 (12.76); the archive held no row for 09/28/2026.",
+"method": "Read the last data row of the CSV archive from Cboe's daily-prices endpoint.",
+"evidence": [
+{
+"referenceRef": "sentiment:ref.cboe-vix9d-hist",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "row DATE 09/25/2026, CLOSE column"
+},
+"excerpt": "09/25/2026,13.320000,14.250000,12.420000,12.760000"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "sentiment:prov.vix9d-close",
+"kind": "calculation",
+"statement": "The VIX9D reporting-day close of 14.39 index points, carried at two decimals.",
+"method": "Registered identity operation over the extracted value, rounded half-up at scale 2.",
+"evidence": [],
+"derivedFrom": [
+"sentiment:prov.vix9d-quote"
+],
+"calculation": {
+"operationId": "idao-mip.identity/v1",
+"inputs": [
+{
+"name": "current",
+"provenanceRef": "sentiment:prov.vix9d-quote",
+"value": {
+"value": "14.39",
+"unit": "ucum:1"
+}
+}
+],
+"rounding": {
+"mode": "half-up",
+"scale": 2
+},
+"result": {
+"value": "14.39",
+"unit": "ucum:1"
+}
+}
+},
+{
+"id": "sentiment:prov.vix9d-pct",
+"kind": "calculation",
+"statement": "The VIX9D close of 14.39 is 12.7743 percent above the 25 September close of 12.76, reproducing the price_change_percent Cboe states on the quote.",
+"method": "Registered percent-change operation with previous = 25 September close from the Cboe archive and current = 28 September close from the Cboe quote, rounded half-up at scale 4.",
+"evidence": [],
+"derivedFrom": [
+"sentiment:prov.vix9d-prior",
+"sentiment:prov.vix9d-quote"
+],
+"calculation": {
+"operationId": "idao-mip.percent-change/v1",
+"inputs": [
+{
+"name": "previous",
+"provenanceRef": "sentiment:prov.vix9d-prior",
+"value": {
+"value": "12.76",
+"unit": "ucum:1"
+}
+},
+{
+"name": "current",
+"provenanceRef": "sentiment:prov.vix9d-quote",
+"value": {
+"value": "14.39",
+"unit": "ucum:1"
+}
+}
+],
+"rounding": {
+"mode": "half-up",
+"scale": 4
+},
+"result": {
+"value": "12.7743",
+"unit": "ucum:%"
+}
+}
+},
+{
+"id": "sentiment:prov.vvix-quote",
+"kind": "source-extract",
+"statement": "Cboe's delayed quote for VVIX gives close 91.02 and prev_day_close 87.84 with price_change_percent 3.6202 and last_trade_time 2026-09-28T16:15:01 US Eastern, which is 20:15:01Z under EDT (UTC-4); read at 22:06:56 UTC on 28 September 2026.",
+"method": "Parsed the JSON quote resource fetched with a browser User-Agent and converted last_trade_time from US Eastern daylight time to UTC.",
+"evidence": [
+{
+"referenceRef": "sentiment:ref.cboe-vvix-quote",
+"role": "primary-anchor",
+"locator": {
+"kind": "section",
+"value": "data.close and data.prev_day_close"
+},
+"excerpt": "\"close\": 91.02, \"prev_day_close\": 87.84"
+},
+{
+"referenceRef": "sentiment:ref.cboe-vvix-quote",
+"role": "primary-anchor",
+"locator": {
+"kind": "section",
+"value": "data.price_change_percent"
+},
+"excerpt": "\"price_change_percent\": 3.6202"
+},
+{
+"referenceRef": "sentiment:ref.cboe-vvix-quote",
+"role": "primary-anchor",
+"locator": {
+"kind": "section",
+"value": "data.last_trade_time"
+},
+"excerpt": "\"last_trade_time\": \"2026-09-28T16:15:01\""
+}
+],
+"derivedFrom": []
+},
+{
+"id": "sentiment:prov.vvix-prior",
+"kind": "source-extract",
+"statement": "The final row of Cboe's VVIX daily archive at retrieval is dated 09/25/2026, the session before the reporting day, with a closing value of 87.840000 (87.84); the archive held no row for 09/28/2026.",
+"method": "Read the last data row of the CSV archive from Cboe's daily-prices endpoint.",
+"evidence": [
+{
+"referenceRef": "sentiment:ref.cboe-vvix-hist",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "row DATE 09/25/2026, VVIX column"
+},
+"excerpt": "09/25/2026,87.840000"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "sentiment:prov.vvix-close",
+"kind": "calculation",
+"statement": "The VVIX reporting-day close of 91.02 index points, carried at two decimals.",
+"method": "Registered identity operation over the extracted value, rounded half-up at scale 2.",
+"evidence": [],
+"derivedFrom": [
+"sentiment:prov.vvix-quote"
+],
+"calculation": {
+"operationId": "idao-mip.identity/v1",
+"inputs": [
+{
+"name": "current",
+"provenanceRef": "sentiment:prov.vvix-quote",
+"value": {
+"value": "91.02",
+"unit": "ucum:1"
+}
+}
+],
+"rounding": {
+"mode": "half-up",
+"scale": 2
+},
+"result": {
+"value": "91.02",
+"unit": "ucum:1"
+}
+}
+},
+{
+"id": "sentiment:prov.vvix-pct",
+"kind": "calculation",
+"statement": "The VVIX close of 91.02 is 3.6202 percent above the 25 September close of 87.84, reproducing the price_change_percent Cboe states on the quote.",
+"method": "Registered percent-change operation with previous = 25 September close from the Cboe archive and current = 28 September close from the Cboe quote, rounded half-up at scale 4.",
+"evidence": [],
+"derivedFrom": [
+"sentiment:prov.vvix-prior",
+"sentiment:prov.vvix-quote"
+],
+"calculation": {
+"operationId": "idao-mip.percent-change/v1",
+"inputs": [
+{
+"name": "previous",
+"provenanceRef": "sentiment:prov.vvix-prior",
+"value": {
+"value": "87.84",
+"unit": "ucum:1"
+}
+},
+{
+"name": "current",
+"provenanceRef": "sentiment:prov.vvix-quote",
+"value": {
+"value": "91.02",
+"unit": "ucum:1"
+}
+}
+],
+"rounding": {
+"mode": "half-up",
+"scale": 4
+},
+"result": {
+"value": "3.6202",
+"unit": "ucum:%"
+}
+}
+},
+{
+"id": "sentiment:prov.session",
+"kind": "inference",
+"statement": "Monday 28 September 2026 was a scheduled US trading day, since no 2026 NYSE holiday falls between 7 September and 26 November, and the session took place, since Cboe's VIX quote carries a last_trade_time of 16:15:01 ET on 28 September 2026.",
+"method": "Combined the exchange holiday calendar with the dated closing stamp on Cboe's quote resource.",
+"evidence": [],
+"derivedFrom": [
+"sentiment:prov.nyse-holidays",
+"sentiment:prov.vix-quote"
+]
+},
+{
+"id": "sentiment:prov.term",
+"kind": "inference",
+"statement": "At the close VIX9D (14.39) was below VIX (16.07), while its rise from the 25 September close (12.7743 percent) exceeded that of VIX (8.0699 percent).",
+"method": "Compared the two reporting-day closes and the two reproduced percent changes.",
+"evidence": [],
+"derivedFrom": [
+"sentiment:prov.vix9d-quote",
+"sentiment:prov.vix-quote",
+"sentiment:prov.vix9d-pct",
+"sentiment:prov.vix-pct"
+]
+},
+{
+"id": "sentiment:prov.fg-composite",
+"kind": "source-extract",
+"statement": "CNN's Fear & Greed data resource for 2026-09-28 gives a composite score of 33.9428571428571 rated fear, with previous_close 37.0, previous_1_week 34.1714285714286, previous_1_month 53.74285714285714 and previous_1_year 51.28571428571428. The fear_and_greed.timestamp read 2026-09-28T21:47:33Z at 22:06:55 UTC and 2026-09-28T22:02:43Z at the confirming re-read at 22:19:21 UTC, with every value unchanged. The fear_and_greed_historical.data series held a single datapoint, the current reading, so previous_close has no series datapoint to be cross-checked against.",
+"method": "Fetched the JSON resource with a browser User-Agent plus CNN Referer and Origin headers; the excerpts quote value pairs only, because the resource restamps itself on its refresh cycle.",
+"evidence": [
+{
+"referenceRef": "sentiment:ref.cnn-fg",
+"role": "sentiment",
+"locator": {
+"kind": "section",
+"value": "fear_and_greed"
+},
+"excerpt": "\"score\": 33.9428571428571, \"rating\": \"fear\""
+},
+{
+"referenceRef": "sentiment:ref.cnn-fg",
+"role": "sentiment",
+"locator": {
+"kind": "section",
+"value": "fear_and_greed comparators"
+},
+"excerpt": "\"previous_close\": 37.0, \"previous_1_week\": 34.1714285714286, \"previous_1_month\": 53.74285714285714, \"previous_1_year\": 51.28571428571428"
+},
+{
+"referenceRef": "sentiment:ref.cnn-fg",
+"role": "sentiment",
+"locator": {
+"kind": "timestamp",
+"value": "fear_and_greed.timestamp 2026-09-28T22:02:43Z"
+}
+},
+{
+"referenceRef": "sentiment:ref.cnn-fg",
+"role": "sentiment",
+"locator": {
+"kind": "section",
+"value": "fear_and_greed_historical.data, one datapoint"
+}
+}
+],
+"derivedFrom": []
+},
+{
+"id": "sentiment:prov.fg-score",
+"kind": "calculation",
+"statement": "CNN's composite score of 33.9428571428571 carried at two decimals.",
+"method": "Registered identity operation over the extracted value, rounded half-up at scale 2.",
+"evidence": [],
+"derivedFrom": [
+"sentiment:prov.fg-composite"
+],
+"calculation": {
+"operationId": "idao-mip.identity/v1",
+"inputs": [
+{
+"name": "current",
+"provenanceRef": "sentiment:prov.fg-composite",
+"value": {
+"value": "33.9428571428571",
+"unit": "ucum:1"
+}
+}
+],
+"rounding": {
+"mode": "half-up",
+"scale": 2
+},
+"result": {
+"value": "33.94",
+"unit": "ucum:1"
+}
+}
+},
+{
+"id": "sentiment:prov.fg-components",
+"kind": "source-extract",
+"statement": "In the same resource the seven components carry these top-level scores and ratings: market_momentum_sp500 30.6 fear; stock_price_strength 0 extreme fear; stock_price_breadth 0 extreme fear; put_call_options 40.2 fear; market_volatility_vix 50 neutral; safe_haven_demand 52.4 neutral; junk_bond_demand 64 greed. The raw indicator values inside each component's data array carry ratings of their own and are not used.",
+"method": "Read each component's top-level score and rating from the JSON resource; market_momentum_sp125 and market_volatility_vix_50 repeat sibling scores and are not counted.",
+"evidence": [
+{
+"referenceRef": "sentiment:ref.cnn-fg",
+"role": "sentiment",
+"locator": {
+"kind": "section",
+"value": "market_momentum_sp500"
+},
+"excerpt": "\"score\": 30.6, \"rating\": \"fear\""
+},
+{
+"referenceRef": "sentiment:ref.cnn-fg",
+"role": "sentiment",
+"locator": {
+"kind": "section",
+"value": "stock_price_strength"
+},
+"excerpt": "\"score\": 0, \"rating\": \"extreme fear\""
+},
+{
+"referenceRef": "sentiment:ref.cnn-fg",
+"role": "sentiment",
+"locator": {
+"kind": "section",
+"value": "stock_price_breadth"
+},
+"excerpt": "\"score\": 0, \"rating\": \"extreme fear\""
+},
+{
+"referenceRef": "sentiment:ref.cnn-fg",
+"role": "sentiment",
+"locator": {
+"kind": "section",
+"value": "put_call_options"
+},
+"excerpt": "\"score\": 40.2, \"rating\": \"fear\""
+},
+{
+"referenceRef": "sentiment:ref.cnn-fg",
+"role": "sentiment",
+"locator": {
+"kind": "section",
+"value": "market_volatility_vix"
+},
+"excerpt": "\"score\": 50, \"rating\": \"neutral\""
+},
+{
+"referenceRef": "sentiment:ref.cnn-fg",
+"role": "sentiment",
+"locator": {
+"kind": "section",
+"value": "safe_haven_demand"
+},
+"excerpt": "\"score\": 52.4, \"rating\": \"neutral\""
+},
+{
+"referenceRef": "sentiment:ref.cnn-fg",
+"role": "sentiment",
+"locator": {
+"kind": "section",
+"value": "junk_bond_demand"
+},
+"excerpt": "\"score\": 64, \"rating\": \"greed\""
+}
+],
+"derivedFrom": []
+},
+{
+"id": "sentiment:prov.fg-balance",
+"kind": "inference",
+"statement": "Four of the seven components (market momentum, stock price strength, stock price breadth and put/call options) rated fear or extreme fear, two (market volatility and safe-haven demand) rated neutral and one (junk-bond demand) rated greed.",
+"method": "Counted the component ratings extracted from the resource.",
+"evidence": [],
+"derivedFrom": [
+"sentiment:prov.fg-components"
+]
+},
+{
+"id": "sentiment:prov.pc-0928",
+"kind": "source-extract",
+"statement": "Cboe's daily options statistics page requested for trade date 28 September 2026 rendered with that date selected and without a put/call ratios table at 22:06:57 UTC and again at 22:19:24 UTC on 28 September 2026.",
+"method": "Fetched the per-date page with a browser User-Agent and searched the server-rendered HTML for the ratios table.",
+"evidence": [
+{
+"referenceRef": "sentiment:ref.cboe-pc-0928",
+"role": "primary-anchor",
+"locator": {
+"kind": "section",
+"value": "trade date input; ratios table absent"
+},
+"excerpt": "value=\"28 September 2026\""
+}
+],
+"derivedFrom": []
+},
+{
+"id": "sentiment:prov.pc-0925",
+"kind": "source-extract",
+"statement": "Cboe's daily options statistics for trade date 25 September 2026 give a total put/call ratio of 0.75, an index put/call ratio of 0.95, an equity put/call ratio of 0.52 and an SPX + SPXW put/call ratio of 1.06.",
+"method": "Read the server-rendered ratios table in the raw HTML of the per-date page after confirming its trade date input.",
+"evidence": [
+{
+"referenceRef": "sentiment:ref.cboe-pc-0925",
+"role": "context",
+"locator": {
+"kind": "section",
+"value": "trade date input"
+},
+"excerpt": "value=\"25 September 2026\""
+},
+{
+"referenceRef": "sentiment:ref.cboe-pc-0925",
+"role": "context",
+"locator": {
+"kind": "table",
+"value": "ratios table, TOTAL PUT/CALL RATIO row"
+},
+"excerpt": "TOTAL PUT/CALL RATIO</td><td class=\"tw-align-middle tw-text-right\">0.75</td>"
+},
+{
+"referenceRef": "sentiment:ref.cboe-pc-0925",
+"role": "context",
+"locator": {
+"kind": "table",
+"value": "ratios table, INDEX PUT/CALL RATIO row"
+},
+"excerpt": "INDEX PUT/CALL RATIO</td><td class=\"tw-align-middle tw-text-right\">0.95</td>"
+},
+{
+"referenceRef": "sentiment:ref.cboe-pc-0925",
+"role": "context",
+"locator": {
+"kind": "table",
+"value": "ratios table, EQUITY PUT/CALL RATIO row"
+},
+"excerpt": "EQUITY PUT/CALL RATIO</td><td class=\"tw-align-middle tw-text-right\">0.52</td>"
+},
+{
+"referenceRef": "sentiment:ref.cboe-pc-0925",
+"role": "context",
+"locator": {
+"kind": "table",
+"value": "ratios table, SPX + SPXW PUT/CALL RATIO row"
+},
+"excerpt": "SPX + SPXW PUT/CALL RATIO</td><td class=\"tw-align-middle tw-text-right\">1.06</td>"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "sentiment:prov.aaii-panel",
+"kind": "source-extract",
+"statement": "AAII's current-results panel reports the week ending September 23, 2026 with 32.7% bullish, 19.2% neutral and 48.1% bearish, and a bull-bear spread of -15.4 percentage points.",
+"method": "Read the current-results panel from the raw HTML of the AAII sentiment survey page.",
+"evidence": [
+{
+"referenceRef": "sentiment:ref.aaii",
+"role": "sentiment",
+"locator": {
+"kind": "section",
+"value": "This week results panel, week label"
+},
+"excerpt": "<span class=\"ssv2-gauge-week\">Week ending September 23, 2026</span>"
+},
+{
+"referenceRef": "sentiment:ref.aaii",
+"role": "sentiment",
+"locator": {
+"kind": "section",
+"value": "This week results panel, Bullish"
+},
+"excerpt": "<div class=\"ssv2-snum bull\">32.7%</div>"
+},
+{
+"referenceRef": "sentiment:ref.aaii",
+"role": "sentiment",
+"locator": {
+"kind": "section",
+"value": "This week results panel, Neutral"
+},
+"excerpt": "<div class=\"ssv2-snum neut\">19.2%</div>"
+},
+{
+"referenceRef": "sentiment:ref.aaii",
+"role": "sentiment",
+"locator": {
+"kind": "section",
+"value": "This week results panel, Bearish"
+},
+"excerpt": "<div class=\"ssv2-snum bear\">48.1%</div>"
+},
+{
+"referenceRef": "sentiment:ref.aaii",
+"role": "sentiment",
+"locator": {
+"kind": "section",
+"value": "This week results panel, Bull-Bear Spread"
+},
+"excerpt": "Spread: -15.4 pp"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "sentiment:prov.aaii-rows",
+"kind": "source-extract",
+"statement": "AAII's weekly results table lists 9/23/2026 at 32.7% bullish, 19.2% neutral and 48.1% bearish, and 9/16/2026 at 28.8% bullish, 17.9% neutral and 53.3% bearish.",
+"method": "Read the dated weekly rows from the raw HTML of the AAII sentiment survey page.",
+"evidence": [
+{
+"referenceRef": "sentiment:ref.aaii",
+"role": "sentiment",
+"locator": {
+"kind": "table",
+"value": "weekly results, row 9/23/2026"
+},
+"excerpt": "<div class=\"date\">9/23/2026</div>"
+},
+{
+"referenceRef": "sentiment:ref.aaii",
+"role": "sentiment",
+"locator": {
+"kind": "table",
+"value": "weekly results, row 9/23/2026, bullish"
+},
+"excerpt": "<div class=\"bar bullish\" style=\"width:32.7%\">32.7%</div>"
+},
+{
+"referenceRef": "sentiment:ref.aaii",
+"role": "sentiment",
+"locator": {
+"kind": "table",
+"value": "weekly results, row 9/23/2026, neutral"
+},
+"excerpt": "<div class=\"bar neutral\" style=\"width:19.2%\">19.2%</div>"
+},
+{
+"referenceRef": "sentiment:ref.aaii",
+"role": "sentiment",
+"locator": {
+"kind": "table",
+"value": "weekly results, row 9/23/2026, bearish"
+},
+"excerpt": "<div class=\"bar bearish\" style=\"width:48.1%\">48.1%</div>"
+},
+{
+"referenceRef": "sentiment:ref.aaii",
+"role": "sentiment",
+"locator": {
+"kind": "table",
+"value": "weekly results, row 9/16/2026"
+},
+"excerpt": "<div class=\"date\">9/16/2026</div>"
+},
+{
+"referenceRef": "sentiment:ref.aaii",
+"role": "sentiment",
+"locator": {
+"kind": "table",
+"value": "weekly results, row 9/16/2026, bullish"
+},
+"excerpt": "<div class=\"bar bullish\" style=\"width:28.8%\">28.8%</div>"
+},
+{
+"referenceRef": "sentiment:ref.aaii",
+"role": "sentiment",
+"locator": {
+"kind": "table",
+"value": "weekly results, row 9/16/2026, neutral"
+},
+"excerpt": "<div class=\"bar neutral\" style=\"width:17.9%\">17.9%</div>"
+},
+{
+"referenceRef": "sentiment:ref.aaii",
+"role": "sentiment",
+"locator": {
+"kind": "table",
+"value": "weekly results, row 9/16/2026, bearish"
+},
+"excerpt": "<div class=\"bar bearish\" style=\"width:53.3%\">53.3%</div>"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "sentiment:prov.aaii-bear",
+"kind": "calculation",
+"statement": "The AAII bearish share of 48.1 percent for the week ending 23 September 2026, carried at one decimal.",
+"method": "Registered identity operation over the extracted value, rounded half-up at scale 1.",
+"evidence": [],
+"derivedFrom": [
+"sentiment:prov.aaii-panel"
+],
+"calculation": {
+"operationId": "idao-mip.identity/v1",
+"inputs": [
+{
+"name": "current",
+"provenanceRef": "sentiment:prov.aaii-panel",
+"value": {
+"value": "48.1",
+"unit": "ucum:%"
+}
+}
+],
+"rounding": {
+"mode": "half-up",
+"scale": 1
+},
+"result": {
+"value": "48.1",
+"unit": "ucum:%"
+}
+}
+},
+{
+"id": "sentiment:prov.aaii-wow",
+"kind": "inference",
+"statement": "Between the weeks ending 16 and 23 September 2026 the bearish share fell from 53.3% to 48.1% and the bullish share rose from 28.8% to 32.7%, with bears remaining the largest of the three groups.",
+"method": "Compared the two dated weekly rows.",
+"evidence": [],
+"derivedFrom": [
+"sentiment:prov.aaii-rows"
+]
+},
+{
+"id": "sentiment:prov.aaii-cadence",
+"kind": "source-extract",
+"statement": "AAII states that voting runs Thursday through Wednesday and that results are published Thursday.",
+"method": "Read the survey description from the raw HTML of the AAII sentiment survey page.",
+"evidence": [
+{
+"referenceRef": "sentiment:ref.aaii",
+"role": "context",
+"locator": {
+"kind": "section",
+"value": "how the survey works, card 01"
+},
+"excerpt": "Voting runs Thursday through Wednesday."
+},
+{
+"referenceRef": "sentiment:ref.aaii",
+"role": "context",
+"locator": {
+"kind": "section",
+"value": "how the survey works, card 02"
+},
+"excerpt": "Results published Thursday"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "sentiment:prov.aaii-hist",
+"kind": "source-extract",
+"statement": "AAII's historical-view panel shows an element labelled 1-Year Bearish High dated Week Ending 9/24/2026; its bar read 55.6% at 22:06:56 UTC on 28 September 2026 and is recorded by locator only, with no percentage adopted.",
+"method": "Read the historical-view panel labels from the raw HTML of the AAII sentiment survey page.",
+"evidence": [
+{
+"referenceRef": "sentiment:ref.aaii",
+"role": "context",
+"locator": {
+"kind": "section",
+"value": "historical-view panel, bearish element label"
+},
+"excerpt": "1-Year Bearish High"
+},
+{
+"referenceRef": "sentiment:ref.aaii",
+"role": "context",
+"locator": {
+"kind": "section",
+"value": "historical-view panel, bearish element date"
+},
+"excerpt": "Week Ending 9/24/2026"
+},
+{
+"referenceRef": "sentiment:ref.aaii",
+"role": "context",
+"locator": {
+"kind": "table",
+"value": "historical-view panel, 1-Year Bearish High bar"
+}
+}
+],
+"derivedFrom": []
+},
+{
+"id": "sentiment:prov.aaii-defect",
+"kind": "inference",
+"statement": "9/24/2026 is a Thursday, so the 1-Year Bearish High label fits neither the survey's Thursday-through-Wednesday voting week, whose weeks end on a Wednesday, nor the adjacent weekly row dated 9/23/2026.",
+"method": "Checked the element's week-ending date against the stated voting cadence and the dated weekly rows.",
+"evidence": [],
+"derivedFrom": [
+"sentiment:prov.aaii-hist",
+"sentiment:prov.aaii-cadence",
+"sentiment:prov.aaii-rows"
+]
+},
+{
+"id": "sentiment:prov.naaim",
+"kind": "source-extract",
+"statement": "NAAIM states that effective August 1, 2026 the NAAIM Exposure Index transitioned to a subscription-based access model.",
+"method": "Read the page description from the raw HTML of the NAAIM Exposure Index page.",
+"evidence": [
+{
+"referenceRef": "sentiment:ref.naaim",
+"role": "sentiment",
+"locator": {
+"kind": "section",
+"value": "page description"
+},
+"excerpt": "Effective August 1, 2026, the NAAIM Exposure Index has transitioned to a subscription-based access model."
+}
+],
+"derivedFrom": []
+},
+{
+"id": "sentiment:prov.synthesis",
+"kind": "synthesis",
+"statement": "On 28 September 2026 Cboe's volatility gauges rose across the 9-day, 30-day and volatility-of-volatility measures while CNN's composite read fear below its stated previous close, together indicating a more risk-averse tone in US equity sentiment on the reporting day.",
+"method": "Combined the three reproduced Cboe percent changes with the CNN composite reading and its stated comparator.",
+"evidence": [],
+"derivedFrom": [
+"sentiment:prov.vix-pct",
+"sentiment:prov.vix9d-pct",
+"sentiment:prov.vvix-pct",
+"sentiment:prov.fg-composite"
+]
+}
+],
+"claims": [
+{
+"id": "sentiment:clm.vix-close",
+"kind": "quantitative",
+"statement": "The Cboe Volatility Index (VIX) closed at 16.07 index points on 28 September 2026, per Cboe's delayed quote stamped 16:15:01 ET (20:15:01Z).",
+"provenanceRefs": [
+"sentiment:prov.vix-quote",
+"sentiment:prov.vix-close"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-28T20:15:01Z"
+},
+"quantity": {
+"value": "16.07",
+"unit": "ucum:1",
+"basis": "close",
+"direction": "not-applicable"
+}
+},
+{
+"id": "sentiment:clm.vix-chg",
+"kind": "quantitative",
+"statement": "The VIX close on 28 September 2026 was 8.0699 percent above its 25 September close of 14.87.",
+"provenanceRefs": [
+"sentiment:prov.vix-pct",
+"sentiment:prov.vix-prior",
+"sentiment:prov.vix-quote"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-28T20:15:01Z"
+},
+"quantity": {
+"value": "8.0699",
+"unit": "ucum:%",
+"basis": "calculated",
+"direction": "up"
+}
+},
+{
+"id": "sentiment:clm.vix9d-close",
+"kind": "quantitative",
+"statement": "The Cboe S&P 500 9-Day Volatility Index (VIX9D) closed at 14.39 index points on 28 September 2026, per Cboe's delayed quote stamped 16:15:01 ET (20:15:01Z).",
+"provenanceRefs": [
+"sentiment:prov.vix9d-quote",
+"sentiment:prov.vix9d-close"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-28T20:15:01Z"
+},
+"quantity": {
+"value": "14.39",
+"unit": "ucum:1",
+"basis": "close",
+"direction": "not-applicable"
+}
+},
+{
+"id": "sentiment:clm.vix9d-chg",
+"kind": "quantitative",
+"statement": "The VIX9D close on 28 September 2026 was 12.7743 percent above its 25 September close of 12.76.",
+"provenanceRefs": [
+"sentiment:prov.vix9d-pct",
+"sentiment:prov.vix9d-prior",
+"sentiment:prov.vix9d-quote"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-28T20:15:01Z"
+},
+"quantity": {
+"value": "12.7743",
+"unit": "ucum:%",
+"basis": "calculated",
+"direction": "up"
+}
+},
+{
+"id": "sentiment:clm.vvix-close",
+"kind": "quantitative",
+"statement": "The Cboe VVIX Index closed at 91.02 index points on 28 September 2026, per Cboe's delayed quote stamped 16:15:01 ET (20:15:01Z).",
+"provenanceRefs": [
+"sentiment:prov.vvix-quote",
+"sentiment:prov.vvix-close"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-28T20:15:01Z"
+},
+"quantity": {
+"value": "91.02",
+"unit": "ucum:1",
+"basis": "close",
+"direction": "not-applicable"
+}
+},
+{
+"id": "sentiment:clm.vvix-chg",
+"kind": "quantitative",
+"statement": "The VVIX close on 28 September 2026 was 3.6202 percent above its 25 September close of 87.84.",
+"provenanceRefs": [
+"sentiment:prov.vvix-pct",
+"sentiment:prov.vvix-prior",
+"sentiment:prov.vvix-quote"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-28T20:15:01Z"
+},
+"quantity": {
+"value": "3.6202",
+"unit": "ucum:%",
+"basis": "calculated",
+"direction": "up"
+}
+},
+{
+"id": "sentiment:clm.session",
+"kind": "factual",
+"statement": "Monday 28 September 2026 was a regular US trading session: the NYSE lists no 2026 market holiday between Labor Day and Thanksgiving, and Cboe disseminated closing index values stamped 16:15:01 ET for the day.",
+"provenanceRefs": [
+"sentiment:prov.session",
+"sentiment:prov.nyse-holidays",
+"sentiment:prov.vix-quote"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-28T20:15:01Z"
+}
+},
+{
+"id": "sentiment:clm.term",
+"kind": "interpretive",
+"statement": "VIX9D closed below VIX but rose by the larger percentage, so near-dated implied volatility led the day's increase without inverting the short end of the curve.",
+"provenanceRefs": [
+"sentiment:prov.term"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-28T20:15:01Z"
+}
+},
+{
+"id": "sentiment:clm.fg-score",
+"kind": "quantitative",
+"statement": "CNN's Fear & Greed Index read 33.94, rated fear, in the reading stamped 2026-09-28T22:02:43Z; the composite is neither an exchange close nor a dated release, so its level carries basis other.",
+"provenanceRefs": [
+"sentiment:prov.fg-composite",
+"sentiment:prov.fg-score"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-28T22:02:43Z"
+},
+"quantity": {
+"value": "33.94",
+"unit": "ucum:1",
+"basis": "other",
+"direction": "not-applicable"
+}
+},
+{
+"id": "sentiment:clm.fg-comparators",
+"kind": "factual",
+"statement": "CNN states comparators of 37.0 for the previous close, 34.17 one week earlier, 53.74 one month earlier and 51.29 one year earlier, all above the current reading; the historical series held only the current datapoint, so the previous close could not be cross-checked.",
+"provenanceRefs": [
+"sentiment:prov.fg-composite"
+],
+"authorConfidence": "medium",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-28T22:02:43Z"
+}
+},
+{
+"id": "sentiment:clm.fg-components",
+"kind": "factual",
+"statement": "Among the seven components, market momentum (30.6) and put/call options (40.2) rated fear, stock price strength and breadth (0 each) rated extreme fear, market volatility (50) and safe-haven demand (52.4) rated neutral, and junk-bond demand (64) rated greed.",
+"provenanceRefs": [
+"sentiment:prov.fg-components"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-28T22:02:43Z"
+}
+},
+{
+"id": "sentiment:clm.fg-balance",
+"kind": "interpretive",
+"statement": "Four of the seven components sat in fear or extreme fear against one in greed, so the composite's fear rating reflects a broad set of inputs rather than a single outlier.",
+"provenanceRefs": [
+"sentiment:prov.fg-balance"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-28T22:02:43Z"
+}
+},
+{
+"id": "sentiment:clm.pc-component",
+"kind": "factual",
+"statement": "CNN's put/call options component scored 40.2, which the publisher rates as fear.",
+"provenanceRefs": [
+"sentiment:prov.fg-components"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-28T22:02:43Z"
+}
+},
+{
+"id": "sentiment:clm.pc-absent",
+"kind": "factual",
+"statement": "Cboe's per-date statistics page for 28 September 2026 had no put/call ratios table when read at 22:06:57 and 22:19:24 UTC.",
+"provenanceRefs": [
+"sentiment:prov.pc-0928"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-28T22:19:24Z"
+}
+},
+{
+"id": "sentiment:clm.pc-context",
+"kind": "factual",
+"statement": "For the previous session, trade date 25 September 2026, Cboe's daily statistics show a total put/call ratio of 0.75, an equity ratio of 0.52, an index ratio of 0.95 and an SPX + SPXW ratio of 1.06.",
+"provenanceRefs": [
+"sentiment:prov.pc-0925"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "interval",
+"startInclusive": "2026-09-25T04:00:00Z",
+"endExclusive": "2026-09-26T04:00:00Z"
+}
+},
+{
+"id": "sentiment:clm.aaii-week",
+"kind": "factual",
+"statement": "AAII's survey for the voting week ending 23 September 2026 found 32.7% of respondents bullish and 19.2% neutral, with a bull-bear spread of -15.4 percentage points.",
+"provenanceRefs": [
+"sentiment:prov.aaii-panel"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "interval",
+"startInclusive": "2026-09-17T04:01:00Z",
+"endExclusive": "2026-09-24T04:00:00Z"
+}
+},
+{
+"id": "sentiment:clm.aaii-bearish",
+"kind": "quantitative",
+"statement": "Bears were 48.1 percent of respondents in AAII's survey for the week ending 23 September 2026, the largest of the three groups.",
+"provenanceRefs": [
+"sentiment:prov.aaii-panel",
+"sentiment:prov.aaii-bear"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "interval",
+"startInclusive": "2026-09-17T04:01:00Z",
+"endExclusive": "2026-09-24T04:00:00Z"
+},
+"quantity": {
+"value": "48.1",
+"unit": "ucum:%",
+"basis": "release",
+"direction": "not-applicable"
+}
+},
+{
+"id": "sentiment:clm.aaii-wow",
+"kind": "factual",
+"statement": "Against the week ending 16 September 2026, the AAII bearish share fell from 53.3% to 48.1% and the bullish share rose from 28.8% to 32.7%.",
+"provenanceRefs": [
+"sentiment:prov.aaii-wow",
+"sentiment:prov.aaii-rows"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "interval",
+"startInclusive": "2026-09-10T04:01:00Z",
+"endExclusive": "2026-09-24T04:00:00Z"
+}
+},
+{
+"id": "sentiment:clm.aaii-defect",
+"kind": "factual",
+"statement": "AAII's historical-view panel dates its one-year bearish high to a week ending 9/24/2026, a Thursday that fits neither the survey's Thursday-through-Wednesday voting week nor its adjacent weekly row, so no figure from that element is used here.",
+"provenanceRefs": [
+"sentiment:prov.aaii-defect"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-28T22:06:56Z"
+}
+},
+{
+"id": "sentiment:clm.synthesis",
+"kind": "interpretive",
+"statement": "Taken together, the in-window gauges point to a more risk-averse tone on 28 September 2026, with implied volatility up across the 9-day, 30-day and volatility-of-volatility measures while CNN's composite held in fear below its stated previous close.",
+"provenanceRefs": [
+"sentiment:prov.synthesis"
+],
+"authorConfidence": "medium",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-09-28T22:02:43Z"
+}
+}
+],
+"report": {
+"title": "Sentiment segment: Monday, 28 September 2026",
+"language": "en",
+"markdown": "This segment covers the UTC day of Monday, 28 September 2026 (00:00 to 24:00 UTC), with readings taken up to 22:21:10 UTC.\n\n## Session\n\nMonday 28 September 2026 was a regular US trading session, with no NYSE market holiday listed between Labor Day and Thanksgiving and Cboe closing index values disseminated for the day {{claim:sentiment:clm.session}}.\n\n## Volatility complex\n\nThe Cboe Volatility Index (VIX) closed at 16.07 index points, stamped 16:15:01 ET on Cboe's delayed quote {{claim:sentiment:clm.vix-close}}. That close was 8.0699 percent above the 25 September close of 14.87 in the Cboe archive, a rise for the 30-day gauge {{claim:sentiment:clm.vix-chg}}.\n\nThe 9-day VIX9D closed at 14.39 index points on the same delayed-quote record {{claim:sentiment:clm.vix9d-close}}. It rose 12.7743 percent from the 25 September close of 12.76 recorded in the Cboe archive {{claim:sentiment:clm.vix9d-chg}}.\n\nThe VVIX, which tracks the expected volatility of the VIX itself, closed at 91.02 index points on Cboe's delayed quote {{claim:sentiment:clm.vvix-close}}. That was 3.6202 percent above its 25 September close of 87.84 in the Cboe archive series {{claim:sentiment:clm.vvix-chg}}.\n\nThe 9-day gauge therefore stayed below the 30-day VIX while rising by the larger percentage, so near-dated implied volatility led the increase without inverting the short end of the curve {{claim:sentiment:clm.term}}.\n\n## Composite: CNN Fear & Greed\n\nCNN's Fear & Greed Index read 33.94, rated fear, in the reading stamped 22:02:43 UTC on CNN's data resource {{claim:sentiment:clm.fg-score}}. CNN states comparators of 37.0 for the previous close, 34.17 a week earlier, 53.74 a month earlier and 51.29 a year earlier, all of them above the current reading, though the historical series held only the current datapoint, so the previous close could not be cross-checked {{claim:sentiment:clm.fg-comparators}}.\n\nAmong the seven components, market momentum (30.6) and put/call options (40.2) rated fear, stock price strength and breadth (0 each) rated extreme fear, market volatility (50) and safe-haven demand (52.4) rated neutral, and junk-bond demand (64) rated greed in the same resource {{claim:sentiment:clm.fg-components}}. Four of the seven components sat in fear or extreme fear against one in greed, so the composite's fear rating reflects a broad set of inputs rather than a single outlier {{claim:sentiment:clm.fg-balance}}.\n\n## Options positioning\n\nCboe's per-date statistics page for 28 September 2026 had no put/call ratios table when read at 22:06:57 and 22:19:24 UTC, so the exchange's own ratios for the reporting day are not reported here {{claim:sentiment:clm.pc-absent}}. CNN's put/call options component scored 40.2, which the publisher rates as fear on its own scale {{claim:sentiment:clm.pc-component}}.\n\nFor the previous session, trade date 25 September 2026, Cboe's daily statistics show a total put/call ratio of 0.75, an equity ratio of 0.52, an index ratio of 0.95 and an SPX + SPXW ratio of 1.06, carried here as out-of-window context {{claim:sentiment:clm.pc-context}}.\n\n## Surveys\n\nAAII's survey for the voting week ending 23 September 2026, carried here as out-of-window context, found 32.7% of respondents bullish and 19.2% neutral, with a bull-bear spread of -15.4 percentage points among respondents {{claim:sentiment:clm.aaii-week}}. Bears made up 48.1 percent of that week's respondents, the largest of the three groups in the survey {{claim:sentiment:clm.aaii-bearish}}. Against the week ending 16 September, the bearish share fell from 53.3% to 48.1% and the bullish share rose from 28.8% to 32.7% in the weekly results table {{claim:sentiment:clm.aaii-wow}}.\n\nAAII's historical-view panel dates its one-year bearish high to a week ending 9/24/2026, a Thursday that fits neither the survey's Thursday-through-Wednesday voting week nor its adjacent weekly row, so no figure from that element is used here {{claim:sentiment:clm.aaii-defect}}.\n\n## Reading\n\nTaken together, the in-window gauges point to a more risk-averse tone on 28 September, with implied volatility up across the 9-day, 30-day and volatility-of-volatility measures while CNN's composite held in fear below its stated previous close {{claim:sentiment:clm.synthesis}}.\n\n## Gaps and caveats\n\n- The reporting window runs to 24:00 UTC on 28 September 2026, but readings were taken only up to 22:21:10 UTC; any later restatement, including a CNN refresh or Cboe's publication of the day's put/call ratios, is not observed.\n- The 28 September closes for VIX (16.07), VIX9D (14.39) and VVIX (91.02) come from Cboe's delayed-quote resources, because the VIX_History.csv, VIX9D_History.csv and VVIX_History.csv archives ended at 09/25/2026 when read; this deviation stays within the publisher, and the quote record is regenerated at one URL and is not expected to reproduce once the next session opens. The archives anchor only the 25 September prior closes.\n- CNN's fear_and_greed_historical series carried a single datapoint, the current reading, so the publisher's previous close of 37.0 could not be cross-checked against the series; the comparator claim and the synthesis that uses it carry medium confidence.\n- Cboe had not published its daily put/call ratios for trade date 28 September 2026 when read at 22:06:57 and 22:19:24 UTC, so no exchange put/call ratio is reported for the reporting day and no aggregator print is substituted.\n- The Cboe put/call ratios for trade date 25 September 2026 belong to the previous session and are carried only as marked context.\n- AAII votes Thursday through Wednesday and publishes on Thursday, so its newest release, for the week ending 23 September 2026, predates the reporting day; no survey reading exists for 28 September itself, and the AAII figures are context.\n- AAII's historical-view panel labels its 1-Year Bearish High with Week Ending 9/24/2026, a Thursday outside the survey's own Thursday-through-Wednesday cadence that also matches no dated weekly row; the element's percentage is not carried.\n- NAAIM moved its Exposure Index to subscription-based access effective 1 August 2026, so no current public reading exists and no stale public row is carried as a proxy.\n"
+},
+"gaps": [
+{
+"id": "sentiment:gap.tail",
+"reason": "unavailable-value",
+"description": "The reporting window runs to 24:00 UTC on 28 September 2026, but readings were taken only up to 22:21:10 UTC; any later restatement, including a CNN refresh or Cboe's publication of the day's put/call ratios, is not observed.",
+"section": "Window",
+"referenceRefs": [],
+"provenanceRefs": []
+},
+{
+"id": "sentiment:gap.quote-closes",
+"reason": "other",
+"description": "The 28 September closes for VIX (16.07), VIX9D (14.39) and VVIX (91.02) come from Cboe's delayed-quote resources, because the VIX_History.csv, VIX9D_History.csv and VVIX_History.csv archives ended at 09/25/2026 when read; this deviation stays within the publisher, and the quote record is regenerated at one URL and is not expected to reproduce once the next session opens. The archives anchor only the 25 September prior closes.",
+"section": "Volatility complex",
+"referenceRefs": [
+"sentiment:ref.cboe-vix-quote",
+"sentiment:ref.cboe-vix9d-quote",
+"sentiment:ref.cboe-vvix-quote",
+"sentiment:ref.cboe-vix-hist",
+"sentiment:ref.cboe-vix9d-hist",
+"sentiment:ref.cboe-vvix-hist"
+],
+"provenanceRefs": [
+"sentiment:prov.vix-quote",
+"sentiment:prov.vix9d-quote",
+"sentiment:prov.vvix-quote",
+"sentiment:prov.vix-prior",
+"sentiment:prov.vix9d-prior",
+"sentiment:prov.vvix-prior"
+]
+},
+{
+"id": "sentiment:gap.fg-prior",
+"reason": "other",
+"description": "CNN's fear_and_greed_historical series carried a single datapoint, the current reading, so the publisher's previous close of 37.0 could not be cross-checked against the series; the comparator claim and the synthesis that uses it carry medium confidence.",
+"section": "Composite",
+"referenceRefs": [
+"sentiment:ref.cnn-fg"
+],
+"provenanceRefs": [
+"sentiment:prov.fg-composite"
+]
+},
+{
+"id": "sentiment:gap.pc-day",
+"reason": "unavailable-value",
+"description": "Cboe had not published its daily put/call ratios for trade date 28 September 2026 when read at 22:06:57 and 22:19:24 UTC, so no exchange put/call ratio is reported for the reporting day and no aggregator print is substituted.",
+"section": "Options positioning",
+"referenceRefs": [
+"sentiment:ref.cboe-pc-0928"
+],
+"provenanceRefs": [
+"sentiment:prov.pc-0928"
+]
+},
+{
+"id": "sentiment:gap.pc-context",
+"reason": "out-of-window",
+"description": "The Cboe put/call ratios for trade date 25 September 2026 belong to the previous session and are carried only as marked context.",
+"section": "Options positioning",
+"referenceRefs": [
+"sentiment:ref.cboe-pc-0925"
+],
+"provenanceRefs": [
+"sentiment:prov.pc-0925"
+]
+},
+{
+"id": "sentiment:gap.aaii-window",
+"reason": "out-of-window",
+"description": "AAII votes Thursday through Wednesday and publishes on Thursday, so its newest release, for the week ending 23 September 2026, predates the reporting day; no survey reading exists for 28 September itself, and the AAII figures are context.",
+"section": "Surveys",
+"referenceRefs": [
+"sentiment:ref.aaii"
+],
+"provenanceRefs": [
+"sentiment:prov.aaii-panel",
+"sentiment:prov.aaii-rows",
+"sentiment:prov.aaii-cadence"
+]
+},
+{
+"id": "sentiment:gap.aaii-high",
+"reason": "conflicting-evidence",
+"description": "AAII's historical-view panel labels its 1-Year Bearish High with Week Ending 9/24/2026, a Thursday outside the survey's own Thursday-through-Wednesday cadence that also matches no dated weekly row; the element's percentage is not carried.",
+"section": "Surveys",
+"referenceRefs": [
+"sentiment:ref.aaii"
+],
+"provenanceRefs": [
+"sentiment:prov.aaii-hist",
+"sentiment:prov.aaii-defect"
+]
+},
+{
+"id": "sentiment:gap.naaim",
+"reason": "unavailable-value",
+"description": "NAAIM moved its Exposure Index to subscription-based access effective 1 August 2026, so no current public reading exists and no stale public row is carried as a proxy.",
+"section": "Surveys",
+"referenceRefs": [
+"sentiment:ref.naaim"
+],
+"provenanceRefs": [
+"sentiment:prov.naaim"
+]
+}
+]
+}

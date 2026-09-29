@@ -4,7 +4,7 @@ Qualitative repricing-risk screening: this report sets out evidence-based scenar
 
 NIKE (NYSE: NKE) carries a two-sided repricing scenario in which its regular-session close moves by at least 7% in either direction from the 1 October 2026 close to the 2 October 2026 close, inside the window 2026-10-01T00:00:00Z to 2026-10-03T00:00:00Z, across the first quarter fiscal 2027 results release scheduled after the close of 1 October 2026 and the session that follows it {{claim:screening:c-nke-thesis}}.
 
-Capricor Therapeutics (Nasdaq: CAPR) carries a two-sided repricing scenario in which its regular-session close moves by at least 30% in either direction from the last close before the FDA action on Deramiocel is disclosed to the close of the first full session after that disclosure, inside the window 2026-09-30T00:00:00Z to 2026-11-24T00:00:00Z, around the extended target action date of 22 November 2026 for its Deramiocel biologics license application {{claim:screening:c-capr-thesis}}.
+Capricor Therapeutics (Nasdaq: CAPR) carries a two-sided repricing scenario in which its regular-session close moves by at least 30% in either direction from the last close before the FDA action on Deramiocel is disclosed to the close of the first full session after that disclosure, inside the window 2026-09-30T00:00:00Z to 2026-11-25T00:00:00Z, around the extended target action date of 22 November 2026 for its Deramiocel biologics license application {{claim:screening:c-capr-thesis}}.
 
 ## Micron Technology: fiscal fourth quarter results
 

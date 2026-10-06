@@ -8,7 +8,7 @@ Tuesday 6 October 2026 was a regular NYSE and Nasdaq trading session, and the AP
 
 The S&P 500 closed at 7,818.93 index points, up 44.98 points, a level stated by the AP close report and by the index owner's dated row {{claim:us:clm.spx-close}}. Against the prior close of 7,773.95, the day-over-day change computes to 0.6 percent at the wire's one-decimal precision, a gain for the broad benchmark {{claim:us:clm.spx-pct}}. Reuters printed 7,818.95, up 45.00 points from the same prior close, but the owner's row for 6 October reads 7,818.93 and so confirms the AP level carried here {{claim:us:clm.spx-reconcile}}.
 
-The Dow Jones Industrial Average closed at 51,521.28 index points, up 253.38 points, according to the AP close report {{claim:us:clm.dji-close}}. Measured from the prior close of 51,267.90, the day-over-day change computes to 0.5 percent at the wire's precision, a gain for the blue-chip average {{claim:us:clm.dji-pct}}. Reuters printed the Dow at 51,521.04, up 253.14 points from the same prior close, and with no owner row retrievable to settle that 0.24-point difference this report carries the AP level {{claim:us:clm.dji-reconcile}}.
+The Dow Jones Industrial Average closed at 51,521.28 index points, up 253.38 points, according to the AP close report {{claim:us:clm.dji-close}}. Measured from the prior close of 51,267.90, the day-over-day change computes to 0.5 percent at the wire's precision, a gain for the blue-chip average {{claim:us:clm.dji-pct}}. Reuters printed the Dow at 51,521.04, up 253.14 points from the same prior close, but the owner's row for 6 October reads 51,521.28, which arbitrates the split and confirms the AP level carried here {{claim:us:clm.dji-reconcile}}.
 
 The Nasdaq composite closed at 27,599.79 index points, up 122.48 points, with AP and Reuters printing the same level and point change {{claim:us:clm.ixic-close}}. From the prior close of 27,477.31, the day-over-day change computes to 0.4 percent at the wire's precision, a gain for the technology-heavy index {{claim:us:clm.ixic-pct}}.
 
@@ -32,7 +32,7 @@ Smaller companies did not share the advance, with the Russell 2000 slipping whil
 
 ## Gaps and caveats
 
-- Dow close: Reuters printed 51,521.04 (+253.14) against AP's 51,521.28 (+253.38); both reconcile to the 51,267.90 prior close, the owner's DJIA page rendered no level and its daily download was refused, so the AP level is carried.
+- Dow close: Reuters printed 51,521.04 (+253.14) against AP's 51,521.28 (+253.38); both reconcile to the 51,267.90 prior close, and the owner's DJIA row labelled for 6 October reads 51,521.28, so it arbitrates the split and confirms the AP level carried here; that row is replaced at the next session's close and is cited by table locator without an excerpt.
 - Reuters wrap: its markup refused a browser-header request and it shows no publication stamp, so its figures are carried from the rendered text with figure-free excerpts and its claims are scoped over the cash session.
 - Single-stock moves: Reuters printed Constellation Energy up 12.3% and Option Care Health up 32.7% against AP's 12.2% and 32.6%; no exchange closing print was retrieved, so AP's figures are carried.
 - AP market story: the cited copy is rewritten in place and is scoped to its stated modification instant of 20:29:59 UTC.

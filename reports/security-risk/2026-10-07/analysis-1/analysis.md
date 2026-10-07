@@ -54,7 +54,7 @@ In the completed UTC bucket from 2026-07-16T00:00:00Z to 2026-07-17T00:00:00Z, t
 
 In the last four results sessions, from October 2025 to July 2026, the ADR's close-to-close move stayed inside 6% each time, at -1.60%, +4.44%, -3.13% and -2.32%.
 
-None of those four results sessions reached the 6% bar, so a move of that size on 15 October would need a larger surprise than any of the last four releases produced, while the ADR has cleared that bar in single sessions on other occasions {{claim:analysis-1:clm.reading}}.
+None of those four results sessions reached the 6% bar, so a move of that size on 15 October would be a larger absolute price move than any of those four results-session moves, while the ADR has cleared that bar in single sessions on other occasions; the underlying earnings and outlook surprises against contemporaneous expectations are unmeasured here, so these returns do not establish that a larger surprise would be necessary {{claim:analysis-1:clm.reading}}.
 
 Nasdaq's daily history from 2 September 2025 to 6 October 2026 shows that the two most recent sessions in which the ADR's close moved 6% or more from the prior close fell on 1 July 2026 and 30 July 2026, neither of them a TSMC results session {{claim:analysis-1:clm.bigmoves}}.
 
@@ -89,9 +89,9 @@ Table 3: Reported quarterly revenue and gross margin against the ranges guided o
 | First quarter 2026 | 34.6 to 35.8 | 35.90 | 0.28% | 63% to 65% | 66.2% | 15 January 2026 | 16 April 2026 |
 | Second quarter 2026 | 39.0 to 40.2 | 40.20 | 0.00% | 65.5% to 67.5% | 67.7% | 16 April 2026 | 16 July 2026 |
 
-TSMC's US dollar revenue landed at or just above the top of its guided range in each of the last three reported quarters, so a print at the top of the third quarter band is the standing expectation rather than new information.
+TSMC's US dollar revenue landed at or just above the top of its guided range in each of the last three reported quarters, which could limit the surprise from a similar third quarter print if investors already expect that pattern to continue; current market expectations are unmeasured here.
 
-Because reported revenue reached the top of the guided range and gross margin exceeded it in each of the last three quarters, a third quarter print at or near the top of the US$44.6 billion to US$45.8 billion band would confirm a standing expectation rather than add new information {{claim:analysis-1:clm.expect}}.
+Because reported revenue reached the top of the guided range and gross margin exceeded it in each of the last three quarters, a third quarter print at or near the top of the US$44.6 billion to US$45.8 billion band could offer limited surprise if investors already expect that pattern to continue, but current market expectations are unmeasured here and the historical comparisons alone do not establish what new information such a print would convey {{claim:analysis-1:clm.expect}}.
 
 July and August 2026 revenue reports already put two of the quarter's three months in public view before the call.
 

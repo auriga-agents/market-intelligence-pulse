@@ -81,12 +81,12 @@ Table 2: Examined candidates not selected
 | Intellia Therapeutics (NTLA) | stock | PDUFA date of 10 March 2027 | After the horizon |
 | Apnimed (APMD) | stock | PDUFA date of 28 February 2027 | After the horizon |
 | Cullinan Therapeutics (CGEM) | stock | PDUFA date of 27 February 2027 | After the horizon |
-| AnaptysBio (ANAB) | stock | PDUFA action date in February 2027 | After the horizon |
+| AnaptysBio (ANAB) | stock | FDA target action date of 12 December 2026 for Quimilza under the Vanda collaboration; PDUFA action date in February 2027 for Jemperli | Admitted, but a partnered decision beside the marketed Jemperli collaboration, a smaller part of value than the selected cases |
 | Unicycive Therapeutics (UNCY) | stock | New PDUFA date expected six months after the September 2026 resubmission | No dated action inside the horizon |
 | Aldeyra Therapeutics (ALDX) | stock | FDRR process with uncertain timelines | No dated action |
 | 60 Degrees Pharmaceuticals (SXTP) | stock | Potential PDUFA date in the fourth quarter of 2027 | After the horizon |
 | Processa Pharmaceuticals (PCSA) | stock | PDUFA mentioned only in a description of FDA review goals | No dated action |
-| Opus Genetics (IRD) | stock | Phentolamine sNDA PDUFA date listed as September 2026 | Before the selection instant |
+| Opus Genetics (IRD) | stock | PDUFA date listed under October 2026 for the phentolamine sNDA in presbyopia | Even as an in-horizon driver, a supplemental indication of an approved, partnered product, a smaller part of value than the selected cases |
 | 0 1/4% Treasury Gilt 2031 (ISIN GB00BMGR2809) | bond | Programmatic tender on 7 October 2026, bidding closed at 10.00am London time | Operation closed before the selection instant |
 | 0 1/8% Treasury Gilt 2028 (ISIN GB00BMBL1G81) | bond | Ad hoc tender on 7 October 2026, bidding 10.30am to 11.30am London time | Bidding already open at the selection instant |
 | Ether (ETH) | crypto | Glamsterdam activation on Sepolia on 6 October 2026; mainnet date not decided | No dated mainnet driver |
@@ -99,9 +99,17 @@ BridgeBio's release furnished on August 31, 2026 lists a PDUFA date of November 
 
 BridgeBio was kept as a near miss because one decision among three pending applications, next to a marketed medicine, bears on a smaller part of the company's value than the single-product decisions selected {{claim:screening:clm.bbio-reason}}.
 
-Intellia disclosed a PDUFA date of March 10, 2027, Apnimed one of February 28, 2027, Cullinan one of February 27, 2027 and AnaptysBio one in February 2027, all after the end of the screen's horizon {{claim:screening:clm.beyond-horizon}}.
+Intellia disclosed a PDUFA date of March 10, 2027, Apnimed one of February 28, 2027 and Cullinan one of February 27, 2027, all after the end of the screen's horizon {{claim:screening:clm.beyond-horizon}}.
 
-Unicycive expects a new PDUFA date six months after its September 2026 resubmission, Aldeyra's September 29, 2026 regulatory update describes the FDRR process as one with uncertain timelines, 60 Degrees Pharmaceuticals places a potential PDUFA date in the fourth quarter of 2027, Processa mentions PDUFA only in describing FDA review goals, and Opus Genetics lists its phentolamine sNDA PDUFA date as September 2026, so none offers a dated FDA action between the selection instant and the end of the horizon {{claim:screening:clm.no-dated-action}}.
+AnaptysBio's release furnished on September 21, 2026 describes the company as focused on managing the financial collaborations for Jemperli with Tesaro, a GSK company, and for Quimilza with Vanda, lists an FDA target action date of December 12, 2026 for Quimilza in generalized pustular psoriasis under the Vanda collaboration, reports that GSK announced strong commercial performance for Jemperli, and identifies the February 2027 PDUFA action date as the one for Jemperli in dMMR/MSI-H locally advanced rectal cancer {{claim:screening:clm.anab}}.
+
+AnaptysBio was kept as a near miss because its December 12, 2026 Quimilza action date admits it under the selection rule, but Quimilza reaches the company through a financial collaboration with Vanda beside its collaboration on the marketed medicine Jemperli, whose own FDA action date in February 2027 falls after the horizon, so the in-horizon decision bears on a smaller part of the company's value than the single-product decisions selected {{claim:screening:clm.anab-reason}}.
+
+Unicycive expects a new PDUFA date six months after its September 2026 resubmission, Aldeyra's September 29, 2026 regulatory update describes the FDRR process as one with uncertain timelines, 60 Degrees Pharmaceuticals places a potential PDUFA date in the fourth quarter of 2027, and Processa mentions PDUFA only in describing FDA review goals, so none of these four offers a dated FDA action between the selection instant and the end of the horizon, whereas Opus Genetics' September 9, 2026 presentation lists the PDUFA date for its phentolamine sNDA under October 2026, a month that overlaps the horizon, distinct from the September 2026 entry for its BEST1 Phase 1/2 Cohort 1 three-month results {{claim:screening:clm.no-dated-action}}.
+
+Opus Genetics' September 9, 2026 presentation describes phentolamine ophthalmic solution 0.75% as a commercial partnered program that is already FDA-approved for the treatment of pharmacologically-induced mydriasis, with an sNDA submitted for presbyopia, says that its current cash runway extends into 2029 to fund five clinical programs, and states that the company owns worldwide rights to all of its gene therapy programs {{claim:screening:clm.opus}}.
+
+Opus Genetics was kept as a near miss because, even with the PDUFA date its presentation lists under October 2026 taken as an in-horizon driver under the selection rule, that decision concerns a supplemental presbyopia indication for a commercial partnered product already approved for another use, beside the wholly owned gene therapy programs and the five clinical programs the same presentation describes, so it bears on a smaller part of the issuer's value than the single-product decisions selected {{claim:screening:clm.opus-reason}}.
 
 The UK Debt Management Office announced a programmatic tender of 0 1/4% Treasury Gilt 2031 (ISIN GB00BMGR2809) for Wednesday 7 October 2026 with bidding closing at 10.00am London time, and an ad hoc tender of 0 1/8% Treasury Gilt 2028 (ISIN GB00BMBL1G81) the same day with a bidding window from 10.30am to 11.30am London time on that morning of the selection day {{claim:screening:clm.gilts}}.
 

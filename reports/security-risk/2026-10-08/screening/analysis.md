@@ -38,17 +38,17 @@ Table 1: Selected cases and their dated drivers
 
 ## Opus Genetics and the presbyopia decision
 
-Opus Genetics (Nasdaq: IRD) reported on 10 March 2026 that the FDA accepted the supplemental new drug application for phentolamine ophthalmic solution in presbyopia and set a PDUFA action date of October 17, 2026, a date its quarterly report for the period ended 30 June 2026 restates for the same application {{claim:screening:clm.ird-driver}}.
+Opus Genetics (Nasdaq: IRD) reported on 10 March 2026 that the FDA accepted the supplemental new drug application for phentolamine ophthalmic solution in presbyopia and set a PDUFA action date of October 17, 2026 for that supplemental application {{claim:screening:clm.ird-driver}}.
 
 The FDA action date of 17 October 2026 for the presbyopia supplemental application of phentolamine ophthalmic solution is the earliest dated decision among the admitted issuers, Opus Genetics highlighted it in its full-year 2025 results release, and the company develops the product with commercial partner Viatris. The date falls on a Saturday, so the event window spans the five sessions before it and the Monday session after it.
 
 Evidence against the size of the move follows.
 
-An Opus Genetics presentation filed on 11 September 2026 describes phentolamine ophthalmic solution as a commercial partnered program that is FDA-approved for pharmacologically-induced mydriasis with a presbyopia supplemental application submitted, and the quarterly report for the period ended 30 June 2026 states that the company is also developing it for presbyopia and that global commercialization partner Viatris filed that application {{claim:screening:clm.ird-partnered}}.
+An Opus Genetics presentation filed on 11 September 2026 describes phentolamine ophthalmic solution as a commercial partnered program that is FDA-approved for pharmacologically-induced mydriasis with a presbyopia supplemental application submitted, and the quarterly report for the period ended 30 June 2026 states that the company is also developing it for presbyopia {{claim:screening:clm.ird-partnered}}.
 
 An Opus Genetics presentation filed on 11 September 2026 states that its current cash runway extends into 2029, funding five clinical programs through multiple critical inflection points {{claim:screening:clm.ird-runway}}.
 
-The pending decision concerns a further indication for a molecule the FDA has already approved for pharmacologically-induced mydriasis, and the supplemental application was filed by commercial partner Viatris, which dilutes the direct exposure of Opus Genetics to the outcome.
+The pending decision concerns a further indication for a molecule the FDA has already approved for pharmacologically-induced mydriasis, and the company presents the product as a commercial partnered program, which dilutes the direct exposure of Opus Genetics to the outcome.
 
 Opus Genetics states a cash runway into 2029 that funds five clinical programs, so an adverse decision would not force near-term financing and the gene therapy pipeline remains a separate value anchor.
 

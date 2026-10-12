@@ -42,11 +42,11 @@ A JPMorganChase release dated 21 May 2025 had already listed Tuesday 13 October 
 
 The same release of 17 September 2026 reports that JPMorganChase held $5.0 trillion in assets and $375 billion in stockholders' equity as of 30 June 2026, spread across investment banking, consumer and small-business services, commercial banking, financial transaction processing and asset management businesses {{claim:screening:clm.jpm-scale}}.
 
-Because the date has been public since May 2025 and the firm's results are spread across several large businesses, a move of 4% in either direction requires a broad surprise in the content of the release rather than in its timing {{claim:screening:clm.jpm-counter}}.
+Because the date has been public since May 2025 and the firm's results are spread across several large businesses, the release carries no timing surprise and the firm's breadth is a qualitative consideration against a move of 4% in either direction, though neither fact rules out a move of that size {{claim:screening:clm.jpm-counter}}.
 
 The event date has been public since a JPMorganChase release of 21 May 2025, so the calendar carries no timing surprise.
 
-JPMorganChase reported $5.0 trillion in assets as of 30 June 2026, so its results have to surprise across several large businesses at once to move the shares by 4% in either direction.
+JPMorganChase reported $5.0 trillion in assets as of 30 June 2026 and describes itself as a leader in several large businesses, a scale and breadth that weigh qualitatively against a move of 4% in either direction without ruling such a move out.
 
 ## Taiwan Semiconductor Manufacturing Company
 
@@ -86,7 +86,7 @@ Reuters reported on 16 July 2026 that Netflix shares dropped more than 8% in aft
 
 The same Reuters report said Netflix forecast third-quarter revenue of $12.86 billion and diluted earnings per share of 82 cents, the published targets the coming results will be measured against {{claim:screening:clm.nflx-guidance}}.
 
-Because the quarterly targets have been public since July 2026 and the publication date since September 2026, a move of 8% in either direction requires the results or the new outlook to diverge from published targets rather than from an unknown calendar {{claim:screening:clm.nflx-counter}}.
+Because the quarterly targets have been public since July 2026 and the publication date since September 2026, the results will be read against published targets on a known calendar, which is a qualitative consideration against a move of 8% in either direction, though neither fact rules out a move of that size {{claim:screening:clm.nflx-counter}}.
 
 The third-quarter targets of $12.86 billion in revenue and 82 cents of diluted earnings per share have been public since July 2026, which anchors the comparison the results will face.
 

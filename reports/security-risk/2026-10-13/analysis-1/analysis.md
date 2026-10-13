@@ -44,20 +44,20 @@ FDA feedback on the confirmatory trial design, which the FDA said would be forth
 
 ## Magnitude: the sessions after earlier filings
 
-Table 1 sets the scenario threshold against the first closes after INOVIO's dated regulatory and financing filings in the year to 12 October 2026, each a completed UTC daily bucket shown with its prior close.
+Table 1 sets the scenario threshold against the first closes after four dated INOVIO filings: the Form 8-K filings carrying the BLA acceptance release and the second-quarter results release, and the Form 424B5 filings under accessions 0001193125-26-138636 and 0001193125-26-323616, whose first closes are the only two sessions in Nasdaq's daily series from 2 September 2025 to 12 October 2026 that moved by at least the scenario threshold. Each row covers completed UTC daily buckets and shows the prior close, the last row spanning the two sessions after the results release, and other INOVIO filings are not tabulated.
 
-Table 1: Close-to-close changes after dated INOVIO filings, official Nasdaq closes in US dollars, as of the 12 October 2026 close
+Table 1: Close-to-close changes after four named INOVIO filings, two Form 8-K releases and the Form 424B5 accessions 0001193125-26-138636 and 0001193125-26-323616, official Nasdaq closes in US dollars, as of the 12 October 2026 close
 | Filing and SEC acceptance stamp (New York time) | Bucket start | Bucket end | Prior close | Close | Change |
 |---|---|---|---|---|---|
 | Form 8-K with the BLA acceptance release, 29 December 2025 08:20:19 | 2025-12-29T00:00:00Z | 2025-12-30T00:00:00Z | 2.29 | 1.73 | -24.45% |
-| Form 424B5, 1 April 2026 21:39:52 | 2026-04-02T00:00:00Z | 2026-04-03T00:00:00Z | 1.74 | 1.13 | -35.06% |
-| Form 424B5, 29 July 2026 16:01:18 | 2026-07-30T00:00:00Z | 2026-07-31T00:00:00Z | 1.04 | 0.656 | -36.92% |
+| Form 424B5 accession 0001193125-26-138636, 1 April 2026 21:39:52 | 2026-04-02T00:00:00Z | 2026-04-03T00:00:00Z | 1.74 | 1.13 | -35.06% |
+| Form 424B5 accession 0001193125-26-323616, 29 July 2026 16:01:18 | 2026-07-30T00:00:00Z | 2026-07-31T00:00:00Z | 1.04 | 0.656 | -36.92% |
 | Form 8-K with the second-quarter results release, 12 August 2026 16:07:49 | 2026-08-13T00:00:00Z | 2026-08-14T00:00:00Z | 0.77 | 0.9001 | 16.90% |
 | Same results release, two sessions | 2026-08-13T00:00:00Z | 2026-08-15T00:00:00Z | 0.77 | 1.09 | 41.56% |
 
 SEC acceptance headers record the Form 8-K carrying the BLA acceptance release at 08:20:19 New York time on 29 December 2025 and the Form 8-K carrying the second-quarter results release at 16:07:49 New York time on 12 August 2026, as the header pages of those accessions show {{claim:analysis-1:clm.stamps-regulatory}}.
 
-SEC acceptance headers record INOVIO's two Form 424B5 filings of 2026 at 21:39:52 New York time on 1 April and at 16:01:18 New York time on 29 July, as the header pages of those accessions show {{claim:analysis-1:clm.stamps-financing}}.
+SEC acceptance headers record the Form 424B5 filing under accession 0001193125-26-138636 at 21:39:52 New York time on 1 April 2026 and the Form 424B5 filing under accession 0001193125-26-323616 at 16:01:18 New York time on 29 July 2026, as the header pages of those two accessions show {{claim:analysis-1:clm.stamps-financing}}.
 
 INOVIO's 10-Q for the quarter ended 30 June 2026 states that the company closed an underwritten public offering on 6 April 2026 and another on 31 July 2026, each described as an underwritten public offering {{claim:analysis-1:clm.offerings}}.
 
@@ -97,7 +97,7 @@ The scenario's metric is the absolute percentage change in the official Nasdaq c
 
 ## What it means
 
-Three findings carry the case: the FDA action on INO-3107 is due by 30 October 2026, inside the event window; the accelerated approval eligibility issue that the FDA raised in its file acceptance letter stayed undiscussed at the July 2026 informal meeting; and INOVIO reports going-concern doubt beyond the first quarter of 2027, so either outcome changes its funding outlook. The verdict would change if the action moved outside the window, through an extension or an action before the window opens, or if the first close after the announcement stayed inside the threshold, as the first closes after the earlier regulatory filings did. The single observable to watch next is INOVIO's announcement of the FDA action on its INO-3107 application.
+Three findings carry the case: the FDA action on INO-3107 is due by 30 October 2026, inside the event window; the accelerated approval eligibility issue that the FDA raised in its file acceptance letter stayed undiscussed at the July 2026 informal meeting; and INOVIO reports going-concern doubt beyond the first quarter of 2027, so either outcome changes its funding outlook. The verdict would change if the action moved outside the window, through an extension or an action before the window opens, or if the first close after the announcement stayed inside the threshold, as the first closes after the BLA acceptance release and the second-quarter results release did. The single observable to watch next is INOVIO's announcement of the FDA action on its INO-3107 application.
 
 ## Gaps and limits
 
@@ -105,5 +105,5 @@ Three findings carry the case: the FDA action on INO-3107 is due by 30 October 2
 - No FDA-published record of the INO-3107 action date or of the file acceptance letter was retrieved, so both rest on INOVIO's own SEC filings.
 - No dated evidence of market expectations for the decision, such as option-implied moves or analyst estimates, was retrieved, so the analysis does not state what the market expects.
 - The SEC submissions index and Nasdaq's quote information are regenerated as data arrive and the EDGAR full-text search result is generated per query; each was read on 13 October 2026 and is cited by locator without an excerpt.
-- Each session in Table 1 is placed after its filing by the SEC acceptance header stamp in New York time; a close that followed a filing is not shown to have been caused by it, and the submissions index also lists a Form 8-K under item 2.02 for 29 July 2026, the day of the July Form 424B5.
+- Table 1 shows four named filings rather than every INOVIO filing, and each session in it is placed after its filing by the SEC acceptance header stamp in New York time; a close that followed a filing is not shown to have been caused by it, and the submissions index also lists a Form 8-K under item 2.02 for 29 July 2026, the day of the Form 424B5 under accession 0001193125-26-323616.
 - The reporting day runs to 2026-10-14T00:00:00Z while the analysis is asserted at 2026-10-13T10:39:00Z, so filings, FDA actions and announcements after that instant are not reflected.

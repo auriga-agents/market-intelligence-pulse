@@ -28,11 +28,9 @@ Because 14 November 2026 falls on a Saturday, the first session after the goal d
 
 Summit's first-quarter results release dated 30 April 2026 expects final progression-free survival data from the squamous cohort of the global HARMONi-3 study in the second half of 2026, with interim overall survival analyses planned [4].
 
-The FDA's action on the application by the PDUFA goal action date of 14 November 2026, a Saturday, which makes Monday 16 November 2026 the first session after the goal date and the last session inside the event window.
+AstraZeneca's $2 billion strategic equity investment closed on 5 October 2026, after a quarterly report that had stated substantial doubt about the company's ability to continue as a going concern, which weighs against a financing-driven move after an adverse decision inside the event window.
 
 Three observations would prove this assessment wrong. The scenario is falsified if the last official close inside the event window lies within 15% of the official close at the window start in either direction. The decision-driven case is falsified if the FDA acts on the application before 2026-11-06T21:00:00Z or moves its goal date beyond 2026-11-16T22:00:00Z, because the decision would then fall outside the event window. The funding counter-argument is falsified if Summit announces an equity offering or another financing inside the event window.
-
-No issuer disclosure dated to the sessions of 25 March 2026 and 16 April 2026 was retrieved, so those two moves larger than the threshold are reported without attribution.
 
 ## References
 

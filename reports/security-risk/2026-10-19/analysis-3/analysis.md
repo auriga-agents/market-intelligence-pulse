@@ -97,7 +97,7 @@ Table 1: Completed Nasdaq sessions after dated disclosures and the latest comple
 
 This case comes from a screen that admits an equity when an issuer filing states a specific FDA action date from 2026-10-20 to 2026-12-31 for a product not yet approved, takes the three earliest qualifying dates, and states each as a two-sided scenario from the official Nasdaq close of 2026-10-19 to one hour after the official close of the second Nasdaq session after the action date, with a scheduled regulatory decision of known date as its driver class {{claim:analysis-3:clm.method}}.
 
-The screen behind this case examined 63 candidates: 54 equity issuers whose Form 8-K filings from 15 July to 19 October 2026 match PDUFA in SEC EDGAR full-text search across 84 documents, 8 UK gilt lines with auctions scheduled from 20 October to 10 December 2026, and ether, whose next mainnet upgrade had no decided activation date {{claim:analysis-3:clm.population}}.
+The screen behind this case examined 63 candidates: 54 equity issuers whose Form 8-K filings from 15 July to 19 October 2026 match PDUFA in SEC EDGAR full-text search across 84 documents, the 8 different UK gilts that the UK Debt Management Office calendar names for its 10 gilt auctions scheduled from 20 October to 10 December 2026, and ether, whose next mainnet upgrade had no decided activation date {{claim:analysis-3:clm.population}}.
 
 The screen is recorded under the method name qualitative-dated-regulatory-driver-screen, version 1.0.0.
 

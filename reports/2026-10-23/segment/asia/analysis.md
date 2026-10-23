@@ -1,0 +1,25 @@
+## Overview
+
+Tokyo, Shanghai, Shenzhen, Hong Kong and Seoul held regular sessions on Friday, each documented by a per-date closing report {{claim:asia:clm.sessions-held}}. Mainland Chinese and Hong Kong benchmarks rose, Tokyo's Nikkei Average and TOPIX slipped, Seoul's KOSPI edged higher and the Taiwan market did not trade at all {{claim:asia:clm.regional}}. The rises in Shanghai and Hong Kong followed a Thursday session in which the Shanghai Composite fell 1.48 percent and the Hang Seng Index fell 3.03 percent, according to the Xinhua closing reports for that day {{claim:asia:clm.rebound-context}}.
+
+## Japan
+
+The Nikkei Stock Average closed at 62,693.16, down 214.68 points from Thursday, on the Jiji Press closing table {{claim:asia:clm.nikkei-close}}. Its day-over-day change is -0.34 percent against the prior close of 62,907.84 printed in Thursday's Jiji closing table {{claim:asia:clm.nikkei-pct}}. The broader TOPIX closed at 3,965.81, down 31.69 points, according to the same closing table {{claim:asia:clm.topix-close}}. Its day-over-day change is -0.79 percent against the prior close of 3,997.50 in the previous Jiji closing table {{claim:asia:clm.topix-pct}}.
+
+Over the week, the Nikkei 225 gave up 2,631.13 points, or 4.02 percent, to end at 62,693.16 on Friday, with the index breaching 62,000 at one point during the week {{claim:asia:clm.nikkei-week}}. Jiji attributed the week's selling in AI-related issues to heightened credit concerns fueled by a surge in CoreWeave bond yields {{claim:asia:clm.tokyo-week-drivers}}. Market sources cited by Jiji expect the Nikkei average to move between roughly 59,000 and 65,000 during the week of 26 to 30 October {{claim:asia:clm.nikkei-forecast}}.
+
+## Mainland China
+
+The Shanghai Composite Index closed at 3,690.48 points on Friday, according to Xinhua's closing report {{claim:asia:clm.shanghai-close}}. Its gain of 0.89 percent from Thursday's 3,658.03 matches the figure Xinhua published for the session {{claim:asia:clm.shanghai-pct}}. The Shenzhen Component Index closed at 11,673.83 points, a level reported in the same Xinhua closing report {{claim:asia:clm.shenzhen-close}}. Its gain of 2.79 percent from Thursday's 11,357.32 reproduces the percentage stated by Xinhua for the day {{claim:asia:clm.shenzhen-pct}}. The ChiNext Index gained 4.16 percent to 2,684.10 points and the STAR Composite Index rose 3.68 percent to 1,606.48 points, according to the same Xinhua report {{claim:asia:clm.cn-growth-boards}}. Turnover of stocks covered by the two indices was about 1.96 trillion yuan, up from 1.53 trillion yuan on the previous trading day {{claim:asia:clm.cn-turnover}}. Robotics and non-bank financial shares led the gains, while electric power and banking stocks were among the biggest losers in the session {{claim:asia:clm.cn-sectors}}.
+
+## Hong Kong
+
+The Hang Seng Index ended at 23,093.37 at the afternoon close, against 22,934.68 on Thursday, in the exchange's daily quotations {{claim:asia:clm.hsi-close}}. The exchange file prints the change as 0.692 percent, which Xinhua reported as a gain of 0.69 percent in its closing report for the day {{claim:asia:clm.hsi-pct}}. The Hang Seng China Enterprises Index closed at 7,756.25 against a prior close of 7,689.19 on the same exchange table {{claim:asia:clm.hscei-close}}. Its change of 0.872 percent on the exchange file matches the 0.87 percent gain in Xinhua's report {{claim:asia:clm.hscei-pct}}. The Hang Seng Tech Index climbed 2.05 percent to 3,871.66 points, as stated in Xinhua's Hong Kong closing report {{claim:asia:clm.hstech-pct}}. Turnover for the day was HK$249,783,590,343 according to the market highlights of the exchange file {{claim:asia:clm.hk-turnover}}.
+
+## South Korea
+
+The Korea Composite Stock Price Index rose 16.53 points to close at 5,550.30, as Yonhap's closing photo caption shows {{claim:asia:clm.kospi-close}}. The published gain of 0.30 percent is carried as Yonhap printed it, without an independent reproduction from the prior close {{claim:asia:clm.kospi-pct}}. Yonhap attributed the small rise to bargain hunting in major chip stocks after a plunge of more than 3 percent in the previous session, amid persistent concerns over investments in the artificial intelligence value chain {{claim:asia:clm.kospi-drivers}}. The index opened 2.36 percent lower, and trade was light at 236 million shares worth 16.5 trillion won, with 716 decliners far outnumbering 173 advancers in the session {{claim:asia:clm.kospi-breadth}}.
+
+## Taiwan
+
+The Taiwan Stock Exchange did not trade on Friday because the Taipei City Government closed all city agencies for Typhoon Champi, and settlements due that day were postponed to the next business day {{claim:asia:clm.taipei-closed}}. The TAIEX therefore stands at Thursday's close of 46,041.43, a level 846.34 points below the prior session and not a Friday print {{claim:asia:clm.taiex-carried}}. The exchange's 2026 holiday schedule lists Taiwan Restoration Day on Sunday 25 October and an adjusted holiday on Monday 26 October, so the next scheduled session is Tuesday 27 October {{claim:asia:clm.taipei-next-session}}.

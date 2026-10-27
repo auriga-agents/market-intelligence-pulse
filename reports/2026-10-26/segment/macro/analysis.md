@@ -30,7 +30,7 @@ The ECB euro reference rate for 26 October was 1.1188 US dollars per euro in the
 
 ## Volatility
 
-Cboe's VIX index closed at 18.39 on 26 October according to the Cboe delayed quote for the index {{claim:macro:clm.vix-close}}. Measured from the 19.45 close on 23 October in Cboe's daily archive, the close-to-close change was -5.4499 percent, computed from that archive close and the delayed-quote close for 26 October {{claim:macro:clm.vix-change}}. The index opened at 18.74 and traded between 17.79 and 18.95 during the session, closing below both its open and the prior close {{claim:macro:clm.vix-range}}.
+Cboe's VIX index closed at 18.39 on 26 October according to the official daily price history Cboe publishes for the index {{claim:macro:clm.vix-close}}. Measured from the 19.45 close on 23 October in that same daily archive, the close-to-close change was -5.4499 percent, computed from the two archive closes for 23 and 26 October {{claim:macro:clm.vix-change}}. The index opened at 19.66 and traded between 17.79 and 19.84 during the session, closing below both its open and the prior close {{claim:macro:clm.vix-range}}.
 
 ## Commodities
 
@@ -44,5 +44,5 @@ Looking ahead to 27 October, outside this reporting day, the column listed Septe
 
 - CME FedWatch: the probability table did not render on any read, so no FedWatch figure is reported.
 - Dollar index: no per-date level is published; only the direction reported by Reuters is given.
-- VIX: the Cboe daily archive had not yet added the 26 October row, so the close comes from the Cboe delayed quote.
+- VIX: the Cboe daily archive added the 26 October row only after the first reads, so the close, range and change now rest on that row, with the Cboe delayed quote used only to time the close.
 - Timing: the segment was compiled after the reporting day closed, and its as-of instant is the final second of the window.

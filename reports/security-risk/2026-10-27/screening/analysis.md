@@ -100,7 +100,7 @@ Royalty Pharma, Zai Lab and AnaptysBio report action dates of 27 November, 30 No
 
 Opus Genetics' quarterly report states that the FDA set a PDUFA action date of 17 October 2026 for the supplemental new drug application filed by its partner Viatris, a date that had passed before the selection instant {{claim:screening:clm.ird}}.
 
-Of the other 34 examined issuers, 27 show no date inside the horizon in their matched documents and 7 show only dates that are not decision dates, among them MoonLake's end-of-November 2026 milestone of an expected PDUFA date allocation and Priority Review decision {{claim:screening:clm.other-issuers}}.
+Of the 49 examined issuers, 15 show a date inside the horizon next to action-date wording, namely the three selected issuers, the eight issuers with later decision dates, the three issuers reporting applications held by other companies and MoonLake, whose end-of-November 2026 milestone of an expected PDUFA date allocation and Priority Review decision is not a decision date; of the other 34 examined issuers, 33 show no date between 28 October and 31 December 2026 in their matched documents and 1, 60 Degrees Pharmaceuticals with its month-only early-November patient follow-up, shows only a date that is not a decision date {{claim:screening:clm.other-issuers}}.
 
 The UK Debt Management Office calendar of 28 August 2026 schedules 7 gilt auctions between 3 November and 10 December 2026 as supply operations within 12 auctions planned for the quarter, names each line without an ISIN and states that auction terms are announced one calendar week before each operation, so the bond class offers no admitted decision inside the horizon {{claim:screening:clm.gilts-excl}}.
 

@@ -1,8 +1,8 @@
 # INOVIO's 30 October FDA decision on INO-3107 can reprice its shares sharply either way, with funding beyond early 2027 at stake (2026-10-28)
 
-Qualitative repricing-risk assessment, stated without calibrated probability estimates. INOVIO Pharmaceuticals, Inc. common stock (Nasdaq: INO) carries a two-sided scenario of a move of at least 30% in either direction on an official Nasdaq close between 2026-10-28T09:59:00Z and 2026-11-03T00:00:00Z, measured against the official close of 27 October 2026, because the window spans the PDUFA target action date INOVIO has stated for its INO-3107 licence application and the session that follows it {{claim:analysis-1:clm.thesis}}.
+Qualitative repricing-risk assessment, stated without calibrated probability estimates. INOVIO Pharmaceuticals, Inc. common stock (Nasdaq: INO) carries a two-sided scenario of a move of at least 30% in either direction on an official Nasdaq close between 2026-10-28T09:59:00Z and 2026-11-03T00:00:00Z, measured against the official close of 27 October 2026, because the window spans the PDUFA target action date INOVIO has stated for its INO-3107 licence application and the session that follows it, and an approval would let INOVIO launch INO-3107 within the cash runway it expects to reach into late first quarter 2027, while a refusal of an application filed only under the accelerated approval pathway would leave a company reporting substantial doubt about continuing as a going concern beyond the first quarter of 2027 without a marketed product {{claim:analysis-1:clm.thesis}}.
 
-The analysis is asserted as of 2026-10-28T09:59:00Z, before the Nasdaq session of 28 October 2026 opened, and every level it states is a completed session close.
+The analysis is asserted as of 2026-10-28T09:59:00Z, before the Nasdaq session of 28 October 2026 opened; every closing price and close-to-close change it states comes from a completed Nasdaq session, and the one opening price it cites, for the session of 21 October 2026, is identified as an opening price rather than a close.
 
 ## The instrument and its reference close
 
@@ -53,7 +53,7 @@ Table 1: Completed Nasdaq sessions of the year to 27 October 2026 whose close ch
 |---|---|---|---|---|---|---|
 | 29 Dec 2025 | 2025-12-29T00:00:00Z | 2025-12-30T00:00:00Z | $2.29 | $1.73 | -24.45% | BLA acceptance release on Form 8-K 0001193125-25-332322, accepted 08:20:19 New York time, before the open |
 | 2 Apr 2026 | 2026-04-02T00:00:00Z | 2026-04-03T00:00:00Z | $1.74 | $1.13 | -35.06% | Form 424B5 0001193125-26-138636, accepted 21:39:52 New York time on 1 April, after the close |
-| 30 Jul 2026 | 2026-07-30T00:00:00Z | 2026-07-31T00:00:00Z | $1.04 | $0.656 | -36.92% | Form 424B5 0001193125-26-323616, accepted 16:01:18 New York time on 29 July, after the close |
+| 30 Jul 2026 | 2026-07-30T00:00:00Z | 2026-07-31T00:00:00Z | $1.04 | $0.656 | -36.92% | Form 424B5 0001193125-26-323616, accepted 16:01:18 New York time on 29 July, after the close, disclosing the July offering with an INO-3107 regulatory update |
 | 13 Aug 2026 | 2026-08-13T00:00:00Z | 2026-08-14T00:00:00Z | $0.77 | $0.9001 | 16.90% | Results release on Form 8-K 0001055726-26-000024, accepted 16:07:49 New York time on 12 August, after the close |
 | 14 Aug 2026 | 2026-08-14T00:00:00Z | 2026-08-15T00:00:00Z | $0.9001 | $1.09 | 21.10% | Second session after the same results release |
 | 13 to 14 Aug 2026 (two sessions) | 2026-08-13T00:00:00Z | 2026-08-15T00:00:00Z | $0.77 | $1.09 | 41.56% | Two-session change after the same results release |
@@ -66,7 +66,7 @@ The session of 29 December 2025, which INOVIO's BLA acceptance release preceded 
 
 The session of 2 April 2026, the first after INOVIO's Form 424B5 prospectus supplement accepted after the close of 1 April 2026 for its April share offering, recorded a close-to-close change of -35.06% from the $1.74 close of 1 April 2026 to the $1.13 close of that day, over the completed UTC daily bucket from 2026-04-02T00:00:00Z to 2026-04-03T00:00:00Z, a move beyond the scenario threshold that followed financing news {{claim:analysis-1:clm.chg-20260402}}.
 
-The session of 30 July 2026, the first after INOVIO's Form 424B5 prospectus supplement accepted after the close of 29 July 2026 for its July share offering, recorded a close-to-close change of -36.92% from the $1.04 close of 29 July 2026 to the $0.656 close of that day, over the completed UTC daily bucket from 2026-07-30T00:00:00Z to 2026-07-31T00:00:00Z, a move beyond the scenario threshold that followed financing news {{claim:analysis-1:clm.chg-20260730}}.
+The session of 30 July 2026, the first after INOVIO's Form 424B5 prospectus supplement accepted after the close of 29 July 2026, which disclosed its July share offering together with an INO-3107 regulatory update on the completed mid- and late-cycle review meetings, the pre-licensure inspections and the July informal meeting, recorded a close-to-close change of -36.92% from the $1.04 close of 29 July 2026 to the $0.656 close of that day, over the completed UTC daily bucket from 2026-07-30T00:00:00Z to 2026-07-31T00:00:00Z, a move beyond the scenario threshold that followed financing and regulatory news together and is assigned here to neither {{claim:analysis-1:clm.chg-20260730}}.
 
 The session of 13 August 2026, the first after INOVIO's second quarter results release with its late-cycle review update, recorded a close-to-close change of 16.90% from the $0.77 close of 12 August 2026 to the $0.9001 close of that day, over the completed UTC daily bucket from 2026-08-13T00:00:00Z to 2026-08-14T00:00:00Z, a single-session reaction smaller than the scenario threshold {{claim:analysis-1:clm.chg-20260813}}.
 
@@ -76,7 +76,7 @@ Measured the way the scenario measures its window, the two sessions after INOVIO
 
 The session of 21 October 2026, which followed INOVIO's release of 20 October 2026 on a favorable litigation judgment and opened at $1.06 above the prior close, recorded a close-to-close change of -21.26% from the $1.01 close of 20 October 2026 to the $0.7953 close of that day, over the completed UTC daily bucket from 2026-10-21T00:00:00Z to 2026-10-22T00:00:00Z, a decline no retrieved disclosure is dated to {{claim:analysis-1:clm.chg-20261021}}.
 
-The year's closes show a move of 30% or more reachable in INOVIO's shares within one or two sessions of dated news, twice after share-offering filings and once across the two sessions after the August 2026 results release, which supports the size of the scenario without making the funding sessions a precedent for the decision itself {{claim:analysis-1:clm.magnitude}}.
+The year's closes show a move of 30% or more reachable in INOVIO's shares within one or two sessions of dated news, twice after share-offering filings, the July one of which also carried an INO-3107 regulatory update, and once across the two sessions after the August 2026 results release, which supports the size of the scenario without making any of those sessions a clean precedent for a final FDA decision {{claim:analysis-1:clm.magnitude}}.
 
 ## What weighs against the full move
 
@@ -86,9 +86,9 @@ The 30 October 2026 goal date has been public since the acceptance release of 29
 
 INOVIO expects its cash runway, including the net proceeds of its July 2026 offering, to reach into late first quarter 2027, so an adverse decision inside the window does not by itself force an immediate financing, which weighs against the size of a downside move.
 
-The only two sessions of the year that moved the close by 30% or more each followed a Form 424B5 prospectus supplement for a share offering, so they show the threshold reachable on funding news and set no direct precedent for the reaction to the decision itself.
+The only two sessions of the year that moved the close by 30% or more each followed a Form 424B5 prospectus supplement for a share offering, so they show the threshold reachable after offering news and set no direct precedent for the reaction to a final FDA decision.
 
-No single session that followed a dated regulatory disclosure in the year moved the close by 30% or more, the largest such change being -24.45% after the acceptance release, so a threshold move within one session of the decision would exceed every recent single-session reaction to INOVIO's regulatory news.
+The -36.92% session of 30 July 2026 followed a prospectus supplement that disclosed the July share offering together with an INO-3107 regulatory update, so it is a mixed-news session whose move this analysis assigns to neither disclosure rather than a clean precedent for the reaction to a final FDA decision, which weighs against reading it as evidence of how far the decision itself can move the shares.
 
 ## How the instrument was selected
 
@@ -100,13 +100,13 @@ Ordered by decision date, INOVIO's 30 October 2026 action date comes first among
 
 ## What would prove it wrong
 
-Two observations would falsify the case. The scenario is falsified if every official Nasdaq close of INOVIO common stock from 28 October 2026 to 2 November 2026 stays within 30% of the $0.89 close of 27 October 2026. The scenario loses its dated driver, and is falsified for this window, if INOVIO discloses before 2 November 2026 that the FDA has extended the INO-3107 goal date or will act after that day.
+Two observations would prove the case wrong, one on its price outcome and one on its dated catalyst. The scenario's price outcome is falsified if every official Nasdaq close of INOVIO common stock from 28 October 2026 to 2 November 2026, whether it comes before or after the FDA action, differs from the $0.89 close of 27 October 2026 by strictly less than 30% in either direction. The scenario's dated catalyst is lost, while its price outcome is still judged on every close inside the window, if INOVIO discloses that the FDA has moved its action on INO-3107, by extending the goal date or otherwise, to a date after 2 November 2026, outside the event window.
 
 ## What it means
 
 Three findings carry the case: the FDA action on the application INOVIO filed only under the accelerated approval pathway is due inside the window, the company's funding beyond the first quarter of 2027 turns on that action, and the year's closes show moves of 30% or more reachable in these shares within two sessions of dated news {{claim:analysis-1:clm.findings}}.
 
-The verdict would change if INOVIO disclosed that the FDA had extended the goal date or would act after 2 November 2026, which would leave the window without its driver, or if the action were announced and every following official close inside the window stayed within 30% of the 27 October 2026 close {{claim:analysis-1:clm.change}}.
+The verdict would change in either of two distinct ways: the scenario would lose its dated catalyst, while its price outcome would still be judged on every close in the window, if INOVIO disclosed that the FDA had moved its action on INO-3107, by extending the goal date or otherwise, to a date after 2 November 2026, outside the event window, and the price outcome would fail if every official Nasdaq close inside the window, whether before or after the FDA action, stayed strictly less than 30% above or below the 27 October 2026 close {{claim:analysis-1:clm.change}}.
 
 The single observable to watch next is INOVIO's announcement of the FDA action on INO-3107 and the first official Nasdaq close that follows it {{claim:analysis-1:clm.watch}}.
 

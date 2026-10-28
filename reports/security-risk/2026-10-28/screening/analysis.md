@@ -4,7 +4,7 @@ Qualitative repricing-risk screening: the three scenarios below are evidence-bas
 
 Summit Therapeutics common stock (Nasdaq: SMMT) carries a two-sided scenario of a move of at least 20% in either direction on an official Nasdaq close between 2026-10-28T09:59:00Z and 2026-11-17T00:00:00Z, measured against the official close of 27 October 2026, because the window spans the goal PDUFA date for its ivonescimab licence application and the session that follows it {{claim:screening:clm.smmt-thesis}}.
 
-Capricor Therapeutics common stock (Nasdaq: CAPR) carries a two-sided scenario of a move of at least 30% in either direction on an official Nasdaq close between 2026-10-28T09:59:00Z and 2026-11-24T00:00:00Z, measured against the official close of 27 October 2026, because the window spans the extended PDUFA target action date for its deramiocel licence application and the session that follows it {{claim:screening:clm.capr-thesis}}.
+Capricor Therapeutics common stock (Nasdaq: CAPR) carries a two-sided scenario of a move of at least 30% in either direction on an official Nasdaq close between 2026-10-28T09:59:00Z and 2026-11-24T00:00:00Z, measured against the official close of 27 October 2026, because the window spans the extended PDUFA target action date for its deramiocel licence application, now under review for a refined indication focused on upper limb function rather than the cardiomyopathy indication the advisory committee voted on, and the session that follows it {{claim:screening:clm.capr-thesis}}.
 
 ## Method and population
 
@@ -12,7 +12,7 @@ The method screening/qualitative-dated-decision version 1.0 admits a candidate o
 
 The screen examined 57 candidates across three asset classes: 49 issuers from the EDGAR search for PDUFA in Form 8-K filings, 7 gilt lines with auctions scheduled by the UK Debt Management Office inside the horizon, and ether through the Ethereum Foundation protocol announcement index {{claim:screening:clm.population}}.
 
-An EDGAR full-text search for PDUFA in Form 8-K filings dated 1 August 2026 to 28 October 2026, read on 28 October 2026, returned 71 documents from 49 issuers, of which 15 carry a date from 28 October 2026 to 30 December 2026 near action-date wording, 2 carry other in-horizon dates only and 32 carry none {{claim:screening:clm.population-stock}}.
+An EDGAR full-text search for PDUFA in Form 8-K filings dated 1 August 2026 to 28 October 2026, read on 28 October 2026, returned 71 documents from 49 issuers, of which 14 carry a date from 28 October 2026 to 30 December 2026 near action-date wording, 2 carry other in-horizon dates only and 33 carry none, the last group including Opus Genetics, whose hit documents date its sNDA PDUFA only to October 2026, a date its annual report fixes at 17 October 2026, before the horizon {{claim:screening:clm.population-stock}}.
 
 The UK Debt Management Office press notice of 28 August 2026 schedules auctions of seven different gilt lines between 3 November and 10 December 2026: 4⅝% Green Gilt 2037, 5⅜% Treasury Gilt 2056, 4⅛% Treasury Gilt 2033, 5¼% Treasury Gilt 2041, 4⅝% Treasury Gilt 2032, 4⅞% Treasury Gilt 2036 and the new conventional gilt maturing on 22 May 2030, as listed in the auction calendar of the notice {{claim:screening:clm.population-bond}}.
 
@@ -52,11 +52,19 @@ AstraZeneca agreed in September 2026 to make an equity investment of $2.0 billio
 
 Capricor's release of 24 August 2026 states that the FDA extended the PDUFA target action date for the deramiocel licence application from 22 August 2026 to 22 November 2026 after classifying a submission as a major amendment {{claim:screening:clm.capr-date}}.
 
+Capricor's release of 24 August 2026 states that, following the July 2026 advisory committee meeting, it submitted an amendment with 24-month open-label extension data from HOPE-3 and additional robustness analyses, asking the FDA to review the existing and new data in support of a refined proposed indication focused on upper limb function, which is the primary endpoint of the HOPE-3 study {{claim:screening:clm.capr-amendment}}.
+
 Capricor's results release filed 13 August 2026 reports that on 29 July 2026 the Cellular, Tissue and Gene Therapies Advisory Committee voted 3 in favor and 9 against on whether available evidence provides substantial evidence of effectiveness of deramiocel for cardiomyopathy in Duchenne muscular dystrophy, and that the recommendation is advisory and non-binding {{claim:screening:clm.capr-adcomm}}.
+
+Capricor's results release filed 13 August 2026 states that the advisory committee was not asked to vote on the HOPE-3 primary endpoint or on overall benefit-risk, and that in a separate discussion of upper limb function its feedback was directionally supportive of the HOPE-3 clinical evidence {{claim:screening:clm.capr-vote-scope}}.
+
+Capricor's release filed 13 August 2026 reports that deramiocel slowed upper limb disease progression as measured by PUL 2.0 with a p-value of 0.029, a statistically significant result that achieved the HOPE-3 primary endpoint of upper limb function {{claim:screening:clm.capr-hope3}}.
+
+The advisory committee's vote of 3 in favor and 9 against addressed effectiveness for cardiomyopathy, whereas the application now under review proposes a refined indication focused on upper limb function, the HOPE-3 primary endpoint that the committee was not asked to vote on and that HOPE-3 achieved, so the earlier negative vote is a historical signal on a different question rather than a guide to the pending decision, and both an approval and a refusal remain open inside the event window {{claim:screening:clm.capr-qualification}}.
 
 Capricor's release filed 13 August 2026 reports cash, cash equivalents and marketable securities of approximately $237.9 million as of 30 June 2026 and states that these resources are sufficient to fund its operating capital needs for at least the next twelve months {{claim:screening:clm.capr-cash}}.
 
-The advisory committee voted 3 in favor and 9 against on 29 July 2026, so an adverse decision would partly confirm a negative signal that has been public since July, which weighs against the size of a downside move.
+The advisory committee's vote of 3 in favor and 9 against on 29 July 2026 concerned cardiomyopathy, while the upper limb primary endpoint result of HOPE-3 with a p-value of 0.029, the focus of the refined indication now under review, has been public since Capricor's release filed 13 August 2026, so evidence on both sides of the pending decision is already public, which weighs against a move of the full threshold size in either direction.
 
 Capricor reports cash, cash equivalents and marketable securities of approximately $237.9 million as of 30 June 2026 and states that these resources are sufficient to fund its operating capital needs for at least the next twelve months, which weighs against a financing-driven downside move.
 
@@ -86,14 +94,14 @@ Table 1: Examined candidates not selected
 | Viatris (VTRS) | stock | Fast-acting meloxicam PDUFA date, 27 December 2026 | Later than the third selected date |
 | Opus Genetics (IRD) | stock | sNDA PDUFA date, 17 October 2026 | Before the selection instant |
 | MoonLake Immunotherapeutics (MLTX) | stock | Expected PDUFA date allocation, end of November 2026 | Not an action date |
-| 60 Degrees Pharmaceuticals (SXTP) | stock | Cash-runway month and disclosure milestone | Not action dates |
+| 60 Degrees Pharmaceuticals (SXTP) | stock | Cash runway to early October 2026; disclosure milestone, early November 2026 | Runway before the horizon; in-horizon milestone is not an action date |
 | 32 other issuers from the EDGAR search | stock | No date inside the horizon in their hit documents | No dated decision in the horizon |
 | 7 gilt lines auctioned 3 November to 10 December 2026 | bond | Scheduled auctions | Supply operations, not binary decisions |
 | Ether | crypto | Glamsterdam Hoodi activation postponed; mainnet undated | No dated mainnet activation in the horizon |
 
 After the third selected date of 22 November 2026, the next action dates in the examined filings are 27 November 2026 for BridgeBio's BBP-418 and for neladalkib in Royalty Pharma's report, 30 November 2026 for Cogent's bezuclastinib in GIST and for povetacicept in the Vertex and Zai Lab reports, 3 December 2026 in Exelixis's report, 12 December 2026 for Quimilza in the Vanda and AnaptysBio reports, 22 December 2026 for Mineralys's lorundrostat, and 27 December 2026 for Praxis's relutrigine and Viatris's fast-acting meloxicam {{claim:screening:clm.near-misses}}.
 
-Opus Genetics' annual report filed 12 March 2026 dates its sNDA action date to 17 October 2026, before the selection instant, while MoonLake's in-horizon item is an expected PDUFA date allocation and Priority Review decision at the end of November 2026 and 60 Degrees Pharmaceuticals' in-horizon items are a cash-runway month and a disclosure milestone, none of them an action date inside the horizon {{claim:screening:clm.excluded-undated}}.
+Opus Genetics' annual report filed 12 March 2026 dates its sNDA action date to 17 October 2026, before the selection instant, while MoonLake's in-horizon item is an expected PDUFA date allocation and Priority Review decision at the end of November 2026, and 60 Degrees Pharmaceuticals' exhibits place its cash runway in early October 2026, before the horizon, and a disclosure milestone in early November 2026, an in-horizon item that dates no action decision, so none of them is an action date inside the horizon {{claim:screening:clm.excluded-undated}}.
 
 ## Evidence limits
 

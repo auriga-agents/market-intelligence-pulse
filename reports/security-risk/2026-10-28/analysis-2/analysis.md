@@ -18,7 +18,9 @@ That goal date has been public since EDGAR accepted the filing carrying the acce
 
 The goal date has been public since the acceptance release filed before the open on 29 January 2026, nine months before the window opens, so the decision date carries no calendar surprise, which weighs against a move of the full threshold size.
 
-Summit's quarterly report for the period to 31 March 2026, accepted by EDGAR at 17:00:54 New York time on 30 April 2026 after the 4:00 pm Eastern close, states that the FDA noted that a statistically significant overall survival benefit is necessary to support marketing authorization in this setting and that the HARMONi progression-free survival results may not be sufficient, a statement the report for the period to 30 June 2026 repeats and the annual report filed on 23 February 2026 does not carry {{claim:analysis-2:clm.fda-os}}.
+Summit's annual report filed on 23 February 2026 already states that, as previously disclosed, the FDA noted that a statistically significant overall survival benefit is necessary to support marketing authorization in this setting, and repeats that requirement in its risk factors and in its management's discussion and analysis, so the requirement was public no later than that filing; the quarterly report for the period to 31 March 2026, accepted by EDGAR at 17:00:54 New York time on 30 April 2026 after the 4:00 pm Eastern close, restates that the FDA noted the requirement and adds that the HARMONi progression-free survival results may not be sufficient to support marketing authorization, a clause those annual report statements do not carry, and the report for the period to 30 June 2026 repeats that sentence {{claim:analysis-2:clm.fda-os}}.
+
+The FDA's statement that a statistically significant overall survival benefit is necessary has been public at least since the annual report filed on 23 February 2026, eight months before the window opens, so the bar the decision will be judged against carries no news of its own and part of a refusal may already be reflected in the price, which weighs against a downside move of the full threshold size.
 
 Summit's release of 22 July 2026 reports that the primary overall survival analysis of HARMONi, performed in April 2025, showed a positive trend without a statistically significant benefit, with a hazard ratio of 0.79 and a p-value of 0.057, that progression-free survival, the other primary endpoint, was statistically significant in the primary analysis, and that an analysis with a June 2026 data cut-off showed a hazard ratio of 0.76 in the full intention-to-treat population, which its release of 15 September 2026 reports with a nominal p-value of 0.0151 in the global intention-to-treat population of the trial {{claim:analysis-2:clm.os}}.
 
@@ -26,13 +28,13 @@ Read together, an FDA statement, as Summit reports it, that a statistically sign
 
 The FDA decision on the ivonescimab licence application, due by the goal date of 14 November 2026, can reprice the shares by 20% or more in either direction, because, as Summit reports, the FDA noted that a statistically significant overall survival benefit is necessary in this setting while the HARMONi primary survival analysis missed statistical significance, which leaves both an approval and a refusal open.
 
-## How far the shares have moved on this question
+## How far the shares have moved after dated disclosures
 
-In the completed UTC bucket from 2026-05-01T00:00:00Z to 2026-05-02T00:00:00Z the close moved to 16.115 US dollars from the prior close of 21.46 US dollars on 30 April 2026, a change of -24.91%, in the session that opened after the quarterly report carrying the FDA's statement on overall survival, filed after the 30 April close {{claim:analysis-2:clm.chg-20260501}}.
+In the completed UTC bucket from 2026-05-01T00:00:00Z to 2026-05-02T00:00:00Z the close moved to 16.115 US dollars from the prior close of 21.46 US dollars on 30 April 2026, a change of -24.91%, in the session that opened after Summit filed its quarterly report for the period to 31 March 2026 after the 30 April close {{claim:analysis-2:clm.chg-20260501}}.
 
 Across the 250 changes between consecutive closes in Nasdaq's historical series from 28 October 2025 to 27 October 2026, the change into the close of 1 May 2026 is the only one of 20% or more in either direction, every other session staying below that size {{claim:analysis-2:clm.count}}.
 
-The one session of the past year whose close moved 20% or more from the prior close, a change of -24.91% on 1 May 2026, followed the quarterly report carrying the FDA's statement on overall survival that the annual report of 23 February 2026 does not carry, so a disclosure on this question has already moved the shares by more than the threshold in a single session.
+A single session can carry a move of the scenario's size in these shares: the close of 1 May 2026 stood 24.91% below the prior close, the one change of 20% or more in either direction across the past year, in the session that opened after Summit filed its quarterly report for the period to 31 March 2026, but that report restated a survival requirement the annual report of 23 February 2026 had already disclosed, and the retrieved filings do not establish what moved the shares that day.
 
 The regulatory steps of the application itself were followed by smaller sessions. In the completed UTC bucket from 2026-01-12T00:00:00Z to 2026-01-13T00:00:00Z the close moved to 17.04 US dollars from the prior close of 19.68 US dollars on 9 January 2026, a change of -13.41%, in the session that opened after the release announcing the submission of the licence application {{claim:analysis-2:clm.chg-20260112}}. In the completed UTC bucket from 2026-01-29T00:00:00Z to 2026-01-30T00:00:00Z the close moved to 15.40 US dollars from the prior close of 15.64 US dollars on 28 January 2026, a change of -1.53%, in the session that opened after the release announcing the FDA's acceptance of the application {{claim:analysis-2:clm.chg-20260129}}.
 
@@ -47,7 +49,7 @@ Table 1: Single-session changes after dated disclosures, closes in US dollars, a
 |---|---|---|---|---|---|---|
 | 12 January 2026 | 2026-01-12T00:00:00Z | 2026-01-13T00:00:00Z | $19.68 | $17.04 | -13.41% | Licence application submission release, filed 07:43:04 New York time, before the open |
 | 29 January 2026 | 2026-01-29T00:00:00Z | 2026-01-30T00:00:00Z | $15.64 | $15.40 | -1.53% | FDA acceptance release, filed 07:35:03 New York time, before the open |
-| 1 May 2026 | 2026-05-01T00:00:00Z | 2026-05-02T00:00:00Z | $21.46 | $16.115 | -24.91% | Quarterly report with the FDA statement on overall survival, filed 17:00:54 New York time on 30 April, after the close |
+| 1 May 2026 | 2026-05-01T00:00:00Z | 2026-05-02T00:00:00Z | $21.46 | $16.115 | -24.91% | Quarterly report for the period to 31 March 2026, filed 17:00:54 New York time on 30 April, after the close |
 | 22 July 2026 | 2026-07-22T00:00:00Z | 2026-07-23T00:00:00Z | $14.63 | $14.74 | 0.75% | June 2026 survival update release, filed 07:10:49 New York time, before the open |
 | 3 September 2026 | 2026-09-03T00:00:00Z | 2026-09-04T00:00:00Z | $14.60 | $17.13 | 17.33% | HARMONi-2 survival release of 2 September, filed 09:21:44 New York time on 3 September, before the open |
 | 15 September 2026 | 2026-09-15T00:00:00Z | 2026-09-16T00:00:00Z | $18.42 | $17.40 | -5.54% | Survival update release from the World Conference on Lung Cancer, filed 08:44:39 New York time, before the open |
@@ -55,9 +57,7 @@ Table 1: Single-session changes after dated disclosures, closes in US dollars, a
 
 Six further dated disclosures between January and September 2026, among them the submission and the acceptance of the application, the two releases of the June 2026 survival update and the AstraZeneca investment, were each followed by a single-session change below 20%, the largest being +17.33% after the HARMONi-2 survival release of 2 September 2026, which weighs against reading every disclosure as a threshold move.
 
-From the close of 21.46 US dollars on 30 April 2026, the last close before the quarterly report carrying the FDA's statement on overall survival, to the close of 15.33 US dollars on 27 October 2026, over the completed UTC buckets from 2026-04-30T00:00:00Z to 2026-10-28T00:00:00Z, the change is -28.56%, measured across every session since that filing {{claim:analysis-2:clm.chg-since0430}}.
-
-The FDA's statement on overall survival has been public at least since the quarterly report filed after the 30 April 2026 close, and the 27 October 2026 close of $15.33 stands 28.56% below the 30 April close of $21.46, so part of a refusal may already be reflected in the price, which weighs against a downside move of the full threshold size.
+From the close of 21.46 US dollars on 30 April 2026, the last close before the session of 1 May 2026, to the close of 15.33 US dollars on 27 October 2026, over the completed UTC buckets from 2026-04-30T00:00:00Z to 2026-10-28T00:00:00Z, the change is -28.56%, measured across every session since that close {{claim:analysis-2:clm.chg-since0430}}.
 
 ## Funding and the other dated events of the window
 
@@ -109,7 +109,7 @@ Each tabulated session is placed after its disclosure by the EDGAR acceptance st
 
 ## What it means
 
-Three findings carry the case: Summit reports that the FDA noted a statistically significant overall survival benefit is necessary for this application, while the HARMONi primary analysis missed statistical significance; the only session of the past year whose close moved 20% or more from the prior close followed the quarterly report carrying that statement; and the decision is due by the 14 November 2026 goal date, inside the window.
+Three findings carry the case: Summit has reported since at least its annual report of 23 February 2026 that the FDA noted a statistically significant overall survival benefit is necessary in this setting, while the HARMONi primary analysis missed statistical significance; the shares have moved by 20% or more in a single session once in the past year, on 1 May 2026, although the retrieved filings do not establish what moved them that day; and the decision is due by the 14 November 2026 goal date, inside the window.
 
 The verdict would change if the goal date moved beyond 16 November 2026, or if an FDA action inside the window left the next full session's close within 20% of $15.33.
 

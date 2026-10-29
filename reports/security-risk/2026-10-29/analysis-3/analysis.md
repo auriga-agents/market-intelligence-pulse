@@ -28,7 +28,7 @@ Capricor's results release filed 13 August 2026 reports that deramiocel slowed u
 
 Capricor's HOPE-3 topline release for deramiocel of 3 December 2025 states that the company planned to submit its response to the Complete Response Letter incorporating the HOPE-3 data, following prior alignment with the FDA {{claim:analysis-3:clm.crl}}.
 
-Capricor's quarterly report for the period ended 30 June 2026 states that in July 2025 the FDA issued a Complete Response Letter stating that the application did not meet the statutory requirement for substantial evidence of effectiveness and requesting additional clinical data, and that the FDA later accepted the company's response as a complete response, classified as a Class 2 resubmission with a target action date of 22 August 2026 that has since been extended {{claim:analysis-3:clm.resubmission}}.
+Capricor's quarterly report for the period ended 30 June 2026 states that in July 2025 the FDA issued a Complete Response Letter stating that the application did not meet the statutory requirement for substantial evidence of effectiveness and requesting additional clinical data, and that the FDA later accepted the company's response as a complete response, assigning a new PDUFA target action date of 22 August 2026 and classifying it as a Class 2 resubmission {{claim:analysis-3:clm.resubmission}}.
 
 Capricor's quarterly report for the period ended 30 June 2026 states that the company currently has no FDA approved products {{claim:analysis-3:clm.no-approved}}.
 

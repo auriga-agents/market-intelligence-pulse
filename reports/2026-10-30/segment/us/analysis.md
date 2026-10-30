@@ -30,7 +30,7 @@ Exxon Mobil and Chevron beat quarterly profit expectations, supported by stronge
 
 Exxon Mobil shares gained 2.2%.{{claim:us:2026-10-30-c-xom}}
 
-Chevron shares gained 2.8%.{{claim:us:2026-10-30-c-cvx}}
+Chevron shares gained 1.8%.{{claim:us:2026-10-30-c-cvx}}
 
 ## Participation
 

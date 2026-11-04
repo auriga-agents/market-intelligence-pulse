@@ -1,6 +1,6 @@
 ## Summary
 
-Sentiment on 4 November 2026 was mixed, with implied volatility falling sharply across the curve and most steeply at the short end, while the CNN Fear & Greed composite stayed in fear with that rating broad across its components {{claim:sentiment:clm.summary}}.
+Sentiment on 4 November 2026 was mixed, with implied volatility falling sharply across the curve and most steeply at the short end, while the CNN Fear & Greed composite was rated fear with that rating broad across its components {{claim:sentiment:clm.summary}}.
 
 ## Session and calendar
 
@@ -18,7 +18,7 @@ The VVIX, which tracks the volatility of the VIX itself, closed at 90.41 in its 
 
 The Cboe SKEW Index closed at 150.90 on its delayed quote, whose last trade stamp reads 17:00:19 ET {{claim:sentiment:clm.skew-close}}. From its prior-session close of 150.01, the SKEW change is 0.5933 percent as the quote prints it {{claim:sentiment:clm.skew-chg}}.
 
-The four implied-volatility gauges all closed lower on the day with the steepest decline at the nine-day tenor, while the SKEW Index edged higher and the implied-volatility term structure kept its upward slope with the nine-day gauge below the VIX and the VIX below the three-month gauge {{claim:sentiment:clm.vol-curve}}.
+The four implied-volatility gauges all closed lower on the day with the steepest decline at the nine-day tenor, while the SKEW Index edged higher and the implied-volatility term structure sloped upward at the 4 November close, with the nine-day gauge below the VIX and the VIX below the three-month gauge {{claim:sentiment:clm.vol-curve}}.
 
 ## Options positioning
 

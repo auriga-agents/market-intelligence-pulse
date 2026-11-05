@@ -134,7 +134,7 @@ Nasdaq's series row dated 29 July 2026 carries a volume of N/A and an open, high
 
 The FDA's briefing document for the 29 July 2026 advisory committee meeting, which the FDA's notice says it intends to publish no later than 2 business days before the meeting, carries the meeting date on its cover and no retrieved source states when it was posted, so the session of 27 July 2026, which opened at $5.865 against the prior close of $19.70 before the company's comment on the briefing materials, is not attributed to it.
 
-The FDA's briefing document is cited through the FDA meeting notice that links it, and its findings are stated from a text extraction of that PDF, which stops short of its typographic apostrophes and quotation marks.
+The FDA's briefing document is cited directly as its own PDF, and its findings are stated and excerpted from a text extraction of that PDF, which stops short of its typographic apostrophes and quotation marks.
 
 The FDA meeting notice was read through a rendered text extraction, so its excerpts are checked against that extraction rather than against the page markup.
 

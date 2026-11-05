@@ -1,20 +1,22 @@
 Qualitative repricing-risk assessment: the scenario below rests on dated evidence and carries no calibrated probability estimates. Summit Therapeutics Inc. common stock (Nasdaq: SMMT), quoted in US dollars, carries a two-sided scenario of a move of at least 20% in either direction on an official Nasdaq close between 2026-11-05T09:59:00Z and 2026-11-17T00:00:00Z, measured against the official close of 4 November 2026, because an FDA approval of the ivonescimab licence application, due by the goal action date of 14 November 2026, would give Summit a first US marketing authorization for its investigational antibody while a refusal would leave the application unapproved after the FDA noted that a statistically significant overall survival benefit is necessary in this setting, and the window spans that date and the session that follows it [1-15].
 
-This assessment is stated as of 5 November 2026 at 09:59 UTC, before that day's Nasdaq session opened, and gives its prices in US dollars.
-
-Summit Therapeutics Inc. registers its common stock, $0.01 par value per share, under the trading symbol SMMT on The Nasdaq Stock Market LLC, as the cover page of its current report filed 29 January 2026 states [1, 16].
-
-The official Nasdaq close of Summit's common stock for the session of 4 November 2026, the completed UTC bucket from 2026-11-04T00:00:00Z to 2026-11-05T00:00:00Z, was $16.17, stated in US dollars, the reference level the scenario threshold is measured against [8].
-
-From the 3 November 2026 close of $15.80 to the 4 November 2026 close of $16.17, over the completed UTC bucket from 2026-11-04T00:00:00Z to 2026-11-05T00:00:00Z, Summit's shares changed by 2.34% in the most recent completed session before the window opened [8].
-
-Summit's current report carrying its third quarter release and the results of its special meeting of stockholders was accepted by the SEC at 16:51:56 New York time on 4 November 2026, after Nasdaq's 4:00 pm Eastern Time close, so the reference close of that session precedes both disclosures [2, 7, 17].
-
 An FDA approval would give ivonescimab its first US marketing authorization, while a refusal would leave Summit's first licence application for it unapproved after the FDA noted that a statistically significant overall survival benefit is necessary to support marketing authorization in this setting, so the decision due by 14 November 2026 can move the shares by the threshold in either direction.
 
 The FDA's decision on the ivonescimab licence application, due by the PDUFA goal action date of 14 November 2026, a Saturday, with Monday 16 November 2026 as the first full Nasdaq session after it and the last inside the window.
 
+The goal action date of 14 November 2026 has been public since Summit's release of 29 January 2026 on the FDA's acceptance of the application, so the decision is a long-scheduled event rather than a calendar surprise, which weighs against a move of the full threshold size.
+
+The evidence on both sides of the decision is already public, the FDA's statement that a statistically significant overall survival benefit is necessary in this setting in the annual report filed 23 February 2026 and the updated analysis with a hazard ratio of 0.76 and a nominal p-value of 0.0151 in the release of 15 September 2026, which weighs against a move of the full threshold size in either direction.
+
+Summit received $2.0 billion from AstraZeneca after the third quarter, its quarterly report filed 4 November 2026 concludes that its cash, cash equivalents and short-term investments provide sufficient cash to fund its operating cash needs for at least the next 12 months, and its stockholders approved the increase in authorized common stock on 4 November 2026, which weighs against a financing-driven downside move after an adverse decision.
+
 Two observations would end this assessment. The price outcome fails if every official Nasdaq close of Summit's common stock from the session of 5 November 2026 through that of 16 November 2026 differs from the $16.17 close of 4 November 2026 by strictly less than 20% in either direction. The dated catalyst leaves the window if the FDA or Summit announces before the close of 16 November 2026 an extension that moves the goal action date for the ivonescimab application beyond that session.
+
+The Nasdaq session of 5 November 2026 had not opened at the as-of instant, so no close or move is asserted for the running UTC bucket from 2026-11-05T00:00:00Z to 2026-11-06T00:00:00Z.
+
+The FDA may act before or after a goal action date, so the window opens at the as-of instant to include early action, while a decision announced after the close of 16 November 2026 would leave the scenario without its driver inside the window.
+
+None of this is a recommendation to buy or sell, and no price target is stated or implied.
 
 ## References
 
@@ -47,9 +49,5 @@ Two observations would end this assessment. The price outcome fails if every off
 [14] U.S. Securities and Exchange Commission. EDGAR full-text search: "PDUFA" in Form 8-K filings, 2026-08-01 to 2026-11-05. https://efts.sec.gov/LATEST/search-index?q=%22PDUFA%22&dateRange=custom&startdt=2026-08-01&enddt=2026-11-05&forms=8-K
 
 [15] Summit Therapeutics Inc. Summit Therapeutics Inc. Current Report on Form 8-K (filed 2026-11-04), Items 2.02, 5.03, 5.07 and 9.01. 2026-11-04. https://www.sec.gov/Archives/edgar/data/1599298/000159929826000088/smmt-20261104.htm
-
-[16] U.S. Securities and Exchange Commission. EDGAR submissions index: Summit Therapeutics Inc. (CIK 0001599298). https://data.sec.gov/submissions/CIK0001599298.json
-
-[17] U.S. Securities and Exchange Commission. SEC header of accession 0001599298-26-000088, Summit Therapeutics Inc. Form 8-K. 2026-11-04. https://www.sec.gov/Archives/edgar/data/1599298/000159929826000088/0001599298-26-000088-index-headers.html
 
 Full report: https://auriga-agents.codeberg.page/market-intelligence-pulse/reports/2026/11/05/security-stock-ticker-xnas-smmt/

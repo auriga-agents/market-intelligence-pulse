@@ -1,28 +1,26 @@
 Qualitative repricing-risk assessment: the scenario below rests on dated evidence and carries no calibrated probability estimates. BridgeBio Pharma, Inc. common stock (Nasdaq: BBIO), quoted in US dollars, carries a two-sided scenario of a move of at least 10% in either direction on an official Nasdaq close between 2026-11-05T09:59:00Z and 2026-12-01T00:00:00Z, measured against the official close of 4 November 2026, because an FDA approval or refusal of the BBP-418 new drug application in limb-girdle muscular dystrophy type 2I/R9, due by the target action date of 27 November 2026, decides whether the company can launch what it describes as the first therapy for that disease, and the window spans that date and the first full session that follows it [1-13].
 
-This assessment is stated as of 5 November 2026 at 09:59 UTC, before that day's Nasdaq session opened, and gives its prices in US dollars.
-
-BridgeBio Pharma, Inc. registers its common stock, par value $0.001 per share, under the trading symbol BBIO on The Nasdaq Global Select Market, as the cover page of its current report filed 27 May 2026 states [1, 14].
-
-The official Nasdaq close of BridgeBio's common stock for the session of 4 November 2026, the completed UTC bucket from 2026-11-04T00:00:00Z to 2026-11-05T00:00:00Z, was $77.89, stated in US dollars, the reference level the scenario threshold is measured against [4].
-
-From the 3 November 2026 close of $74.03 to the 4 November 2026 close of $77.89, over the completed UTC bucket from 2026-11-04T00:00:00Z to 2026-11-05T00:00:00Z, BridgeBio's shares changed by 5.21% in the most recent completed session before the window opened [4].
-
-BridgeBio's release of 27 May 2026 states that the FDA accepted for filing its new drug application for oral BBP-418 in limb-girdle muscular dystrophy type 2I/R9 with Priority Review and assigned a PDUFA target action date of 27 November 2026, and that the FDA is not currently planning to hold an advisory committee meeting to discuss the application [1].
-
-BridgeBio's release of 27 May 2026 states that, if approved, BBP-418 would be the first and only therapy for individuals living with LGMD2I/R9 and the first approved treatment for any form of LGMD, and that in the Phase 3 FORTIFY trial it met all primary and secondary endpoints at the pre-specified 12-month interim analysis [1].
-
-BridgeBio's third quarter 2026 results release, dated 29 October 2026, restates the PDUFA target action date of 27 November 2026 for BBP-418 in LGMD2I/R9 under Priority Review and states that no advisory committee meeting is currently planned [2].
-
-BridgeBio's release dated 29 October 2026 gives its two other applications under FDA review PDUFA dates after the window, 4 February 2027 for oral infigratinib in achondroplasia and 8 May 2027 for encaleret, each with Priority Review, and describes LGMD2I/R9 as a disease where no approved therapy exists [2].
-
 An FDA approval of BBP-418 would let BridgeBio launch what its acceptance release calls the first and only therapy for LGMD2I/R9 and the first approved treatment for any form of LGMD, while a refusal would leave the earliest-dated of its three pending applications unapproved, so the decision due by 27 November 2026 can move the shares by the threshold in either direction.
 
 The FDA's decision on the BBP-418 new drug application, due by the PDUFA target action date of 27 November 2026, a Friday on which Nasdaq closes early at 1:00 p.m. after its Thanksgiving Day closure, with Monday 30 November 2026 as the first full Nasdaq session after it and the last inside the window.
 
-Any company release or FDA communication before that date announcing an approval, a refusal, an extension of the review or the label for BBP-418.
+The PDUFA target action date of 27 November 2026 has been public since BridgeBio's release of 27 May 2026 announcing the FDA's acceptance of the application with Priority Review, more than five months before the window opens, so the decision is a long-scheduled event rather than a calendar surprise, which weighs against a move of the full threshold size.
+
+BBP-418 is one of three BridgeBio applications under FDA review, and the company reports $353.2 million of total third quarter revenues, including $253.2 million of U.S. Attruby net product revenue, and $1.5 billion of cash, cash equivalents and marketable securities as of 30 September 2026, so an outcome on one application leaves the rest of the business in place, which weighs against a move of the full threshold size in either direction.
+
+The session that followed the PROPEL 3 topline release of 12 February 2026, the session dated the same day as the BBP-418 acceptance release of 27 May 2026 and the session that followed the third quarter results release of 29 October 2026 changed by 3.72%, -1.90% and 5.97%, and none of the three sessions that moved more than 10% in the past year is dated to a company release or current report, which weighs against reading every dated company disclosure as a threshold-sized move.
 
 Two observations would end this assessment. The price outcome fails if every official Nasdaq close of BridgeBio's common stock from the session of 5 November 2026 through that of 30 November 2026 differs from the $77.89 close of 4 November 2026 by strictly less than 10% in either direction. The dated catalyst leaves the window if the FDA or BridgeBio announces before the close of 30 November 2026 an extension that moves the target action date for the BBP-418 application beyond that session.
+
+The Nasdaq session of 5 November 2026 had not opened at the as-of instant, so no close or move is asserted for the running UTC bucket from 2026-11-05T00:00:00Z to 2026-11-06T00:00:00Z.
+
+The release of 27 May 2026 on the FDA's acceptance of the BBP-418 application was filed on Form 8-K at 16:01:34 New York time, after that day's close, and no release time is used to place it, so the session of 27 May 2026 is described as dated the same day as the release rather than as following it.
+
+No release in the company's press release feed and no current report on Form 8-K in its EDGAR index is dated to the sessions of 5 February, 10 March and 9 July 2026 or to the day before each, so those three moves beyond the threshold are not attributed to a retrieved disclosure.
+
+The FDA may act before or after a target action date, so the window opens at the as-of instant to include early action, while a decision announced after the close of 30 November 2026 would leave the scenario without its driver inside the window.
+
+The UK Debt Management Office calendar is read from a text extraction of its published PDF, and its gilt names, which carry fraction characters, are counted rather than quoted.
 
 ## References
 
@@ -51,7 +49,5 @@ Two observations would end this assessment. The price outcome fails if every off
 [12] U.S. Securities and Exchange Commission. EDGAR full-text search: "PDUFA" in Form 8-K filings, 2026-08-01 to 2026-11-05. https://efts.sec.gov/LATEST/search-index?q=%22PDUFA%22&dateRange=custom&startdt=2026-08-01&enddt=2026-11-05&forms=8-K
 
 [13] BridgeBio Pharma, Inc. BridgeBio Pharma, Inc. Quarterly Report on Form 10-Q for the quarter ended September 30, 2026. 2026-10-29. https://www.sec.gov/Archives/edgar/data/1743881/000174388126000034/bbio-20260930.htm
-
-[14] U.S. Securities and Exchange Commission. EDGAR submissions index: BridgeBio Pharma, Inc. (CIK 0001743881). https://data.sec.gov/submissions/CIK0001743881.json
 
 Full report: https://auriga-agents.codeberg.page/market-intelligence-pulse/reports/2026/11/05/security-stock-ticker-xnas-bbio/

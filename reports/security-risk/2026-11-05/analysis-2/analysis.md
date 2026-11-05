@@ -1,4 +1,4 @@
-# Capricor (CAPR) faces a 22 November FDA decision on deramiocel for upper limb function after a negative advisory vote on cardiomyopathy: two-sided repricing risk as of 2026-11-05
+# Capricor (CAPR) faces a 22 November FDA decision on deramiocel for upper limb function after a negative advisory vote on cardiomyopathy and an FDA briefing that disputed its upper limb result: two-sided repricing risk as of 2026-11-05
 
 Qualitative repricing-risk assessment: the scenario below rests on dated evidence and carries no calibrated probability estimates. Capricor Therapeutics, Inc. common stock (Nasdaq: CAPR), quoted in US dollars, carries a two-sided scenario of a move of at least 30% in either direction on an official Nasdaq close between 2026-11-05T09:59:00Z and 2026-11-24T00:00:00Z, measured against the official close of 4 November 2026, because an FDA approval or refusal of the deramiocel licence application, now under review for a refined indication focused on upper limb function and due by the extended target action date of 22 November 2026, decides whether a company with no approved product gains its first, and the window spans that date and the session that follows it {{claim:analysis-2:clm.thesis}}.
 
@@ -26,6 +26,10 @@ Capricor's results release filed 13 August 2026 states that the advisory committ
 
 Capricor's results release filed 13 August 2026 reports that deramiocel slowed upper limb disease progression as measured by PUL 2.0 with a p-value of 0.029, a statistically significant result that achieved the HOPE-3 primary endpoint of upper limb function {{claim:analysis-2:clm.hope3}}.
 
+The FDA's briefing document for the 29 July 2026 advisory committee meeting reports for the HOPE-3 primary endpoint, change from baseline to Month 12 in PUL 2.0 total score, a p-value of 0.24 under the analysis pre-specified in SAP 1.1 against the 0.029 of the post-hoc SAP 3.0 analysis Capricor presented, and concludes that HOPE-3 did not show a statistically significant or clinically meaningful treatment effect of deramiocel on that endpoint, while its disclaimer states that such conclusions do not necessarily represent the final position of the review division or office {{claim:analysis-2:clm.fda-briefing-pul}}.
+
+The FDA's briefing document for the 29 July 2026 advisory committee meeting reports a p-value of 0.21 when the FDA analyzed the HOPE-3 upper limb data under the missing data and intercurrent event handling pre-specified in SAP 1.1 with the analysis model of SAP 3.0, and states that the applicant's results lack robustness to missing data assumptions for a very small number of subjects, suggesting lack of treatment effect {{claim:analysis-2:clm.fda-briefing-missing}}.
+
 Capricor's release of 5 October 2026 reports that patients in the HOPE-3 open-label extension who received deramiocel after a year on placebo slowed their upper limb decline by 76% compared with their own prior year, that these data were included in the major amendment to the licence application, and that no alpha was allocated to these open-label analyses {{claim:analysis-2:clm.ole}}.
 
 Capricor's HOPE-3 topline release for deramiocel of 3 December 2025 states that the company planned to submit its response to the Complete Response Letter incorporating the HOPE-3 data, following prior alignment with the FDA {{claim:analysis-2:clm.crl}}.
@@ -36,7 +40,7 @@ Capricor's quarterly report for the period ended 30 June 2026 states that the co
 
 Capricor's quarterly report for the period ended 30 June 2026 states that in July 2026 the FDA conducted a Bioresearch Monitoring inspection in connection with its review of the application and issued a Form 483 citing one observation on standard operating procedures, documentation practices, vendor oversight and audit report timeliness in the conduct of the HOPE-3 trial {{claim:analysis-2:clm.bimo}}.
 
-The advisory committee's vote of 3 in favor and 9 against addressed effectiveness for cardiomyopathy, whereas the application now under review proposes a refined indication focused on upper limb function, the HOPE-3 primary endpoint that the committee was not asked to vote on and that HOPE-3 achieved, so the negative vote speaks to a different question than the pending decision and both an approval and a refusal remain open inside the event window {{claim:analysis-2:clm.qualification}}.
+The advisory committee's vote of 3 in favor and 9 against addressed effectiveness for cardiomyopathy, while the application now under review proposes a refined indication focused on upper limb function, the HOPE-3 primary endpoint that the committee was not asked to vote on, for which Capricor reports a p-value of 0.029 and on which the FDA's briefing document for the 29 July 2026 meeting reported p-values of 0.24 and 0.21 under its own analyses and found no statistically significant or clinically meaningful effect, so the FDA's July objection was not confined to cardiomyopathy, it predates the August 2026 amendment with its added open-label extension data and robustness analyses rather than deciding on it, and both an approval and a refusal remain open inside the event window {{claim:analysis-2:clm.qualification}}.
 
 The extended target action date of 22 November 2026 falls on a Sunday, so the first full Nasdaq session after it is that of Monday 23 November 2026, whose 4:00 pm Eastern Time close falls before the window ends, while Nasdaq's Thanksgiving Day closure of 26 November 2026 falls after the window {{claim:analysis-2:clm.calendar}}.
 
@@ -96,7 +100,9 @@ Capricor's press-release listing shows no release between that of 5 October 2026
 
 ## What weighs against the move
 
-The advisory committee's vote of 3 in favor and 9 against on 29 July 2026 and the HOPE-3 upper limb result with a p-value of 0.029 were both public by the time of Capricor's results release filed 13 August 2026, and the open-label extension data the company reported on 5 October 2026 were public before the window opened, so evidence on both sides of the pending decision is already public, which weighs against a move of the full threshold size in either direction.
+The advisory committee's vote of 3 in favor and 9 against on 29 July 2026 and the upper limb result with a p-value of 0.029 that Capricor reports for HOPE-3 were both public by the time of Capricor's results release filed 13 August 2026, and the open-label extension data the company reported on 5 October 2026 were public before the window opened, so evidence on both sides of the pending decision is already public, which weighs against a move of the full threshold size in either direction.
+
+The FDA's briefing document for the 29 July 2026 advisory committee meeting disputed the HOPE-3 upper limb result itself, reporting p-values of 0.24 under the analysis pre-specified in SAP 1.1 and 0.21 under the SAP 3.0 model with the missing data handling of SAP 1.1 against the 0.029 Capricor reports, and that July assessment, which predates the August 2026 amendment and is not the FDA's decision on it, was public by the time Capricor commented on the FDA briefing materials on 27 July 2026, so a refusal on the upper limb endpoint would follow a regulator position already public before the window opened, which weighs against a downside move of the full threshold size.
 
 Capricor reports cash, cash equivalents and marketable securities of approximately $237.9 million as of 30 June 2026 and states that these resources are sufficient to fund its operating capital requirements for at least the next twelve months, which weighs against a financing-driven downside move after an adverse decision.
 
@@ -126,7 +132,9 @@ The Nasdaq session of 5 November 2026 had not opened at the as-of instant, so no
 
 Nasdaq's series row dated 29 July 2026 carries a volume of N/A and an open, high, low and close all equal to the 28 July 2026 close of $6.57, so it repeats that close rather than recording a traded session, and the change of 30 July 2026 is measured from the 28 July 2026 close.
 
-The FDA briefing documents for the 29 July 2026 advisory committee meeting, which the FDA's notice says it intends to publish no later than 2 business days before the meeting, were not retrieved, so the session of 27 July 2026, which opened at $5.865 against the prior close of $19.70 before the company's comment on those documents, is not attributed to a retrieved disclosure.
+The FDA's briefing document for the 29 July 2026 advisory committee meeting, which the FDA's notice says it intends to publish no later than 2 business days before the meeting, carries the meeting date on its cover and no retrieved source states when it was posted, so the session of 27 July 2026, which opened at $5.865 against the prior close of $19.70 before the company's comment on the briefing materials, is not attributed to it.
+
+The FDA's briefing document is cited through the FDA meeting notice that links it, and its findings are stated from a text extraction of that PDF, which stops short of its typographic apostrophes and quotation marks.
 
 The FDA meeting notice was read through a rendered text extraction, so its excerpts are checked against that extraction rather than against the page markup.
 
@@ -144,7 +152,7 @@ No company release other than the notice of the third-quarter results date and n
 
 ## What it means
 
-Three findings carry the case. The FDA decision on deramiocel, due by 22 November 2026, would give the company its first approved product or leave it without one; the shares have already moved far beyond the threshold in sessions that followed the topline release, the advisory committee meeting and the second-quarter results release; and the record on both sides of the decision, including the open-label extension data of 5 October 2026, is public.
+Three findings carry the case. The FDA decision on deramiocel, due by 22 November 2026, would give the company its first approved product or leave it without one; the shares have already moved far beyond the threshold in sessions that followed the topline release, the advisory committee meeting and the second-quarter results release; and the record on both sides of the decision, including the FDA's July 2026 briefing document that disputed the upper limb result Capricor reports and the open-label extension data of 5 October 2026, is public.
 
 The verdict would change if the target action date moved beyond the window, or if every official close inside the window differed from the reference close by strictly less than the threshold in either direction.
 

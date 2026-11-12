@@ -40,7 +40,7 @@ Any company filing or FDA communication before that date announcing an approval,
 
 ## How far the shares have moved on dated company news
 
-Table 1 sets the completed Nasdaq sessions whose close moved far in a single day beside the dated company disclosure each is read against, with each bucket start, bucket end and prior close.
+Table 1 sets the four completed Nasdaq sessions this case rests on beside the dated company disclosure each is read against, with each bucket start, bucket end and prior close: the sessions that followed the first-quarter and third-quarter results releases, the session of 6 November 2026, to which no company disclosure is dated, and the reference session of 11 November 2026.
 
 Table 1: Completed Nasdaq sessions set against dated company disclosures, closes in US dollars, as of 12 November 2026 at 09:59 UTC
 | Session | Bucket start (UTC) | Bucket end (UTC) | Prior close | Close | Change | Read against |

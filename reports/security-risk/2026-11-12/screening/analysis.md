@@ -12,7 +12,7 @@ The method screening/qualitative-dated-decision version 1.0 admits a candidate o
 
 The screen examined 72 candidates across three asset classes: 66 issuers from the EDGAR search for PDUFA in Form 8-K filings, 5 gilt lines with auctions scheduled by the UK Debt Management Office inside the horizon, and ether through the Ethereum Foundation protocol announcement index {{claim:screening:clm.population}}.
 
-An EDGAR full-text search for PDUFA in Form 8-K filings dated 1 August 2026 to 12 November 2026, read on 12 November 2026, returned 121 documents from 66 issuers, of which 14 carry a date from 12 November 2026 to 30 December 2026 near action-date wording, 15 carry other in-horizon dates only and 37 carry none, once the month-only November 2026 action date that Alnylam reports for cemdisiran is counted near, the 3 December 2026 action date of Exelixis, which its third quarter release moves to 3 March 2027, is set aside, and the meeting, review-milestone and presentation dates that Harmony, MoonLake and Harrow print near action-date wording are counted as other dates {{claim:screening:clm.population-stock}}.
+An EDGAR full-text search for PDUFA in Form 8-K filings dated 1 August 2026 to 12 November 2026, read on 12 November 2026 after the 13:00:07 UTC filing of a CorMedix current report of that day, returned 122 documents from 66 issuers, of which 14 carry a date from 12 November 2026 to 30 December 2026 near action-date wording, 17 carry other in-horizon dates only and 35 carry none, once the month-only November 2026 action date that Alnylam reports for cemdisiran is counted near, the 3 December 2026 action date of Exelixis, which its third quarter release moves to 3 March 2027, is set aside, the meeting, review-milestone and presentation dates that Harmony, MoonLake and Harrow print near action-date wording are counted as other dates, the November 2026 presentation, December 2026 conference and 12 November 2026 earnings-call dates of Verastem, Agios, Intellia and CorMedix are counted as other in-horizon dates, and the early November 2026 items of UroGen and 60 Degrees Pharmaceuticals fall before the horizon {{claim:screening:clm.population-stock}}.
 
 The UK Debt Management Office press notice of 28 August 2026 schedules auctions of five different gilt lines between 12 November and 10 December 2026: 4⅛% Treasury Gilt 2033, 5¼% Treasury Gilt 2041, 4⅝% Treasury Gilt 2032, 4⅞% Treasury Gilt 2036 and the new conventional gilt maturing on 22 May 2030, as listed in the auction calendar of the notice {{claim:screening:clm.population-bond}}.
 
@@ -98,20 +98,24 @@ Table 1: Examined candidates not selected
 | Alnylam Pharmaceuticals (ALNY) | stock | Cemdisiran PDUFA date, November 2026 | Product advanced by collaborator Regeneron |
 | Exelixis (EXEL) | stock | Zanzalintinib PDUFA date moved from 3 December 2026 to 3 March 2027; patent trial in November 2026 | Action date after the horizon |
 | BioXcel Therapeutics (BTAIQ) | stock | Milestone payment on FDA approval of the at-home IGALMI sNDA on or before 21 November 2026 | Product rights sold to Teva; payment term, not an action date of the filer |
-| uniQure (QURE) | stock | BLA accepted for review in November 2026; PDUFA date 1 May 2027 | Action date after the horizon |
+| uniQure (QURE) | stock | UBS Global Biopharma Conference on 16 November 2026; PDUFA date 1 May 2027 | Conference is not an action date; action date after the horizon |
 | Rafael Holdings (RFL) | stock | Day 60 FDA filing decision, 27 December 2026 | Filing decision, not an action date |
 | MoonLake Immunotherapeutics (MLTX) | stock | BLA acceptance decision by end of November 2026; PDUFA date allocation by mid-December 2026 | Not an action date |
 | Harmony Biosciences (HRMY) | stock | ARGUS data at the AES Annual Meeting, December 2026 | Not an action date |
 | Harrow (HROW) | stock | Presentation dated November 2026; G-MELT NDA submission expected November or December 2026 | Not an action date |
 | Aquestive Therapeutics (AQST) | stock | Presentation dated November 2026 | Not an action date |
-| UroGen Pharma (URGN) | stock | First patient treated with UGN-501, November 2026 | Not an action date |
+| Verastem (VSTM) | stock | Corporate presentation dated November 2026 | Not an action date |
+| Agios Pharmaceuticals (AGIO) | stock | ASH 2026 presentations, 12-15 December 2026 | Not an action date |
+| Intellia Therapeutics (NTLA) | stock | Investor webcast and conferences, 12 November to 9 December 2026 | Not an action date |
+| CorMedix (CRMD) | stock | Earnings call, 12 November 2026 | Not an action date |
+| UroGen Pharma (URGN) | stock | First patient treated with UGN-501, announced 1-4 November 2026 | Pre-horizon item, and not an action date |
 | Immunome (IMNM) | stock | Dataset at the ASH Annual Meeting, 14 December 2026 | Not an action date |
 | Palvella Therapeutics (PVLA) | stock | Chief Medical Officer effective 21 December 2026 | Not an action date |
-| 60 Degrees Pharmaceuticals (SXTP) | stock | Disclosure of expanded-access outcomes, early November 2026 | Not an action date |
+| 60 Degrees Pharmaceuticals (SXTP) | stock | Disclosure of expanded-access outcomes, early November 2026 | Pre-horizon item, and not an action date |
 | Cingulate (CING) | stock | NDA resubmission expected between December 2026 and January 2027 | Not an action date |
 | Cryoport (CYRX) | stock | Call replay available until 12 November 2026 | Not an action date |
 | Ligand Pharmaceuticals (LGND) | stock | Topline data expected by Rezolute, mid-December 2026 | Not an action date |
-| 37 other issuers from the EDGAR search | stock | No date inside the horizon in their hit documents | No dated decision in the horizon |
+| 33 other issuers from the EDGAR search | stock | No date inside the horizon in their hit documents | No dated decision in the horizon |
 | 5 gilt lines auctioned 12 November to 10 December 2026 | bond | Scheduled auctions | Supply operations, not binary decisions |
 | Ether | crypto | Glamsterdam Hoodi activation postponed; mainnet undated | No dated mainnet activation in the horizon |
 
@@ -123,7 +127,7 @@ Exelixis's second quarter release filed 5 August 2026 states a PDUFA target acti
 
 BioXcel's current report filed 30 October 2026 states that Teva acquired substantially all of its neuroscience assets, including the rights to IGALMI and BXCL501 and certain related regulatory filings, and the asset purchase agreement filed with it ties a milestone payment to FDA approval of the at-home IGALMI sNDA on or prior to 21 November 2026, so the in-horizon item is a payment term on a sold product rather than an action date for an application the filer sponsors {{claim:screening:clm.btai-sale}}.
 
-The other in-horizon items in the examined filings date no action decision: Harmony's December 2026 conference presentation, Aquestive's and Harrow's November 2026 presentation dates and Harrow's expected NDA submission, UroGen's first patient treated in November 2026, Immunome's conference dataset of 14 December 2026, Palvella's officer appointment effective 21 December 2026, uniQure's review acceptance in November 2026 with a PDUFA target action date of 1 May 2027, the early November 2026 disclosure of 60 Degrees Pharmaceuticals, Rafael Holdings' Day 60 filing decision of 27 December 2026, Cingulate's expected resubmission, MoonLake's expected acceptance decision and PDUFA date allocation, Cryoport's call replay available until 12 November 2026 and Rezolute's topline data expected in mid-December 2026 are not action dates {{claim:screening:clm.other-items}}.
+The other in-horizon items in the examined filings date no action decision: Harmony's December 2026 conference presentation, Aquestive's, Verastem's and Harrow's November 2026 presentation dates, Agios's ASH 2026 presentations of 12 to 15 December 2026, Intellia's webcast and conferences from 12 November to 9 December 2026, CorMedix's earnings call of 12 November 2026 and Harrow's expected NDA submission, Immunome's conference dataset of 14 December 2026, Palvella's officer appointment effective 21 December 2026, uniQure's UBS Global Biopharma Conference appearance of 16 November 2026 with a PDUFA target action date of 1 May 2027 after the horizon, Rafael Holdings' Day 60 filing decision of 27 December 2026, Cingulate's expected resubmission, MoonLake's expected acceptance decision and PDUFA date allocation, Cryoport's call replay available until 12 November 2026 and Rezolute's topline data expected in mid-December 2026 are not action dates, while UroGen's first patient treated in November 2026 and the early November 2026 disclosure of 60 Degrees Pharmaceuticals are pre-horizon items that equally date no action decision {{claim:screening:clm.other-items}}.
 
 ## Evidence limits
 

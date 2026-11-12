@@ -1,0 +1,1299 @@
+{
+"securityAnalysis": {
+"mode": "qualitative",
+"screeningSlot": 3,
+"instrument": {
+"assetClass": "stock",
+"canonicalId": "stock:ticker:XNAS:BBIO",
+"identifiers": {
+"ticker": "BBIO",
+"venue": "XNAS"
+},
+"name": "BridgeBio Pharma, Inc. common stock",
+"quoteCurrency": "USD"
+},
+"asOf": "2026-11-12T09:59:00Z",
+"horizon": "short-term",
+"eventWindow": {
+"endExclusive": "2026-12-01T00:00:00Z",
+"startInclusive": "2026-11-12T09:59:00Z"
+},
+"direction": "two-sided",
+"metric": "Largest absolute percentage change of an official Nasdaq closing price inside the event window against the official Nasdaq close of 11 November 2026, the last close before the window opens",
+"strongThreshold": {
+"absoluteMovePercent": "10",
+"basis": "At least 10% in either direction against the official Nasdaq close of 11 November 2026, set lowest of the three because BBP-418 is one of three BridgeBio applications under FDA review and the company reports $1.5 billion of cash, cash equivalents and marketable securities."
+},
+"method": {
+"id": "screening/qualitative-dated-decision",
+"version": "1.0",
+"description": "Admits an instrument only where a retrieved primary artifact dates a single binary decision inside the stated span, drawing on two driver classes, an FDA action date stated in the sponsoring company's own filing or a mainnet activation date in the protocol publisher's own index, and selects the three earliest such dates after the stated instant, measuring each case on official closing prices.",
+"selectionRule": "Admit a candidate only where a retrieved primary artifact dates a single binary decision for that instrument inside the horizon: an FDA action date stated in the filing of the company sponsoring the application, or a mainnet activation date in the protocol publisher's own announcement index. Select the three admitted instruments whose decision date falls earliest after the selection instant, one instrument per decision, open each event window at the selection instant and close it after the first full session following the decision date, and record every other examined candidate with the reason it was not selected. Action dates reported for another company's application, scheduled gilt auctions, financing and payment milestones, filing decisions, month-only milestones and dates before the selection instant are recorded but not admitted."
+},
+"mechanisms": [
+"A binary FDA decision on the BBP-418 application reprices the company's rare-disease business in one step: an approval adds a second marketed product beside Attruby with its own launch economics, while a refusal removes the nearest of the three pending applications from the near-term picture.",
+"The application rests on a single pivotal study in a rare disease, so the decision concentrates a large information release into one dated event, the kind of session this stock has cleared a move of the threshold size on three times in twelve months without any company filing dated to it."
+],
+"catalysts": [
+"The assigned target action date of 27 November 2026 is the catalyst: the window closes after the first full Nasdaq session that follows it, so a decision, an earlier action or a dated delay notice each reach the measured closes inside the window."
+],
+"counterEvidence": [
+"BridgeBio's action date was already stated in its second quarter results release filed 10 August 2026, more than thirteen weeks before the event window opens, so the decision is a long-scheduled event rather than a calendar surprise, which weighs against a move of the full threshold size.",
+"BBP-418 is one of three BridgeBio applications under FDA review, and the company reports $353.2 million of total third quarter revenues and $1.5 billion of cash, cash equivalents and marketable securities as of 30 September 2026, so an outcome on one application leaves the rest of the business in place, which weighs against a move of the full threshold size in either direction.",
+"The two most recent quarterly results sessions stayed inside the threshold, moving -0.13% on 29 October 2026 and 0.22% on 10 August 2026, which weighs against reading every large session as a preview of the decision."
+],
+"counterEvidenceClaimRefs": [
+"analysis-3:clm.up-bbio-public",
+"analysis-3:clm.up-bbio-financials",
+"analysis-3:clm.up-bbio-pipeline",
+"analysis-3:clm.chg-oct29",
+"analysis-3:clm.chg-aug10"
+],
+"falsifiers": [
+"The price scenario fails only when every official Nasdaq close from 2026-11-12T09:59:00Z to 2026-12-01T00:00:00Z differs from the $79.54 close of 11 November 2026 by strictly less than 10% in either direction.",
+"The dated catalyst is lost only if the FDA moves its action on the BBP-418 application to a date outside the event window, through a delay notice or a letter dated beyond 2026-12-01T00:00:00Z.",
+"The single-study mechanism fails if the FDA's decision letter relies on evidence beyond the pivotal study's results, which would reprice the application on a broader record than this case weighs."
+],
+"dataGaps": [
+"Three sessions in the year-wide Nasdaq series cleared the 10% threshold with no company filing dated to the session or the one before it, 5 February 2026, 10 March 2026 and 9 July 2026, and the EDGAR submissions index lists no BridgeBio current report, quarterly report or prospectus filing on any of those dates, so those moves stay unattributed to any disclosure.",
+"No FDA-published record of the BBP-418 application was retrieved, so the action date, the Priority Review classification and the absence of an advisory committee meeting rest on the sponsoring company's own filings.",
+"The Nasdaq historical series, read before the US market opened on 12 November 2026, ends at the 11 November 2026 session, so no daily move is asserted over the running session and no pre-market or after-hours print is quoted."
+],
+"thesisClaimRef": "analysis-3:clm.thesis"
+},
+"reportingWindow": {
+"startInclusive": "2026-11-12T00:00:00Z",
+"endExclusive": "2026-11-13T00:00:00Z",
+"asOf": "2026-11-12T09:59:00Z"
+},
+"references": [
+{
+"id": "analysis-3:ref.bbio-q3",
+"type": "document",
+"title": "BridgeBio Reports Third Quarter 2026 Financial Results and Corporate Updates",
+"URL": "https://www.sec.gov/Archives/edgar/data/1743881/000174388126000033/bbio-20260930xex991.htm",
+"accessed": {
+"date-parts": [
+[
+2026,
+11,
+12
+]
+]
+},
+"author": [
+{
+"literal": "BridgeBio Pharma, Inc."
+}
+],
+"publisher": "BridgeBio Pharma, Inc.",
+"issued": {
+"date-parts": [
+[
+2026,
+10,
+29
+]
+]
+},
+"genre": "Form 8-K Exhibit 99.1"
+},
+{
+"id": "analysis-3:ref.bbio-q2",
+"type": "document",
+"title": "BridgeBio Pharma, Inc. second quarter 2026 results release (filed 2026-08-10)",
+"URL": "https://www.sec.gov/Archives/edgar/data/1743881/000174388126000026/bbio-20260630xex991.htm",
+"accessed": {
+"date-parts": [
+[
+2026,
+11,
+12
+]
+]
+},
+"author": [
+{
+"literal": "BridgeBio Pharma, Inc."
+}
+],
+"publisher": "BridgeBio Pharma, Inc.",
+"issued": {
+"date-parts": [
+[
+2026,
+8,
+10
+]
+]
+},
+"genre": "Form 8-K Exhibit 99.1"
+},
+{
+"id": "analysis-3:ref.submissions",
+"type": "dataset",
+"title": "EDGAR submissions index: BridgeBio Pharma, Inc. (CIK 0001743881)",
+"URL": "https://data.sec.gov/submissions/CIK0001743881.json",
+"accessed": {
+"date-parts": [
+[
+2026,
+11,
+12
+]
+]
+},
+"author": [
+{
+"literal": "U.S. Securities and Exchange Commission"
+}
+],
+"publisher": "U.S. Securities and Exchange Commission"
+},
+{
+"id": "analysis-3:ref.edgar-search",
+"type": "dataset",
+"title": "EDGAR full-text search: PDUFA in Form 8-K filings, 2026-08-01 to 2026-11-12",
+"URL": "https://efts.sec.gov/LATEST/search-index?q=%22PDUFA%22&dateRange=custom&startdt=2026-08-01&enddt=2026-11-12&forms=8-K",
+"accessed": {
+"date-parts": [
+[
+2026,
+11,
+12
+]
+]
+},
+"author": [
+{
+"literal": "U.S. Securities and Exchange Commission"
+}
+],
+"publisher": "U.S. Securities and Exchange Commission"
+},
+{
+"id": "analysis-3:ref.dmo",
+"type": "document",
+"title": "Calendar of gilt auctions and planned programmatic gilt tenders in October to December 2026, and an update on the gilt syndication programme",
+"URL": "https://www.dmo.gov.uk/media/qpeksrc0/pr280826.pdf",
+"accessed": {
+"date-parts": [
+[
+2026,
+11,
+12
+]
+]
+},
+"author": [
+{
+"literal": "UK Debt Management Office"
+}
+],
+"publisher": "UK Debt Management Office",
+"issued": {
+"date-parts": [
+[
+2026,
+8,
+28
+]
+]
+},
+"genre": "Press notice"
+},
+{
+"id": "analysis-3:ref.ef-index",
+"type": "webpage",
+"title": "Protocol Announcements",
+"URL": "https://blog.ethereum.org/category/protocol",
+"accessed": {
+"date-parts": [
+[
+2026,
+11,
+12
+]
+]
+},
+"author": [
+{
+"literal": "Ethereum Foundation"
+}
+],
+"publisher": "Ethereum Foundation"
+},
+{
+"id": "analysis-3:ref.nasdaq-hist",
+"type": "dataset",
+"title": "Nasdaq historical quote service: BBIO daily closing prices to 11 November 2026",
+"URL": "https://api.nasdaq.com/api/quote/BBIO/historical?assetclass=stocks&fromdate=2025-11-12&todate=2026-11-11&limit=400",
+"accessed": {
+"date-parts": [
+[
+2026,
+11,
+12
+]
+]
+},
+"author": [
+{
+"literal": "Nasdaq, Inc."
+}
+],
+"publisher": "Nasdaq, Inc."
+}
+],
+"provenances": [
+{
+"id": "analysis-3:prov.close-20261028",
+"kind": "source-extract",
+"statement": "Nasdaq's historical quote series for BBIO lists a close of $70.82 for the session of 28 October 2026 in its row dated 10/28/2026.",
+"method": "Read the close field of the dated row in the saved Nasdaq historical quote response.",
+"evidence": [
+{
+"referenceRef": "analysis-3:ref.nasdaq-hist",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "data.tradesTable.rows, row dated 10/28/2026, close"
+},
+"excerpt": "$70.82"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "analysis-3:prov.close-20261029",
+"kind": "source-extract",
+"statement": "Nasdaq's historical quote series for BBIO lists a close of $70.73 for the session of 29 October 2026 in its row dated 10/29/2026.",
+"method": "Read the close field of the dated row in the saved Nasdaq historical quote response.",
+"evidence": [
+{
+"referenceRef": "analysis-3:ref.nasdaq-hist",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "data.tradesTable.rows, row dated 10/29/2026, close"
+},
+"excerpt": "$70.73"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "analysis-3:prov.chg-oct29",
+"kind": "calculation",
+"statement": "The change from the $70.82 close of 28 October 2026 to the $70.73 close of 29 October 2026 is -0.13%.",
+"method": "Registered percent-change over the two Nasdaq closes, previous then current, rounded half-up to two decimals.",
+"evidence": [],
+"derivedFrom": [
+"analysis-3:prov.close-20261028",
+"analysis-3:prov.close-20261029"
+],
+"calculation": {
+"operationId": "idao-mip.percent-change/v1",
+"inputs": [
+{
+"name": "previous",
+"provenanceRef": "analysis-3:prov.close-20261028",
+"value": {
+"value": "70.82",
+"unit": "idao-mip:currency-usd"
+}
+},
+{
+"name": "current",
+"provenanceRef": "analysis-3:prov.close-20261029",
+"value": {
+"value": "70.73",
+"unit": "idao-mip:currency-usd"
+}
+}
+],
+"rounding": {
+"mode": "half-up",
+"scale": 2
+},
+"result": {
+"value": "-0.13",
+"unit": "ucum:%"
+}
+}
+},
+{
+"id": "analysis-3:prov.close-20260807",
+"kind": "source-extract",
+"statement": "Nasdaq's historical quote series for BBIO lists a close of $84.48 for the session of 7 August 2026 in its row dated 08/07/2026.",
+"method": "Read the close field of the dated row in the saved Nasdaq historical quote response.",
+"evidence": [
+{
+"referenceRef": "analysis-3:ref.nasdaq-hist",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "data.tradesTable.rows, row dated 08/07/2026, close"
+},
+"excerpt": "$84.48"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "analysis-3:prov.close-20260810",
+"kind": "source-extract",
+"statement": "Nasdaq's historical quote series for BBIO lists a close of $84.67 for the session of 10 August 2026 in its row dated 08/10/2026.",
+"method": "Read the close field of the dated row in the saved Nasdaq historical quote response.",
+"evidence": [
+{
+"referenceRef": "analysis-3:ref.nasdaq-hist",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "data.tradesTable.rows, row dated 08/10/2026, close"
+},
+"excerpt": "$84.67"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "analysis-3:prov.chg-aug10",
+"kind": "calculation",
+"statement": "The change from the $84.48 close of 7 August 2026 to the $84.67 close of 10 August 2026 is 0.22%.",
+"method": "Registered percent-change over the two Nasdaq closes, previous then current, rounded half-up to two decimals.",
+"evidence": [],
+"derivedFrom": [
+"analysis-3:prov.close-20260807",
+"analysis-3:prov.close-20260810"
+],
+"calculation": {
+"operationId": "idao-mip.percent-change/v1",
+"inputs": [
+{
+"name": "previous",
+"provenanceRef": "analysis-3:prov.close-20260807",
+"value": {
+"value": "84.48",
+"unit": "idao-mip:currency-usd"
+}
+},
+{
+"name": "current",
+"provenanceRef": "analysis-3:prov.close-20260810",
+"value": {
+"value": "84.67",
+"unit": "idao-mip:currency-usd"
+}
+}
+],
+"rounding": {
+"mode": "half-up",
+"scale": 2
+},
+"result": {
+"value": "0.22",
+"unit": "ucum:%"
+}
+}
+},
+{
+"id": "analysis-3:prov.close-20260204",
+"kind": "source-extract",
+"statement": "Nasdaq's historical quote series for BBIO lists a close of $75.19 for the session of 4 February 2026 in its row dated 02/04/2026.",
+"method": "Read the close field of the dated row in the saved Nasdaq historical quote response.",
+"evidence": [
+{
+"referenceRef": "analysis-3:ref.nasdaq-hist",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "data.tradesTable.rows, row dated 02/04/2026, close"
+},
+"excerpt": "$75.19"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "analysis-3:prov.close-20260205",
+"kind": "source-extract",
+"statement": "Nasdaq's historical quote series for BBIO lists a close of $63.73 for the session of 5 February 2026 in its row dated 02/05/2026.",
+"method": "Read the close field of the dated row in the saved Nasdaq historical quote response.",
+"evidence": [
+{
+"referenceRef": "analysis-3:ref.nasdaq-hist",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "data.tradesTable.rows, row dated 02/05/2026, close"
+},
+"excerpt": "$63.73"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "analysis-3:prov.chg-feb5",
+"kind": "calculation",
+"statement": "The change from the $75.19 close of 4 February 2026 to the $63.73 close of 5 February 2026 is -15.24%.",
+"method": "Registered percent-change over the two Nasdaq closes, previous then current, rounded half-up to two decimals.",
+"evidence": [],
+"derivedFrom": [
+"analysis-3:prov.close-20260204",
+"analysis-3:prov.close-20260205"
+],
+"calculation": {
+"operationId": "idao-mip.percent-change/v1",
+"inputs": [
+{
+"name": "previous",
+"provenanceRef": "analysis-3:prov.close-20260204",
+"value": {
+"value": "75.19",
+"unit": "idao-mip:currency-usd"
+}
+},
+{
+"name": "current",
+"provenanceRef": "analysis-3:prov.close-20260205",
+"value": {
+"value": "63.73",
+"unit": "idao-mip:currency-usd"
+}
+}
+],
+"rounding": {
+"mode": "half-up",
+"scale": 2
+},
+"result": {
+"value": "-15.24",
+"unit": "ucum:%"
+}
+}
+},
+{
+"id": "analysis-3:prov.close-20260309",
+"kind": "source-extract",
+"statement": "Nasdaq's historical quote series for BBIO lists a close of $65.64 for the session of 9 March 2026 in its row dated 03/09/2026.",
+"method": "Read the close field of the dated row in the saved Nasdaq historical quote response.",
+"evidence": [
+{
+"referenceRef": "analysis-3:ref.nasdaq-hist",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "data.tradesTable.rows, row dated 03/09/2026, close"
+},
+"excerpt": "$65.64"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "analysis-3:prov.close-20260310",
+"kind": "source-extract",
+"statement": "Nasdaq's historical quote series for BBIO lists a close of $74.32 for the session of 10 March 2026 in its row dated 03/10/2026.",
+"method": "Read the close field of the dated row in the saved Nasdaq historical quote response.",
+"evidence": [
+{
+"referenceRef": "analysis-3:ref.nasdaq-hist",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "data.tradesTable.rows, row dated 03/10/2026, close"
+},
+"excerpt": "$74.32"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "analysis-3:prov.chg-mar10",
+"kind": "calculation",
+"statement": "The change from the $65.64 close of 9 March 2026 to the $74.32 close of 10 March 2026 is 13.22%.",
+"method": "Registered percent-change over the two Nasdaq closes, previous then current, rounded half-up to two decimals.",
+"evidence": [],
+"derivedFrom": [
+"analysis-3:prov.close-20260309",
+"analysis-3:prov.close-20260310"
+],
+"calculation": {
+"operationId": "idao-mip.percent-change/v1",
+"inputs": [
+{
+"name": "previous",
+"provenanceRef": "analysis-3:prov.close-20260309",
+"value": {
+"value": "65.64",
+"unit": "idao-mip:currency-usd"
+}
+},
+{
+"name": "current",
+"provenanceRef": "analysis-3:prov.close-20260310",
+"value": {
+"value": "74.32",
+"unit": "idao-mip:currency-usd"
+}
+}
+],
+"rounding": {
+"mode": "half-up",
+"scale": 2
+},
+"result": {
+"value": "13.22",
+"unit": "ucum:%"
+}
+}
+},
+{
+"id": "analysis-3:prov.close-20260708",
+"kind": "source-extract",
+"statement": "Nasdaq's historical quote series for BBIO lists a close of $78.33 for the session of 8 July 2026 in its row dated 07/08/2026.",
+"method": "Read the close field of the dated row in the saved Nasdaq historical quote response.",
+"evidence": [
+{
+"referenceRef": "analysis-3:ref.nasdaq-hist",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "data.tradesTable.rows, row dated 07/08/2026, close"
+},
+"excerpt": "$78.33"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "analysis-3:prov.close-20260709",
+"kind": "source-extract",
+"statement": "Nasdaq's historical quote series for BBIO lists a close of $90.17 for the session of 9 July 2026 in its row dated 07/09/2026.",
+"method": "Read the close field of the dated row in the saved Nasdaq historical quote response.",
+"evidence": [
+{
+"referenceRef": "analysis-3:ref.nasdaq-hist",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "data.tradesTable.rows, row dated 07/09/2026, close"
+},
+"excerpt": "$90.17"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "analysis-3:prov.chg-jul9",
+"kind": "calculation",
+"statement": "The change from the $78.33 close of 8 July 2026 to the $90.17 close of 9 July 2026 is 15.12%.",
+"method": "Registered percent-change over the two Nasdaq closes, previous then current, rounded half-up to two decimals.",
+"evidence": [],
+"derivedFrom": [
+"analysis-3:prov.close-20260708",
+"analysis-3:prov.close-20260709"
+],
+"calculation": {
+"operationId": "idao-mip.percent-change/v1",
+"inputs": [
+{
+"name": "previous",
+"provenanceRef": "analysis-3:prov.close-20260708",
+"value": {
+"value": "78.33",
+"unit": "idao-mip:currency-usd"
+}
+},
+{
+"name": "current",
+"provenanceRef": "analysis-3:prov.close-20260709",
+"value": {
+"value": "90.17",
+"unit": "idao-mip:currency-usd"
+}
+}
+],
+"rounding": {
+"mode": "half-up",
+"scale": 2
+},
+"result": {
+"value": "15.12",
+"unit": "ucum:%"
+}
+}
+},
+{
+"id": "analysis-3:prov.close-20261111",
+"kind": "source-extract",
+"statement": "Nasdaq's historical quote series for BBIO lists a close of $79.54 for the session of 11 November 2026 in its row dated 11/11/2026.",
+"method": "Read the close field of the dated row in the saved Nasdaq historical quote response.",
+"evidence": [
+{
+"referenceRef": "analysis-3:ref.nasdaq-hist",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "data.tradesTable.rows, row dated 11/11/2026, close"
+},
+"excerpt": "$79.54"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "analysis-3:prov.id-close-20261111",
+"kind": "calculation",
+"statement": "The 11 November 2026 close of $79.54 is carried unchanged as the reference level.",
+"method": "Registered identity over the dated Nasdaq close at its printed decimals.",
+"evidence": [],
+"derivedFrom": [
+"analysis-3:prov.close-20261111"
+],
+"calculation": {
+"operationId": "idao-mip.identity/v1",
+"inputs": [
+{
+"name": "current",
+"provenanceRef": "analysis-3:prov.close-20261111",
+"value": {
+"value": "79.54",
+"unit": "idao-mip:currency-usd"
+}
+}
+],
+"rounding": {
+"mode": "unnecessary",
+"scale": 2
+},
+"result": {
+"value": "79.54",
+"unit": "idao-mip:currency-usd"
+}
+}
+},
+{
+"id": "analysis-3:prov.filing-q3",
+"kind": "source-extract",
+"statement": "BridgeBio's EDGAR submissions index lists a current report on Form 8-K with items 2.02 and 9.01 filed on 29 October 2026 under accession 0001743881-26-000033, carrying the third quarter results release.",
+"method": "Listed the form, item codes and filing date of the filings in the saved submissions index dated from 1 October 2026.",
+"evidence": [
+{
+"referenceRef": "analysis-3:ref.submissions",
+"role": "primary-anchor",
+"locator": {
+"kind": "section",
+"value": "filings.recent: form, filingDate, items, accessionNumber 0001743881-26-000033"
+}
+}
+],
+"derivedFrom": []
+},
+{
+"id": "analysis-3:prov.filing-q2",
+"kind": "source-extract",
+"statement": "BridgeBio's EDGAR submissions index lists a current report on Form 8-K with items 2.02 and 9.01 filed on 10 August 2026 under accession 0001743881-26-000026, carrying the second quarter results release.",
+"method": "Listed the form, item codes and filing date of the filings in the saved submissions index dated from 1 August 2026.",
+"evidence": [
+{
+"referenceRef": "analysis-3:ref.submissions",
+"role": "primary-anchor",
+"locator": {
+"kind": "section",
+"value": "filings.recent: form, filingDate, items, accessionNumber 0001743881-26-000026"
+}
+}
+],
+"derivedFrom": []
+},
+{
+"id": "analysis-3:prov.up-edgar-population",
+"kind": "source-extract",
+"statement": "An EDGAR full-text search for PDUFA in Form 8-K filings dated 1 August 2026 to 12 November 2026, read on 12 November 2026, returned 122 documents from 66 issuers by CIK, and dating every in-horizon date in the hit documents found 14 issuers with such a date near action-date wording, 17 with other such dates only and 35 with none.",
+"method": "Paged the EDGAR full-text search API under a declared User-Agent until its reported total, fetched every hit document from the SEC Archives and scanned each document for dates inside the horizon.",
+"evidence": [
+{
+"referenceRef": "analysis-3:ref.edgar-search",
+"role": "primary-anchor",
+"locator": {
+"kind": "section",
+"value": "hits.hits and hits.total for the query PDUFA, forms 8-K, 2026-08-01 to 2026-11-12"
+}
+}
+],
+"derivedFrom": []
+},
+{
+"id": "analysis-3:prov.up-dmo",
+"kind": "source-extract",
+"statement": "The UK Debt Management Office press notice of 28 August 2026 schedules auctions of five different gilt lines between 12 November and 10 December 2026, as listed in the auction calendar of the notice.",
+"method": "Extracted the text of the published PDF and read Table 1 of the notice row by row.",
+"evidence": [
+{
+"referenceRef": "analysis-3:ref.dmo",
+"role": "primary-anchor",
+"excerpt": "CALENDAR OF GILT AUCTIONS AND PLANNED PROGRAMMATIC GILT TENDERS IN OCTOBER TO DECEMBER 2026"
+},
+{
+"referenceRef": "analysis-3:ref.dmo",
+"role": "primary-anchor",
+"excerpt": "28 August 2026"
+},
+{
+"referenceRef": "analysis-3:ref.dmo",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "Table 1. Gilt auction calendar for Q3 2026-27"
+},
+"excerpt": "Thursday 12 November 10.00am"
+},
+{
+"referenceRef": "analysis-3:ref.dmo",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "Table 1. Gilt auction calendar for Q3 2026-27"
+},
+"excerpt": "Tuesday 17 November 10.00am"
+},
+{
+"referenceRef": "analysis-3:ref.dmo",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "Table 1. Gilt auction calendar for Q3 2026-27"
+},
+"excerpt": "Tuesday 1 December 10.00am"
+},
+{
+"referenceRef": "analysis-3:ref.dmo",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "Table 1. Gilt auction calendar for Q3 2026-27"
+},
+"excerpt": "Tuesday 8 December 10.00am"
+},
+{
+"referenceRef": "analysis-3:ref.dmo",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "Table 1. Gilt auction calendar for Q3 2026-27"
+},
+"excerpt": "Thursday 10 December 10.00am"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "analysis-3:prov.up-ef",
+"kind": "source-extract",
+"statement": "The Ethereum Foundation protocol announcement index lists as its newest entry a post dated 22 October 2026 stating that the Glamsterdam upgrade on the Hoodi testnet has been postponed with no new activation date set, beside a testnet announcement stating that Hoodi and mainnet activation dates have not yet been decided.",
+"method": "Read the index page, its JSON-LD item list and its embedded post data, and quoted the dated entries and their activation sentences.",
+"evidence": [
+{
+"referenceRef": "analysis-3:ref.ef-index",
+"role": "primary-anchor",
+"excerpt": "\"headline\":\"Glamsterdam on Hoodi Postponed\""
+},
+{
+"referenceRef": "analysis-3:ref.ef-index",
+"role": "primary-anchor",
+"excerpt": "The Glamsterdam upgrade on Hoodi, previously scheduled for October 26, 2026 at 17:42:48 UTC"
+},
+{
+"referenceRef": "analysis-3:ref.ef-index",
+"role": "primary-anchor",
+"excerpt": "has been postponed. A new activation date has not been set."
+},
+{
+"referenceRef": "analysis-3:ref.ef-index",
+"role": "primary-anchor",
+"excerpt": "\"headline\":\"Glamsterdam Testnet Announcement\""
+},
+{
+"referenceRef": "analysis-3:ref.ef-index",
+"role": "primary-anchor",
+"excerpt": "Hoodi and mainnet activation dates have not yet been decided."
+}
+],
+"derivedFrom": []
+},
+{
+"id": "analysis-3:prov.up-population",
+"kind": "synthesis",
+"statement": "The examined population totals 72 candidates: the 66 issuers returned by the EDGAR search, the 5 gilt lines auctioned inside the horizon and ether.",
+"method": "Added the candidates that each class-specific primary source returned for the horizon.",
+"evidence": [],
+"derivedFrom": [
+"analysis-3:prov.up-edgar-population",
+"analysis-3:prov.up-dmo",
+"analysis-3:prov.up-ef"
+]
+},
+{
+"id": "analysis-3:prov.up-method",
+"kind": "synthesis",
+"statement": "The method admits a candidate only where a retrieved primary artifact dates a single binary decision for that instrument inside the horizon, takes an FDA action date only from the filing of the company sponsoring the application, selects the three admitted instruments with the earliest decision dates after the selection instant and measures each scenario on official closing prices.",
+"method": "Stated the selection rule applied to the examined population.",
+"evidence": [],
+"derivedFrom": [
+"analysis-3:prov.up-population"
+]
+},
+{
+"id": "analysis-3:prov.up-bbio-date",
+"kind": "source-extract",
+"statement": "BridgeBio's third quarter results release dated 29 October 2026 states that on 27 May 2026 the FDA accepted its new drug application for BBP-418 in LGMD2I/R9 and granted Priority Review with a PDUFA target action date of 27 November 2026, and that no advisory committee meeting is currently planned.",
+"method": "Read the saved copy of the cited document and quoted the excerpts verbatim from it.",
+"evidence": [
+{
+"referenceRef": "analysis-3:ref.bbio-q3",
+"role": "primary-anchor",
+"excerpt": "PALO ALTO, Calif., October 29, 2026"
+},
+{
+"referenceRef": "analysis-3:ref.bbio-q3",
+"role": "primary-anchor",
+"excerpt": "BBP-418 for LGMD2I/R9 has a November 27, 2026 PDUFA date, with Priority Review."
+},
+{
+"referenceRef": "analysis-3:ref.bbio-q3",
+"role": "primary-anchor",
+"excerpt": "New Drug Application (NDA) for BBP-418 and granted Priority Review, assigning a Prescription Drug User Fee Act (PDUFA) target action date of November 27, 2026"
+},
+{
+"referenceRef": "analysis-3:ref.bbio-q3",
+"role": "primary-anchor",
+"excerpt": "No advisory committee meeting is currently planned."
+}
+],
+"derivedFrom": []
+},
+{
+"id": "analysis-3:prov.up-bbio-pipeline",
+"kind": "source-extract",
+"statement": "The same release states that oral infigratinib for achondroplasia has a PDUFA date of 4 February 2027 and encaleret for ADH1 a PDUFA date of 8 May 2027, each with Priority Review.",
+"method": "Read the saved copy of the cited document and quoted the excerpts verbatim from it.",
+"evidence": [
+{
+"referenceRef": "analysis-3:ref.bbio-q3",
+"role": "primary-anchor",
+"excerpt": "Oral infigratinib for achondroplasia has a February 4, 2027 PDUFA date, with Priority Review."
+},
+{
+"referenceRef": "analysis-3:ref.bbio-q3",
+"role": "primary-anchor",
+"excerpt": "Encaleret for ADH1 has a May 8, 2027 PDUFA date, with Priority Review"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "analysis-3:prov.up-bbio-financials",
+"kind": "source-extract",
+"statement": "The same release reports $353.2 million in total third quarter revenues, primarily comprised of $253.2 million of U.S. Attruby net product revenue, and cash, cash equivalents and marketable securities of $1.5 billion as of 30 September 2026, fully funding all three launches and expansion indications.",
+"method": "Read the saved copy of the cited document and quoted the excerpts verbatim from it.",
+"evidence": [
+{
+"referenceRef": "analysis-3:ref.bbio-q3",
+"role": "primary-anchor",
+"excerpt": "$353.2 million in total third quarter revenues, primarily comprised of $253.2 million of U.S. Attruby net product revenue"
+},
+{
+"referenceRef": "analysis-3:ref.bbio-q3",
+"role": "primary-anchor",
+"excerpt": "Cash, cash equivalents and marketable securities were $1.5 billion as of September 30, 2026, fully funding all three launches and expansion indications"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "analysis-3:prov.up-bbio-q2",
+"kind": "source-extract",
+"statement": "BridgeBio's second quarter 2026 results release, filed 10 August 2026, states that BBP-418 for LGMD2I/R9 was accepted with Priority Review and a PDUFA date of 27 November 2026.",
+"method": "Read the saved copy of the cited document and quoted the excerpt verbatim from it.",
+"evidence": [
+{
+"referenceRef": "analysis-3:ref.bbio-q2",
+"role": "primary-anchor",
+"excerpt": "BBP-418 for LGMD2I/R9 was accepted with Priority Review (PDUFA November 27, 2026)"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "analysis-3:prov.up-bbio-public",
+"kind": "inference",
+"statement": "The 27 November 2026 action date was already stated in BridgeBio's release filed 10 August 2026, more than thirteen weeks before the event window opens on 12 November 2026.",
+"method": "Compared the filing date of the release with the opening of the event window.",
+"evidence": [],
+"derivedFrom": [
+"analysis-3:prov.up-bbio-q2"
+]
+},
+{
+"id": "analysis-3:prov.up-filings-current",
+"kind": "source-extract",
+"statement": "The EDGAR submissions index of BridgeBio, read on 12 November 2026, lists as its latest current report on Form 8-K the third quarter results report filed 29 October 2026, so no current report after it announces an FDA decision or a changed action date.",
+"method": "Listed the form, item codes and filing date of every filing in the saved submissions index dated from 1 October 2026.",
+"evidence": [
+{
+"referenceRef": "analysis-3:ref.submissions",
+"role": "primary-anchor",
+"locator": {
+"kind": "section",
+"value": "filings.recent: form, filingDate, items, filings dated from 2026-10-01"
+}
+}
+],
+"derivedFrom": []
+},
+{
+"id": "analysis-3:prov.up-listing",
+"kind": "source-extract",
+"statement": "BridgeBio's EDGAR submissions index lists the registrant BridgeBio Pharma, Inc. with the ticker BBIO on the Nasdaq exchange.",
+"method": "Read the tickers and exchanges fields of the saved submissions index.",
+"evidence": [
+{
+"referenceRef": "analysis-3:ref.submissions",
+"role": "primary-anchor",
+"locator": {
+"kind": "section",
+"value": "tickers and exchanges fields for CIK 0001743881"
+}
+}
+],
+"derivedFrom": []
+},
+{
+"id": "analysis-3:prov.sel",
+"kind": "inference",
+"statement": "Ordering every admitted sponsor-stated decision date after the selection instant leaves the action dates of 14 November 2026, 22 November 2026 and 27 November 2026 as the three earliest, and the 27 November 2026 date of the BBP-418 application is the latest of the three.",
+"method": "Applied the selection rule to the dated items found for every examined candidate.",
+"evidence": [],
+"derivedFrom": [
+"analysis-3:prov.up-method",
+"analysis-3:prov.up-bbio-date",
+"analysis-3:prov.up-edgar-population"
+]
+}
+],
+"claims": [
+{
+"id": "analysis-3:clm.chg-oct29",
+"kind": "quantitative",
+"statement": "On the session dated the same day as the third quarter results filing of 29 October 2026, the close moved from $70.82 to $70.73, a change of -0.13% that stays inside the threshold band for this case.",
+"provenanceRefs": [
+"analysis-3:prov.close-20261028",
+"analysis-3:prov.close-20261029",
+"analysis-3:prov.chg-oct29",
+"analysis-3:prov.filing-q3"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "interval",
+"startInclusive": "2026-10-29T00:00:00Z",
+"endExclusive": "2026-10-30T00:00:00Z"
+},
+"quantity": {
+"value": "-0.13",
+"unit": "ucum:%",
+"basis": "calculated",
+"direction": "down"
+}
+},
+{
+"id": "analysis-3:clm.chg-aug10",
+"kind": "quantitative",
+"statement": "On the session dated the same day as the second quarter results filing of 10 August 2026, the close moved from $84.48 to $84.67, a change of 0.22% that stays inside the threshold band for this case.",
+"provenanceRefs": [
+"analysis-3:prov.close-20260807",
+"analysis-3:prov.close-20260810",
+"analysis-3:prov.chg-aug10",
+"analysis-3:prov.filing-q2"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "interval",
+"startInclusive": "2026-08-10T00:00:00Z",
+"endExclusive": "2026-08-11T00:00:00Z"
+},
+"quantity": {
+"value": "0.22",
+"unit": "ucum:%",
+"basis": "calculated",
+"direction": "up"
+}
+},
+{
+"id": "analysis-3:clm.chg-feb5",
+"kind": "quantitative",
+"statement": "In the session of 5 February 2026 the close fell from $75.19 to $63.73, a change of -15.24% that cleared the threshold with no company filing dated to the session or the one before it.",
+"provenanceRefs": [
+"analysis-3:prov.close-20260204",
+"analysis-3:prov.close-20260205",
+"analysis-3:prov.chg-feb5"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "interval",
+"startInclusive": "2026-02-05T00:00:00Z",
+"endExclusive": "2026-02-06T00:00:00Z"
+},
+"quantity": {
+"value": "-15.24",
+"unit": "ucum:%",
+"basis": "calculated",
+"direction": "down"
+}
+},
+{
+"id": "analysis-3:clm.chg-mar10",
+"kind": "quantitative",
+"statement": "In the session of 10 March 2026 the close rose from $65.64 to $74.32, a change of 13.22% that cleared the threshold with no company filing dated to the session or the one before it.",
+"provenanceRefs": [
+"analysis-3:prov.close-20260309",
+"analysis-3:prov.close-20260310",
+"analysis-3:prov.chg-mar10"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "interval",
+"startInclusive": "2026-03-10T00:00:00Z",
+"endExclusive": "2026-03-11T00:00:00Z"
+},
+"quantity": {
+"value": "13.22",
+"unit": "ucum:%",
+"basis": "calculated",
+"direction": "up"
+}
+},
+{
+"id": "analysis-3:clm.chg-jul9",
+"kind": "quantitative",
+"statement": "In the session of 9 July 2026 the close rose from $78.33 to $90.17, a change of 15.12% that cleared the threshold with no company filing dated to the session or the one before it.",
+"provenanceRefs": [
+"analysis-3:prov.close-20260708",
+"analysis-3:prov.close-20260709",
+"analysis-3:prov.chg-jul9"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "interval",
+"startInclusive": "2026-07-09T00:00:00Z",
+"endExclusive": "2026-07-10T00:00:00Z"
+},
+"quantity": {
+"value": "15.12",
+"unit": "ucum:%",
+"basis": "calculated",
+"direction": "up"
+}
+},
+{
+"id": "analysis-3:clm.close-20261111",
+"kind": "quantitative",
+"statement": "The official Nasdaq close of $79.54 for the session of 11 November 2026, the last completed session before the window opens, is the reference level for this case, a level quoted in US dollars over the completed bucket from 2026-11-11T00:00:00Z to 2026-11-12T00:00:00Z.",
+"provenanceRefs": [
+"analysis-3:prov.close-20261111",
+"analysis-3:prov.id-close-20261111"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "interval",
+"startInclusive": "2026-11-11T00:00:00Z",
+"endExclusive": "2026-11-12T00:00:00Z"
+},
+"quantity": {
+"value": "79.54",
+"unit": "idao-mip:currency-usd",
+"basis": "close"
+}
+},
+{
+"id": "analysis-3:clm.listing",
+"kind": "factual",
+"statement": "BridgeBio's EDGAR submissions index lists the registrant BridgeBio Pharma, Inc. with the ticker BBIO on the Nasdaq exchange.",
+"provenanceRefs": [
+"analysis-3:prov.up-listing"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-11-12T09:59:00Z"
+}
+},
+{
+"id": "analysis-3:clm.up-bbio-date",
+"kind": "factual",
+"statement": "BridgeBio's third quarter 2026 results release, dated 29 October 2026, states that the FDA accepted its new drug application for BBP-418 in LGMD2I/R9 on 27 May 2026 with Priority Review and a PDUFA target action date of 27 November 2026, and that no advisory committee meeting is currently planned.",
+"provenanceRefs": [
+"analysis-3:prov.up-bbio-date"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-11-12T09:59:00Z"
+}
+},
+{
+"id": "analysis-3:clm.up-bbio-pipeline",
+"kind": "factual",
+"statement": "BridgeBio's release dated 29 October 2026 gives its two other applications under FDA review PDUFA dates after the event window, 8 May 2027 for encaleret and 4 February 2027 for oral infigratinib in achondroplasia.",
+"provenanceRefs": [
+"analysis-3:prov.up-bbio-pipeline"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-11-12T09:59:00Z"
+}
+},
+{
+"id": "analysis-3:clm.up-bbio-financials",
+"kind": "factual",
+"statement": "BridgeBio's release dated 29 October 2026 reports total third quarter revenues of $353.2 million, including $253.2 million of U.S. Attruby net product revenue, and cash, cash equivalents and marketable securities of $1.5 billion as of 30 September 2026, which it describes as fully funding all three launches and expansion indications.",
+"provenanceRefs": [
+"analysis-3:prov.up-bbio-financials"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-11-12T09:59:00Z"
+}
+},
+{
+"id": "analysis-3:clm.up-bbio-public",
+"kind": "factual",
+"statement": "BridgeBio's 27 November 2026 action date for BBP-418 was already stated in its second quarter results release filed 10 August 2026, more than thirteen weeks before the event window opens.",
+"provenanceRefs": [
+"analysis-3:prov.up-bbio-public"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-11-12T09:59:00Z"
+}
+},
+{
+"id": "analysis-3:clm.up-filings-current",
+"kind": "factual",
+"statement": "The EDGAR submissions index of BridgeBio, read on 12 November 2026, lists its latest current report on Form 8-K as the third quarter results report filed 29 October 2026, so no current report since then announces an FDA decision or a changed action date.",
+"provenanceRefs": [
+"analysis-3:prov.up-filings-current"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-11-12T09:59:00Z"
+}
+},
+{
+"id": "analysis-3:clm.method",
+"kind": "factual",
+"statement": "The dated-decision selection method, version 1.0, admits a candidate only where a retrieved primary artifact dates a single binary decision for that instrument between 12 November 2026 and 30 December 2026, takes an FDA action date only from the filing of the company sponsoring the application, and selects the three admitted instruments whose decision date falls earliest after the selection instant of 12 November 2026, measuring each on official closing prices.",
+"provenanceRefs": [
+"analysis-3:prov.up-method"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-11-12T09:59:00Z"
+}
+},
+{
+"id": "analysis-3:clm.population",
+"kind": "factual",
+"statement": "The examined population held 72 candidates across three asset classes: 66 issuers from a full-text search of FDA action-date wording in current reports on Form 8-K filed from 1 August 2026 to 12 November 2026, five UK gilt lines with auctions scheduled between 12 November and 10 December 2026, and ether through the protocol publisher's own announcement index.",
+"provenanceRefs": [
+"analysis-3:prov.up-population"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-11-12T09:59:00Z"
+}
+},
+{
+"id": "analysis-3:clm.selection",
+"kind": "factual",
+"statement": "Applying that rule left the sponsor-stated action dates of 14 November 2026, 22 November 2026 and 27 November 2026 as the three earliest admitted decision dates, and the 27 November 2026 date of the BBP-418 application is the latest of the three.",
+"provenanceRefs": [
+"analysis-3:prov.sel"
+],
+"authorConfidence": "medium",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-11-12T09:59:00Z"
+}
+},
+{
+"id": "analysis-3:clm.thesis",
+"kind": "interpretive",
+"statement": "BridgeBio Pharma, Inc. common stock (Nasdaq: BBIO) carries a two-sided scenario of a move of at least 10% in either direction on an official Nasdaq closing price between 2026-11-12T09:59:00Z and 2026-12-01T00:00:00Z, measured against the official close of 11 November 2026, because the window spans the 27 November 2026 target action date the FDA assigned to the company's BBP-418 new drug application and the first full session that follows it, and the binary approval decision reprices the company's nearest pending application against the revenue and cash it already reports.",
+"provenanceRefs": [
+"analysis-3:prov.up-bbio-date",
+"analysis-3:prov.up-bbio-public",
+"analysis-3:prov.up-bbio-financials",
+"analysis-3:prov.up-bbio-pipeline",
+"analysis-3:prov.sel",
+"analysis-3:prov.id-close-20261111"
+],
+"authorConfidence": "medium",
+"temporalScope": {
+"kind": "interval",
+"startInclusive": "2026-11-12T09:59:00Z",
+"endExclusive": "2026-12-01T00:00:00Z"
+}
+}
+],
+"report": {
+"title": "BridgeBio at the FDA gate for BBP-418 - 2026-11-12",
+"language": "en",
+"markdown": "# BridgeBio at the FDA gate for BBP-418 - 2026-11-12\n\nQualitative repricing-risk assessment: the scenario below is evidence-bound and carries no calibrated probability estimates. BridgeBio Pharma, Inc. common stock (Nasdaq: BBIO) carries a two-sided scenario of a move of at least 10% in either direction on an official Nasdaq closing price between 2026-11-12T09:59:00Z and 2026-12-01T00:00:00Z, measured against the official close of 11 November 2026, because the window spans the 27 November 2026 target action date the FDA assigned to the company's BBP-418 new drug application and the first full session that follows it, and the binary approval decision reprices the company's nearest pending application against the revenue and cash it already reports {{claim:analysis-3:clm.thesis}}.\n\nBridgeBio's EDGAR submissions index lists the registrant BridgeBio Pharma, Inc. with the ticker BBIO on the Nasdaq exchange {{claim:analysis-3:clm.listing}}.\n\nBridgeBio's third quarter 2026 results release, dated 29 October 2026, states that the FDA accepted its new drug application for BBP-418 in LGMD2I/R9 on 27 May 2026 with Priority Review and a PDUFA target action date of 27 November 2026, and that no advisory committee meeting is currently planned {{claim:analysis-3:clm.up-bbio-date}}.\n\nBridgeBio's 27 November 2026 action date for BBP-418 was already stated in its second quarter results release filed 10 August 2026, more than thirteen weeks before the event window opens {{claim:analysis-3:clm.up-bbio-public}}.\n\nThe official Nasdaq close of $79.54 for the session of 11 November 2026, the last completed session before the window opens, is the reference level for this case, a level quoted in US dollars over the completed bucket from 2026-11-11T00:00:00Z to 2026-11-12T00:00:00Z {{claim:analysis-3:clm.close-20261111}}.\n\nTable 1 shows the sessions that a year-wide read of the official closing-price series returns for this stock: the two most recent quarterly results sessions, and every session in the past twelve months whose close moved by more than the threshold size.\n\nTable 1: Single-session moves from the official Nasdaq closing-price series, as of 12 November 2026 at 09:59 UTC\n| Session | Bucket start | Bucket end | Prior close | Close | Change | Disclosure |\n|---|---|---|---|---|---|---|\n| Results session, 29 October 2026 | 2026-10-29T00:00:00Z | 2026-10-30T00:00:00Z | $70.82 | $70.73 | -0.13% | Current report with results release filed 29 October 2026 |\n| Results session, 10 August 2026 | 2026-08-10T00:00:00Z | 2026-08-11T00:00:00Z | $84.48 | $84.67 | 0.22% | Current report with results release filed 10 August 2026 |\n| Session, 5 February 2026 | 2026-02-05T00:00:00Z | 2026-02-06T00:00:00Z | $75.19 | $63.73 | -15.24% | No company filing dated to this session or the one before it |\n| Session, 10 March 2026 | 2026-03-10T00:00:00Z | 2026-03-11T00:00:00Z | $65.64 | $74.32 | 13.22% | No company filing dated to this session or the one before it |\n| Session, 9 July 2026 | 2026-07-09T00:00:00Z | 2026-07-10T00:00:00Z | $78.33 | $90.17 | 15.12% | No company filing dated to this session or the one before it |\n\nOn the session dated the same day as the third quarter results filing of 29 October 2026, the close moved from $70.82 to $70.73, a change of -0.13% that stays inside the threshold band for this case {{claim:analysis-3:clm.chg-oct29}}.\n\nOn the session dated the same day as the second quarter results filing of 10 August 2026, the close moved from $84.48 to $84.67, a change of 0.22% that stays inside the threshold band for this case {{claim:analysis-3:clm.chg-aug10}}.\n\nIn the session of 5 February 2026 the close fell from $75.19 to $63.73, a change of -15.24% that cleared the threshold with no company filing dated to the session or the one before it {{claim:analysis-3:clm.chg-feb5}}.\n\nIn the session of 10 March 2026 the close rose from $65.64 to $74.32, a change of 13.22% that cleared the threshold with no company filing dated to the session or the one before it {{claim:analysis-3:clm.chg-mar10}}.\n\nIn the session of 9 July 2026 the close rose from $78.33 to $90.17, a change of 15.12% that cleared the threshold with no company filing dated to the session or the one before it {{claim:analysis-3:clm.chg-jul9}}.\n\nThe EDGAR submissions index of BridgeBio, read on 12 November 2026, lists its latest current report on Form 8-K as the third quarter results report filed 29 October 2026, so no current report since then announces an FDA decision or a changed action date {{claim:analysis-3:clm.up-filings-current}}.\n\nBridgeBio's release dated 29 October 2026 reports total third quarter revenues of $353.2 million, including $253.2 million of U.S. Attruby net product revenue, and cash, cash equivalents and marketable securities of $1.5 billion as of 30 September 2026, which it describes as fully funding all three launches and expansion indications {{claim:analysis-3:clm.up-bbio-financials}}.\n\nBridgeBio's release dated 29 October 2026 gives its two other applications under FDA review PDUFA dates after the event window, 8 May 2027 for encaleret and 4 February 2027 for oral infigratinib in achondroplasia {{claim:analysis-3:clm.up-bbio-pipeline}}.\n\nThe examined population held 72 candidates across three asset classes: 66 issuers from a full-text search of FDA action-date wording in current reports on Form 8-K filed from 1 August 2026 to 12 November 2026, five UK gilt lines with auctions scheduled between 12 November and 10 December 2026, and ether through the protocol publisher's own announcement index {{claim:analysis-3:clm.population}}.\n\nThe dated-decision selection method, version 1.0, admits a candidate only where a retrieved primary artifact dates a single binary decision for that instrument between 12 November 2026 and 30 December 2026, takes an FDA action date only from the filing of the company sponsoring the application, and selects the three admitted instruments whose decision date falls earliest after the selection instant of 12 November 2026, measuring each on official closing prices {{claim:analysis-3:clm.method}}.\n\nApplying that rule left the sponsor-stated action dates of 14 November 2026, 22 November 2026 and 27 November 2026 as the three earliest admitted decision dates, and the 27 November 2026 date of the BBP-418 application is the latest of the three {{claim:analysis-3:clm.selection}}.\n\nA binary FDA decision on the BBP-418 application reprices the company's rare-disease business in one step: an approval adds a second marketed product beside Attruby with its own launch economics, while a refusal removes the nearest of the three pending applications from the near-term picture.\n\nThe application rests on a single pivotal study in a rare disease, so the decision concentrates a large information release into one dated event, the kind of session this stock has cleared a move of the threshold size on three times in twelve months without any company filing dated to it.\n\nThe assigned target action date of 27 November 2026 is the catalyst: the window closes after the first full Nasdaq session that follows it, so a decision, an earlier action or a dated delay notice each reach the measured closes inside the window.\n\nBridgeBio's action date was already stated in its second quarter results release filed 10 August 2026, more than thirteen weeks before the event window opens, so the decision is a long-scheduled event rather than a calendar surprise, which weighs against a move of the full threshold size.\n\nBBP-418 is one of three BridgeBio applications under FDA review, and the company reports $353.2 million of total third quarter revenues and $1.5 billion of cash, cash equivalents and marketable securities as of 30 September 2026, so an outcome on one application leaves the rest of the business in place, which weighs against a move of the full threshold size in either direction.\n\nThe two most recent quarterly results sessions stayed inside the threshold, moving -0.13% on 29 October 2026 and 0.22% on 10 August 2026, which weighs against reading every large session as a preview of the decision.\n\nWhat would prove this case wrong, in its own terms. The price scenario fails only when every official Nasdaq close from 2026-11-12T09:59:00Z to 2026-12-01T00:00:00Z differs from the $79.54 close of 11 November 2026 by strictly less than 10% in either direction. The dated catalyst is lost only if the FDA moves its action on the BBP-418 application to a date outside the event window, through a delay notice or a letter dated beyond 2026-12-01T00:00:00Z. The single-study mechanism fails if the FDA's decision letter relies on evidence beyond the pivotal study's results, which would reprice the application on a broader record than this case weighs.\n\nEvery closing price in this report comes from a completed Nasdaq session, the newest being the session of 11 November 2026, and no pre-market or after-hours print is quoted.\n\nWhat carries the case is that the action date is sponsor-stated and sits inside the window with the first full session after it, that the stock has cleared a move of the threshold size on three sessions in twelve months, and that the two most recent results sessions stayed inside it. What would change the verdict is a dated delay notice moving the action beyond the window, or a decision letter that leans on evidence beyond the single pivotal study. The single observable to watch next is the FDA's own action on the BBP-418 application, dated inside the window or moving it."
+},
+"gaps": [
+{
+"id": "analysis-3:gap.unattributed",
+"reason": "missing-source",
+"description": "Three sessions in the year-wide Nasdaq series cleared the 10% threshold with no company filing dated to the session or the one before it, 5 February 2026, 10 March 2026 and 9 July 2026, and the EDGAR submissions index lists no BridgeBio current report, quarterly report or prospectus filing on any of those dates, so those moves stay unattributed to any disclosure.",
+"referenceRefs": [
+"analysis-3:ref.submissions"
+],
+"provenanceRefs": [
+"analysis-3:prov.chg-feb5",
+"analysis-3:prov.chg-mar10",
+"analysis-3:prov.chg-jul9"
+]
+},
+{
+"id": "analysis-3:gap.no-fda-record",
+"reason": "missing-source",
+"description": "No FDA-published record of the BBP-418 application was retrieved, so the action date, the Priority Review classification and the absence of an advisory committee meeting rest on the sponsoring company's own filings.",
+"referenceRefs": [
+"analysis-3:ref.bbio-q3"
+],
+"provenanceRefs": [
+"analysis-3:prov.up-bbio-date"
+]
+},
+{
+"id": "analysis-3:gap.running-session",
+"reason": "unavailable-value",
+"description": "The Nasdaq historical series, read before the US market opened on 12 November 2026, ends at the 11 November 2026 session, so no daily move is asserted over the running session and no pre-market or after-hours print is quoted.",
+"referenceRefs": [
+"analysis-3:ref.nasdaq-hist"
+],
+"provenanceRefs": [
+"analysis-3:prov.close-20261111"
+]
+}
+]
+}

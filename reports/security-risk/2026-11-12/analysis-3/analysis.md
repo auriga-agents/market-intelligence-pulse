@@ -10,20 +10,20 @@ BridgeBio's 27 November 2026 action date for BBP-418 was already stated in its s
 
 The official Nasdaq close of $79.54 for the session of 11 November 2026, the last completed session before the window opens, is the reference level for this case, a level quoted in US dollars over the completed bucket from 2026-11-11T00:00:00Z to 2026-11-12T00:00:00Z {{claim:analysis-3:clm.close-20261111}}.
 
-Table 1 shows the sessions that a year-wide read of the official closing-price series returns for this stock: the two most recent quarterly results sessions, and every session in the past twelve months whose close moved by more than the threshold size.
+Table 1 shows the sessions that a year-wide read of the official closing-price series returns for this stock: the first completed sessions after the two most recent quarterly results releases, and every session in the past twelve months whose close moved by more than the threshold size.
 
 Table 1: Single-session moves from the official Nasdaq closing-price series, as of 12 November 2026 at 09:59 UTC
 | Session | Bucket start | Bucket end | Prior close | Close | Change | Disclosure |
 |---|---|---|---|---|---|---|
-| Results session, 29 October 2026 | 2026-10-29T00:00:00Z | 2026-10-30T00:00:00Z | $70.82 | $70.73 | -0.13% | Current report with results release filed 29 October 2026 |
-| Results session, 10 August 2026 | 2026-08-10T00:00:00Z | 2026-08-11T00:00:00Z | $84.48 | $84.67 | 0.22% | Current report with results release filed 10 August 2026 |
+| First session after the results filing, 30 October 2026 | 2026-10-30T00:00:00Z | 2026-10-31T00:00:00Z | $70.73 | $74.95 | 5.97% | Results release filed 29 October 2026 at 20:03:01 UTC, after the close |
+| First session after the results filing, 11 August 2026 | 2026-08-11T00:00:00Z | 2026-08-12T00:00:00Z | $84.67 | $83.70 | -1.15% | Results release filed 10 August 2026 at 20:03:45 UTC, after the close |
 | Session, 5 February 2026 | 2026-02-05T00:00:00Z | 2026-02-06T00:00:00Z | $75.19 | $63.73 | -15.24% | No company filing dated to this session or the one before it |
-| Session, 10 March 2026 | 2026-03-10T00:00:00Z | 2026-03-11T00:00:00Z | $65.64 | $74.32 | 13.22% | No company filing dated to this session or the one before it |
-| Session, 9 July 2026 | 2026-07-09T00:00:00Z | 2026-07-10T00:00:00Z | $78.33 | $90.17 | 15.12% | No company filing dated to this session or the one before it |
+| Session, 10 March 2026 | 2026-03-10T00:00:00Z | 2026-03-11T00:00:00Z | $65.64 | $74.32 | 13.22% | No company filing dated to this session or the one before it, only a Form 144 notice |
+| Session, 9 July 2026 | 2026-07-09T00:00:00Z | 2026-07-10T00:00:00Z | $78.33 | $90.17 | 15.12% | No company filing dated to this session or the one before it, only Form 144 notices |
 
-On the session dated the same day as the third quarter results filing of 29 October 2026, the close moved from $70.82 to $70.73, a change of -0.13% that stays inside the threshold band for this case {{claim:analysis-3:clm.chg-oct29}}.
+On the first completed session after the third quarter results filing of 29 October 2026, filed at 20:03:01 UTC after the 20:00:00Z close of its own session, the close moved from $70.73 to $74.95, a change of 5.97% that stays inside the threshold band for this case {{claim:analysis-3:clm.chg-oct30}}.
 
-On the session dated the same day as the second quarter results filing of 10 August 2026, the close moved from $84.48 to $84.67, a change of 0.22% that stays inside the threshold band for this case {{claim:analysis-3:clm.chg-aug10}}.
+On the first completed session after the second quarter results filing of 10 August 2026, filed at 20:03:45 UTC after the 20:00:00Z close of its own session, the close moved from $84.67 to $83.70, a change of -1.15% that stays inside the threshold band for this case {{claim:analysis-3:clm.chg-aug11}}.
 
 In the session of 5 February 2026 the close fell from $75.19 to $63.73, a change of -15.24% that cleared the threshold with no company filing dated to the session or the one before it {{claim:analysis-3:clm.chg-feb5}}.
 
@@ -45,18 +45,16 @@ Applying that rule left the sponsor-stated action dates of 14 November 2026, 22 
 
 A binary FDA decision on the BBP-418 application reprices the company's rare-disease business in one step: an approval adds a second marketed product beside Attruby with its own launch economics, while a refusal removes the nearest of the three pending applications from the near-term picture.
 
-The application rests on a single pivotal study in a rare disease, so the decision concentrates a large information release into one dated event, the kind of session this stock has cleared a move of the threshold size on three times in twelve months without any company filing dated to it.
-
 The assigned target action date of 27 November 2026 is the catalyst: the window closes after the first full Nasdaq session that follows it, so a decision, an earlier action or a dated delay notice each reach the measured closes inside the window.
 
 BridgeBio's action date was already stated in its second quarter results release filed 10 August 2026, more than thirteen weeks before the event window opens, so the decision is a long-scheduled event rather than a calendar surprise, which weighs against a move of the full threshold size.
 
 BBP-418 is one of three BridgeBio applications under FDA review, and the company reports $353.2 million of total third quarter revenues and $1.5 billion of cash, cash equivalents and marketable securities as of 30 September 2026, so an outcome on one application leaves the rest of the business in place, which weighs against a move of the full threshold size in either direction.
 
-The two most recent quarterly results sessions stayed inside the threshold, moving -0.13% on 29 October 2026 and 0.22% on 10 August 2026, which weighs against reading every large session as a preview of the decision.
+The first completed sessions after the two most recent quarterly results releases stayed inside the threshold, moving 5.97% on 30 October 2026 and -1.15% on 11 August 2026, which weighs against reading every large session as a preview of the decision.
 
-What would prove this case wrong, in its own terms. The price scenario fails only when every official Nasdaq close from 2026-11-12T09:59:00Z to 2026-12-01T00:00:00Z differs from the $79.54 close of 11 November 2026 by strictly less than 10% in either direction. The dated catalyst is lost only if the FDA moves its action on the BBP-418 application to a date outside the event window, through a delay notice or a letter dated beyond 2026-12-01T00:00:00Z. The single-study mechanism fails if the FDA's decision letter relies on evidence beyond the pivotal study's results, which would reprice the application on a broader record than this case weighs.
+What would prove this case wrong, in its own terms. The price scenario fails only when every official Nasdaq close from 2026-11-12T09:59:00Z to 2026-12-01T00:00:00Z differs from the $79.54 close of 11 November 2026 by strictly less than 10% in either direction. The dated catalyst is lost only if the FDA moves its action on the BBP-418 application to a date outside the event window, through a delay notice or a letter dated beyond 2026-12-01T00:00:00Z.
 
 Every closing price in this report comes from a completed Nasdaq session, the newest being the session of 11 November 2026, and no pre-market or after-hours print is quoted.
 
-What carries the case is that the action date is sponsor-stated and sits inside the window with the first full session after it, that the stock has cleared a move of the threshold size on three sessions in twelve months, and that the two most recent results sessions stayed inside it. What would change the verdict is a dated delay notice moving the action beyond the window, or a decision letter that leans on evidence beyond the single pivotal study. The single observable to watch next is the FDA's own action on the BBP-418 application, dated inside the window or moving it.
+What carries the case is that the action date is sponsor-stated and sits inside the window with the first full session after it, that the stock has cleared a move of the threshold size on three sessions in twelve months, and that the first sessions after the two most recent results releases stayed inside it. What would change the verdict is a dated delay notice moving the action beyond the window. The single observable to watch next is the FDA's own action on the BBP-418 application, dated inside the window or moving it.

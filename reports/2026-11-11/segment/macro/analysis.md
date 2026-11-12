@@ -14,7 +14,7 @@ The federal funds target range in force through the session was 3-3/4 to 4 perce
 
 ## Rate expectations
 
-CME FedWatch put the probability of a rate hike at the 9 December FOMC meeting at 100.0 percent in a morning reading of the reporting day taken before the US open {{claim:macro:clm.fedwatch-hike}}. The same view put 10.7 percent on a half-point hike to a 425-450 basis point range, up from 8.0 percent one day earlier in its comparison column {{claim:macro:clm.fedwatch-50bp}}. It put 89.3 percent on a quarter-point hike to 400-425 basis points against 92.0 percent one day earlier, 82.7 percent one week earlier and 69.8 percent one month earlier, while an unchanged range drew nothing now after 17.3 and 15.9 percent in the older comparison columns of the view {{claim:macro:clm.fedwatch-detail}}. Later in the day a Reuters dollar story reported that traders had raised bets on a quarter-point December hike to 87% from about 70% a month earlier, citing FedWatch after a hotter October consumer price report {{claim:macro:clm.wire-fedwatch}}. The Trading Day column said a 20% surge in CoreWeave shares and a rebound in Nvidia more than offset investor concerns that the Fed might deliver a jumbo-sized hike next month {{claim:macro:clm.column-jumbo}}.
+The Reuters dollar story, in a version updated around the US close, reported that traders had raised bets on a quarter-point December hike to 87% from about 70% a month earlier, citing CME FedWatch after a hotter October consumer price report {{claim:macro:clm.wire-fedwatch}}. The Trading Day column said a 20% surge in CoreWeave shares and a rebound in Nvidia more than offset investor concerns that the Fed might deliver a jumbo-sized hike next month {{claim:macro:clm.column-jumbo}}.
 
 ## Dollar
 
@@ -32,7 +32,7 @@ The Reuters column reported that US stocks leaped and Europe notched a record-hi
 
 - The US bond market was closed, so the Treasury levels are the last published curve of 10 November, labelled with their own dates.
 - The Cboe VIX archive had no row for the reporting day at either read, so the close comes from the delayed quote, retained as a snapshot.
-- The FedWatch probabilities are a morning reading of the reporting day, taken before the US open.
+- The CME FedWatch probability table could not be retained in verifiable form, so the rate expectations rest on the FedWatch figures cited by the Reuters dollar story.
 - No per-date dollar index level was available, so none is stated.
 - The Reuters column and dollar story refused a direct markup fetch, so their figures are carried in provenance statements.
 - The FOMC range dates from the 28 October decision and is carried forward as the range in force.

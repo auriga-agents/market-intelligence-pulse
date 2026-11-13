@@ -40,7 +40,7 @@ Summit's EDGAR submissions index, read on 13 November 2026, lists no filing date
 
 An FDA approval would give ivonescimab its first US marketing authorization, while a refusal would leave it unapproved in the company's territories after the FDA noted that a statistically significant overall survival benefit is necessary to support marketing authorization in this setting, so the decision due by 14 November 2026 can move the shares by the threshold in either direction.
 
-The magnitude is plausible because one of the past year's 250 close-to-close changes, the fall of 24.91% on 1 May 2026 that followed the first-quarter results release, exceeded the 20% threshold, while the largest rise of the series, 17.33% on 3 September 2026, approached it.
+The magnitude is plausible because one of the past year's 250 close-to-close changes, the fall of 24.91% on 1 May 2026 that followed the first-quarter results release, exceeded the 20% threshold.
 
 The FDA's decision on the ivonescimab licence application, due by the goal action date of 14 November 2026, a Saturday, with Monday 16 November 2026 as the first full Nasdaq session after it and the last inside the window.
 

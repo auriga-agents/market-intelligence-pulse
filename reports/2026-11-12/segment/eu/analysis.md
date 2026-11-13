@@ -34,7 +34,7 @@ investors have favoured defensives, with European healthcare and consumer-relate
 
 The ECB euro foreign exchange reference rate for 12 November 2026 was 1.1081 US dollars per euro in the dated row of its 90-day history {{claim:eu:clm.eurusd}}. Against the 11 November 2026 fixing printed as 1.1127, the change in the euro reference rate is -0.41 percent, computed from the two dated rows {{claim:eu:clm.eurusd-chg}}.
 
-The Reuters Trading Day column, timed at 22:02 UTC in its Euronext Live copy, carried the dollar reading of the day in its Key Market Moves FX line, a session reading the report carries beside the ECB reference fixing {{claim:eu:clm.td-euro}}.
+The Reuters Trading Day column, timed at 22:02 UTC in its Euronext Live copy, read 'Dollar index +0.3%, highest since April 2025' in its Key Market Moves FX line, a US dollar index move and not a EUR/USD rate {{claim:eu:clm.td-euro}}.
 
 ## Euro-area data
 
@@ -42,7 +42,7 @@ No Eurostat euro-indicators release fell on 12 November 2026; the newest entry s
 
 ## Gaps
 
-- The anchor table names the TradingEconomics dated daily summary and a country-page cross-index table first; both TradingEconomics pages were consulted, but they are regenerated on each request, track the benchmarks through contracts for difference and roll to the next session, so they are cited by table locator without excerpt, as the documented alternative for the STOXX Europe 600 and as the documented alternative for the EURO STOXX 50, whose Euro-Area summary states a rise to 6402 points or 0.08%; every close is anchored on the STOXX dated history rows and the per-date Dow Jones Data Talk items.
+- TradingEconomics pages were consulted as an alternative source; both pages are regenerated on each request, track the benchmarks through contracts for difference and roll to the next session, so they are cited by table locator without excerpt, as the documented alternative for the STOXX Europe 600 and as the documented alternative for the EURO STOXX 50, whose Euro-Area summary states a rise to 6402 points or 0.08%; every close is anchored on the STOXX dated history rows and the per-date Dow Jones Data Talk items.
 - The ECB publishes its euro reference rates as levels only and prints no change figure, so the -0.41 percent change is computed from the 11 and 12 November rows and no published percentage exists to reproduce; the history file drops trailing zeros and prints the 11 November rate as 1.1127.
 - The Eurostat euro-indicators news page is a live listing rather than a per-date artifact; it was read at 2026-11-12T23:16:10Z inside the reporting window, and the absence of a 12 November 2026 entry is asserted from that read, so the Euro-area data section reports the absence rather than a release.
 - No per-date official source for euro-area government bond yields was retrieved for 12 November 2026, and no Bund yield level is stated in this report.

@@ -4,9 +4,9 @@ Thursday 12 November was a regular US trading session, with no closure on the NY
 
 ## Treasury yields
 
-The 2-year Treasury par yield stood at 4.86 percent on the official curve for the session {{claim:macro:clm.ust-2y}}. The 5-year par yield printed 4.95 percent on the same official curve {{claim:macro:clm.ust-5y}}. The 10-year par yield printed 5.10 percent on that official curve for the day {{claim:macro:clm.ust-10y}}. The 30-year par yield settled at 5.43 percent on the curve for the session {{claim:macro:clm.ust-30y}}. Because the bond market was shut on 11 November, the move against the 10 November row spans two sessions: the 2-year rose 13 basis points from 4.73 percent, the 5-year 14 from 4.81 percent, the 10-year 12 from 4.98 percent and the 30-year 8 from 5.35 percent on the official curve {{claim:macro:clm.curve-moves}}.
+The 2-year Treasury par yield stood at 4.86 percent on the official curve for the session {{claim:macro:clm.ust-2y}}. The 5-year par yield printed 4.95 percent on the same official curve {{claim:macro:clm.ust-5y}}. The 10-year par yield printed 5.10 percent on that official curve for the day {{claim:macro:clm.ust-10y}}. The 30-year par yield settled at 5.43 percent on the curve for the session {{claim:macro:clm.ust-30y}}. With the bond market shut on 11 November, 10 November is the prior official curve session, so the move against that row happened in a single bond-market session: the 2-year rose 13 basis points from 4.73 percent, the 5-year 14 from 4.81 percent, the 10-year 12 from 4.98 percent and the 30-year 8 from 5.35 percent on the official curve {{claim:macro:clm.curve-moves}}.
 
-The Reuters Trading Day column summarized the bond session as yields up as much as 17 basis points at the short end and the curve flattening for a fourth session in a row, with the 30-year auction drawing lackluster demand {{claim:macro:clm.column-bonds}}. On the official curve that flattening shows in the spreads over the two sessions, as the 2s10s spread narrowed from 0.25 to 0.24 percentage point, the 2s30s from 0.62 to 0.57 and the 5s30s from 0.54 to 0.48 percentage point over those sessions {{claim:macro:clm.curve-spreads}}.
+The Reuters Trading Day column summarized the bond session as yields up as much as 17 basis points at the short end and the curve flattening for a fourth session in a row, with the 30-year auction drawing lackluster demand {{claim:macro:clm.column-bonds}}. On the official curve that flattening shows in the spreads across that single bond-market session, as the 2s10s spread narrowed from 0.25 to 0.24 percentage point, the 2s30s from 0.62 to 0.57 and the 5s30s from 0.54 to 0.48 percentage point {{claim:macro:clm.curve-spreads}}.
 
 ## Treasury auctions
 
@@ -22,7 +22,7 @@ A Reuters dollar story updated through the session reported that investors were 
 
 ## European Central Bank
 
-With no policy meeting this week, the ECB focus in the column was succession: three key positions including the president fall due in the coming months, with Pablo Hernandez de Cos and Klaas Knot in the running for the top job and de Cos viewed as the more dovish of the two {{claim:macro:clm.ecb-succession}}.
+The ECB focus in the column was succession: three key positions including the president fall due in the coming months, with Pablo Hernandez de Cos and Klaas Knot in the running for the top job and de Cos viewed as the more dovish of the two {{claim:macro:clm.ecb-succession}}.
 
 ## Dollar
 

@@ -1,0 +1,1334 @@
+{
+"reportingWindow":{
+"startInclusive":"2026-11-13T00:00:00Z",
+"endExclusive":"2026-11-14T00:00:00Z",
+"asOf":"2026-11-13T23:59:59Z"
+},
+"references":[
+{
+"id":"us:ref.ap-close-20261113",
+"type":"article-newspaper",
+"title":"How major US stock indexes fared Friday 11/13/2026",
+"author":[
+{
+"literal":"The Associated Press"
+}
+],
+"container-title":"The Seattle Times",
+"issued":{
+"date-parts":[
+[
+2026,
+11,
+13
+]
+]
+},
+"accessed":{
+"date-parts":[
+[
+2026,
+11,
+13
+]
+]
+},
+"URL":"https://www.seattletimes.com/business/how-major-us-stock-indexes-fared-friday-11-13-2026/",
+"language":"en"
+},
+{
+"id":"us:ref.ap-close-20261112",
+"type":"article-newspaper",
+"title":"How major US stock indexes fared Thursday 11/12/2026",
+"author":[
+{
+"literal":"The Associated Press"
+}
+],
+"container-title":"The Seattle Times",
+"issued":{
+"date-parts":[
+[
+2026,
+11,
+12
+]
+]
+},
+"accessed":{
+"date-parts":[
+[
+2026,
+11,
+13
+]
+]
+},
+"URL":"https://www.seattletimes.com/business/how-major-us-stock-indexes-fared-thursday-11-12-2026/",
+"language":"en"
+},
+{
+"id":"us:ref.ap-story-20261113",
+"type":"article-newspaper",
+"title":"Stocks fall but Wall Street notches a winning week after several turbulent days",
+"author":[
+{
+"family":"Troise",
+"given":"Damian J."
+},
+{
+"family":"Veiga",
+"given":"Alex"
+}
+],
+"container-title":"Boston Herald",
+"original-publisher":"The Associated Press",
+"issued":{
+"date-parts":[
+[
+2026,
+11,
+13
+]
+]
+},
+"accessed":{
+"date-parts":[
+[
+2026,
+11,
+13
+]
+]
+},
+"URL":"https://www.bostonherald.com/2026/11/13/wall-street-futures-nvidia-microsoft/",
+"language":"en"
+}
+],
+"provenances":[
+{
+"id":"us:prov.ap-close-20261113-stamp",
+"kind":"source-extract",
+"statement":"The Seattle Times rendering of the AP close report How major US stock indexes fared Friday 11/13/2026 states article:published_time 2026-11-13T13:19:04-08:00, which is 2026-11-13T21:19:04Z in UTC.",
+"method":"Read from the page markup meta tag article:published_time; the visible byline gives a date and clock time without a time zone, so the machine-readable field dates the report.",
+"evidence":[
+{
+"referenceRef":"us:ref.ap-close-20261113",
+"role":"primary-anchor",
+"locator":{
+"kind":"timestamp",
+"value":"meta property article:published_time"
+}
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"us:prov.close-spx-20261113",
+"kind":"source-extract",
+"statement":"The AP close report for Friday 11/13/2026 states: The S&P 500 fell 30.73 points, or 0.4%, to 7,561.67. The AP market story restates the same point change and closing level in its All told paragraph.",
+"method":"Exact close line parsed from the tag-stripped browser-header markup of the Seattle Times syndication and cross-read in the plain text-mode fetch and the markdown scrape; pair proof 7,592.40 - 30.73 = 7,561.67 against the prior session close report.",
+"evidence":[
+{
+"referenceRef":"us:ref.ap-close-20261113",
+"role":"primary-anchor",
+"locator":{
+"kind":"section",
+"value":"On Friday"
+},
+"excerpt":"The S&P 500 fell 30.73 points, or 0.4%, to 7,561.67."
+},
+{
+"referenceRef":"us:ref.ap-story-20261113",
+"role":"corroboration",
+"excerpt":"All told, the S&P 500 fell 30.73 points to 7,561.67."
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"us:prov.close-spx-20261112",
+"kind":"source-extract",
+"statement":"The AP close report for Thursday 11/12/2026, the prior session, states: The S&P 500 fell 26.98 points, or 0.4%, to 7,592.40.",
+"method":"Exact close line parsed from the tag-stripped browser-header markup of the Seattle Times syndication (article:published_time 2026-11-12T13:18:14-08:00) and cross-read in the plain text-mode fetch and the markdown scrape; used only as the previous level of the day-over-day change.",
+"evidence":[
+{
+"referenceRef":"us:ref.ap-close-20261112",
+"role":"primary-anchor",
+"locator":{
+"kind":"section",
+"value":"On Thursday"
+},
+"excerpt":"The S&P 500 fell 26.98 points, or 0.4%, to 7,592.40."
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"us:prov.close-spx-20261113-id",
+"kind":"calculation",
+"statement":"Identity carrier for the S&P 500 reporting-day closing level of 7,561.67 index points, at the two decimals the AP close report prints.",
+"method":"Registered identity operation over the reporting-day close extract, rounding half-up at scale 2; index points are carried under the dimensionless unit ucum:1.",
+"evidence":[],
+"derivedFrom":[
+"us:prov.close-spx-20261113"
+],
+"calculation":{
+"operationId":"idao-mip.identity/v1",
+"inputs":[
+{
+"name":"current",
+"provenanceRef":"us:prov.close-spx-20261113",
+"value":{
+"value":"7561.67",
+"unit":"ucum:1"
+}
+}
+],
+"rounding":{
+"mode":"half-up",
+"scale":2
+},
+"result":{
+"value":"7561.67",
+"unit":"ucum:1"
+}
+}
+},
+{
+"id":"us:prov.pct-spx-20261113",
+"kind":"calculation",
+"statement":"The day-over-day change of the S&P 500 from the 12 November close of 7,592.40 to the 13 November close of 7,561.67 is -0.4 percent at the scale of the stated figure, equal to the 0.4% the AP close report states.",
+"method":"Registered percent-change operation with previous = the prior session close and current = the reporting-day close, rounding half-up at the number of decimals of the anchor stated percentage.",
+"evidence":[],
+"derivedFrom":[
+"us:prov.close-spx-20261112",
+"us:prov.close-spx-20261113"
+],
+"calculation":{
+"operationId":"idao-mip.percent-change/v1",
+"inputs":[
+{
+"name":"previous",
+"provenanceRef":"us:prov.close-spx-20261112",
+"value":{
+"value":"7592.40",
+"unit":"ucum:1"
+}
+},
+{
+"name":"current",
+"provenanceRef":"us:prov.close-spx-20261113",
+"value":{
+"value":"7561.67",
+"unit":"ucum:1"
+}
+}
+],
+"rounding":{
+"mode":"half-up",
+"scale":1
+},
+"result":{
+"value":"-0.4",
+"unit":"ucum:%"
+}
+}
+},
+{
+"id":"us:prov.close-dji-20261113",
+"kind":"source-extract",
+"statement":"The AP close report for Friday 11/13/2026 states: The Dow Jones Industrial Average rose 50.46 points, or 0.1%, to 52,347.55. The AP market story restates the same point change and closing level in its All told paragraph.",
+"method":"Exact close line parsed from the tag-stripped browser-header markup of the Seattle Times syndication and cross-read in the plain text-mode fetch and the markdown scrape; pair proof 52,297.09 + 50.46 = 52,347.55 against the prior session close report.",
+"evidence":[
+{
+"referenceRef":"us:ref.ap-close-20261113",
+"role":"primary-anchor",
+"locator":{
+"kind":"section",
+"value":"On Friday"
+},
+"excerpt":"The Dow Jones Industrial Average rose 50.46 points, or 0.1%, to 52,347.55."
+},
+{
+"referenceRef":"us:ref.ap-story-20261113",
+"role":"corroboration",
+"excerpt":"The Dow gained 50.46 points to 52,347.55, and the Nasdaq gave up 229.82 points to close at 25,136.27."
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"us:prov.close-dji-20261112",
+"kind":"source-extract",
+"statement":"The AP close report for Thursday 11/12/2026, the prior session, states: The Dow Jones Industrial Average fell 189.40 points, or 0.4%, to 52,297.09.",
+"method":"Exact close line parsed from the tag-stripped browser-header markup of the Seattle Times syndication (article:published_time 2026-11-12T13:18:14-08:00) and cross-read in the plain text-mode fetch and the markdown scrape; used only as the previous level of the day-over-day change.",
+"evidence":[
+{
+"referenceRef":"us:ref.ap-close-20261112",
+"role":"primary-anchor",
+"locator":{
+"kind":"section",
+"value":"On Thursday"
+},
+"excerpt":"The Dow Jones Industrial Average fell 189.40 points, or 0.4%, to 52,297.09."
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"us:prov.close-dji-20261113-id",
+"kind":"calculation",
+"statement":"Identity carrier for the Dow Jones Industrial Average reporting-day closing level of 52,347.55 index points, at the two decimals the AP close report prints.",
+"method":"Registered identity operation over the reporting-day close extract, rounding half-up at scale 2; index points are carried under the dimensionless unit ucum:1.",
+"evidence":[],
+"derivedFrom":[
+"us:prov.close-dji-20261113"
+],
+"calculation":{
+"operationId":"idao-mip.identity/v1",
+"inputs":[
+{
+"name":"current",
+"provenanceRef":"us:prov.close-dji-20261113",
+"value":{
+"value":"52347.55",
+"unit":"ucum:1"
+}
+}
+],
+"rounding":{
+"mode":"half-up",
+"scale":2
+},
+"result":{
+"value":"52347.55",
+"unit":"ucum:1"
+}
+}
+},
+{
+"id":"us:prov.pct-dji-20261113",
+"kind":"calculation",
+"statement":"The day-over-day change of the Dow Jones Industrial Average from the 12 November close of 52,297.09 to the 13 November close of 52,347.55 is 0.1 percent at the scale of the stated figure, equal to the 0.1% the AP close report states.",
+"method":"Registered percent-change operation with previous = the prior session close and current = the reporting-day close, rounding half-up at the number of decimals of the anchor stated percentage.",
+"evidence":[],
+"derivedFrom":[
+"us:prov.close-dji-20261112",
+"us:prov.close-dji-20261113"
+],
+"calculation":{
+"operationId":"idao-mip.percent-change/v1",
+"inputs":[
+{
+"name":"previous",
+"provenanceRef":"us:prov.close-dji-20261112",
+"value":{
+"value":"52297.09",
+"unit":"ucum:1"
+}
+},
+{
+"name":"current",
+"provenanceRef":"us:prov.close-dji-20261113",
+"value":{
+"value":"52347.55",
+"unit":"ucum:1"
+}
+}
+],
+"rounding":{
+"mode":"half-up",
+"scale":1
+},
+"result":{
+"value":"0.1",
+"unit":"ucum:%"
+}
+}
+},
+{
+"id":"us:prov.close-ixic-20261113",
+"kind":"source-extract",
+"statement":"The AP close report for Friday 11/13/2026 states: The Nasdaq composite fell 229.82 points, or 0.9%, to 25,136.27. The AP market story restates the same point change and closing level in its All told paragraph.",
+"method":"Exact close line parsed from the tag-stripped browser-header markup of the Seattle Times syndication and cross-read in the plain text-mode fetch and the markdown scrape; pair proof 25,366.09 - 229.82 = 25,136.27 against the prior session close report.",
+"evidence":[
+{
+"referenceRef":"us:ref.ap-close-20261113",
+"role":"primary-anchor",
+"locator":{
+"kind":"section",
+"value":"On Friday"
+},
+"excerpt":"The Nasdaq composite fell 229.82 points, or 0.9%, to 25,136.27."
+},
+{
+"referenceRef":"us:ref.ap-story-20261113",
+"role":"corroboration",
+"excerpt":"The Dow gained 50.46 points to 52,347.55, and the Nasdaq gave up 229.82 points to close at 25,136.27."
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"us:prov.close-ixic-20261112",
+"kind":"source-extract",
+"statement":"The AP close report for Thursday 11/12/2026, the prior session, states: The Nasdaq composite fell 100.10 points, or 0.4%, to 25,366.09.",
+"method":"Exact close line parsed from the tag-stripped browser-header markup of the Seattle Times syndication (article:published_time 2026-11-12T13:18:14-08:00) and cross-read in the plain text-mode fetch and the markdown scrape; used only as the previous level of the day-over-day change.",
+"evidence":[
+{
+"referenceRef":"us:ref.ap-close-20261112",
+"role":"primary-anchor",
+"locator":{
+"kind":"section",
+"value":"On Thursday"
+},
+"excerpt":"The Nasdaq composite fell 100.10 points, or 0.4%, to 25,366.09."
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"us:prov.close-ixic-20261113-id",
+"kind":"calculation",
+"statement":"Identity carrier for the Nasdaq composite reporting-day closing level of 25,136.27 index points, at the two decimals the AP close report prints.",
+"method":"Registered identity operation over the reporting-day close extract, rounding half-up at scale 2; index points are carried under the dimensionless unit ucum:1.",
+"evidence":[],
+"derivedFrom":[
+"us:prov.close-ixic-20261113"
+],
+"calculation":{
+"operationId":"idao-mip.identity/v1",
+"inputs":[
+{
+"name":"current",
+"provenanceRef":"us:prov.close-ixic-20261113",
+"value":{
+"value":"25136.27",
+"unit":"ucum:1"
+}
+}
+],
+"rounding":{
+"mode":"half-up",
+"scale":2
+},
+"result":{
+"value":"25136.27",
+"unit":"ucum:1"
+}
+}
+},
+{
+"id":"us:prov.pct-ixic-20261113",
+"kind":"calculation",
+"statement":"The day-over-day change of the Nasdaq composite from the 12 November close of 25,366.09 to the 13 November close of 25,136.27 is -0.9 percent at the scale of the stated figure, equal to the 0.9% the AP close report states.",
+"method":"Registered percent-change operation with previous = the prior session close and current = the reporting-day close, rounding half-up at the number of decimals of the anchor stated percentage.",
+"evidence":[],
+"derivedFrom":[
+"us:prov.close-ixic-20261112",
+"us:prov.close-ixic-20261113"
+],
+"calculation":{
+"operationId":"idao-mip.percent-change/v1",
+"inputs":[
+{
+"name":"previous",
+"provenanceRef":"us:prov.close-ixic-20261112",
+"value":{
+"value":"25366.09",
+"unit":"ucum:1"
+}
+},
+{
+"name":"current",
+"provenanceRef":"us:prov.close-ixic-20261113",
+"value":{
+"value":"25136.27",
+"unit":"ucum:1"
+}
+}
+],
+"rounding":{
+"mode":"half-up",
+"scale":1
+},
+"result":{
+"value":"-0.9",
+"unit":"ucum:%"
+}
+}
+},
+{
+"id":"us:prov.close-rut-20261113",
+"kind":"source-extract",
+"statement":"The AP close report for Friday 11/13/2026 states: The Russell 2000 fell 8.57 points, or 0.3%, to 2,790.49.",
+"method":"Exact close line parsed from the tag-stripped browser-header markup of the Seattle Times syndication and cross-read in the plain text-mode fetch and the markdown scrape; pair proof 2,799.06 - 8.57 = 2,790.49 against the prior session close report.",
+"evidence":[
+{
+"referenceRef":"us:ref.ap-close-20261113",
+"role":"primary-anchor",
+"locator":{
+"kind":"section",
+"value":"On Friday"
+},
+"excerpt":"The Russell 2000 fell 8.57 points, or 0.3%, to 2,790.49."
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"us:prov.close-rut-20261112",
+"kind":"source-extract",
+"statement":"The AP close report for Thursday 11/12/2026, the prior session, states: The Russell 2000 fell 47.20 points, or 1.7%, to 2,799.06.",
+"method":"Exact close line parsed from the tag-stripped browser-header markup of the Seattle Times syndication (article:published_time 2026-11-12T13:18:14-08:00) and cross-read in the plain text-mode fetch and the markdown scrape; used only as the previous level of the day-over-day change.",
+"evidence":[
+{
+"referenceRef":"us:ref.ap-close-20261112",
+"role":"primary-anchor",
+"locator":{
+"kind":"section",
+"value":"On Thursday"
+},
+"excerpt":"The Russell 2000 fell 47.20 points, or 1.7%, to 2,799.06."
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"us:prov.close-rut-20261113-id",
+"kind":"calculation",
+"statement":"Identity carrier for the Russell 2000 reporting-day closing level of 2,790.49 index points, at the two decimals the AP close report prints.",
+"method":"Registered identity operation over the reporting-day close extract, rounding half-up at scale 2; index points are carried under the dimensionless unit ucum:1.",
+"evidence":[],
+"derivedFrom":[
+"us:prov.close-rut-20261113"
+],
+"calculation":{
+"operationId":"idao-mip.identity/v1",
+"inputs":[
+{
+"name":"current",
+"provenanceRef":"us:prov.close-rut-20261113",
+"value":{
+"value":"2790.49",
+"unit":"ucum:1"
+}
+}
+],
+"rounding":{
+"mode":"half-up",
+"scale":2
+},
+"result":{
+"value":"2790.49",
+"unit":"ucum:1"
+}
+}
+},
+{
+"id":"us:prov.pct-rut-20261113",
+"kind":"calculation",
+"statement":"The day-over-day change of the Russell 2000 from the 12 November close of 2,799.06 to the 13 November close of 2,790.49 is -0.3 percent at the scale of the stated figure, equal to the 0.3% the AP close report states.",
+"method":"Registered percent-change operation with previous = the prior session close and current = the reporting-day close, rounding half-up at the number of decimals of the anchor stated percentage.",
+"evidence":[],
+"derivedFrom":[
+"us:prov.close-rut-20261112",
+"us:prov.close-rut-20261113"
+],
+"calculation":{
+"operationId":"idao-mip.percent-change/v1",
+"inputs":[
+{
+"name":"previous",
+"provenanceRef":"us:prov.close-rut-20261112",
+"value":{
+"value":"2799.06",
+"unit":"ucum:1"
+}
+},
+{
+"name":"current",
+"provenanceRef":"us:prov.close-rut-20261113",
+"value":{
+"value":"2790.49",
+"unit":"ucum:1"
+}
+}
+],
+"rounding":{
+"mode":"half-up",
+"scale":1
+},
+"result":{
+"value":"-0.3",
+"unit":"ucum:%"
+}
+}
+},
+{
+"id":"us:prov.session-held",
+"kind":"inference",
+"statement":"The AP close report for Friday 11/13/2026 states reporting-day closing levels for the S&P 500, the Dow Jones Industrial Average, the Nasdaq composite and the Russell 2000, so US equity exchanges held a regular session on 13 November 2026; a full market holiday carries no such closing values.",
+"method":"Inference from the four reporting-day close extracts: a wire close report publishing full closing levels for the reporting day excludes the market-holiday branch.",
+"evidence":[],
+"derivedFrom":[
+"us:prov.close-spx-20261113",
+"us:prov.close-dji-20261113",
+"us:prov.close-ixic-20261113",
+"us:prov.close-rut-20261113"
+]
+},
+{
+"id":"us:prov.week-20261113",
+"kind":"source-extract",
+"statement":"The For the week block of the AP close report for Friday 11/13/2026 states: S&P 500 is up 184.81 points, or 2.5%. The Dow is up 1,061.82 points, or 2.1%. The Nasdaq is up 556.85 points, or 2.3%. The Russell 2000 is up 36.38 points, or 1.3%.",
+"method":"Exact period lines parsed from the For the week block of the tag-stripped markup and cross-read in the text-mode fetch and the markdown scrape.",
+"evidence":[
+{
+"referenceRef":"us:ref.ap-close-20261113",
+"role":"primary-anchor",
+"locator":{
+"kind":"section",
+"value":"For the week"
+},
+"excerpt":"S&P 500 is up 184.81 points, or 2.5%."
+},
+{
+"referenceRef":"us:ref.ap-close-20261113",
+"role":"primary-anchor",
+"locator":{
+"kind":"section",
+"value":"For the week"
+},
+"excerpt":"The Dow is up 1,061.82 points, or 2.1%."
+},
+{
+"referenceRef":"us:ref.ap-close-20261113",
+"role":"primary-anchor",
+"locator":{
+"kind":"section",
+"value":"For the week"
+},
+"excerpt":"The Nasdaq is up 556.85 points, or 2.3%."
+},
+{
+"referenceRef":"us:ref.ap-close-20261113",
+"role":"primary-anchor",
+"locator":{
+"kind":"section",
+"value":"For the week"
+},
+"excerpt":"The Russell 2000 is up 36.38 points, or 1.3%."
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"us:prov.year-20261113",
+"kind":"source-extract",
+"statement":"The For the year block of the AP close report for Friday 11/13/2026 states: The S&P 500 is up 716.17 points, or 10.5%. The Dow is up 4,284.26 points, or 8.9%. The Nasdaq is up 1,894.28 points, or 8.2%. The Russell 2000 is up 308.58 points, or 12.4%.",
+"method":"Exact period lines parsed from the For the year block of the tag-stripped markup and cross-read in the text-mode fetch and the markdown scrape.",
+"evidence":[
+{
+"referenceRef":"us:ref.ap-close-20261113",
+"role":"primary-anchor",
+"locator":{
+"kind":"section",
+"value":"For the year"
+},
+"excerpt":"The S&P 500 is up 716.17 points, or 10.5%."
+},
+{
+"referenceRef":"us:ref.ap-close-20261113",
+"role":"primary-anchor",
+"locator":{
+"kind":"section",
+"value":"For the year"
+},
+"excerpt":"The Dow is up 4,284.26 points, or 8.9%."
+},
+{
+"referenceRef":"us:ref.ap-close-20261113",
+"role":"primary-anchor",
+"locator":{
+"kind":"section",
+"value":"For the year"
+},
+"excerpt":"The Nasdaq is up 1,894.28 points, or 8.2%."
+},
+{
+"referenceRef":"us:ref.ap-close-20261113",
+"role":"primary-anchor",
+"locator":{
+"kind":"section",
+"value":"For the year"
+},
+"excerpt":"The Russell 2000 is up 308.58 points, or 12.4%."
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"us:prov.ap-close-lead-20261113",
+"kind":"source-extract",
+"statement":"The lead and summary paragraphs of the AP close report for Friday 11/13/2026 state that stocks fell in shaky trading on Wall Street Friday while posting their first winning week since early October, with technology stocks as the biggest weights on the market, Nvidia shares falling again a day after CEO Jensen Huang resigned, oil prices little changed and Treasury yields rising.",
+"method":"Exact sentences read from the opening paragraphs of the markup, the text-mode fetch and the markdown scrape.",
+"evidence":[
+{
+"referenceRef":"us:ref.ap-close-20261113",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"lead paragraph"
+},
+"excerpt":"Stocks fell in shaky trading on Wall Street Friday, but the market still posted its first winning week since early October."
+},
+{
+"referenceRef":"us:ref.ap-close-20261113",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"driver summary paragraph"
+},
+"excerpt":"Technology stocks were the biggest weights on the market. Nvidia shares fell again, a day after the AI industry was rocked by the resignation of CEO Jensen Huang. Oil prices were little changed. Treasury yields rose in the bond market."
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"us:prov.ap-story-20261113-stamp",
+"kind":"source-extract",
+"statement":"The Boston Herald copy of the AP market story carries datePublished 2026-11-13T14:28:56Z and dateModified 2026-11-13T21:28:05Z in its JSON-LD, the latter repeated as article:modified_time 2026-11-13T21:28:05+00:00; the held version is the one last modified at 2026-11-13T21:28:05Z, and its All told paragraph restates the closing levels of the AP close report.",
+"method":"Read from the article-level JSON-LD date fields and meta tags of the page markup (browser-header fetch); the page is rewritten in place, so it is dated by its last modification.",
+"evidence":[
+{
+"referenceRef":"us:ref.ap-story-20261113",
+"role":"context",
+"locator":{
+"kind":"timestamp",
+"value":"JSON-LD dateModified"
+}
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"us:prov.story-breadth",
+"kind":"source-extract",
+"statement":"The AP market story states that the slump in AI-focused technology stocks weighed on the market on Friday even though more than 60% of the stocks within the S&P 500 rose.",
+"method":"Exact spans read from the story markup, its text-mode fetch and its markdown scrape; the span starts after a typographic apostrophe earlier in the sentence.",
+"evidence":[
+{
+"referenceRef":"us:ref.ap-story-20261113",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"breadth paragraph"
+},
+"excerpt":"evident again Friday, as the slump in technology stocks with a big focus on AI weighed on the market, even though more than 60% of the stocks within the S&P 500 rose."
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"us:prov.story-ten-year",
+"kind":"source-extract",
+"statement":"The AP market story states that the yield on the 10-year Treasury rose to 5.15% from 5.10% late Thursday.",
+"method":"Exact spans read from the story markup, its text-mode fetch and its markdown scrape; split into two spans around a non-breaking space and linked phrase.",
+"evidence":[
+{
+"referenceRef":"us:ref.ap-story-20261113",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"10-year yield paragraph"
+},
+"excerpt":"Treasury yields were mixed in the bond market. The yield on the 10-year Treasury, which influences"
+},
+{
+"referenceRef":"us:ref.ap-story-20261113",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"10-year yield paragraph"
+},
+"excerpt":", rose to 5.15% from 5.10% late Thursday."
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"us:prov.story-two-year",
+"kind":"source-extract",
+"statement":"The AP market story states that the yield on the two-year Treasury rose to 4.87% from 4.86% late Thursday and tracks expectations for the Federal Reserve, which is expected to raise its benchmark interest rate at its December meeting to cool stubbornly hot inflation.",
+"method":"Exact spans read from the story markup, its text-mode fetch and its markdown scrape.",
+"evidence":[
+{
+"referenceRef":"us:ref.ap-story-20261113",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"two-year yield paragraph"
+},
+"excerpt":"The yield on the two-year Treasury rose to 4.87% from 4.86% late Thursday. It closely tracks expectations for action from the Federal Reserve, which is expected to raise its benchmark interest rate at its December meeting in an effort to cool stubbornly hot inflation."
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"us:prov.story-inflation-rates",
+"kind":"source-extract",
+"statement":"The AP market story states that a Friday report showed wholesale inflation cooled a bit last month while remaining very high, with food prices and other costs gaining ground despite easing energy costs, and that recent inflation updates have prompted economists to overwhelmingly expect a Fed rate hike in December with another likely in January.",
+"method":"Exact spans read from the story markup, its text-mode fetch and its markdown scrape; the opening sentence is split around a non-breaking space and link boundary.",
+"evidence":[
+{
+"referenceRef":"us:ref.ap-story-20261113",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"wholesale inflation paragraph"
+},
+"excerpt":"A report on Friday showed that"
+},
+{
+"referenceRef":"us:ref.ap-story-20261113",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"wholesale inflation paragraph"
+},
+"excerpt":"wholesale inflation cooled a bit last month, but remains very high"
+},
+{
+"referenceRef":"us:ref.ap-story-20261113",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"wholesale inflation food and energy paragraph"
+},
+"excerpt":"The latest wholesale inflation report also shows food prices and other costs gaining ground, despite some easing for energy costs."
+},
+{
+"referenceRef":"us:ref.ap-story-20261113",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"Fed rate expectations paragraph"
+},
+"excerpt":"The central bank held rates steady at its last meeting, following a previous rate hike. The latest hot updates on inflation have prompted economists to overwhelmingly expect a rate hike at the upcoming December meeting, with another hike likely to follow in January."
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"us:prov.story-brent",
+"kind":"source-extract",
+"statement":"The AP market story states that Brent crude, the international standard, initially jumped early Friday before easing and settled at $95.84 a barrel.",
+"method":"Exact spans read from the story markup, its text-mode fetch and its markdown scrape.",
+"evidence":[
+{
+"referenceRef":"us:ref.ap-story-20261113",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"oil paragraph"
+},
+"excerpt":"Brent crude, the international standard, initially jumped early Friday before easing. It settled at $95.84 a barrel."
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"us:prov.story-ai-decliners",
+"kind":"source-extract",
+"statement":"The AP market story states that the market remained unsteady a day after Nvidia CEO Jensen Huang resigned, with Nvidia falling 2% among the heaviest weights while Broadcom fell 4.8% and Advanced Micro Devices lost 8.8% after both surged earlier in the week.",
+"method":"Exact spans read from the story markup, its text-mode fetch and its markdown scrape.",
+"evidence":[
+{
+"referenceRef":"us:ref.ap-story-20261113",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"Jensen Huang resignation paragraph"
+},
+"excerpt":"The market remained unsteady a day after the AI industry was rocked by the resignation of Nvidia CEO Jensen Huang."
+},
+{
+"referenceRef":"us:ref.ap-story-20261113",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"AI chip decliners paragraph"
+},
+"excerpt":"Nvidia was again among the heaviest weights and it fell 2%. Broadcom fell 4.8% and Advanced Micro Devices lost 8.8%. Both companies saw their shares surge earlier this week as the management shake-up at Nvidia unfolded."
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"us:prov.story-microsoft",
+"kind":"source-extract",
+"statement":"The AP market story states that outside of AI, Microsoft rose 0.2% despite suffering a global outage for its web services that disrupted email accounts and other applications.",
+"method":"Exact spans read from the story markup, its text-mode fetch and its markdown scrape; split into three spans around non-breaking spaces and a link boundary.",
+"evidence":[
+{
+"referenceRef":"us:ref.ap-story-20261113",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"Microsoft paragraph"
+},
+"excerpt":"Outside of AI, Microsoft rose 0.2%, despite suffering a"
+},
+{
+"referenceRef":"us:ref.ap-story-20261113",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"Microsoft paragraph"
+},
+"excerpt":"global outage for its web services"
+},
+{
+"referenceRef":"us:ref.ap-story-20261113",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"Microsoft paragraph"
+},
+"excerpt":"that disrupted email accounts and other applications."
+}
+],
+"derivedFrom":[]
+},
+{
+"id":"us:prov.story-gainers",
+"kind":"source-extract",
+"statement":"The AP market story states that healthcare and financial stocks were among the gainers, with Eli Lilly and Co. rising 1.3% and payment processors Visa and Mastercard also closing 1.3% higher.",
+"method":"Exact spans read from the story markup, its text-mode fetch and its markdown scrape.",
+"evidence":[
+{
+"referenceRef":"us:ref.ap-story-20261113",
+"role":"primary-anchor",
+"locator":{
+"kind":"paragraph",
+"value":"healthcare and financial gainers paragraph"
+},
+"excerpt":"Among the gainers were healthcare and financial stocks. Eli Lilly and Co. rose 1.3%. Payment processors Visa and Mastercard also closed 1.3% higher."
+}
+],
+"derivedFrom":[]
+}
+],
+"claims":[
+{
+"id":"us:clm.close-spx",
+"kind":"quantitative",
+"statement":"The S&P 500 closed at 7,561.67 index points on Friday 13 November 2026, down 30.73 points on the session, as stated by the AP close report published at 2026-11-13T21:19:04Z.",
+"provenanceRefs":[
+"us:prov.close-spx-20261113",
+"us:prov.close-spx-20261113-id",
+"us:prov.ap-close-20261113-stamp"
+],
+"authorConfidence":"high",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-11-13T21:19:04Z"
+},
+"quantity":{
+"value":"7561.67",
+"unit":"ucum:1",
+"basis":"close",
+"direction":"down"
+}
+},
+{
+"id":"us:clm.pct-spx",
+"kind":"quantitative",
+"statement":"The S&P 500 fell 0.4 percent on Friday 13 November 2026, measured from its 12 November close of 7,592.40 to its 13 November close of 7,561.67, reproducing the 0.4% the AP close report states.",
+"provenanceRefs":[
+"us:prov.pct-spx-20261113",
+"us:prov.close-spx-20261113",
+"us:prov.close-spx-20261112",
+"us:prov.ap-close-20261113-stamp"
+],
+"authorConfidence":"high",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-11-13T21:19:04Z"
+},
+"quantity":{
+"value":"-0.4",
+"unit":"ucum:%",
+"basis":"calculated",
+"direction":"down"
+}
+},
+{
+"id":"us:clm.close-dji",
+"kind":"quantitative",
+"statement":"The Dow Jones Industrial Average closed at 52,347.55 index points on Friday 13 November 2026, up 50.46 points on the session, as stated by the AP close report published at 2026-11-13T21:19:04Z.",
+"provenanceRefs":[
+"us:prov.close-dji-20261113",
+"us:prov.close-dji-20261113-id",
+"us:prov.ap-close-20261113-stamp"
+],
+"authorConfidence":"high",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-11-13T21:19:04Z"
+},
+"quantity":{
+"value":"52347.55",
+"unit":"ucum:1",
+"basis":"close",
+"direction":"up"
+}
+},
+{
+"id":"us:clm.pct-dji",
+"kind":"quantitative",
+"statement":"The Dow Jones Industrial Average rose 0.1 percent on Friday 13 November 2026, measured from its 12 November close of 52,297.09 to its 13 November close of 52,347.55, reproducing the 0.1% the AP close report states.",
+"provenanceRefs":[
+"us:prov.pct-dji-20261113",
+"us:prov.close-dji-20261113",
+"us:prov.close-dji-20261112",
+"us:prov.ap-close-20261113-stamp"
+],
+"authorConfidence":"high",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-11-13T21:19:04Z"
+},
+"quantity":{
+"value":"0.1",
+"unit":"ucum:%",
+"basis":"calculated",
+"direction":"up"
+}
+},
+{
+"id":"us:clm.close-ixic",
+"kind":"quantitative",
+"statement":"The Nasdaq composite closed at 25,136.27 index points on Friday 13 November 2026, down 229.82 points on the session, as stated by the AP close report published at 2026-11-13T21:19:04Z.",
+"provenanceRefs":[
+"us:prov.close-ixic-20261113",
+"us:prov.close-ixic-20261113-id",
+"us:prov.ap-close-20261113-stamp"
+],
+"authorConfidence":"high",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-11-13T21:19:04Z"
+},
+"quantity":{
+"value":"25136.27",
+"unit":"ucum:1",
+"basis":"close",
+"direction":"down"
+}
+},
+{
+"id":"us:clm.pct-ixic",
+"kind":"quantitative",
+"statement":"The Nasdaq composite fell 0.9 percent on Friday 13 November 2026, measured from its 12 November close of 25,366.09 to its 13 November close of 25,136.27, reproducing the 0.9% the AP close report states.",
+"provenanceRefs":[
+"us:prov.pct-ixic-20261113",
+"us:prov.close-ixic-20261113",
+"us:prov.close-ixic-20261112",
+"us:prov.ap-close-20261113-stamp"
+],
+"authorConfidence":"high",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-11-13T21:19:04Z"
+},
+"quantity":{
+"value":"-0.9",
+"unit":"ucum:%",
+"basis":"calculated",
+"direction":"down"
+}
+},
+{
+"id":"us:clm.close-rut",
+"kind":"quantitative",
+"statement":"The Russell 2000 closed at 2,790.49 index points on Friday 13 November 2026, down 8.57 points on the session, as stated by the AP close report published at 2026-11-13T21:19:04Z.",
+"provenanceRefs":[
+"us:prov.close-rut-20261113",
+"us:prov.close-rut-20261113-id",
+"us:prov.ap-close-20261113-stamp"
+],
+"authorConfidence":"high",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-11-13T21:19:04Z"
+},
+"quantity":{
+"value":"2790.49",
+"unit":"ucum:1",
+"basis":"close",
+"direction":"down"
+}
+},
+{
+"id":"us:clm.pct-rut",
+"kind":"quantitative",
+"statement":"The Russell 2000 fell 0.3 percent on Friday 13 November 2026, measured from its 12 November close of 2,799.06 to its 13 November close of 2,790.49, reproducing the 0.3% the AP close report states.",
+"provenanceRefs":[
+"us:prov.pct-rut-20261113",
+"us:prov.close-rut-20261113",
+"us:prov.close-rut-20261112",
+"us:prov.ap-close-20261113-stamp"
+],
+"authorConfidence":"high",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-11-13T21:19:04Z"
+},
+"quantity":{
+"value":"-0.3",
+"unit":"ucum:%",
+"basis":"calculated",
+"direction":"down"
+}
+},
+{
+"id":"us:clm.session-held",
+"kind":"factual",
+"statement":"US equity markets held a regular trading session on Friday 13 November 2026: the AP close report publishes reporting-day closing levels for the S&P 500, the Dow Jones Industrial Average, the Nasdaq composite and the Russell 2000, which excludes a market holiday.",
+"provenanceRefs":[
+"us:prov.session-held",
+"us:prov.ap-close-20261113-stamp"
+],
+"authorConfidence":"high",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-11-13T21:19:04Z"
+}
+},
+{
+"id":"us:clm.week",
+"kind":"factual",
+"statement":"For the week ending with the Friday 13 November 2026 close, the AP close report has the S&P 500 up 184.81 points (2.5%), Dow up 1,061.82 points (2.1%), Nasdaq up 556.85 points (2.3%) and Russell 2000 up 36.38 points (1.3%).",
+"provenanceRefs":[
+"us:prov.week-20261113",
+"us:prov.ap-close-20261113-stamp"
+],
+"authorConfidence":"high",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-11-13T21:19:04Z"
+}
+},
+{
+"id":"us:clm.year",
+"kind":"factual",
+"statement":"Year to date through the Friday 13 November 2026 close, the AP close report has the S&P 500 up 716.17 points (10.5%), Dow up 4,284.26 points (8.9%), Nasdaq up 1,894.28 points (8.2%) and Russell 2000 up 308.58 points (12.4%).",
+"provenanceRefs":[
+"us:prov.year-20261113",
+"us:prov.ap-close-20261113-stamp"
+],
+"authorConfidence":"high",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-11-13T21:19:04Z"
+}
+},
+{
+"id":"us:clm.driver",
+"kind":"factual",
+"statement":"Stocks fell in shaky trading on Wall Street on Friday 13 November 2026 while still posting their first winning week since early October, with technology stocks acting as the biggest weights on the market and Nvidia shares falling again a day after CEO Jensen Huang resigned, according to the AP close report.",
+"provenanceRefs":[
+"us:prov.ap-close-lead-20261113",
+"us:prov.ap-close-20261113-stamp"
+],
+"authorConfidence":"high",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-11-13T21:19:04Z"
+}
+},
+{
+"id":"us:clm.breadth",
+"kind":"factual",
+"statement":"More than 60% of the stocks within the S&P 500 rose on Friday 13 November 2026, even as the slump in AI-focused technology stocks weighed on the broader market, according to the AP market story.",
+"provenanceRefs":[
+"us:prov.story-breadth",
+"us:prov.ap-story-20261113-stamp"
+],
+"authorConfidence":"medium",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-11-13T21:28:05Z"
+}
+},
+{
+"id":"us:clm.ten-year",
+"kind":"factual",
+"statement":"In the AP market story, the yield on the 10-year Treasury rose to 5.15% from 5.10% late Thursday.",
+"provenanceRefs":[
+"us:prov.story-ten-year",
+"us:prov.ap-story-20261113-stamp"
+],
+"authorConfidence":"medium",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-11-13T21:28:05Z"
+}
+},
+{
+"id":"us:clm.two-year",
+"kind":"factual",
+"statement":"In the AP market story, the yield on the two-year Treasury rose to 4.87% from 4.86% late Thursday, tracking expectations that the Federal Reserve will raise its benchmark interest rate at its December meeting to cool stubbornly hot inflation.",
+"provenanceRefs":[
+"us:prov.story-two-year",
+"us:prov.ap-story-20261113-stamp"
+],
+"authorConfidence":"medium",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-11-13T21:28:05Z"
+}
+},
+{
+"id":"us:clm.inflation-rates",
+"kind":"factual",
+"statement":"According to the AP market story, a Friday report showed wholesale inflation cooled slightly last month while remaining very high as food and other costs gained ground despite easing energy costs, and recent inflation updates have prompted economists to overwhelmingly expect a Federal Reserve rate hike in December with another likely in January.",
+"provenanceRefs":[
+"us:prov.story-inflation-rates",
+"us:prov.ap-story-20261113-stamp"
+],
+"authorConfidence":"medium",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-11-13T21:28:05Z"
+}
+},
+{
+"id":"us:clm.brent",
+"kind":"factual",
+"statement":"Brent crude initially jumped early Friday before easing to settle at $95.84 a barrel, according to the AP market story.",
+"provenanceRefs":[
+"us:prov.story-brent",
+"us:prov.ap-story-20261113-stamp"
+],
+"authorConfidence":"medium",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-11-13T21:28:05Z"
+}
+},
+{
+"id":"us:clm.ai-decliners",
+"kind":"factual",
+"statement":"Nvidia fell 2% and was again among the heaviest weights on the market a day after CEO Jensen Huang resigned, while Broadcom fell 4.8% and Advanced Micro Devices lost 8.8% after both had surged earlier in the week during the management shake-up at Nvidia, according to the AP market story.",
+"provenanceRefs":[
+"us:prov.story-ai-decliners",
+"us:prov.ap-story-20261113-stamp"
+],
+"authorConfidence":"medium",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-11-13T21:28:05Z"
+}
+},
+{
+"id":"us:clm.microsoft",
+"kind":"factual",
+"statement":"Outside of AI, Microsoft rose 0.2% despite suffering a global outage for its web services that disrupted email accounts and other applications, according to the AP market story.",
+"provenanceRefs":[
+"us:prov.story-microsoft",
+"us:prov.ap-story-20261113-stamp"
+],
+"authorConfidence":"medium",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-11-13T21:28:05Z"
+}
+},
+{
+"id":"us:clm.gainers",
+"kind":"factual",
+"statement":"Healthcare and financial stocks were among the gainers, with Eli Lilly and Co. rising 1.3% and payment processors Visa and Mastercard also closing 1.3% higher, according to the AP market story.",
+"provenanceRefs":[
+"us:prov.story-gainers",
+"us:prov.ap-story-20261113-stamp"
+],
+"authorConfidence":"medium",
+"temporalScope":{
+"kind":"as-of",
+"asOf":"2026-11-13T21:28:05Z"
+}
+}
+],
+"report":{
+"title":"US segment \u2014 2026-11-13",
+"language":"en",
+"markdown":"## Session\n\nUS equity markets held a regular trading session on Friday, 13 November 2026, with the AP close report publishing closing levels for all four major benchmarks {{claim:us:clm.session-held}}.\n\n## Index closes\n\nThe S&P 500 fell 30.73 points to close at 7,561.67 index points, the closing level the AP close report states for the session {{claim:us:clm.close-spx}}. Measured from the Thursday close of 7,592.40 in the prior AP close report, that is a decline of 0.4 percent at the precision the report prints {{claim:us:clm.pct-spx}}.\n\nThe Dow Jones Industrial Average rose 50.46 points to close at 52,347.55 index points, the closing level the AP close report states for the session {{claim:us:clm.close-dji}}. Measured from the Thursday close of 52,297.09 in the prior AP close report, that is a gain of 0.1 percent at the precision the report prints {{claim:us:clm.pct-dji}}.\n\nThe Nasdaq composite fell 229.82 points to close at 25,136.27 index points, the closing level the AP close report states for the session {{claim:us:clm.close-ixic}}. Measured from the Thursday close of 25,366.09 in the prior AP close report, that is a decline of 0.9 percent at the precision the report prints {{claim:us:clm.pct-ixic}}.\n\nThe Russell 2000 fell 8.57 points to close at 2,790.49 index points, the closing level the AP close report states for the session {{claim:us:clm.close-rut}}. Measured from the Thursday close of 2,799.06 in the prior AP close report, that is a decline of 0.3 percent at the precision the report prints {{claim:us:clm.pct-rut}}.\n\n## Session drivers and breadth\n\nStocks fell in shaky trading on Wall Street on Friday while still posting their first winning week since early October, with technology stocks acting as the biggest weights on the market and Nvidia shares falling again a day after CEO Jensen Huang resigned, in the account of the AP close report {{claim:us:clm.driver}}. More than 60% of the stocks within the S&P 500 rose during Friday trading even as the slump in AI-focused technology shares weighed on the broader benchmark, according to the AP market story {{claim:us:clm.breadth}}.\n\n## Rates, inflation and oil\n\nIn the AP market story, the yield on the 10-year Treasury rose to 5.15% from 5.10% late Thursday as long-end rates moved higher {{claim:us:clm.ten-year}}. The yield on the two-year Treasury rose to 4.87% from 4.86% late Thursday, tracking expectations that the Federal Reserve will raise its benchmark interest rate at its December meeting to cool stubbornly hot inflation {{claim:us:clm.two-year}}. A Friday report showed wholesale inflation cooled slightly last month while remaining very high as food and other costs gained ground despite easing energy costs, and recent inflation updates have prompted economists to overwhelmingly expect a Fed rate hike in December with another likely in January, according to the story {{claim:us:clm.inflation-rates}}. Brent crude jumped early Friday before easing to settle at $95.84 a barrel in the account of the AP market story {{claim:us:clm.brent}}.\n\n## Movers\n\nNvidia fell 2% and was again among the heaviest weights on the market a day after CEO Jensen Huang stepped down, while Broadcom fell 4.8% and Advanced Micro Devices lost 8.8% after surging earlier in the week during the shake-up at Nvidia {{claim:us:clm.ai-decliners}}. Outside of AI, Microsoft rose 0.2% despite suffering a global outage for its web services that disrupted email accounts and other applications, according to the AP market story {{claim:us:clm.microsoft}}. Healthcare and financial stocks were among the gainers, with Eli Lilly rising 1.3% and payment processors Visa and Mastercard also closing 1.3% higher in the AP market story account {{claim:us:clm.gainers}}.\n\n## Week and year to date\n\nFor the week, the AP close report has the S&P 500 up 184.81 points or 2.5%, the Dow up 1,061.82 points or 2.1%, the Nasdaq up 556.85 points or 2.3% and the Russell 2000 up 36.38 points or 1.3%, all measured to the Friday close {{claim:us:clm.week}}.\n\nYear to date, the report has the S&P 500 up 716.17 points or 10.5%, the Dow up 4,284.26 points or 8.9%, the Nasdaq up 1,894.28 points or 8.2% and the Russell 2000 up 308.58 points or 12.4%, also measured to the Friday close {{claim:us:clm.year}}.\n\n## Coverage notes\n\nThe per-index close lines, weekly lines and year-to-date lines reproduce across the browser-header markup, the plain-text fetch and the markdown scrape of the AP close reports. While the AP market story reports S&P 500 constituent breadth qualitatively, exact NYSE and Nasdaq advancing/declining issue counts and session volume are not stated in either AP artifact. Treasury yields, wholesale inflation commentary, Brent crude and single-stock mover percentages appear as attributed readings of the AP market story rather than official exchange or statistical releases; Nasdaq historical daily tables queried during gathering still ended at the Thursday 12 November close and did not yet post dated 13 November rows for single-stock close reconciliation.\n"
+},
+"gaps":[
+{
+"id":"us:gap.story-rewritten",
+"reason":"other",
+"description":"The AP market story is cited from its Boston Herald copy, which is rewritten in place under one URL (datePublished 2026-11-13T14:28:56Z, dateModified 2026-11-13T21:28:05Z); it is not a per-date artifact, so its breadth, rate, inflation, oil and mover readings are scoped as-of that last modification, after the close, rather than to a settled official record.",
+"section":"Session drivers and breadth; Rates, inflation and oil; Movers",
+"referenceRefs":[
+"us:ref.ap-story-20261113"
+],
+"provenanceRefs":[
+"us:prov.ap-story-20261113-stamp"
+]
+},
+{
+"id":"us:gap.market-readings",
+"reason":"unavailable-value",
+"description":"Treasury yields (two-year and 10-year), wholesale inflation context and Brent crude are carried only as attributed readings of the AP market story inside factual claims; no official per-date Treasury par-yield row, BLS Producer Price Index table or ICE Brent settlement record is cited in this US equity segment, so none is asserted as a primary quantitative release or settlement.",
+"section":"Rates, inflation and oil",
+"referenceRefs":[
+"us:ref.ap-story-20261113"
+],
+"provenanceRefs":[
+"us:prov.story-two-year",
+"us:prov.story-ten-year",
+"us:prov.story-inflation-rates",
+"us:prov.story-brent"
+]
+},
+{
+"id":"us:gap.mover-close-reconciliation",
+"reason":"unavailable-value",
+"description":"Nasdaq historical daily trade tables queried during gathering for the named single-stock movers (NVDA, AVGO, AMD, MSFT, LLY, V and MA) still ended at the prior session (11/12/2026) and did not yet list dated 11/13/2026 closing rows, so single-stock session percentage moves could not be reconciled against dated venue closes and are carried as attributed factual claims at medium confidence.",
+"section":"Movers",
+"referenceRefs":[
+"us:ref.ap-story-20261113"
+],
+"provenanceRefs":[
+"us:prov.story-ai-decliners",
+"us:prov.story-microsoft",
+"us:prov.story-gainers"
+]
+},
+{
+"id":"us:gap.breadth-detail",
+"reason":"unavailable-value",
+"description":"While the AP market story reports that more than 60% of stocks within the S&P 500 rose, neither the AP close report nor the AP market story states exact exchange-wide advancing/declining issue counts or composite share volume for the 13 November 2026 session.",
+"section":"Coverage notes",
+"referenceRefs":[
+"us:ref.ap-close-20261113",
+"us:ref.ap-story-20261113"
+],
+"provenanceRefs":[
+"us:prov.story-breadth"
+]
+},
+{
+"id":"us:gap.window-assertion",
+"reason":"other",
+"description":"Every source in this segment was retrieved on 13 November 2026 between 23:21:08 and 23:21:21 UTC, inside the reporting window, but the submission was assembled and handed in after the window closed at 00:00:00 UTC on 14 November, so the report is asserted at the window's last second, 23:59:59 UTC. Each value rests on an artifact published by then: the AP close report at 21:19:04 UTC (the prior session report at 21:18:14 UTC on 12 November) and the AP market story as last modified at 21:28:05 UTC.",
+"referenceRefs":[],
+"provenanceRefs":[]
+}
+]
+}

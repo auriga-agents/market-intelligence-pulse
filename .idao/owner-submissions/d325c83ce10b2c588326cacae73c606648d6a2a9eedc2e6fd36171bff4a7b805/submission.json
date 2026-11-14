@@ -133,6 +133,27 @@
 ]
 },
 "URL": "https://www.reuters.com/world/africa/dollar-near-19-month-high-fed-hike-bets-yen-tests-160-2026-11-13/"
+},
+{
+"id": "macro:ref.fiscaldata-auctions-latest",
+"type": "dataset",
+"title": "Treasury Securities Auctions Data, sorted by descending record_date",
+"publisher": "U.S. Department of the Treasury, Bureau of the Fiscal Service",
+"URL": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query?sort=-record_date&page[size]=5"
+},
+{
+"id": "macro:ref.treasurydirect-auctioned",
+"type": "dataset",
+"title": "TreasuryDirect auctioned securities feed",
+"publisher": "U.S. Department of the Treasury, Bureau of the Fiscal Service",
+"URL": "https://www.treasurydirect.gov/TA_WS/securities/auctioned?format=json"
+},
+{
+"id": "macro:ref.treasurydirect-upcoming",
+"type": "dataset",
+"title": "TreasuryDirect upcoming securities auctions feed",
+"publisher": "U.S. Department of the Treasury, Bureau of the Fiscal Service",
+"URL": "https://www.treasurydirect.gov/TA_WS/securities/upcoming?format=json"
 }
 ],
 "provenances": [
@@ -363,22 +384,249 @@
 ]
 },
 {
-"id": "macro:prov.auctions-none-2026-11-13",
+"id": "macro:prov.treasurydirect-auctioned-boundary",
 "kind": "source-extract",
-"statement": "Fiscal Data's Treasury securities auctions query for auction_date equal to 2026-11-13 returned zero records (count 0), consistent with TreasuryDirect's recent note, bond and bill auction feeds showing no competitive auction closing on 2026-11-13.",
-"method": "Browser-header HTTP fetch saved at retrieval; excerpts matched against the saved bytes under ASCII whitespace collapse.",
+"statement": "TreasuryDirect's auctioned securities feed (250 completed auction records) lists four competitive auctions closing on 2026-11-12 as its newest competitiveAuctionCloseDate entries (4-Week Bill CUSIP 912797WF0, 8-Week Bill CUSIP 912797WP8, 17-Week Bill CUSIP 912797XH5 and 30-Year Bond CUSIP 912810UY2, followed in feed order by 10-Year Note CUSIP 91282CRX1 closing on 2026-11-10) and contains zero records with a competitiveAuctionCloseDate on 2026-11-13.",
+"method": "Browser-header HTTP fetch of TreasuryDirect's completed-auctions JSON feed saved at retrieval; all 250 records scanned for competitiveAuctionCloseDate and boundary excerpts matched against the saved JSON under ASCII whitespace collapse.",
+"evidence": [
+{
+"referenceRef": "macro:ref.treasurydirect-auctioned",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "Record 0 (4-Week Bill), cusip"
+},
+"excerpt": "\"cusip\":\"912797WF0\""
+},
+{
+"referenceRef": "macro:ref.treasurydirect-auctioned",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "Record 0 (4-Week Bill), securityDescription and securityTerm"
+},
+"excerpt": "\"securityDescription\":\"4-Week Bill\",\"securityTerm\":\"4-Week\""
+},
+{
+"referenceRef": "macro:ref.treasurydirect-auctioned",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "Record 0 (4-Week Bill), competitiveAuctionCloseDate"
+},
+"excerpt": "\"competitiveAuctionCloseDate\":\"2026-11-12T00:00:00\""
+},
+{
+"referenceRef": "macro:ref.treasurydirect-auctioned",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "Record 1 (8-Week Bill), cusip"
+},
+"excerpt": "\"cusip\":\"912797WP8\""
+},
+{
+"referenceRef": "macro:ref.treasurydirect-auctioned",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "Record 1 (8-Week Bill), securityDescription and securityTerm"
+},
+"excerpt": "\"securityDescription\":\"8-Week Bill\",\"securityTerm\":\"8-Week\""
+},
+{
+"referenceRef": "macro:ref.treasurydirect-auctioned",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "Record 1 (8-Week Bill), competitiveAuctionCloseDate"
+},
+"excerpt": "\"competitiveAuctionCloseDate\":\"2026-11-12T00:00:00\""
+},
+{
+"referenceRef": "macro:ref.treasurydirect-auctioned",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "Record 2 (17-Week Bill), cusip"
+},
+"excerpt": "\"cusip\":\"912797XH5\""
+},
+{
+"referenceRef": "macro:ref.treasurydirect-auctioned",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "Record 2 (17-Week Bill), securityDescription and securityTerm"
+},
+"excerpt": "\"securityDescription\":\"17-Week Bill\",\"securityTerm\":\"17-Week\""
+},
+{
+"referenceRef": "macro:ref.treasurydirect-auctioned",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "Record 2 (17-Week Bill), competitiveAuctionCloseDate"
+},
+"excerpt": "\"competitiveAuctionCloseDate\":\"2026-11-12T00:00:00\""
+},
+{
+"referenceRef": "macro:ref.treasurydirect-auctioned",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "Record 3 (30-Year Bond), cusip"
+},
+"excerpt": "\"cusip\":\"912810UY2\""
+},
+{
+"referenceRef": "macro:ref.treasurydirect-auctioned",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "Record 3 (30-Year Bond), securityDescription and securityTerm"
+},
+"excerpt": "\"securityDescription\":\"30-Year Bond\",\"securityTerm\":\"30-Year\""
+},
+{
+"referenceRef": "macro:ref.treasurydirect-auctioned",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "Record 3 (30-Year Bond), competitiveAuctionCloseDate"
+},
+"excerpt": "\"competitiveAuctionCloseDate\":\"2026-11-12T00:00:00\""
+},
+{
+"referenceRef": "macro:ref.treasurydirect-auctioned",
+"role": "context",
+"locator": {
+"kind": "table",
+"value": "Record 4 (10-Year Note, prior close date), cusip"
+},
+"excerpt": "\"cusip\":\"91282CRX1\""
+},
+{
+"referenceRef": "macro:ref.treasurydirect-auctioned",
+"role": "context",
+"locator": {
+"kind": "table",
+"value": "Record 4 (10-Year Note, prior close date), competitiveAuctionCloseDate"
+},
+"excerpt": "\"competitiveAuctionCloseDate\":\"2026-11-10T00:00:00\""
+}
+],
+"derivedFrom": []
+},
+{
+"id": "macro:prov.treasurydirect-upcoming-boundary",
+"kind": "source-extract",
+"statement": "TreasuryDirect's upcoming securities auctions feed (16 scheduled auction records, updatedTimestamp through 2026-11-13T10:31:42) lists 2026-11-16 as its earliest competitiveAuctionCloseDate (13-Week Bill CUSIP 912797TV9 and 26-Week Bill CUSIP 912797XD4) and contains zero records with a competitiveAuctionCloseDate on 2026-11-13.",
+"method": "Browser-header HTTP fetch of TreasuryDirect's upcoming-auctions JSON feed saved at retrieval; all 16 records scanned for competitiveAuctionCloseDate and updatedTimestamp and boundary excerpts matched against the saved JSON under ASCII whitespace collapse.",
+"evidence": [
+{
+"referenceRef": "macro:ref.treasurydirect-upcoming",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "Record 0 (13-Week Bill), cusip"
+},
+"excerpt": "\"cusip\":\"912797TV9\""
+},
+{
+"referenceRef": "macro:ref.treasurydirect-upcoming",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "Record 0 (13-Week Bill), securityDescription and securityTerm"
+},
+"excerpt": "\"securityDescription\":\"13-Week Bill\",\"securityTerm\":\"13-Week\""
+},
+{
+"referenceRef": "macro:ref.treasurydirect-upcoming",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "Record 0 (13-Week Bill), competitiveAuctionCloseDate"
+},
+"excerpt": "\"competitiveAuctionCloseDate\":\"2026-11-16T00:00:00\""
+},
+{
+"referenceRef": "macro:ref.treasurydirect-upcoming",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "Record 1 (26-Week Bill), cusip"
+},
+"excerpt": "\"cusip\":\"912797XD4\""
+},
+{
+"referenceRef": "macro:ref.treasurydirect-upcoming",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "Record 1 (26-Week Bill), securityDescription and securityTerm"
+},
+"excerpt": "\"securityDescription\":\"26-Week Bill\",\"securityTerm\":\"26-Week\""
+},
+{
+"referenceRef": "macro:ref.treasurydirect-upcoming",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "Record 1 (26-Week Bill), competitiveAuctionCloseDate"
+},
+"excerpt": "\"competitiveAuctionCloseDate\":\"2026-11-16T00:00:00\""
+},
+{
+"referenceRef": "macro:ref.treasurydirect-upcoming",
+"role": "context",
+"locator": {
+"kind": "timestamp",
+"value": "Record 15 (7-Year Note), newest feed updatedTimestamp"
+},
+"excerpt": "\"updatedTimestamp\":\"2026-11-13T10:31:42\""
+}
+],
+"derivedFrom": []
+},
+{
+"id": "macro:prov.fiscaldata-auctions-lag",
+"kind": "source-extract",
+"statement": "Fiscal Data's auctions_query endpoint returned count 0 for auction_date=2026-11-13, and querying the dataset sorted by descending record_date shows that its newest published entry is record_date 2026-10-30 for auction_date 2026-10-22 (5-Year Note, CUSIP 91282CRR4, issue_date 2026-10-30).",
+"method": "Browser-header HTTP fetches of Fiscal Data's auctions_query endpoint filtered by auction_date=2026-11-13 and sorted by descending record_date saved at retrieval; excerpts matched against the saved JSON under ASCII whitespace collapse.",
 "evidence": [
 {
 "referenceRef": "macro:ref.fiscaldata-auctions-2026-11-13",
-"role": "primary-anchor",
+"role": "context",
 "locator": {
 "kind": "web-fragment",
 "value": "data and meta.count"
 },
 "excerpt": "{\"data\":[],\"meta\":{\"count\":0,"
+},
+{
+"referenceRef": "macro:ref.fiscaldata-auctions-latest",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "data[0], newest published record by record_date"
+},
+"excerpt": "{\"data\":[{\"record_date\":\"2026-10-30\",\"cusip\":\"91282CRR4\",\"security_type\":\"Note\",\"security_term\":\"5-Year\",\"auction_date\":\"2026-10-22\",\"issue_date\":\"2026-10-30\""
 }
 ],
 "derivedFrom": []
+},
+{
+"id": "macro:prov.auctions-none-2026-11-13",
+"kind": "inference",
+"statement": "Because TreasuryDirect's completed-auctions feed ends at four competitive auctions closing on 2026-11-12 (4-Week Bill 912797WF0, 8-Week Bill 912797WP8, 17-Week Bill 912797XH5 and 30-Year Bond 912810UY2) and its upcoming-auctions feed begins with competitive bill auctions closing on 2026-11-16 (13-Week Bill 912797TV9 and 26-Week Bill 912797XD4), with neither feed listing a 2026-11-13 competitive close date, no competitive US Treasury security auction closed on 13 November 2026.",
+"method": "Combines the newest completed competitiveAuctionCloseDate (2026-11-12) in TreasuryDirect's auctioned feed with the earliest scheduled competitiveAuctionCloseDate (2026-11-16) in TreasuryDirect's upcoming feed and the absence of any 2026-11-13 competitiveAuctionCloseDate in either feed.",
+"evidence": [],
+"derivedFrom": [
+"macro:prov.treasurydirect-auctioned-boundary",
+"macro:prov.treasurydirect-upcoming-boundary"
+]
 },
 {
 "id": "macro:prov.vix-delayed-quote",
@@ -1093,8 +1341,10 @@
 {
 "id": "macro:clm.auctions-none",
 "kind": "factual",
-"statement": "No US Treasury security auction closed on 13 November 2026 according to the Fiscal Data auctions dataset.",
+"statement": "No competitive US Treasury security auction closed on 13 November 2026, between the completed 12 November auctions and the next scheduled 16 November bill auctions in TreasuryDirect's auction feeds.",
 "provenanceRefs": [
+"macro:prov.treasurydirect-auctioned-boundary",
+"macro:prov.treasurydirect-upcoming-boundary",
 "macro:prov.auctions-none-2026-11-13"
 ],
 "authorConfidence": "high",
@@ -1325,7 +1575,7 @@
 "authorConfidence": "high",
 "temporalScope": {
 "kind": "interval",
-"startInclusive": "2026-10-01T00:00:00Z",
+"startInclusive": "2025-11-01T00:00:00Z",
 "endExclusive": "2026-11-01T00:00:00Z"
 }
 }
@@ -1333,7 +1583,7 @@
 "report": {
 "title": "Macro segment — 2026-11-13",
 "language": "en",
-"markdown": "## Session\n\nFriday 13 November was a regular US equity and bond trading session, with no holiday closure on the exchange calendar, core equity trading from 14:30 to 21:00 UTC and an official Treasury yield curve published for the day {{claim:macro:clm.session}}.\n\n## Treasury yields and auctions\n\nThe 2-year Treasury par yield stood at 4.88 percent on the official curve for the Friday session {{claim:macro:clm.ust-2y}}. The 10-year Treasury par yield printed 5.15 percent on the same official daily curve {{claim:macro:clm.ust-10y}}. The 30-year Treasury par yield reached 5.47 percent on that official curve for the date {{claim:macro:clm.ust-30y}}. Compared with 12 November the 2-year rose from 4.86 percent, the 5-year from 4.95 to 4.98 percent, the 10-year from 5.10 percent and the 30-year from 5.43 percent, gains of two, three, five and four basis points across the curve {{claim:macro:clm.curve-moves}}. That bear-steepening widened the 2s10s spread from 0.24 to 0.27 percentage point, the 2s30s spread from 0.57 to 0.59 percentage point and the 5s30s spread from 0.48 to 0.49 percentage point on the official curve {{claim:macro:clm.curve-spreads}}. No US Treasury security auction closed during the Friday session according to the Fiscal Data dataset {{claim:macro:clm.auctions-none}}.\n\n## Federal Reserve and rate expectations\n\nThe federal funds target range in force through the Friday session remained 3-3/4 to 4 percent from the 28 October FOMC decision, with the next scheduled meeting set for 8-9 December {{claim:macro:clm.fed-range}}. That October hold drew dissents from Governors Lisa Cook and Beth Hammack, each preferring a quarter-point increase in the target range {{claim:macro:clm.fomc-dissent}}. A 13 November Reuters currency report noted that traders were pricing in a roughly 90 percent chance of a 25-basis-point hike in December according to the CME FedWatch tool {{claim:macro:clm.rate-expectations}}.\n\n## Dollar\n\nThe ECB euro reference rate fixed at 1.1052 US dollars per euro on 13 November in the official 90-day history file {{claim:macro:clm.eurusd-fix}}. Relative to the 12 November fixing of 1.1081, the euro reference rate declined by -0.262 percent over the day in that official series {{claim:macro:clm.eurusd-chg}}. Reuters reported during the Friday session that the greenback held near multi-month highs and stayed on course for its strongest weekly rise since September as rate-hike bets lifted Treasury yields {{claim:macro:clm.dollar-session}}. The euro decline at the ECB concertation around 13:10 UTC, ahead of the 14:30 UTC US equity open, aligns in direction with the firmer dollar tone through the US session {{claim:macro:clm.dollar-stretches}}.\n\n## Volatility\n\nThe Cboe Volatility Index closed at 19.3 on 13 November in the retained Cboe delayed quote stamped at the 16:15 ET close {{claim:macro:clm.vix-close}}. Measured against the 12 November archive close of 18.700000, the VIX rose 3.2086 percent on the session {{claim:macro:clm.vix-chg}}.\n\n## US data\n\nThe Bureau of Labor Statistics published the October 2026 Producer Price Index release at 13:30 UTC on Friday 13 November, at the morning embargo time in Washington {{claim:macro:clm.ppi-release}}. Seasonally adjusted final demand producer prices increased 0.3 percent month over month in October according to the BLS report {{claim:macro:clm.ppi-mom}}. Unadjusted final demand prices rose 6.5 percent over the twelve months ended October in the same official release {{claim:macro:clm.ppi-yoy}}. Within October final demand, goods prices advanced 0.5 percent, services prices moved up 0.2 percent, and final demand excluding foods, energy and trade services rose 0.5 percent on the month and 4.9 percent over twelve months in the report {{claim:macro:clm.ppi-components}}.\n\n## Gaps\n\n- The Cboe VIX daily archive ended at 12 November at every read, so the 13 November close comes from the retained delayed quote snapshot and session range is omitted.\n- CME FedWatch did not render its embedded probability table on cache-bypassed scrapes, so December hike pricing is taken from the 13 November Reuters FX report.\n- Both Reuters Trading Day slugs for 13 November returned HTTP 404, so the dollar level rests on the official ECB fixing alongside the Reuters FX report.\n- No per-date official dollar index level exists, so no hard dollar index or spot FX level from wire copy is asserted.\n- The FOMC target range dates from 28 October and is carried forward as the standing policy rate, while October PPI figures are scoped to their historical reference periods."
+"markdown": "## Session\n\nFriday 13 November was a regular US equity and bond trading session, with no holiday closure on the exchange calendar, core equity trading from 14:30 to 21:00 UTC and an official Treasury yield curve published for the day {{claim:macro:clm.session}}.\n\n## Treasury yields and auctions\n\nThe 2-year Treasury par yield stood at 4.88 percent on the official curve for the Friday session {{claim:macro:clm.ust-2y}}. The 10-year Treasury par yield printed 5.15 percent on the same official daily curve {{claim:macro:clm.ust-10y}}. The 30-year Treasury par yield reached 5.47 percent on that official curve for the date {{claim:macro:clm.ust-30y}}. Compared with 12 November the 2-year rose from 4.86 percent, the 5-year from 4.95 to 4.98 percent, the 10-year from 5.10 percent and the 30-year from 5.43 percent, gains of two, three, five and four basis points across the curve {{claim:macro:clm.curve-moves}}. That bear-steepening widened the 2s10s spread from 0.24 to 0.27 percentage point, the 2s30s spread from 0.57 to 0.59 percentage point and the 5s30s spread from 0.48 to 0.49 percentage point on the official curve {{claim:macro:clm.curve-spreads}}. No competitive US Treasury security auction closed during the Friday session, between the completed 12 November auctions and the next scheduled 16 November bill auctions in TreasuryDirect's auction feeds {{claim:macro:clm.auctions-none}}.\n\n## Federal Reserve and rate expectations\n\nThe federal funds target range in force through the Friday session remained 3-3/4 to 4 percent from the 28 October FOMC decision, with the next scheduled meeting set for 8-9 December {{claim:macro:clm.fed-range}}. That October hold drew dissents from Lisa Cook and Beth Hammack, each preferring a quarter-point increase in the target range {{claim:macro:clm.fomc-dissent}}. A 13 November Reuters currency report noted that traders were pricing in a roughly 90 percent chance of a 25-basis-point hike in December according to the CME FedWatch tool {{claim:macro:clm.rate-expectations}}.\n\n## Dollar\n\nThe ECB euro reference rate fixed at 1.1052 US dollars per euro on 13 November in the official 90-day history file {{claim:macro:clm.eurusd-fix}}. Relative to the 12 November fixing of 1.1081, the euro reference rate declined by -0.262 percent over the day in that official series {{claim:macro:clm.eurusd-chg}}. Reuters reported during the Friday session that the greenback held near multi-month highs and stayed on course for its strongest weekly rise since September as rate-hike bets lifted Treasury yields {{claim:macro:clm.dollar-session}}. The euro decline at the ECB concertation around 13:10 UTC, ahead of the 14:30 UTC US equity open, aligns in direction with the firmer dollar tone through the US session {{claim:macro:clm.dollar-stretches}}.\n\n## Volatility\n\nThe Cboe Volatility Index closed at 19.3 on 13 November in the retained Cboe delayed quote stamped at the 16:15 ET close {{claim:macro:clm.vix-close}}. Measured against the 12 November archive close of 18.700000, the VIX rose 3.2086 percent on the session {{claim:macro:clm.vix-chg}}.\n\n## US data\n\nThe Bureau of Labor Statistics published the October 2026 Producer Price Index release at 13:30 UTC on Friday 13 November, at the morning embargo time in Washington {{claim:macro:clm.ppi-release}}. Seasonally adjusted final demand producer prices increased 0.3 percent month over month in October according to the BLS report {{claim:macro:clm.ppi-mom}}. Unadjusted final demand prices rose 6.5 percent over the twelve months ended October in the same official release {{claim:macro:clm.ppi-yoy}}. Within October final demand, goods prices advanced 0.5 percent, services prices moved up 0.2 percent, and final demand excluding foods, energy and trade services rose 0.5 percent on the month and 4.9 percent over twelve months in the report {{claim:macro:clm.ppi-components}}.\n\n## Gaps\n\n- The Cboe VIX daily archive ended at 12 November at every read, so the 13 November close comes from the retained delayed quote snapshot and session range is omitted.\n- CME FedWatch did not render its embedded probability table on cache-bypassed scrapes, so December hike pricing is taken from the 13 November Reuters FX report.\n- Both Reuters Trading Day slugs for 13 November returned HTTP 404, so the dollar level rests on the official ECB fixing alongside the Reuters FX report.\n- No per-date official dollar index level exists, so no hard dollar index or spot FX level from wire copy is asserted.\n- The FOMC target range dates from 28 October and is carried forward as the standing policy rate, while October PPI figures are scoped to their historical reference periods.\n- Fiscal Data's auctions dataset currently ends at 22 October auction dates (30 October record date), so the absence of any 13 November competitive Treasury auction is anchored on TreasuryDirect's completed and upcoming auction feeds."
 },
 "gaps": [
 {
@@ -1444,10 +1694,27 @@
 {
 "id": "macro:gap.post-window",
 "reason": "other",
-"description": "The cited sources were read between 2026-11-13T23:56:17Z and 2026-11-13T23:58:30Z, and the report was assembled and handed in after the reporting window closed at 2026-11-14T00:00:00Z; the report is asserted at 2026-11-13T23:59:59Z, the last second of the window, and every value rests on an artifact published by the end of the window.",
+"description": "The initial sources were read between 2026-11-13T23:56:17Z and 2026-11-13T23:58:30Z, with the TreasuryDirect auction feeds and Fiscal Data latest-record check retrieved during post-window review correction on 2026-11-14 (07:58:56Z to 08:37:44Z UTC), and the report was assembled and handed in after the reporting window closed at 2026-11-14T00:00:00Z; the report is asserted at 2026-11-13T23:59:59Z, the last second of the window, and every value rests on an artifact published by the end of the window.",
 "referenceRefs": [],
 "provenanceRefs": [],
 "section": "Window"
+},
+{
+"id": "macro:gap.fiscaldata-auctions-lag",
+"reason": "other",
+"description": "Fiscal Data's preferred auctions_query dataset returned count 0 for 2026-11-13 because its published records currently end at record_date 2026-10-30 (auction_date 2026-10-22, 5-Year Note CUSIP 91282CRR4), omitting subsequent auctions through 12 November; the absence of any competitive auction closing on 13 November is therefore anchored on TreasuryDirect's auctioned and upcoming feeds.",
+"referenceRefs": [
+"macro:ref.fiscaldata-auctions-2026-11-13",
+"macro:ref.fiscaldata-auctions-latest",
+"macro:ref.treasurydirect-auctioned",
+"macro:ref.treasurydirect-upcoming"
+],
+"provenanceRefs": [
+"macro:prov.fiscaldata-auctions-lag",
+"macro:prov.treasurydirect-auctioned-boundary",
+"macro:prov.treasurydirect-upcoming-boundary"
+],
+"section": "Treasury yields"
 }
 ],
 "sourceSnapshots": [

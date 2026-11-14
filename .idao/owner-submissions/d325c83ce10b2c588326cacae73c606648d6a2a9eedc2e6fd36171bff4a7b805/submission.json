@@ -1,0 +1,1463 @@
+{
+"reportingWindow": {
+"startInclusive": "2026-11-13T00:00:00Z",
+"endExclusive": "2026-11-14T00:00:00Z",
+"asOf": "2026-11-13T23:59:59Z"
+},
+"references": [
+{
+"id": "macro:ref.treasury-par-curve-2026",
+"type": "dataset",
+"title": "Daily Treasury Par Yield Curve Rates, 2026 (CSV)",
+"publisher": "U.S. Department of the Treasury",
+"URL": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?field_tdr_date_value=2026&type=daily_treasury_yield_curve&page&_format=csv"
+},
+{
+"id": "macro:ref.nyse-hours-calendars",
+"type": "webpage",
+"title": "Holidays and Trading Hours",
+"publisher": "New York Stock Exchange",
+"URL": "https://www.nyse.com/trade/hours-calendars"
+},
+{
+"id": "macro:ref.cboe-vix-delayed-quote",
+"type": "dataset",
+"title": "Cboe Volatility Index (VIX) delayed quote",
+"publisher": "Cboe Global Markets",
+"URL": "https://cdn-api.cboe.com/api/global/delayed_quotes/quotes/_VIX.json"
+},
+{
+"id": "macro:ref.cboe-vix-history",
+"type": "dataset",
+"title": "VIX_History.csv: Cboe Volatility Index daily prices",
+"publisher": "Cboe Global Markets",
+"URL": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
+},
+{
+"id": "macro:ref.ecb-eurofxref-hist-90d",
+"type": "dataset",
+"title": "Euro foreign exchange reference rates, 90-day history",
+"publisher": "European Central Bank",
+"URL": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml"
+},
+{
+"id": "macro:ref.ecb-reference-rates-page",
+"type": "webpage",
+"title": "Euro foreign exchange reference rates",
+"publisher": "European Central Bank",
+"URL": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+},
+{
+"id": "macro:ref.fomc-statement-2026-10-28",
+"type": "document",
+"title": "Federal Reserve issues FOMC statement",
+"publisher": "Board of Governors of the Federal Reserve System",
+"issued": {
+"date-parts": [
+[
+2026,
+10,
+28
+]
+]
+},
+"URL": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm"
+},
+{
+"id": "macro:ref.fomc-calendar",
+"type": "webpage",
+"title": "Meeting calendars and information",
+"publisher": "Board of Governors of the Federal Reserve System",
+"URL": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+},
+{
+"id": "macro:ref.fiscaldata-auctions-2026-11-13",
+"type": "dataset",
+"title": "Treasury Securities Auctions Data, auction_date=2026-11-13",
+"publisher": "U.S. Department of the Treasury, Bureau of the Fiscal Service",
+"URL": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query?filter=auction_date:eq:2026-11-13"
+},
+{
+"id": "macro:ref.bls-ppi-2026-10",
+"type": "report",
+"title": "Producer Price Indexes - October 2026",
+"publisher": "U.S. Bureau of Labor Statistics",
+"issued": {
+"date-parts": [
+[
+2026,
+11,
+13
+]
+]
+},
+"URL": "https://www.bls.gov/news.release/archives/ppi_11132026.htm"
+},
+{
+"id": "macro:ref.reuters-trading-day-2026-11-13",
+"type": "webpage",
+"title": "Reuters Trading Day column (2026-11-13 graphic slug)",
+"publisher": "Reuters",
+"URL": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-graphic-2026-11-13/"
+},
+{
+"id": "macro:ref.cme-fedwatch",
+"type": "webpage",
+"title": "CME FedWatch",
+"publisher": "CME Group",
+"URL": "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html"
+},
+{
+"id": "macro:ref.reuters-dollar-2026-11-13",
+"type": "article-newspaper",
+"title": "Dollar set for best week in two months, yen weakens toward 160",
+"author": [
+{
+"family": "Oguh",
+"given": "Chibuike"
+},
+{
+"family": "West Larrañaga",
+"given": "Javi"
+}
+],
+"container-title": "Reuters",
+"publisher": "Reuters",
+"issued": {
+"date-parts": [
+[
+2026,
+11,
+13
+]
+]
+},
+"URL": "https://www.reuters.com/world/africa/dollar-near-19-month-high-fed-hike-bets-yen-tests-160-2026-11-13/"
+}
+],
+"provenances": [
+{
+"id": "macro:prov.nyse-holidays",
+"kind": "source-extract",
+"statement": "The NYSE holidays table lists Labor Day on Monday, September 7 and Thanksgiving Day on Thursday, November 26 in its 2026 column and names no market closure between them, so Friday, November 13, 2026 is not an exchange holiday.",
+"method": "Browser-header HTTP fetch of the page markup saved at retrieval; excerpts matched against its tag-stripped and link-delimited renderings, with scripts, styles and comments removed, entities decoded and ASCII whitespace collapsed.",
+"evidence": [
+{
+"referenceRef": "macro:ref.nyse-hours-calendars",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "Holidays table, 2026 column, Labor Day row"
+},
+"excerpt": "Monday, September 7"
+},
+{
+"referenceRef": "macro:ref.nyse-hours-calendars",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "Holidays table, 2026 column, Thanksgiving Day row"
+},
+"excerpt": "Thursday, November 26"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "macro:prov.nyse-core-session",
+"kind": "source-extract",
+"statement": "NYSE states its Core Trading Session as 9:30 a.m. to 4:00 p.m. ET, which is 14:30 to 21:00 UTC on an EST date such as November 13, 2026.",
+"method": "Browser-header HTTP fetch of the page markup saved at retrieval; excerpts matched against its tag-stripped and link-delimited renderings, with scripts, styles and comments removed, entities decoded and ASCII whitespace collapsed.",
+"evidence": [
+{
+"referenceRef": "macro:ref.nyse-hours-calendars",
+"role": "primary-anchor",
+"locator": {
+"kind": "section",
+"value": "Trading hours, Tape A"
+},
+"excerpt": "Core Trading Session: 9:30 a.m. to 4:00 p.m. ET"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "macro:prov.treasury-curve-2026-11-13",
+"kind": "source-extract",
+"statement": "Treasury's daily par yield curve file carries a row dated 11/13/2026 with 2 Yr 4.88, 5 Yr 4.98, 10 Yr 5.15 and 30 Yr 5.47 percent.",
+"method": "Browser-header HTTP fetch of the annual par yield CSV saved at retrieval; columns read by header name and each row excerpt matched against the saved bytes.",
+"evidence": [
+{
+"referenceRef": "macro:ref.treasury-par-curve-2026",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "Header row"
+},
+"excerpt": "Date,\"1 Mo\",\"1.5 Month\",\"2 Mo\",\"3 Mo\",\"4 Mo\",\"6 Mo\",\"1 Yr\",\"2 Yr\",\"3 Yr\",\"5 Yr\",\"7 Yr\",\"10 Yr\",\"20 Yr\",\"30 Yr\""
+},
+{
+"referenceRef": "macro:ref.treasury-par-curve-2026",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "Row 11/13/2026"
+},
+"excerpt": "11/13/2026,4.10,4.18,4.26,4.32,4.34,4.42,4.65,4.88,4.92,4.98,5.05,5.15,5.52,5.47"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "macro:prov.treasury-curve-2026-11-12",
+"kind": "source-extract",
+"statement": "Treasury's daily par yield curve file carries a row dated 11/12/2026 with 2 Yr 4.86, 5 Yr 4.95, 10 Yr 5.10 and 30 Yr 5.43 percent.",
+"method": "Browser-header HTTP fetch of the annual par yield CSV saved at retrieval; columns read by header name and each row excerpt matched against the saved bytes.",
+"evidence": [
+{
+"referenceRef": "macro:ref.treasury-par-curve-2026",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "Header row"
+},
+"excerpt": "Date,\"1 Mo\",\"1.5 Month\",\"2 Mo\",\"3 Mo\",\"4 Mo\",\"6 Mo\",\"1 Yr\",\"2 Yr\",\"3 Yr\",\"5 Yr\",\"7 Yr\",\"10 Yr\",\"20 Yr\",\"30 Yr\""
+},
+{
+"referenceRef": "macro:ref.treasury-par-curve-2026",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "Row 11/12/2026"
+},
+"excerpt": "11/12/2026,4.12,4.18,4.26,4.32,4.35,4.42,4.65,4.86,4.90,4.95,5.02,5.10,5.48,5.43"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "macro:prov.session-regular",
+"kind": "inference",
+"statement": "With no NYSE holiday on Friday, November 13, 2026 and an official Treasury par yield curve row published for the date, the reporting day was a regular US equity and bond trading session, its equity core session running 14:30 to 21:00 UTC.",
+"method": "Joins the exchange holiday table, the stated core hours and the dated Treasury row; no closure is in play, so no separate fixed-income holiday list is needed.",
+"evidence": [],
+"derivedFrom": [
+"macro:prov.nyse-holidays",
+"macro:prov.nyse-core-session",
+"macro:prov.treasury-curve-2026-11-13"
+]
+},
+{
+"id": "macro:prov.ust-2y-identity",
+"kind": "calculation",
+"statement": "2-year Treasury par yield on 11/13/2026 in percent, carried at scale 2: 4.88.",
+"method": "Registered identity operation over the single source-extracted value, rounded half-up at the stated scale.",
+"evidence": [],
+"derivedFrom": [
+"macro:prov.treasury-curve-2026-11-13"
+],
+"calculation": {
+"operationId": "idao-mip.identity/v1",
+"inputs": [
+{
+"name": "current",
+"provenanceRef": "macro:prov.treasury-curve-2026-11-13",
+"value": {
+"value": "4.88",
+"unit": "ucum:%"
+}
+}
+],
+"rounding": {
+"mode": "half-up",
+"scale": 2
+},
+"result": {
+"value": "4.88",
+"unit": "ucum:%"
+}
+}
+},
+{
+"id": "macro:prov.ust-10y-identity",
+"kind": "calculation",
+"statement": "10-year Treasury par yield on 11/13/2026 in percent, carried at scale 2: 5.15.",
+"method": "Registered identity operation over the single source-extracted value, rounded half-up at the stated scale.",
+"evidence": [],
+"derivedFrom": [
+"macro:prov.treasury-curve-2026-11-13"
+],
+"calculation": {
+"operationId": "idao-mip.identity/v1",
+"inputs": [
+{
+"name": "current",
+"provenanceRef": "macro:prov.treasury-curve-2026-11-13",
+"value": {
+"value": "5.15",
+"unit": "ucum:%"
+}
+}
+],
+"rounding": {
+"mode": "half-up",
+"scale": 2
+},
+"result": {
+"value": "5.15",
+"unit": "ucum:%"
+}
+}
+},
+{
+"id": "macro:prov.ust-30y-identity",
+"kind": "calculation",
+"statement": "30-year Treasury par yield on 11/13/2026 in percent, carried at scale 2: 5.47.",
+"method": "Registered identity operation over the single source-extracted value, rounded half-up at the stated scale.",
+"evidence": [],
+"derivedFrom": [
+"macro:prov.treasury-curve-2026-11-13"
+],
+"calculation": {
+"operationId": "idao-mip.identity/v1",
+"inputs": [
+{
+"name": "current",
+"provenanceRef": "macro:prov.treasury-curve-2026-11-13",
+"value": {
+"value": "5.47",
+"unit": "ucum:%"
+}
+}
+],
+"rounding": {
+"mode": "half-up",
+"scale": 2
+},
+"result": {
+"value": "5.47",
+"unit": "ucum:%"
+}
+}
+},
+{
+"id": "macro:prov.curve-moves",
+"kind": "inference",
+"statement": "From 11/12/2026 to 11/13/2026 the 2-year par yield rose from 4.86 to 4.88 percent (2 basis points), the 5-year from 4.95 to 4.98 percent (3 basis points), the 10-year from 5.10 to 5.15 percent (5 basis points) and the 30-year from 5.43 to 5.47 percent (4 basis points).",
+"method": "Differences between the two dated rows expressed in basis points; no registered operation computes a difference, so the moves are carried as an inference.",
+"evidence": [],
+"derivedFrom": [
+"macro:prov.treasury-curve-2026-11-12",
+"macro:prov.treasury-curve-2026-11-13"
+]
+},
+{
+"id": "macro:prov.curve-spreads",
+"kind": "inference",
+"statement": "On the official par curve the 2s10s spread widened from 0.24 percentage point on 11/12/2026 to 0.27 on 11/13/2026, the 2s30s spread from 0.57 to 0.59, and the 5s30s spread from 0.48 to 0.49, as longer-dated yields rose more than the 2-year tenor.",
+"method": "Spreads taken as differences between same-row tenors of the two dated rows; differences have no registered operation.",
+"evidence": [],
+"derivedFrom": [
+"macro:prov.treasury-curve-2026-11-12",
+"macro:prov.treasury-curve-2026-11-13"
+]
+},
+{
+"id": "macro:prov.auctions-none-2026-11-13",
+"kind": "source-extract",
+"statement": "Fiscal Data's Treasury securities auctions query for auction_date equal to 2026-11-13 returned zero records (count 0), consistent with TreasuryDirect's recent note, bond and bill auction feeds showing no competitive auction closing on 2026-11-13.",
+"method": "Browser-header HTTP fetch saved at retrieval; excerpts matched against the saved bytes under ASCII whitespace collapse.",
+"evidence": [
+{
+"referenceRef": "macro:ref.fiscaldata-auctions-2026-11-13",
+"role": "primary-anchor",
+"locator": {
+"kind": "web-fragment",
+"value": "data and meta.count"
+},
+"excerpt": "{\"data\":[],\"meta\":{\"count\":0,"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "macro:prov.vix-delayed-quote",
+"kind": "source-extract",
+"statement": "Cboe's delayed quote for the Cboe Volatility Index carries close 19.3 with last_trade_time 2026-11-13T16:15:01, US Eastern time, which is 21:15:01 UTC under EST.",
+"method": "Browser-header HTTP fetch saved at retrieval; excerpts matched against the saved bytes under ASCII whitespace collapse.",
+"evidence": [
+{
+"referenceRef": "macro:ref.cboe-vix-delayed-quote",
+"role": "primary-anchor",
+"locator": {
+"kind": "web-fragment",
+"value": "data.close"
+},
+"excerpt": "\"close\": 19.3"
+},
+{
+"referenceRef": "macro:ref.cboe-vix-delayed-quote",
+"role": "primary-anchor",
+"locator": {
+"kind": "web-fragment",
+"value": "data.last_trade_time"
+},
+"excerpt": "\"last_trade_time\": \"2026-11-13T16:15:01\""
+}
+],
+"derivedFrom": []
+},
+{
+"id": "macro:prov.vix-archive-2026-11-12",
+"kind": "source-extract",
+"statement": "Cboe's VIX_History.csv carries the 11/12/2026 row with close 18.700000, the prior session's close; its final row was dated 11/12/2026 at this read, so it carries no reporting-day row.",
+"method": "Browser-header HTTP fetch saved at retrieval; excerpts matched against the saved bytes under ASCII whitespace collapse.",
+"evidence": [
+{
+"referenceRef": "macro:ref.cboe-vix-history",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "Row 11/12/2026"
+},
+"excerpt": "11/12/2026,18.360000,19.340000,17.380000,18.700000"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "macro:prov.vix-close-identity",
+"kind": "calculation",
+"statement": "Cboe Volatility Index close on 11/13/2026 in index points, carried at scale 1: 19.3.",
+"method": "Registered identity operation over the single source-extracted value, rounded half-up at the stated scale.",
+"evidence": [],
+"derivedFrom": [
+"macro:prov.vix-delayed-quote"
+],
+"calculation": {
+"operationId": "idao-mip.identity/v1",
+"inputs": [
+{
+"name": "current",
+"provenanceRef": "macro:prov.vix-delayed-quote",
+"value": {
+"value": "19.3",
+"unit": "ucum:1"
+}
+}
+],
+"rounding": {
+"mode": "half-up",
+"scale": 1
+},
+"result": {
+"value": "19.3",
+"unit": "ucum:1"
+}
+}
+},
+{
+"id": "macro:prov.vix-percent-change",
+"kind": "calculation",
+"statement": "Percent change from the 11/12/2026 archive close 18.700000 to the 11/13/2026 quote close 19.3, at four decimal places: 3.2086 percent.",
+"method": "Registered percent-change operation, (current - previous) x 100 / previous, inputs ordered previous then current, rounded half-up at the stated scale.",
+"evidence": [],
+"derivedFrom": [
+"macro:prov.vix-archive-2026-11-12",
+"macro:prov.vix-delayed-quote"
+],
+"calculation": {
+"operationId": "idao-mip.percent-change/v1",
+"inputs": [
+{
+"name": "previous",
+"provenanceRef": "macro:prov.vix-archive-2026-11-12",
+"value": {
+"value": "18.700000",
+"unit": "ucum:1"
+}
+},
+{
+"name": "current",
+"provenanceRef": "macro:prov.vix-delayed-quote",
+"value": {
+"value": "19.3",
+"unit": "ucum:1"
+}
+}
+],
+"rounding": {
+"mode": "half-up",
+"scale": 4
+},
+"result": {
+"value": "3.2086",
+"unit": "ucum:%"
+}
+}
+},
+{
+"id": "macro:prov.ecb-fixing-2026-11-13",
+"kind": "source-extract",
+"statement": "The ECB euro reference rate history carries 1.1052 US dollars per euro for 2026-11-13.",
+"method": "Browser-header HTTP fetch saved at retrieval; excerpts matched against the saved bytes under ASCII whitespace collapse.",
+"evidence": [
+{
+"referenceRef": "macro:ref.ecb-eurofxref-hist-90d",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "Cube time 2026-11-13, currency USD"
+},
+"excerpt": "<Cube time=\"2026-11-13\"><Cube currency=\"USD\" rate=\"1.1052\"/>"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "macro:prov.ecb-fixing-2026-11-12",
+"kind": "source-extract",
+"statement": "The ECB euro reference rate history carries 1.1081 US dollars per euro for 2026-11-12.",
+"method": "Browser-header HTTP fetch saved at retrieval; excerpts matched against the saved bytes under ASCII whitespace collapse.",
+"evidence": [
+{
+"referenceRef": "macro:ref.ecb-eurofxref-hist-90d",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "Cube time 2026-11-12, currency USD"
+},
+"excerpt": "<Cube time=\"2026-11-12\"><Cube currency=\"USD\" rate=\"1.1081\"/>"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "macro:prov.ecb-fixing-time",
+"kind": "source-extract",
+"statement": "The ECB states that the euro reference rates are based on a daily concertation procedure between central banks that normally takes place around 14:10 CET, which is 13:10 UTC under CET.",
+"method": "Browser-header HTTP fetch of the page markup saved at retrieval; excerpts matched against its tag-stripped and link-delimited renderings, with scripts, styles and comments removed, entities decoded and ASCII whitespace collapsed.",
+"evidence": [
+{
+"referenceRef": "macro:ref.ecb-reference-rates-page",
+"role": "context",
+"locator": {
+"kind": "paragraph",
+"value": "Reference rate publication note"
+},
+"excerpt": "They are based on the daily concertation procedure between central banks across Europe, which normally takes place around 14:10 CET."
+}
+],
+"derivedFrom": []
+},
+{
+"id": "macro:prov.eurusd-fixing-identity",
+"kind": "calculation",
+"statement": "ECB euro reference rate on 2026-11-13 in US dollars per euro, carried at scale 4: 1.1052.",
+"method": "Registered identity operation over the single source-extracted value, rounded half-up at the stated scale.",
+"evidence": [],
+"derivedFrom": [
+"macro:prov.ecb-fixing-2026-11-13"
+],
+"calculation": {
+"operationId": "idao-mip.identity/v1",
+"inputs": [
+{
+"name": "current",
+"provenanceRef": "macro:prov.ecb-fixing-2026-11-13",
+"value": {
+"value": "1.1052",
+"unit": "ucum:1"
+}
+}
+],
+"rounding": {
+"mode": "half-up",
+"scale": 4
+},
+"result": {
+"value": "1.1052",
+"unit": "ucum:1"
+}
+}
+},
+{
+"id": "macro:prov.eurusd-percent-change",
+"kind": "calculation",
+"statement": "Day-over-day change in the ECB euro reference rate from 1.1081 to 1.1052 US dollars per euro, at three decimal places: -0.262 percent.",
+"method": "Registered percent-change operation, (current - previous) x 100 / previous, inputs ordered previous then current, rounded half-up at the stated scale.",
+"evidence": [],
+"derivedFrom": [
+"macro:prov.ecb-fixing-2026-11-12",
+"macro:prov.ecb-fixing-2026-11-13"
+],
+"calculation": {
+"operationId": "idao-mip.percent-change/v1",
+"inputs": [
+{
+"name": "previous",
+"provenanceRef": "macro:prov.ecb-fixing-2026-11-12",
+"value": {
+"value": "1.1081",
+"unit": "ucum:1"
+}
+},
+{
+"name": "current",
+"provenanceRef": "macro:prov.ecb-fixing-2026-11-13",
+"value": {
+"value": "1.1052",
+"unit": "ucum:1"
+}
+}
+],
+"rounding": {
+"mode": "half-up",
+"scale": 3
+},
+"result": {
+"value": "-0.262",
+"unit": "ucum:%"
+}
+}
+},
+{
+"id": "macro:prov.fomc-statement-2026-10-28",
+"kind": "source-extract",
+"statement": "The FOMC statement dated October 28, 2026, for release at 2:00 p.m. EDT (18:00 UTC), says the Committee decided to maintain the target range for the federal funds rate at 3-3/4 to 4 percent; Lisa D. Cook and Beth M. Hammack voted against, preferring to raise the range by 1/4 percentage point.",
+"method": "Browser-header HTTP fetch of the page markup saved at retrieval; excerpts matched against its tag-stripped and link-delimited renderings, with scripts, styles and comments removed, entities decoded and ASCII whitespace collapsed.",
+"evidence": [
+{
+"referenceRef": "macro:ref.fomc-statement-2026-10-28",
+"role": "primary-anchor",
+"locator": {
+"kind": "paragraph",
+"value": "Release date line"
+},
+"excerpt": "October 28, 2026"
+},
+{
+"referenceRef": "macro:ref.fomc-statement-2026-10-28",
+"role": "primary-anchor",
+"locator": {
+"kind": "paragraph",
+"value": "Release time line"
+},
+"excerpt": "For release at 2:00 p.m. EDT"
+},
+{
+"referenceRef": "macro:ref.fomc-statement-2026-10-28",
+"role": "primary-anchor",
+"locator": {
+"kind": "paragraph",
+"value": "Policy decision paragraph"
+},
+"excerpt": "The Committee decided to maintain the target range for the federal funds rate at 3-3/4 to 4 percent"
+},
+{
+"referenceRef": "macro:ref.fomc-statement-2026-10-28",
+"role": "primary-anchor",
+"locator": {
+"kind": "paragraph",
+"value": "Vote paragraph"
+},
+"excerpt": "Voting against the monetary policy action were Lisa D. Cook and Beth M. Hammack, who preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting."
+}
+],
+"derivedFrom": []
+},
+{
+"id": "macro:prov.fomc-calendar-2026",
+"kind": "source-extract",
+"statement": "The Federal Reserve's 2026 meeting calendar lists the October 27-28 meeting with its statement and the next scheduled meeting on December 8-9, so no FOMC meeting falls between the 28 October decision and the 13 November reporting day.",
+"method": "Browser-header HTTP fetch of the calendar page; month and day range sit in separate elements, so the rows are cited by tag-stripped text.",
+"evidence": [
+{
+"referenceRef": "macro:ref.fomc-calendar",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "2026 FOMC Meetings, October row"
+},
+"excerpt": "October 27-28"
+},
+{
+"referenceRef": "macro:ref.fomc-calendar",
+"role": "primary-anchor",
+"locator": {
+"kind": "table",
+"value": "2026 FOMC Meetings, December row"
+},
+"excerpt": "December 8-9"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "macro:prov.fed-range-in-force",
+"kind": "inference",
+"statement": "Because the FOMC maintained the 3-3/4 to 4 percent target range on 28 October 2026 and its calendar schedules the next meeting for December 8-9, 3-3/4 to 4 percent remained the target range in force throughout the 13 November 2026 reporting day.",
+"method": "Carries the standing policy target range forward from the latest FOMC decision across the scheduled inter-meeting interval.",
+"evidence": [],
+"derivedFrom": [
+"macro:prov.fomc-statement-2026-10-28",
+"macro:prov.fomc-calendar-2026"
+]
+},
+{
+"id": "macro:prov.bls-ppi-2026-10",
+"kind": "source-extract",
+"statement": "BLS's Producer Price Index news release for October 2026, USDL 26-1687, embargoed until 8:30 a.m. (ET) on Friday, November 13, 2026 (13:30 UTC), reports that the Producer Price Index for final demand rose 0.3 percent in October seasonally adjusted (after advancing 1.4 percent in September and 0.4 percent in August) and increased 6.5 percent unadjusted over the 12 months ended in October; final demand goods rose 0.5 percent, final demand services moved up 0.2 percent, and final demand less foods, energy, and trade services rose 0.5 percent in October and 4.9 percent over 12 months.",
+"method": "Firecrawl-backed text and markdown scrapes with the cache bypassed and a plain text-mode fetch of the dated archive copy, because the markup answers HTTP 403 to a browser-header fetch; figure-free excerpts matched against all three renderings under ASCII whitespace collapse and figures verified across all three.",
+"evidence": [
+{
+"referenceRef": "macro:ref.bls-ppi-2026-10",
+"role": "primary-anchor",
+"locator": {
+"kind": "paragraph",
+"value": "Embargo header"
+},
+"excerpt": "Transmission of material in this release is embargoed until"
+},
+{
+"referenceRef": "macro:ref.bls-ppi-2026-10",
+"role": "primary-anchor",
+"locator": {
+"kind": "paragraph",
+"value": "Embargo header"
+},
+"excerpt": "Friday, November 13, 2026"
+},
+{
+"referenceRef": "macro:ref.bls-ppi-2026-10",
+"role": "primary-anchor",
+"locator": {
+"kind": "section",
+"value": "Release title"
+},
+"excerpt": "PRODUCER PRICE INDEXES - OCTOBER 2026"
+},
+{
+"referenceRef": "macro:ref.bls-ppi-2026-10",
+"role": "primary-anchor",
+"locator": {
+"kind": "paragraph",
+"value": "Summary paragraph 1"
+},
+"excerpt": "The Producer Price Index for final demand rose"
+},
+{
+"referenceRef": "macro:ref.bls-ppi-2026-10",
+"role": "primary-anchor",
+"locator": {
+"kind": "paragraph",
+"value": "Summary paragraph 1"
+},
+"excerpt": "seasonally adjusted, the U.S. Bureau of Labor Statistics reported today."
+},
+{
+"referenceRef": "macro:ref.bls-ppi-2026-10",
+"role": "primary-anchor",
+"locator": {
+"kind": "paragraph",
+"value": "Summary paragraph 1"
+},
+"excerpt": "On an unadjusted basis, the index for final demand increased"
+},
+{
+"referenceRef": "macro:ref.bls-ppi-2026-10",
+"role": "primary-anchor",
+"locator": {
+"kind": "paragraph",
+"value": "Summary paragraph 2"
+},
+"excerpt": "Leading the October advance in final demand prices, the index for final demand goods increased"
+},
+{
+"referenceRef": "macro:ref.bls-ppi-2026-10",
+"role": "primary-anchor",
+"locator": {
+"kind": "paragraph",
+"value": "Summary paragraph 2"
+},
+"excerpt": "Prices for final demand services moved up"
+},
+{
+"referenceRef": "macro:ref.bls-ppi-2026-10",
+"role": "primary-anchor",
+"locator": {
+"kind": "paragraph",
+"value": "Summary paragraph 2"
+},
+"excerpt": "The index for final demand less foods, energy, and trade services rose"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "macro:prov.ppi-final-demand-mom-identity",
+"kind": "calculation",
+"statement": "Seasonally adjusted monthly change in US final demand PPI for October 2026 in percent, carried at scale 1: 0.3.",
+"method": "Registered identity operation over the single source-extracted value, rounded half-up at the stated scale.",
+"evidence": [],
+"derivedFrom": [
+"macro:prov.bls-ppi-2026-10"
+],
+"calculation": {
+"operationId": "idao-mip.identity/v1",
+"inputs": [
+{
+"name": "current",
+"provenanceRef": "macro:prov.bls-ppi-2026-10",
+"value": {
+"value": "0.3",
+"unit": "ucum:%"
+}
+}
+],
+"rounding": {
+"mode": "half-up",
+"scale": 1
+},
+"result": {
+"value": "0.3",
+"unit": "ucum:%"
+}
+}
+},
+{
+"id": "macro:prov.ppi-final-demand-yoy-identity",
+"kind": "calculation",
+"statement": "Unadjusted 12-month change in US final demand PPI ended October 2026 in percent, carried at scale 1: 6.5.",
+"method": "Registered identity operation over the single source-extracted value, rounded half-up at the stated scale.",
+"evidence": [],
+"derivedFrom": [
+"macro:prov.bls-ppi-2026-10"
+],
+"calculation": {
+"operationId": "idao-mip.identity/v1",
+"inputs": [
+{
+"name": "current",
+"provenanceRef": "macro:prov.bls-ppi-2026-10",
+"value": {
+"value": "6.5",
+"unit": "ucum:%"
+}
+}
+],
+"rounding": {
+"mode": "half-up",
+"scale": 1
+},
+"result": {
+"value": "6.5",
+"unit": "ucum:%"
+}
+}
+},
+{
+"id": "macro:prov.reuters-fedwatch-pricing",
+"kind": "source-extract",
+"statement": "A Reuters FX report datelined New York and Gdansk on November 13, 2026 (first bylined November 12, 2026 at 8:58 PM EST, 01:58 UTC on November 13, and updated during the Friday session) reports that traders were pricing in a roughly 90 percent chance of a 25-basis-point Federal Reserve rate hike next month according to the CME FedWatch tool, amid hawkish remarks from Fed officials and stronger-than-expected US inflation data.",
+"method": "Firecrawl-backed scrape with the cache bypassed, in markdown and text renderings, because the markup answers HTTP 401 to a browser-header fetch; each excerpt is figure-free printable ASCII matched against both renderings, and figures are carried in this statement.",
+"evidence": [
+{
+"referenceRef": "macro:ref.reuters-dollar-2026-11-13",
+"role": "context",
+"locator": {
+"kind": "timestamp",
+"value": "Byline November 12, 2026, 8:58 PM EST (2026-11-13T01:58:00Z), updated on November 13, 2026"
+}
+},
+{
+"referenceRef": "macro:ref.reuters-dollar-2026-11-13",
+"role": "primary-anchor",
+"locator": {
+"kind": "section",
+"value": "Summary bullets"
+},
+"excerpt": "Dollar holds firm as traders ramp up rate hike bets"
+},
+{
+"referenceRef": "macro:ref.reuters-dollar-2026-11-13",
+"role": "primary-anchor",
+"locator": {
+"kind": "paragraph",
+"value": "Body, inflation and rate-hike paragraph"
+},
+"excerpt": "stronger-than-expected US inflation data"
+},
+{
+"referenceRef": "macro:ref.reuters-dollar-2026-11-13",
+"role": "primary-anchor",
+"locator": {
+"kind": "paragraph",
+"value": "Body, CME FedWatch paragraph"
+},
+"excerpt": "Traders are pricing in a roughly"
+},
+{
+"referenceRef": "macro:ref.reuters-dollar-2026-11-13",
+"role": "primary-anchor",
+"locator": {
+"kind": "paragraph",
+"value": "Body, CME FedWatch paragraph"
+},
+"excerpt": "hike next month, the CME FedWatch tool showed."
+}
+],
+"derivedFrom": []
+},
+{
+"id": "macro:prov.reuters-dollar-session",
+"kind": "source-extract",
+"statement": "The same November 13, 2026 Reuters FX report states that the US dollar held near a multi-month high and was on track for its strongest weekly gain since September as rising Federal Reserve rate-hike bets lifted US Treasury yields, while the euro weakened to its lowest level against the dollar since April 2025.",
+"method": "Firecrawl-backed scrape with the cache bypassed, in markdown and text renderings, because the markup answers HTTP 401 to a browser-header fetch; each excerpt is figure-free printable ASCII matched against both renderings, and figures are carried in this statement.",
+"evidence": [
+{
+"referenceRef": "macro:ref.reuters-dollar-2026-11-13",
+"role": "context",
+"locator": {
+"kind": "timestamp",
+"value": "Byline November 12, 2026, 8:58 PM EST (2026-11-13T01:58:00Z), updated on November 13, 2026"
+}
+},
+{
+"referenceRef": "macro:ref.reuters-dollar-2026-11-13",
+"role": "primary-anchor",
+"locator": {
+"kind": "paragraph",
+"value": "Lead paragraph"
+},
+"excerpt": "rising bets on a larger Federal Reserve rate hike lifted US Treasury yields"
+},
+{
+"referenceRef": "macro:ref.reuters-dollar-2026-11-13",
+"role": "primary-anchor",
+"locator": {
+"kind": "paragraph",
+"value": "Body, dollar index paragraph"
+},
+"excerpt": "which measures the greenback against a basket of currencies"
+},
+{
+"referenceRef": "macro:ref.reuters-dollar-2026-11-13",
+"role": "primary-anchor",
+"locator": {
+"kind": "paragraph",
+"value": "Body, dollar index paragraph"
+},
+"excerpt": "on track for its biggest weekly gain since September."
+},
+{
+"referenceRef": "macro:ref.reuters-dollar-2026-11-13",
+"role": "primary-anchor",
+"locator": {
+"kind": "paragraph",
+"value": "Body, euro paragraph"
+},
+"excerpt": "after hitting its lowest level against"
+}
+],
+"derivedFrom": []
+},
+{
+"id": "macro:prov.dollar-stretches",
+"kind": "inference",
+"statement": "The ECB euro reference rate fell 0.262 percent from 1.1081 on 12 November to 1.1052 US dollars per euro on 13 November at the concertation around 14:10 CET (13:10 UTC, before the 14:30 UTC US equity open), a firmer dollar direction that aligns with the Reuters Friday FX report describing the dollar holding firm and the euro weaker during the US session.",
+"method": "Compares the ECB concertation fixing before the US open with the Reuters session FX narrative; no level is derived from the wire.",
+"evidence": [],
+"derivedFrom": [
+"macro:prov.ecb-fixing-2026-11-12",
+"macro:prov.ecb-fixing-2026-11-13",
+"macro:prov.ecb-fixing-time",
+"macro:prov.nyse-core-session",
+"macro:prov.reuters-dollar-session"
+]
+}
+],
+"claims": [
+{
+"id": "macro:clm.session",
+"kind": "factual",
+"statement": "Friday, November 13, 2026 was a regular US trading session: the NYSE holiday table names no closure between Labor Day and Thanksgiving, the core equity session ran 14:30 to 21:00 UTC under EST, and Treasury published an official par yield curve row for the date.",
+"provenanceRefs": [
+"macro:prov.nyse-holidays",
+"macro:prov.nyse-core-session",
+"macro:prov.treasury-curve-2026-11-13",
+"macro:prov.session-regular"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "interval",
+"startInclusive": "2026-11-13T14:30:00Z",
+"endExclusive": "2026-11-13T21:00:00Z"
+}
+},
+{
+"id": "macro:clm.ust-2y",
+"kind": "quantitative",
+"statement": "The 2-year Treasury par yield was 4.88 percent on 13 November 2026 on the official daily par yield curve.",
+"provenanceRefs": [
+"macro:prov.treasury-curve-2026-11-13",
+"macro:prov.ust-2y-identity"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "interval",
+"startInclusive": "2026-11-13T00:00:00Z",
+"endExclusive": "2026-11-14T00:00:00Z"
+},
+"quantity": {
+"value": "4.88",
+"unit": "ucum:%",
+"basis": "release",
+"direction": "up"
+}
+},
+{
+"id": "macro:clm.ust-10y",
+"kind": "quantitative",
+"statement": "The 10-year Treasury par yield was 5.15 percent on 13 November 2026 on the official daily par yield curve.",
+"provenanceRefs": [
+"macro:prov.treasury-curve-2026-11-13",
+"macro:prov.ust-10y-identity"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "interval",
+"startInclusive": "2026-11-13T00:00:00Z",
+"endExclusive": "2026-11-14T00:00:00Z"
+},
+"quantity": {
+"value": "5.15",
+"unit": "ucum:%",
+"basis": "release",
+"direction": "up"
+}
+},
+{
+"id": "macro:clm.ust-30y",
+"kind": "quantitative",
+"statement": "The 30-year Treasury par yield was 5.47 percent on 13 November 2026 on the official daily par yield curve.",
+"provenanceRefs": [
+"macro:prov.treasury-curve-2026-11-13",
+"macro:prov.ust-30y-identity"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "interval",
+"startInclusive": "2026-11-13T00:00:00Z",
+"endExclusive": "2026-11-14T00:00:00Z"
+},
+"quantity": {
+"value": "5.47",
+"unit": "ucum:%",
+"basis": "release",
+"direction": "up"
+}
+},
+{
+"id": "macro:clm.curve-moves",
+"kind": "factual",
+"statement": "From 12 to 13 November 2026 the 2-year par yield rose 2 basis points from 4.86 to 4.88 percent, the 5-year 3 basis points from 4.95 to 4.98 percent, the 10-year 5 basis points from 5.10 to 5.15 percent and the 30-year 4 basis points from 5.43 to 5.47 percent.",
+"provenanceRefs": [
+"macro:prov.treasury-curve-2026-11-12",
+"macro:prov.treasury-curve-2026-11-13",
+"macro:prov.curve-moves"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "interval",
+"startInclusive": "2026-11-12T00:00:00Z",
+"endExclusive": "2026-11-14T00:00:00Z"
+}
+},
+{
+"id": "macro:clm.curve-spreads",
+"kind": "interpretive",
+"statement": "The official Treasury curve bear-steepened on 13 November 2026, with the 2s10s spread widening from 0.24 to 0.27 percentage point, the 2s30s spread from 0.57 to 0.59 percentage point and the 5s30s spread from 0.48 to 0.49 percentage point.",
+"provenanceRefs": [
+"macro:prov.treasury-curve-2026-11-12",
+"macro:prov.treasury-curve-2026-11-13",
+"macro:prov.curve-spreads"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "interval",
+"startInclusive": "2026-11-12T00:00:00Z",
+"endExclusive": "2026-11-14T00:00:00Z"
+}
+},
+{
+"id": "macro:clm.auctions-none",
+"kind": "factual",
+"statement": "No US Treasury security auction closed on 13 November 2026 according to the Fiscal Data auctions dataset.",
+"provenanceRefs": [
+"macro:prov.auctions-none-2026-11-13"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "interval",
+"startInclusive": "2026-11-13T00:00:00Z",
+"endExclusive": "2026-11-14T00:00:00Z"
+}
+},
+{
+"id": "macro:clm.fed-range",
+"kind": "factual",
+"statement": "The federal funds target range in force during the 13 November 2026 session was 3-3/4 to 4 percent, as maintained at the FOMC meeting that ended on 28 October, with the next meeting scheduled for December 8-9.",
+"provenanceRefs": [
+"macro:prov.fomc-statement-2026-10-28",
+"macro:prov.fomc-calendar-2026",
+"macro:prov.fed-range-in-force"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-11-13T21:00:00Z"
+}
+},
+{
+"id": "macro:clm.fomc-dissent",
+"kind": "factual",
+"statement": "Lisa D. Cook and Beth M. Hammack voted against the 28 October 2026 FOMC decision, preferring to raise the target range by 1/4 percentage point.",
+"provenanceRefs": [
+"macro:prov.fomc-statement-2026-10-28"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "interval",
+"startInclusive": "2026-10-28T18:00:00Z",
+"endExclusive": "2026-10-29T00:00:00Z"
+}
+},
+{
+"id": "macro:clm.rate-expectations",
+"kind": "factual",
+"statement": "A 13 November 2026 Reuters FX report stated that traders were pricing in a roughly 90 percent chance of a 25-basis-point Federal Reserve rate hike in December according to CME FedWatch.",
+"provenanceRefs": [
+"macro:prov.reuters-fedwatch-pricing"
+],
+"authorConfidence": "medium",
+"temporalScope": {
+"kind": "interval",
+"startInclusive": "2026-11-13T01:58:00Z",
+"endExclusive": "2026-11-13T23:24:16Z"
+}
+},
+{
+"id": "macro:clm.eurusd-fix",
+"kind": "quantitative",
+"statement": "The ECB euro reference rate for 13 November 2026 was 1.1052 US dollars per euro.",
+"provenanceRefs": [
+"macro:prov.ecb-fixing-2026-11-13",
+"macro:prov.eurusd-fixing-identity"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "interval",
+"startInclusive": "2026-11-13T00:00:00Z",
+"endExclusive": "2026-11-14T00:00:00Z"
+},
+"quantity": {
+"value": "1.1052",
+"unit": "ucum:1",
+"basis": "release",
+"direction": "down"
+}
+},
+{
+"id": "macro:clm.eurusd-chg",
+"kind": "quantitative",
+"statement": "The day-over-day change in the ECB euro reference rate from 1.1081 on 12 November to 1.1052 on 13 November 2026 is -0.262 percent.",
+"provenanceRefs": [
+"macro:prov.ecb-fixing-2026-11-12",
+"macro:prov.ecb-fixing-2026-11-13",
+"macro:prov.eurusd-percent-change"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "interval",
+"startInclusive": "2026-11-12T00:00:00Z",
+"endExclusive": "2026-11-14T00:00:00Z"
+},
+"quantity": {
+"value": "-0.262",
+"unit": "ucum:%",
+"basis": "calculated",
+"direction": "down"
+}
+},
+{
+"id": "macro:clm.dollar-session",
+"kind": "factual",
+"statement": "Reuters reported on 13 November 2026 that the US dollar held near multi-month highs and remained on track for its strongest weekly gain since September as rising Fed rate-hike bets lifted Treasury yields.",
+"provenanceRefs": [
+"macro:prov.reuters-dollar-session"
+],
+"authorConfidence": "medium",
+"temporalScope": {
+"kind": "interval",
+"startInclusive": "2026-11-13T01:58:00Z",
+"endExclusive": "2026-11-13T23:24:16Z"
+}
+},
+{
+"id": "macro:clm.dollar-stretches",
+"kind": "interpretive",
+"statement": "The 0.262 percent decline in the euro at the ECB concertation around 13:10 UTC, ahead of the 14:30 UTC NYSE open, aligns in direction with the firmer US dollar reported by Reuters during the Friday US session.",
+"provenanceRefs": [
+"macro:prov.dollar-stretches"
+],
+"authorConfidence": "medium",
+"temporalScope": {
+"kind": "interval",
+"startInclusive": "2026-11-13T00:00:00Z",
+"endExclusive": "2026-11-14T00:00:00Z"
+}
+},
+{
+"id": "macro:clm.vix-close",
+"kind": "quantitative",
+"statement": "The Cboe Volatility Index closed at 19.3 on 13 November 2026 in the Cboe delayed quote stamped 16:15:01 ET.",
+"provenanceRefs": [
+"macro:prov.vix-delayed-quote",
+"macro:prov.vix-close-identity"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-11-13T21:15:01Z"
+},
+"quantity": {
+"value": "19.3",
+"unit": "ucum:1",
+"basis": "close",
+"direction": "up"
+}
+},
+{
+"id": "macro:clm.vix-chg",
+"kind": "quantitative",
+"statement": "Against the 12 November archive close of 18.700000, the 13 November VIX close of 19.3 is an increase of 3.2086 percent.",
+"provenanceRefs": [
+"macro:prov.vix-archive-2026-11-12",
+"macro:prov.vix-delayed-quote",
+"macro:prov.vix-percent-change"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "interval",
+"startInclusive": "2026-11-12T00:00:00Z",
+"endExclusive": "2026-11-14T00:00:00Z"
+},
+"quantity": {
+"value": "3.2086",
+"unit": "ucum:%",
+"basis": "calculated",
+"direction": "up"
+}
+},
+{
+"id": "macro:clm.ppi-release",
+"kind": "factual",
+"statement": "BLS released the October 2026 Producer Price Index report at 8:30 a.m. ET (13:30 UTC) on Friday, November 13, 2026.",
+"provenanceRefs": [
+"macro:prov.bls-ppi-2026-10"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "as-of",
+"asOf": "2026-11-13T13:30:00Z"
+}
+},
+{
+"id": "macro:clm.ppi-mom",
+"kind": "quantitative",
+"statement": "Seasonally adjusted US final demand producer prices rose 0.3 percent month over month in October 2026.",
+"provenanceRefs": [
+"macro:prov.bls-ppi-2026-10",
+"macro:prov.ppi-final-demand-mom-identity"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "interval",
+"startInclusive": "2026-10-01T00:00:00Z",
+"endExclusive": "2026-11-01T00:00:00Z"
+},
+"quantity": {
+"value": "0.3",
+"unit": "ucum:%",
+"basis": "release",
+"direction": "up"
+}
+},
+{
+"id": "macro:clm.ppi-yoy",
+"kind": "quantitative",
+"statement": "Unadjusted US final demand producer prices increased 6.5 percent over the 12 months ended October 2026.",
+"provenanceRefs": [
+"macro:prov.bls-ppi-2026-10",
+"macro:prov.ppi-final-demand-yoy-identity"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "interval",
+"startInclusive": "2025-11-01T00:00:00Z",
+"endExclusive": "2026-11-01T00:00:00Z"
+},
+"quantity": {
+"value": "6.5",
+"unit": "ucum:%",
+"basis": "release",
+"direction": "up"
+}
+},
+{
+"id": "macro:clm.ppi-components",
+"kind": "factual",
+"statement": "In October 2026 final demand goods prices increased 0.5 percent, final demand services moved up 0.2 percent, and final demand less foods, energy and trade services rose 0.5 percent on the month and 4.9 percent over 12 months.",
+"provenanceRefs": [
+"macro:prov.bls-ppi-2026-10"
+],
+"authorConfidence": "high",
+"temporalScope": {
+"kind": "interval",
+"startInclusive": "2026-10-01T00:00:00Z",
+"endExclusive": "2026-11-01T00:00:00Z"
+}
+}
+],
+"report": {
+"title": "Macro segment — 2026-11-13",
+"language": "en",
+"markdown": "## Session\n\nFriday 13 November was a regular US equity and bond trading session, with no holiday closure on the exchange calendar, core equity trading from 14:30 to 21:00 UTC and an official Treasury yield curve published for the day {{claim:macro:clm.session}}.\n\n## Treasury yields and auctions\n\nThe 2-year Treasury par yield stood at 4.88 percent on the official curve for the Friday session {{claim:macro:clm.ust-2y}}. The 10-year Treasury par yield printed 5.15 percent on the same official daily curve {{claim:macro:clm.ust-10y}}. The 30-year Treasury par yield reached 5.47 percent on that official curve for the date {{claim:macro:clm.ust-30y}}. Compared with 12 November the 2-year rose from 4.86 percent, the 5-year from 4.95 to 4.98 percent, the 10-year from 5.10 percent and the 30-year from 5.43 percent, gains of two, three, five and four basis points across the curve {{claim:macro:clm.curve-moves}}. That bear-steepening widened the 2s10s spread from 0.24 to 0.27 percentage point, the 2s30s spread from 0.57 to 0.59 percentage point and the 5s30s spread from 0.48 to 0.49 percentage point on the official curve {{claim:macro:clm.curve-spreads}}. No US Treasury security auction closed during the Friday session according to the Fiscal Data dataset {{claim:macro:clm.auctions-none}}.\n\n## Federal Reserve and rate expectations\n\nThe federal funds target range in force through the Friday session remained 3-3/4 to 4 percent from the 28 October FOMC decision, with the next scheduled meeting set for 8-9 December {{claim:macro:clm.fed-range}}. That October hold drew dissents from Governors Lisa Cook and Beth Hammack, each preferring a quarter-point increase in the target range {{claim:macro:clm.fomc-dissent}}. A 13 November Reuters currency report noted that traders were pricing in a roughly 90 percent chance of a 25-basis-point hike in December according to the CME FedWatch tool {{claim:macro:clm.rate-expectations}}.\n\n## Dollar\n\nThe ECB euro reference rate fixed at 1.1052 US dollars per euro on 13 November in the official 90-day history file {{claim:macro:clm.eurusd-fix}}. Relative to the 12 November fixing of 1.1081, the euro reference rate declined by -0.262 percent over the day in that official series {{claim:macro:clm.eurusd-chg}}. Reuters reported during the Friday session that the greenback held near multi-month highs and stayed on course for its strongest weekly rise since September as rate-hike bets lifted Treasury yields {{claim:macro:clm.dollar-session}}. The euro decline at the ECB concertation around 13:10 UTC, ahead of the 14:30 UTC US equity open, aligns in direction with the firmer dollar tone through the US session {{claim:macro:clm.dollar-stretches}}.\n\n## Volatility\n\nThe Cboe Volatility Index closed at 19.3 on 13 November in the retained Cboe delayed quote stamped at the 16:15 ET close {{claim:macro:clm.vix-close}}. Measured against the 12 November archive close of 18.700000, the VIX rose 3.2086 percent on the session {{claim:macro:clm.vix-chg}}.\n\n## US data\n\nThe Bureau of Labor Statistics published the October 2026 Producer Price Index release at 13:30 UTC on Friday 13 November, at the morning embargo time in Washington {{claim:macro:clm.ppi-release}}. Seasonally adjusted final demand producer prices increased 0.3 percent month over month in October according to the BLS report {{claim:macro:clm.ppi-mom}}. Unadjusted final demand prices rose 6.5 percent over the twelve months ended October in the same official release {{claim:macro:clm.ppi-yoy}}. Within October final demand, goods prices advanced 0.5 percent, services prices moved up 0.2 percent, and final demand excluding foods, energy and trade services rose 0.5 percent on the month and 4.9 percent over twelve months in the report {{claim:macro:clm.ppi-components}}.\n\n## Gaps\n\n- The Cboe VIX daily archive ended at 12 November at every read, so the 13 November close comes from the retained delayed quote snapshot and session range is omitted.\n- CME FedWatch did not render its embedded probability table on cache-bypassed scrapes, so December hike pricing is taken from the 13 November Reuters FX report.\n- Both Reuters Trading Day slugs for 13 November returned HTTP 404, so the dollar level rests on the official ECB fixing alongside the Reuters FX report.\n- No per-date official dollar index level exists, so no hard dollar index or spot FX level from wire copy is asserted.\n- The FOMC target range dates from 28 October and is carried forward as the standing policy rate, while October PPI figures are scoped to their historical reference periods."
+},
+"gaps": [
+{
+"id": "macro:gap.vix-archive-lag",
+"reason": "other",
+"description": "Cboe's VIX_History.csv ended at its 11/12/2026 row at every read, so the session open, high and low range waits on the reporting-day archive row and is omitted, while the 13 November close (19.3) is taken from the retained Cboe delayed quote snapshot and the prior close (18.700000) from the 11/12/2026 archive row.",
+"referenceRefs": [
+"macro:ref.cboe-vix-history",
+"macro:ref.cboe-vix-delayed-quote"
+],
+"provenanceRefs": [
+"macro:prov.vix-archive-2026-11-12",
+"macro:prov.vix-delayed-quote"
+],
+"section": "Volatility"
+},
+{
+"id": "macro:gap.fedwatch-unrendered",
+"reason": "unreachable-source",
+"description": "CME FedWatch rendered its page chrome and meeting countdown but no probability table, entitlement banner or data-vintage footnote across cache-bypassed markdown and text scrapes, so no direct FedWatch cell is reported; rate expectations are taken from the dated 13 November Reuters FX report citing CME FedWatch.",
+"referenceRefs": [
+"macro:ref.cme-fedwatch",
+"macro:ref.reuters-dollar-2026-11-13"
+],
+"provenanceRefs": [
+"macro:prov.reuters-fedwatch-pricing"
+],
+"section": "Rate expectations"
+},
+{
+"id": "macro:gap.trading-day-unreachable",
+"reason": "unreachable-source",
+"description": "Both Reuters Trading Day column slugs for 2026-11-13 (graphic and plain) answered HTTP 404 on cache-bypassed Firecrawl scrapes and domain searches on reuters.com and live.euronext.com listed no 13 November column; the dollar anchor deviation was resolved upward to the per-date official ECB euro reference rate, supplemented for session direction by the dated 13 November Reuters FX report.",
+"referenceRefs": [
+"macro:ref.reuters-trading-day-2026-11-13",
+"macro:ref.ecb-eurofxref-hist-90d",
+"macro:ref.reuters-dollar-2026-11-13"
+],
+"provenanceRefs": [
+"macro:prov.ecb-fixing-2026-11-13",
+"macro:prov.reuters-dollar-session"
+],
+"section": "Dollar"
+},
+{
+"id": "macro:gap.reuters-dollar-markup",
+"reason": "other",
+"description": "The Reuters FX report markup answers HTTP 401 to a browser-header fetch and its rendered text carries zero-width characters in several spans, so its evidence uses clean figure-free ASCII excerpts gated against cache-bypassed Firecrawl markdown and text renderings, with the FedWatch pricing carried in the provenance statement.",
+"referenceRefs": [
+"macro:ref.reuters-dollar-2026-11-13"
+],
+"provenanceRefs": [
+"macro:prov.reuters-fedwatch-pricing",
+"macro:prov.reuters-dollar-session"
+],
+"section": "Dollar"
+},
+{
+"id": "macro:gap.dollar-index-level",
+"reason": "unavailable-value",
+"description": "No primary-official per-date dollar index publication is available and spot FX has no official close, so no hard dollar index or spot FX level from the wire is asserted; the dollar is anchored quantitatively on the ECB euro reference rate and qualitatively on the Reuters session direction.",
+"referenceRefs": [
+"macro:ref.ecb-eurofxref-hist-90d",
+"macro:ref.reuters-dollar-2026-11-13"
+],
+"provenanceRefs": [],
+"section": "Dollar"
+},
+{
+"id": "macro:gap.fomc-decision-out-of-window",
+"reason": "out-of-window",
+"description": "The 3-3/4 to 4 percent federal funds target range was maintained at the FOMC meeting that ended on 28 October 2026 (statement released at 18:00 UTC that day, before the reporting window) and is carried forward as the standing rate in force on 13 November because the next scheduled meeting is December 8-9.",
+"referenceRefs": [
+"macro:ref.fomc-statement-2026-10-28",
+"macro:ref.fomc-calendar"
+],
+"provenanceRefs": [
+"macro:prov.fomc-statement-2026-10-28",
+"macro:prov.fomc-calendar-2026",
+"macro:prov.fed-range-in-force"
+],
+"section": "Federal Reserve"
+},
+{
+"id": "macro:gap.ppi-markup",
+"reason": "other",
+"description": "The BLS Producer Price Index archive page answers HTTP 403 to a browser-header fetch, so its excerpts are figure-free ASCII spans gated against cache-bypassed Firecrawl text and markdown scrapes and a plain text-mode fetch of the dated archive copy, with the verified figures carried in the provenance statement.",
+"referenceRefs": [
+"macro:ref.bls-ppi-2026-10"
+],
+"provenanceRefs": [
+"macro:prov.bls-ppi-2026-10"
+],
+"section": "US data"
+},
+{
+"id": "macro:gap.ppi-reference-period",
+"reason": "out-of-window",
+"description": "BLS's Producer Price Index release fell inside the reporting window at 13:30 UTC on 13 November 2026, but its figures measure October 2026 and the 12 months ended October 2026, so those claims are scoped to their respective historical intervals.",
+"referenceRefs": [
+"macro:ref.bls-ppi-2026-10"
+],
+"provenanceRefs": [
+"macro:prov.bls-ppi-2026-10"
+],
+"section": "US data"
+},
+{
+"id": "macro:gap.post-window",
+"reason": "other",
+"description": "The cited sources were read between 2026-11-13T23:56:17Z and 2026-11-13T23:58:30Z, and the report was assembled and handed in after the reporting window closed at 2026-11-14T00:00:00Z; the report is asserted at 2026-11-13T23:59:59Z, the last second of the window, and every value rests on an artifact published by the end of the window.",
+"referenceRefs": [],
+"provenanceRefs": [],
+"section": "Window"
+}
+],
+"sourceSnapshots": [
+{
+"referenceRef": "macro:ref.cboe-vix-delayed-quote",
+"requestUrl": "https://cdn-api.cboe.com/api/global/delayed_quotes/quotes/_VIX.json",
+"retrievedAt": "2026-11-13T23:56:17Z",
+"mediaType": "application/json",
+"sha256": "1c894d2664e9c5a55b95db927373383fb0c208882486466fa96ffb085adc6f16",
+"body": "{\"timestamp\": \"2026-11-13 23:55:48\", \"data\": {\"symbol\": \"^VIX\", \"security_type\": \"index\", \"exchange_id\": 5, \"current_price\": 19.3, \"price_change\": 0.6, \"price_change_percent\": 3.2086, \"bid\": 0.0, \"ask\": 0.0, \"bid_size\": 0, \"ask_size\": 0, \"open\": 18.32, \"high\": 20.92, \"low\": 18.13, \"close\": 19.3, \"prev_day_close\": 18.7, \"volume\": 0, \"iv30\": 88.57, \"iv30_change\": 0.0, \"iv30_change_percent\": 0.0, \"seqno\": 50605969524, \"last_trade_time\": \"2026-11-13T16:15:01\", \"tick\": \"up\"}, \"symbol\": \"_VIX\"}"
+}
+]
+}

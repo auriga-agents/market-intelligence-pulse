@@ -2,6 +2,8 @@ Qualitative repricing-risk assessment: the scenario below rests on dated evidenc
 
 An FDA approval of bezuclastinib with sunitinib in GIST would give Cogent its first product approved for sale and start the launch its commercial team is prepared for, while a refusal or a delay would leave a company with no approved product and a nine-month net loss of $305.2 million without that launch, so the decision due by 30 November 2026 can move the shares by the threshold in either direction.
 
+The threshold is within reach of this stock over a few sessions: from the 9 November 2026 close of $33.54 to the 13 November 2026 close of $28.56 the shares changed by -14.85% across four sessions, although no single session of the past year moved by more than 10.24%.
+
 The FDA's decision on the bezuclastinib application in GIST, which Cogent dates to 30 November 2026, a Monday, with Tuesday 1 December 2026 as the first full Nasdaq session after it and the last inside the window.
 
 Cogent's action date in GIST was already stated in its second quarter results release filed 10 August 2026, more than twelve weeks before the event window opens, and its quarterly report states that the FDA accepted the application with Priority Review in May 2026, so the decision is a long-scheduled event rather than a calendar surprise, which weighs against a move of the full threshold size.
@@ -17,8 +19,6 @@ Two observations would end this assessment. The price outcome fails if every off
 The Nasdaq session of 16 November 2026 had not opened at the as-of instant, so no close or move is asserted for the running UTC bucket from 2026-11-16T00:00:00Z to 2026-11-17T00:00:00Z.
 
 Cogent's investor newsroom answered with HTTP 403, so releases the company issued without a current report, including any announcement of the FDA's acceptance of the GIST application in May 2026, are neither dated nor timed here, and the public record of the action date is dated from SEC filings alone.
-
-Cogent's current report of 8 December 2025 was filed after that day's close and records the APEX topline announcement of 8 December 2025 without its time, so the session of 8 December 2025 is dated the same day as that announcement rather than placed after it.
 
 No company filing is dated to the four sessions from 10 to 13 November 2026, and no other dated disclosure was retrieved for them, so the fall over those sessions is not attributed to a dated disclosure.
 

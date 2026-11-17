@@ -40,7 +40,7 @@ The threshold is reachable across the window rather than in a single recent sess
 
 The FDA's decision on the bezuclastinib application in GIST, due by the PDUFA action date of 30 November 2026, a Monday, with the session of 1 December 2026 as the last full Nasdaq session inside the window.
 
-Any company filing or FDA communication before that date announcing an approval, a refusal, a review extension or a label for bezuclastinib in GIST, and the company's scheduled presentation at the Piper Sandler Healthcare Conference on 1 December 2026 at 11:00 am ET.
+Any company filing or FDA communication before that date announcing an approval, a refusal, a review extension or a label for bezuclastinib in GIST.
 
 ## How far the shares have moved
 

@@ -6,7 +6,7 @@ Tuesday 17 November was a regular US trading session, with no closure on the exc
 
 The 2-year Treasury par yield stood at 4.80 percent on the official curve for the session {{claim:macro:clm.ust-2y}}. The 10-year par yield printed 5.10 percent on the same official curve {{claim:macro:clm.ust-10y}}. The 30-year par yield held at 5.46 percent on that curve for the day {{claim:macro:clm.ust-30y}}. Against 16 November the 2-year fell from 4.83 percent and the 10-year from 5.12 percent, moves of three and two basis points, while the 30-year was unchanged on the official curve {{claim:macro:clm.curve-moves}}.
 
-The Reuters Trading Day column summarized the bond session as US yields down two to four basis points across the curve {{claim:macro:clm.column-bonds}}. The official par curve matches that range up to the 10-year, but the 20-year eased only one basis point and the 30-year did not move, so the two readings differ at the long end {{claim:macro:clm.long-end}}. The curve steepened as the 2-year led the decline, with the 2s10s spread widening from 0.29 to 0.30 percentage point and the 2s30s spread from 0.63 to 0.66 percentage point over the session {{claim:macro:clm.curve-spreads}}.
+The Reuters Trading Day column summarized the bond session as US yields down two to four basis points across the curve {{claim:macro:clm.column-bonds}}. The official par curve matches that range only across the 1-year to 10-year tenors, which fell two to three basis points, and differs both across the sub-1-year tenors, where the 1-, 2-, 3-, 4- and 6-month bill yields eased only one basis point each and the one-and-a-half-month yield rose five basis points, and at the long end, where the 20-year eased only one basis point and the 30-year did not move {{claim:macro:clm.long-end}}. The curve steepened as the 2-year led the decline, with the 2s10s spread widening from 0.29 to 0.30 percentage point and the 2s30s spread from 0.63 to 0.66 percentage point over the session {{claim:macro:clm.curve-spreads}}.
 
 ## Treasury bill auction
 
@@ -41,6 +41,6 @@ The Reuters column reported that US stocks fell, with the S&P 500 down 1 percent
 - The Cboe VIX archive had no row for the reporting day, so the close and range come from the delayed quote.
 - CME FedWatch could not be re-verified after one read, so no FedWatch probability figure is stated.
 - The dollar index and euro levels from the Reuters dollar story are afternoon intraday readings, and no per-date dollar index close was available.
-- The Reuters column and the official par curve differ at the long end of the curve, so both readings are stated.
+- The Reuters column and the official par curve agree only across the 1-year to 10-year tenors and differ both across the sub-1-year tenors and at the long end of the curve, so both readings are stated.
 - The FOMC range dates from the 28 October decision and is carried forward as the range in force.
 - The retail sales and industrial production figures measure October, although both were released on the reporting day.

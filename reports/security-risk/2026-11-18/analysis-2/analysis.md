@@ -65,11 +65,30 @@ The first session after the release on the FDA acceptance of the BBP-418 applica
 
 ## How the stock was chosen
 
-The selection method admits a candidate only where a retrieved primary artifact dates a single binary decision for that instrument between 18 November 2026 and 30 December 2026, takes an FDA action date only from the filing of the company sponsoring the application, selects the three admitted instruments whose decision date falls earliest after the selection instant, and measures each scenario as the largest absolute change of an official closing price inside its event window against the last official close before the window opens {{claim:analysis-2:clm.method}}.
+The selection method admits a candidate only where a retrieved primary artifact dates a single binary decision for that instrument between 18 November 2026 and 30 December 2026, either an FDA action date stated in the filing of the company sponsoring the application or a mainnet activation date in the protocol publisher's own announcement index, selects the three admitted instruments whose decision date falls earliest after the selection instant, one instrument per decision, sets aside on a tied date a decision that the issuer's own release presents as adding a further commercial franchise to those it already markets, and measures each scenario as the largest absolute change of an official closing price inside its event window against the last official close before the window opens {{claim:analysis-2:clm.method}}.
 
 The examined population numbered 53 candidates across three asset classes, 49 issuers from an EDGAR full-text search for PDUFA in Form 8-K filings dated 15 August 2026 to 18 November 2026, 3 gilt lines with auctions scheduled by the UK Debt Management Office inside the horizon, and ether, examined through the Ethereum Foundation protocol announcement index {{claim:analysis-2:clm.population}}.
 
-Ordered by decision date, the three earliest admitted sponsor-stated FDA action dates were Capricor's 22 November 2026, BridgeBio's 27 November 2026 and Cogent's 30 November 2026, so BridgeBio's application carries the second of the three earliest dated decisions after the selection instant {{claim:analysis-2:clm.selection}}.
+Across the hit documents of the EDGAR full-text search for PDUFA in Form 8-K filings dated 15 August 2026 to 18 November 2026, the FDA action dates inside the horizon that a filer states for an application it sponsors are Capricor's 22 November 2026, BridgeBio's 27 November 2026, the 30 November 2026 dates of Cogent for bezuclastinib in GIST and of Vertex Pharmaceuticals for povetacicept in IgAN, Vanda's 12 December 2026, Corcept's 17 December 2026, Mineralys's 22 December 2026, Praxis's 27 December 2026 and Cogent's 30 December 2026 for bezuclastinib in NonAdvSM, while AnaptysBio reports Vanda's date for Quimilza, Alnylam reports a November 2026 date for cemdisiran, which its collaborator Regeneron is advancing, and every other in-horizon date in those documents either restates one of these dates or marks a presentation, a submission, an acceptance decision, an administrative hearing, a payment term or a similar event rather than an FDA action {{claim:analysis-2:clm.action-dates}}.
+
+Table 2 lists those admitted sponsor-stated FDA action dates in date order with the outcome of the selection rule for each.
+
+Table 2: Admitted sponsor-stated FDA action dates inside the horizon from 18 November 2026 to 30 December 2026 in the examined Form 8-K filings, in date order, as of 18 November 2026 at 11:14 UTC
+| Issuer | Application | FDA action date | Under the selection rule |
+|---|---|---|---|
+| Capricor Therapeutics | Deramiocel in Duchenne muscular dystrophy | 22 November 2026 | Earliest; selected first |
+| BridgeBio Pharma | BBP-418 in LGMD2I/R9 | 27 November 2026 | Second earliest; selected second |
+| Cogent Biosciences | Bezuclastinib in GIST | 30 November 2026 | Tied; selected third |
+| Vertex Pharmaceuticals | Povetacicept in IgAN | 30 November 2026 | Tied; set aside as a further commercial franchise |
+| Vanda Pharmaceuticals | Quimilza in generalized pustular psoriasis | 12 December 2026 | Later than the third selected date |
+| Corcept Therapeutics | Relacorilant in Cushing syndrome | 17 December 2026 | Later than the third selected date |
+| Mineralys Therapeutics | Lorundrostat | 22 December 2026 | Later than the third selected date |
+| Praxis Precision Medicines | Relutrigine | 27 December 2026 | Later than the third selected date |
+| Cogent Biosciences | Bezuclastinib in NonAdvSM | 30 December 2026 | Later decision for an instrument already selected |
+
+Vertex Pharmaceuticals' third quarter release filed 2 November 2026 states that its application for accelerated approval of povetacicept in IgAN is under priority review with an assigned PDUFA target action date of 30 November 2026 and presents povetacicept as preparation for a fifth commercial pillar in renal medicine after establishing a fourth in rare endocrine diseases, with its chief executive saying that Vertex is well positioned to establish nephrology as its fifth commercial franchise {{claim:analysis-2:clm.vrtx-tie}}.
+
+Ordered by date, the admitted sponsor-stated FDA action dates in the examined filings put Capricor's 22 November 2026 first and BridgeBio's 27 November 2026 second, ahead of the tied 30 November 2026 dates of Cogent for bezuclastinib in GIST and Vertex Pharmaceuticals for povetacicept in IgAN, where the tie rule sets Vertex aside as a further commercial franchise and selects Cogent third, so BridgeBio's application carries the second-earliest admitted decision after the selection instant {{claim:analysis-2:clm.selection}}.
 
 BridgeBio's EDGAR submissions index, read on 18 November 2026, lists no current report on Form 8-K filed after the one of 29 October 2026 that carries the third quarter release, so no filing retrieved here announces an FDA decision on BBP-418 or a changed action date {{claim:analysis-2:clm.filings-check}}.
 
@@ -84,6 +103,10 @@ The Nasdaq session of 18 November 2026 had not opened when this assessment was s
 No company disclosure retrieved for this report is dated to the sessions of 5 February, 10 March and 9 July 2026 in Table 1, so those moves are listed without an attributed cause.
 
 The EDGAR full-text search and the EDGAR submissions index are regenerated on request, so the population counts and filing lists cited here reflect the reads of 18 November 2026.
+
+The comparison of action dates covers only issuers whose Form 8-K filings dated 15 August 2026 to 18 November 2026 name PDUFA in EDGAR full-text search, so an action date disclosed only in another filing type, in an earlier filing or by a sponsor without SEC filings lies outside it.
+
+Apart from the dates of Capricor, BridgeBio, Cogent and Vertex, the action dates in Table 2 are read from the filers' own documents among the EDGAR search results rather than cited as separate filings in this report.
 
 The FDA may act before or after a target action date, and an action announced after 30 November 2026 would leave the scenario without its dated driver inside the event window.
 

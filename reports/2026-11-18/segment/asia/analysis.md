@@ -1,0 +1,27 @@
+## Session status
+
+Tokyo, Shanghai, Shenzhen, Hong Kong, Taipei and Seoul all held regular sessions on Wednesday, 18 November 2026, as each venue has a per-date close report or exchange record stating a closing level for the day {{claim:asia:clm.sessions-held}}. Five of the eight benchmark changes computed in this report were gains, all three Hong Kong gauges fell, and the Kospi posted the largest rise in the region {{claim:asia:clm.regional-tone}}.
+
+## Japan
+
+The Nikkei Stock Average closed at 59,024.28 on the dated daily history table that Nikkei Indexes publishes for the index {{claim:asia:clm.nikkei-close}}. Against the prior close of 58,860.43 in the same table that is a gain of 0.28 percent, computed here because the table prints no percentage {{claim:asia:clm.nikkei-pct}}. The index opened at 59,007.40 and traded between 58,279.26 and 59,630.95 during the session, according to the same Nikkei table {{claim:asia:clm.nikkei-range}}. TOPIX is not reported and no same-day Jiji narrative was found, so this report states no Tokyo session drivers.
+
+## Mainland China
+
+The Shanghai Composite Index closed at 3,587.83 points, the level stated in the Xinhua close report and matched by the exchange index feed {{claim:asia:clm.shcomp-close}}. From the prior close of 3,584.58 points the benchmark gained 0.09 percent, which reproduces the percentage Xinhua printed {{claim:asia:clm.shcomp-pct}}. The Shenzhen Component Index closed at 10,659.41 points in the same Xinhua report for the session {{claim:asia:clm.szcomp-close}}. Measured from its prior close of 10,638.52 points it rose 0.2 percent, again matching the figure Xinhua printed {{claim:asia:clm.szcomp-pct}}. Xinhua reported the ChiNext Index up 0.85 percent at 2,311.62 points and the STAR Composite Index up 1 percent at 1,428.38 points at the close of trading on Wednesday {{claim:asia:clm.cn-boards}}. Combined turnover on the two main indices fell to about 1.37 trillion yuan from 1.46 trillion yuan in the previous session, according to Xinhua {{claim:asia:clm.cn-turnover}}. Computing power leasing, electronic component and communication service shares led the gains, while cinema and film, precious metal, gaming and medical service stocks posted notable declines {{claim:asia:clm.cn-sectors}}.
+
+## Hong Kong
+
+The Hang Seng Index ended the afternoon session at 23,294.75, down 213.42 points, according to the daily quotations file of the exchange itself {{claim:asia:clm.hsi-close}}. Against the previous close of 23,508.17 in that file the move is -0.908 percent, the same figure the exchange prints in its percentage column {{claim:asia:clm.hsi-pct}}. The Hang Seng China Enterprises Index closed at 7,836.27, down 68.10 points, in the same exchange file for the day {{claim:asia:clm.hscei-close}}. From its previous close of 7,904.37 the index moved -0.862 percent, matching the change in percent the exchange printed {{claim:asia:clm.hscei-pct}}. The Hang Seng Tech Index closed at 3,736.33 points, according to the Xinhua close report for Hong Kong {{claim:asia:clm.hstech-close}}. From its prior Xinhua close of 3,758.17 points the technology gauge moved -0.58 percent, reproducing the slide Xinhua printed for the session {{claim:asia:clm.hstech-pct}}.
+
+## Taiwan
+
+The Taiex closed at 40,194.91, up 102.80 points, in the daily trading table the Taiwan Stock Exchange publishes for November {{claim:asia:clm.taiex-close}}. From the prior close of 40,092.11 in that table the gain is 0.26 percent, which matches the change the exchange and the Central News Agency both published {{claim:asia:clm.taiex-pct}}. Turnover on the main board came to NT$1.03 trillion, according to the Central News Agency close brief for the day {{claim:asia:clm.tw-turnover}}. No fuller agency close story was listed, so this report states no Taipei session drivers.
+
+## South Korea
+
+The Kospi closed at 5,067.44, up 98.96 points, according to the Yonhap close story for the session {{claim:asia:clm.kospi-close}}. From the prior Yonhap close of 4,968.48 that is a gain of 1.99 percent, which reproduces the percentage the story states {{claim:asia:clm.kospi-pct}}. Yonhap attributed the rebound to investors snapping up beaten-down tech heavyweights after strong earnings from the US chip giant Nvidia {{claim:asia:clm.kr-drivers}}. The index opened 2.62 percent higher but fell to an intraday low of 4,943.17 before recovering in afternoon trading {{claim:asia:clm.kr-range}}. Advancers outnumbered losers 483 to 382 on the main board, according to the Yonhap close story {{claim:asia:clm.kr-breadth}}. Institutions bought a net 511.76 billion won, while foreigners and individuals sold a net 333.75 billion won and 637.98 billion won respectively over the session {{claim:asia:clm.kr-flows}}. Samsung Electronics rose 2.31 percent to 194,700 won and SK hynix surged 4.19 percent to 1.14 million won among the market heavyweights {{claim:asia:clm.kr-heavyweights}}. The Yonhap photo caption for the day prints a different point and percentage gain for the same close, figures that do not reconcile with the prior close and are not used here.
+
+## Coverage
+
+Each benchmark here is anchored on a per-date exchange record or wire close report. No Reuters or AP regional wrap is cited, so markets such as Sydney, Singapore and Mumbai are not covered, and the Shenzhen, Hang Seng Tech and Kospi closes rest on wire close reports rather than exchange records.

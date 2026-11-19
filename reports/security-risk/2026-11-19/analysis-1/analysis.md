@@ -111,7 +111,7 @@ The Nasdaq session of 19 November 2026 had not opened at the as-of instant, so n
 
 Nasdaq's series row dated 29 July 2026 carries a volume of N/A and an open, high, low and close all equal to the 28 July 2026 close of $6.57, so it repeats that close rather than recording a traded session, and the change of 30 July 2026 is measured from the 28 July 2026 close.
 
-Capricor's release commenting on the FDA briefing materials was read from its newsroom page, whose retrieved copy states no publication date or time, and the briefing document carries no publication instant, so the session of 27 July 2026 is set beside the advisory committee meeting date rather than attributed to either document.
+Capricor's release commenting on the FDA briefing materials is dated July 27, 2026 11:00 am EDT on its newsroom page, after the 9:30 am Eastern Time open of that day's Nasdaq session, in which the shares opened at $5.865 against the $19.70 close of 24 July 2026, while the FDA briefing document carries no printed publication instant, so the -64.49% change of the 27 July 2026 session is set beside the advisory committee meeting date rather than attributed to a disclosure dated before that session opened.
 
 The FDA's briefing document concluded that HOPE-3 did not show a statistically significant treatment effect on its primary endpoint under the analysis plan version SAP 1.1, while Capricor reports a p-value of 0.029 for that endpoint and disputes that plan, and no retrieved source states which analysis the FDA will rely on in its decision on the amended application.
 

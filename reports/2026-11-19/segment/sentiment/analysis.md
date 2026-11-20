@@ -1,6 +1,6 @@
 ## Summary
 
-Sentiment on 19 November 2026 turned sharply risk-averse in the market-based gauges, with implied volatility jumping, the volatility term structure inverting and the CNN composite sinking into extreme fear, while the AAII survey released that morning showed individual-investor bearishness easing over its voting week {{claim:sentiment:clm.summary}}.
+Sentiment on 19 November 2026 turned sharply risk-averse in the market-based gauges, with implied volatility jumping, the volatility term structure standing inverted at the close and the CNN composite in extreme fear, while the AAII survey released that morning, covering the voting week to 18 November, showed individual-investor bearishness easing from the prior week {{claim:sentiment:clm.summary}}.
 
 ## Session and calendar
 

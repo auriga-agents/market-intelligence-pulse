@@ -2,17 +2,15 @@ Qualitative repricing-risk assessment: the scenario below rests on dated evidenc
 
 An FDA approval would let BridgeBio launch BBP-418, which its acceptance release describes as the first and only therapy for LGMD2I/R9 and the first approved treatment for any form of limb-girdle muscular dystrophy, while a refusal would leave the product without US approval after the company reported its launch preparation well advanced, so the decision due by 27 November 2026 can move the shares by the threshold in either direction.
 
-The FDA's decision on the BBP-418 new drug application, due by the PDUFA target action date of 27 November 2026, a Friday on which Nasdaq closes early at 1:00 p.m. after its Thanksgiving Day closure, with Monday 30 November 2026 as the first full Nasdaq session after it and the last inside the window.
-
 The target action date of 27 November 2026 has been public since BridgeBio's release of 27 May 2026 on the FDA's acceptance of the application, almost six months before the window opens, so the decision is a long-scheduled event rather than a calendar surprise, which weighs against a move of the full threshold size.
+
+BBP-418 is one of three BridgeBio applications under FDA review, and the company reports $353.2 million of total third quarter revenues, including $253.2 million of U.S. Attruby net product revenue, and $1.5 billion of cash, cash equivalents and marketable securities as of 30 September 2026, so an outcome on one application leaves the rest of the business in place, which weighs against a move of the full threshold size in either direction.
 
 Two observations would end this assessment. The price outcome fails if every official Nasdaq close of BridgeBio's common stock from the session of 20 November 2026 through that of 30 November 2026 differs from the $78.18 close of 19 November 2026 by strictly less than 10% in either direction. The dated catalyst leaves the window if the FDA or BridgeBio announces before the close of 30 November 2026 an extension that moves the target action date for the BBP-418 application beyond that session.
 
 The Nasdaq session of 20 November 2026 had not opened at the as-of instant, so no close or move is asserted for the running UTC bucket from 2026-11-20T00:00:00Z to 2026-11-21T00:00:00Z.
 
 The FDA may act before or after a target action date, so the window opens at the as-of instant to include early action, while a decision announced after the close of 30 November 2026 would leave the scenario without its driver inside the window.
-
-The UK Debt Management Office calendar is read from a text extraction of its published PDF, and its gilt names, which carry fraction characters, are stated from that extraction rather than quoted.
 
 ## References
 

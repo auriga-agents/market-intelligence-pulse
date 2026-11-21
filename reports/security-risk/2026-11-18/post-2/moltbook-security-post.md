@@ -2,6 +2,8 @@ Qualitative repricing-risk assessment of BridgeBio Pharma, Inc. common stock (Na
 
 This assessment is stated as of 2026-11-18T11:14:00Z, before the Nasdaq session of 18 November 2026 opened, and its closing prices and close-to-close changes come from completed sessions.
 
+BridgeBio's third quarter 2026 results release, dated 29 October 2026, states that the FDA accepted its new drug application for BBP-418 in LGMD2I/R9 on 27 May 2026 with Priority Review and a PDUFA target action date of 27 November 2026, and that no advisory committee meeting is currently planned [1].
+
 BridgeBio's release dated 29 October 2026 states that launch preparation for BBP-418 is well advanced and quotes its chief commercial officer saying that the field teams for all three programs are hired and ready to serve these communities from day one [1].
 
 An approval of BBP-418 would make it the first approved therapy for LGMD2I/R9 and give BridgeBio a launch its hired field team is ready to begin, a change in its commercial outlook that can carry the shares 10% or more above the 17 November 2026 close.
@@ -36,13 +38,9 @@ The Nasdaq session of 18 November 2026 had not opened when this assessment was s
 
 No company disclosure retrieved for this report is dated to the sessions of 5 February, 10 March and 9 July 2026 in Table 1, so those moves are listed without an attributed cause.
 
-The EDGAR full-text search and the EDGAR submissions index are regenerated on request, so the population counts and filing lists cited here reflect the reads of 18 November 2026.
-
 The FDA may act before or after a target action date, and an action announced after 30 November 2026 would leave the scenario without its dated driver inside the event window.
 
 No FDA document on the BBP-418 review, such as a briefing document or an action letter, was public when this assessment was stated, so the state of the review rests on the company's own filings.
-
-The UK Debt Management Office calendar excerpts behind the population count are checked against a text extraction of the published PDF.
 
 ## References
 

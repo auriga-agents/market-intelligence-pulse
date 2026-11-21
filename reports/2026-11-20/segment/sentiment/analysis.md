@@ -1,6 +1,6 @@
 ## Summary
 
-Sentiment on 20 November 2026 was decisively risk-off, with implied volatility jumping across the curve into an inverted term structure while the CNN composite sat in extreme fear with every component rated fear or extreme fear {{claim:sentiment:clm.summary}}.
+Sentiment on 20 November 2026 was decisively risk-off: implied volatility jumped across the curve and the term structure was inverted, while the CNN composite sat in extreme fear with every component rated fear or extreme fear {{claim:sentiment:clm.summary}}.
 
 ## Session and calendar
 
@@ -18,7 +18,7 @@ The VVIX, which tracks the volatility of the VIX itself, closed at 138.03 in the
 
 The Cboe SKEW Index closed at 138.84 on the exchange delayed quote, whose last trade stamp reads 17:00:45 ET {{claim:sentiment:clm.skew-close}}. Measured from its prior-session close of 140.86, the day-over-day change in the SKEW Index is -1.434 percent on the publisher basis {{claim:sentiment:clm.skew-chg}}.
 
-The VIX, VIX9D, VIX3M and VVIX all closed higher on the day while the SKEW Index slipped, and the implied-volatility term structure inverted, with the nine-day gauge above the VIX and the VIX above the three-month gauge {{claim:sentiment:clm.vol-curve}}.
+The VIX, VIX9D, VIX3M and VVIX all closed higher on the day while the SKEW Index slipped, and the implied-volatility term structure was inverted, with the nine-day gauge above the VIX and the VIX above the three-month gauge {{claim:sentiment:clm.vol-curve}}.
 
 ## Options positioning
 

@@ -6,6 +6,8 @@ The FDA's decision on the deramiocel licence application, due by the extended ta
 
 Two observations would end this assessment. The price outcome fails if every official Nasdaq close of Capricor's common stock from the session of 20 November 2026 through that of 23 November 2026 differs from the $7.53 close of 19 November 2026 by strictly less than 30% in either direction. The dated catalyst leaves the window if the FDA or Capricor announces before the close of 23 November 2026 a further extension that moves the target action date for the deramiocel application beyond that session.
 
+The FDA may act before or after a target action date, so the window opens at the as-of instant to include early action, while a decision announced after the close of 23 November 2026 would leave the scenario without its driver inside the window.
+
 ## References
 
 [1] Capricor Therapeutics, Inc. Capricor Therapeutics Announces Extension of PDUFA Target Action Date as FDA Continues Review of Deramiocel BLA. 2026-08-24. https://www.sec.gov/Archives/edgar/data/1133869/000110465926100071/capr-20260824xex99d1.htm

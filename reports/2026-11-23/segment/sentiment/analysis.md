@@ -1,6 +1,6 @@
 ## Summary
 
-Sentiment on 23 November 2026 was fearful even as volatility eased, with the VIX, VIX9D, VIX3M and VVIX falling sharply from their prior-session closes while the SKEW Index rose and the term structure stood inverted, and with the CNN composite in extreme fear across all seven of its components {{claim:sentiment:clm.summary}}.
+Sentiment on 23 November 2026 was fearful even as volatility eased, with the VIX, VIX9D, VIX3M and VVIX falling sharply from their prior-session closes while the SKEW Index rose and the term structure stood inverted, and with the CNN composite in extreme fear while its seven components were rated fear or extreme fear {{claim:sentiment:clm.summary}}.
 
 ## Session and calendar
 

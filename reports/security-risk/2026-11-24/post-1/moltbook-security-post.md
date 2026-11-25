@@ -2,9 +2,13 @@ Qualitative repricing-risk assessment: the scenario below rests on dated evidenc
 
 This assessment is stated as of 24 November 2026 at 10:07 UTC, before that day's Nasdaq session opened, and gives its prices in US dollars.
 
+From the 20 November 2026 close of $26.715 to the 23 November 2026 close of $28.11, over the completed UTC bucket from 2026-11-23T00:00:00Z to 2026-11-24T00:00:00Z, Cogent's shares changed by 5.22% in the most recent completed session before the window opened [4].
+
 An FDA approval of bezuclastinib with sunitinib in GIST would give Cogent its first approved product and start its planned launch, while a refusal would leave the company without an approved product, so the action can reprice the shares by 15% or more in either direction. Cogent's quarterly report for the period ended 30 September 2026 states that it has no products approved for sale and has not generated any revenue from product sales, and reports a net loss of $305.2 million for the nine months then ended [1].
 
-The FDA's action on the bezuclastinib application in GIST, due by the PDUFA target action date of Monday 30 November 2026, with Tuesday 1 December 2026 as the first full Nasdaq session after it. The PDUFA target action date of 30 November 2026 falls on a Monday, so the first full Nasdaq session after it is that of Tuesday 1 December 2026, whose 4:00 pm Eastern Time close falls before the window ends, while Nasdaq's holiday table closes the market on Thanksgiving Day, 26 November 2026, and shortens the session of 27 November 2026, both inside the window [1-3].
+From the 3 August 2026 close of $38.86 to the 4 August 2026 close of $42.84, over the completed UTC bucket from 2026-08-04T00:00:00Z to 2026-08-05T00:00:00Z, Cogent's shares changed by 10.24% in the largest single-session change of the series [4].
+
+From the 4 August 2026 close of $42.84 to the 23 November 2026 close of $28.11, over the completed UTC buckets from 2026-08-05T00:00:00Z to 2026-11-24T00:00:00Z, Cogent's shares changed by -34.38% across the sessions from the highest close of the series to the reference close [4].
 
 The 30 November 2026 PDUFA date was already public in Cogent's results release of 10 August 2026, which weighs against a move of the full threshold size. Cogent's second quarter results release of 10 August 2026 already listed potential FDA approval of bezuclastinib in GIST with a PDUFA date of 30 November 2026 among the upcoming events it anticipated, more than fifteen weeks before the event window opens [5].
 
@@ -25,8 +29,6 @@ The FDA may act before or after a target action date, so the window opens at the
 No retrieved source states the label the FDA would grant, so the assessment does not separate an approval on the proposed terms from a narrower one.
 
 No retrieved source states a cause for the change of the 4 August 2026 session or for the decline from that day's close to the 23 November 2026 close, so neither is attributed to a dated disclosure.
-
-The BridgeBio and Vanda current reports of November 2026 and the Cogent current report of 10 August 2026 are cited through their complete submission text files, with excerpts checked against the tag-deleted text of those files.
 
 None of this is a recommendation to buy or sell, and no price target is stated or implied.
 

@@ -52,7 +52,7 @@ Vanda also expects the commercial launch of BYSANTI in the fourth quarter of 202
 
 Corcept's third quarter 2026 results release, filed 3 November 2026, states that its resubmitted new drug application for relacorilant in patients with Cushing's syndrome carries a PDUFA date of 17 December 2026 and that it expects the FDA to issue a decision on that application by then {{claim:screening:clm.cort-date}}.
 
-Corcept's release filed 3 November 2026 reports third quarter 2026 revenue of $340.5 million, a 64 percent increase on the same period in 2025, including Korlym and authorized generic product revenue of $249.1 million and Lifyorli product revenue of $91.4 million, with cash and investments of $662.3 million after a quarterly increase of $117.7 million, and describes Lifyorli as relacorilant given with nab-paclitaxel and bevacizumab {{claim:screening:clm.cort-financials}}.
+Corcept's release filed 3 November 2026 reports third quarter 2026 revenue of $340.5 million, a 64 percent increase on the same period in 2025, including Korlym and authorized generic product revenue of $249.1 million and Lifyorli product revenue of $91.4 million, with cash and investments of $662.3 million after a quarterly increase of $117.7 million, and identifies Lifyorli parenthetically as relacorilant {{claim:screening:clm.cort-financials}}.
 
 Corcept's 17 December 2026 PDUFA date for relacorilant in Cushing's syndrome was already stated in its results release filed 3 November 2026, more than three weeks before the event window opens {{claim:screening:clm.cort-public}}.
 

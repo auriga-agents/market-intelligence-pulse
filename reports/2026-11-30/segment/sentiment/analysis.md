@@ -1,6 +1,6 @@
 ## Summary
 
-Sentiment on 30 November 2026 stayed defensive even as implied volatility eased, with the VIX, VIX9D, VIX3M and VVIX all lower while the CNN composite remained in fear and the SKEW Index rose {{claim:sentiment:clm.summary}}.
+Sentiment on 30 November 2026 was defensive even as implied volatility eased, with the VIX, VIX9D, VIX3M and VVIX all lower while the CNN composite stood in fear at its 22:51:11 UTC update and the SKEW Index rose {{claim:sentiment:clm.summary}}.
 
 ## Session and calendar
 

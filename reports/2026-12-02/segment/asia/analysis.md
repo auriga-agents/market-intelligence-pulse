@@ -1,6 +1,6 @@
 ## Session status
 
-Tokyo, Shanghai, Shenzhen, Hong Kong, Taipei, Seoul and Mumbai all held regular sessions on Wednesday, 2 December 2026, each venue publishing a per-date closing record for the day {{claim:asia:clm.sessions-held}}. Five of the ten benchmark changes computed in this report were gains and five were declines, with Tokyo, mainland China and Seoul higher while Hong Kong, Taipei and Mumbai fell, the Kospi posting the largest rise and the Hang Seng Tech Index the steepest fall {{claim:asia:clm.regional-tone}}.
+Tokyo, Shanghai, Shenzhen, Hong Kong, Taipei, Seoul and Mumbai all held regular sessions on Wednesday, 2 December 2026 {{claim:asia:clm.sessions-held}}. Five of the ten benchmark changes computed in this report were gains and five were declines, with Tokyo, mainland China and Seoul higher while Hong Kong, Taipei and Mumbai fell, the Kospi posting the largest rise and the Hang Seng Tech Index the steepest fall {{claim:asia:clm.regional-tone}}.
 
 ## Japan
 

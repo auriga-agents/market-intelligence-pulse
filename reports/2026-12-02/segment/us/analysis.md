@@ -4,7 +4,7 @@ US equity markets held a regular trading session on Wednesday, 2 December 2026, 
 
 ## Index closes
 
-The S&P 500 fell 2.94 points to close at 7,401.26 index points, the closing level the AP close report states for the session {{claim:us:clm.close-spx}}. The report gives that move from the Tuesday close only in words, as less than a tenth of a percent, and prints no numeric percentage for it {{claim:us:clm.move-spx}}.
+The S&P 500 fell 2.94 points to close at 7,401.26 index points, the closing level the AP close report states for the session {{claim:us:clm.close-spx}}. The report gives only the bound of less than 0.1% for that move from the Tuesday close, and no exact percentage {{claim:us:clm.move-spx}}.
 
 The Dow Jones Industrial Average rose 321.99 points to close at 51,257.32 index points, the closing level the AP close report states for the session {{claim:us:clm.close-dji}}. Measured from the Tuesday close of 50,935.33 in the prior AP close report, that is a gain of 0.6 percent at the precision the report prints {{claim:us:clm.pct-dji}}.
 
@@ -26,7 +26,7 @@ Nvidia sank 3% and broke its own three-day winning streak, and its decline was t
 
 ## Market context
 
-The S&P 500 slip of less than 0.1% was enough to keep the index from its first four-day winning streak, according to the story {{claim:us:clm.spx-streak}}. A stabilization for AI stocks over the last couple of weeks has pared the S&P 500 loss from its all-time high to 5.3%, after the index had briefly fallen more than 11% below that high {{claim:us:clm.drawdown}}. Growth in earnings per share for S&P 500 companies is set to top 25% for a third straight quarter, according to FactSet data cited in the story {{claim:us:clm.earnings}}.
+The S&P 500 slip of less than 0.1% was enough to keep the index from its first four-day winning streak since it began falling from its all-time high nearly two months ago, according to the story {{claim:us:clm.spx-streak}}. A stabilization for AI stocks over the last couple of weeks has pared the S&P 500 loss from its all-time high to 5.3%, after the index had briefly fallen more than 11% below that high {{claim:us:clm.drawdown}}. Growth in earnings per share for S&P 500 companies is set to top 25% for a third straight quarter, according to FactSet data cited in the story {{claim:us:clm.earnings}}.
 
 ## Week and year to date
 

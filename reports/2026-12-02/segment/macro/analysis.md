@@ -6,7 +6,7 @@ Wednesday 2 December was a regular US trading session, with no closure or early 
 
 The 2-year Treasury par yield stood at 4.86 percent on the official curve for the session {{claim:macro:clm.ust-2y}}. The 10-year par yield printed 5.07 percent on the same official curve {{claim:macro:clm.ust-10y}}. The 30-year par yield printed 5.42 percent on that curve for the day {{claim:macro:clm.ust-30y}}. Against 1 December the 2-year rose from 4.84 percent, the 10-year from 5.06 percent and the 30-year from 5.41 percent, moves of two, one and one basis points on the official curve {{claim:macro:clm.curve-moves}}.
 
-The Reuters Trading Day column summarized the bond session as US yields up 2-4 basis points across the curve {{claim:macro:clm.column-bonds}}. On the official par curve that range holds from the 4-month bill through the 7-year note, while the 10-year and 30-year rose one basis point, the 20-year was unchanged and the 1-month bill slipped one basis point {{claim:macro:clm.bonds-vs-curve}}.
+The Reuters Trading Day column summarized the bond session as US yields up 2-4 basis points across the curve {{claim:macro:clm.column-bonds}}. On the official par curve that range holds at the 4-month, 1-year, 2-year, 3-year, 5-year and 7-year tenors while the 6-month bill was unchanged, and the 10-year and 30-year rose one basis point, the 20-year was unchanged and the 1-month bill slipped one basis point {{claim:macro:clm.bonds-vs-curve}}.
 
 ## Federal Reserve and rate expectations
 

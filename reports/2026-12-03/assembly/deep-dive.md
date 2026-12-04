@@ -1,6 +1,6 @@
 # 2026-12-03: a cryptography warning sinks bitcoin and lifts cybersecurity stocks
 
-This deep dive follows one thread of the day, a warning about encryption, through the crypto market, the shares tied to it and the companies that sell digital protection, because the same news moved those prices in opposite directions.
+This deep dive follows one thread of the day, a warning about encryption, through the crypto market, the shares tied to it and the cybersecurity and quantum-computing shares, because the same news moved those prices in opposite directions.
 
 ## The warning
 
@@ -18,13 +18,9 @@ The two wires name the trigger differently, the AP story an agency statement rel
 
 Coinbase Global fell 9.9% and Strategy tumbled 15.5% as bitcoin slid, the AP market story reported. {{claim:us:clm.crypto-stocks}}
 
-## The shares that sell protection
+## The cybersecurity and quantum-computing shares
 
 Cybersecurity and quantum-computing stocks moved the other way, with Cloudflare up 13.2%, IBM up 8.7% and Palo Alto Networks up 14.2% as one of the strongest forces pushing the S&P 500 upward, according to the AP market story. {{claim:us:clm.security-gainers}}
-
-Anthropic rose 8.3% and touched its highest level since its stock market debut last month, the AP market story reported. {{claim:us:clm.anthropic}}
-
-Earlier in the day in mainland China, chemical engineering, cybersecurity and quantum technology shares led the gains while AI comic drama, gaming and insurance shares led the declines, according to Xinhua. {{claim:asia:clm.cn-sectors}}
 
 ## Why it matters
 

@@ -1,6 +1,6 @@
 ## Session status
 
-Tokyo, Shanghai, Shenzhen, Hong Kong, Taipei, Seoul and Mumbai all held regular sessions on Friday, 4 December 2026, each venue publishing a per-date closing record for the day {{claim:asia:clm.sessions-held}}. Nine of the ten benchmark changes computed in this report were declines, with the Nifty 50 the only gainer and the Kospi posting the steepest fall in the region {{claim:asia:clm.regional-tone}}.
+Tokyo, Shanghai, Shenzhen, Hong Kong, Taipei, Seoul and Mumbai all held regular sessions on Friday, 4 December 2026, each venue publishing a per-date closing record for the day {{claim:asia:clm.sessions-held}}. Nine of the ten benchmark changes computed in this report were declines, with the Nifty 50 the only gainer and the Kospi posting the steepest fall of the ten {{claim:asia:clm.regional-tone}}.
 
 ## Japan
 

@@ -24,7 +24,7 @@ Applying the selection rule leaves the sponsor-stated FDA action dates of Vanda 
 
 Vanda's third quarter 2026 results release, filed 28 October 2026, states that its biologics licence application for Quimilza in generalized pustular psoriasis is under review by the FDA with a PDUFA target action date of 12 December 2026, and that the results of its pivotal clinical study appeared in the 28 April 2026 issue of NEJM Evidence {{claim:screening:clm.vnda-date}}.
 
-Vanda's release filed 28 October 2026 reports total net product sales of $69.8 million in the third quarter of 2026, up 24% from $56.3 million a year earlier, and guides to total revenue for full year 2026 of greater than $240 million from its existing business {{claim:screening:clm.vnda-revenue}}.
+Vanda's release filed 28 October 2026 reports total net product sales of $69.8 million in the third quarter of 2026, up 24% from $56.3 million a year earlier, and guides to total revenue for full year 2026 of greater than $240 million {{claim:screening:clm.vnda-revenue}}.
 
 Vanda's release filed 28 October 2026 reports cash, cash equivalents and marketable securities of $140.5 million as of 30 September 2026, a decrease of $123.4 million from the level at the end of 2025 as reported by the company {{claim:screening:clm.vnda-cash}}.
 
@@ -42,13 +42,13 @@ The FDA complete response letter on NDA 219398 for relacorilant, published in th
 
 Corcept's pending decision concerns a resubmission for relacorilant in Cushing's syndrome after a complete response letter on relacorilant in endogenous Cushing's syndrome that found no substantial evidence of effectiveness and associated relacorilant with drug-induced liver injury, so the decision turns on whether the resubmission answers those findings, which leaves both an approval and a refusal open inside the event window {{claim:screening:clm.cort-resubmission}}.
 
-Corcept's release filed 3 November 2026 reports third quarter 2026 revenue of $340.5 million, including $249.1 million from Korlym and its authorized generic and $91.4 million from Lifyorli, and reiterates 2026 revenue guidance of $1.1 to $1.2 billion from its marketed products {{claim:screening:clm.cort-revenue}}.
+Corcept's release filed 3 November 2026 reiterates 2026 revenue guidance of $1.1 to $1.2 billion and reports third quarter 2026 revenue of $340.5 million, including $249.1 million from Korlym and its authorized generic and $91.4 million from Lifyorli in that quarter {{claim:screening:clm.cort-revenue}}.
 
 Corcept's PDUFA date of 17 December 2026 for relacorilant in Cushing's syndrome was already stated in its results release filed 3 November 2026, 34 days before the event window opens {{claim:screening:clm.cort-public}}.
 
 Corcept's PDUFA date was already stated in its results release filed 3 November 2026, 34 days before the event window opens, and the earlier complete response letter on relacorilant is public, so evidence on both sides of the decision is already known, which weighs against a move of the full threshold size.
 
-Corcept reports third quarter 2026 revenue of $340.5 million and reiterated 2026 revenue guidance of $1.1 to $1.2 billion from its marketed products, so a decision on relacorilant in Cushing's syndrome leaves that revenue in place, which weighs against a move of the full threshold size in either direction.
+Corcept reports third quarter 2026 revenue of $340.5 million, including $249.1 million from Korlym and its authorized generic and $91.4 million from Lifyorli, and reiterated 2026 revenue guidance of $1.1 to $1.2 billion, so a decision on relacorilant in Cushing's syndrome leaves that product revenue in place, which weighs against a move of the full threshold size in either direction.
 
 ## Mineralys Therapeutics (Nasdaq: MLYS)
 
@@ -88,7 +88,7 @@ Table 1: Examined candidates not selected
 | Rafael Holdings (RFL) | stock | Day 60 FDA filing decision in an issuer timeline, 27 December 2026 | Filing milestone, not an action date |
 | Cingulate (CING) | stock | NDA resubmission expected between December 2026 and January 2027 | Not an action date |
 | Harrow (HROW) | stock | G-MELT NDA submission expected November/December 2026 | Not an action date |
-| Ligand Pharmaceuticals (LGND) | stock | Rezolute topline data expected mid-December 2026 | Not an action date |
+| Ligand Pharmaceuticals (LGND) | stock | Investor day with an updated five-year outlook, 8 December 2026; Rezolute topline data expected mid-December 2026 | Not an action date |
 | Intellia Therapeutics (NTLA) | stock | Cardiovascular clinical trialists forum, December 7-9 | Not an action date |
 | Agios Pharmaceuticals (AGIO) | stock | ASH 2026 presentations, December 12-15, 2026 | Not an action date |
 | Alnylam Pharmaceuticals (ALNY) | stock | ASH Annual Meeting, December 12-15 | Not an action date |
@@ -100,7 +100,7 @@ After the third selected date of 22 December 2026, the next sponsor-stated actio
 
 AnaptysBio, which describes a financial collaboration on Quimilza with Vanda, reports the PDUFA target action date of 12 December 2026 for Quimilza, an application that Vanda sponsors, so that date is admitted for Vanda and not for AnaptysBio {{claim:screening:clm.sponsor-exclusions}}.
 
-The other in-horizon items in the examined filings date no FDA action decision: conference presentations by Harmony Biosciences, Immunome, Intellia, Agios and Alnylam, MoonLake's expected PDUFA date allocation and Priority Review decision by mid December 2026, Gossamer Bio's expected second financing closing on or about 7 December 2026, Palvella's officer appointment effective 21 December 2026, the Day 60 FDA filing decision that Rafael Holdings dates 27 December 2026 in its timeline, the NDA submissions that Cingulate and Harrow expect, and the topline data that Ligand reports Rezolute expects in mid-December 2026, so none of these items is an action date {{claim:screening:clm.other-items}}.
+The in-horizon items in the examined filings of the twelve issuers that carry other in-horizon dates only date no FDA action decision: conference presentations by Harmony Biosciences, Immunome, Intellia, Agios and Alnylam, MoonLake's expected PDUFA date allocation and Priority Review decision by mid December 2026, Gossamer Bio's expected second financing closing on or about 7 December 2026, Palvella's officer appointment effective 21 December 2026, the Day 60 FDA filing decision that Rafael Holdings dates 27 December 2026 in its timeline, the NDA submissions that Cingulate and Harrow expect, Ligand's investor day on 8 December 2026, at which it looks forward to sharing an updated five-year outlook, and the topline data that Ligand reports Rezolute expects in mid-December 2026, so none of these items is an action date {{claim:screening:clm.other-items}}.
 
 ## Evidence limits
 

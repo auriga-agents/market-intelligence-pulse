@@ -12,7 +12,7 @@ The method screening/qualitative-dated-decision version 1.0 admits a candidate o
 
 The screen examined 53 candidates across three asset classes: 50 issuers from the EDGAR search for PDUFA in Form 8-K filings, 2 gilt lines with auctions scheduled by the UK Debt Management Office inside the horizon, and ether through the Ethereum Foundation protocol announcement index {{claim:screening:clm.population}}.
 
-An EDGAR full-text search for PDUFA in Form 8-K filings dated 1 October 2026 to 8 December 2026, read on 8 December 2026, returned 78 documents from 50 issuers, of which 6 carry a date from 8 December 2026 to 30 December 2026 near action-date wording, 8 carry other in-horizon dates only and 36 carry none, once the December 2026 items of Harmony Biosciences and MoonLake Immunotherapeutics, which date a conference presentation and an expected PDUFA date allocation rather than an action decision, are counted with the other dates {{claim:screening:clm.population-stock}}.
+An EDGAR full-text search for PDUFA in Form 8-K filings dated 1 October 2026 to 8 December 2026, read on 8 December 2026, returned 78 documents from 50 issuers, of which 6 carry a date from 8 December 2026 to 30 December 2026 near action-date wording, 11 carry other in-horizon dates only and 33 carry none, once the December 2026 items of Harmony Biosciences and MoonLake Immunotherapeutics, which date a conference presentation and an expected PDUFA date allocation rather than an action decision, are counted with the other dates, as are the December 2026 conference dates that Agios Pharmaceuticals, Alnylam Pharmaceuticals and Intellia Therapeutics print as day ranges {{claim:screening:clm.population-stock}}.
 
 The UK Debt Management Office press notice of 28 August 2026 schedules two gilt auctions inside the horizon, 4⅞% Treasury Gilt 2036 on Tuesday 8 December 2026 and the new conventional gilt maturing on 22 May 2030 on Thursday 10 December 2026, each listed in Table 1 of that notice with its close of bidding time {{claim:screening:clm.population-bond}}.
 
@@ -83,8 +83,11 @@ Table 1: Examined candidates not selected
 | Rafael Holdings (RFL) | stock | Day 60 FDA filing decision, 27 December 2026 | Filing decision, not an action date |
 | Cingulate (CING) | stock | NDA resubmission expected between December 2026 and January 2027 | Not an action date |
 | Harrow (HROW) | stock | NDA submission expected November or December 2026 | Not an action date |
-| Ligand Pharmaceuticals (LGND) | stock | Rezolute topline data expected mid-December 2026 | Not an action date |
-| 36 other issuers from the EDGAR search | stock | No date inside the horizon in their hit documents | No dated decision in the horizon |
+| Ligand Pharmaceuticals (LGND) | stock | Rezolute topline data expected mid-December 2026; Ligand investor day on 8 December | Not an action date |
+| Agios Pharmaceuticals (AGIO) | stock | Abstracts at ASH 2026, 12 to 15 December 2026 | Not an action date |
+| Alnylam Pharmaceuticals (ALNY) | stock | ALN-6400 data at the 2026 ASH Annual Meeting, 12 to 15 December | Not an action date |
+| Intellia Therapeutics (NTLA) | stock | 23rd Global Cardiovascular Clinical Trialists Forum, 7 to 9 December | Not an action date |
+| 33 other issuers from the EDGAR search | stock | No date inside the horizon in their hit documents | No dated decision in the horizon |
 | 2 gilt lines auctioned on 8 and 10 December 2026 | bond | Scheduled auctions | Supply operations, not binary decisions |
 | Ether | crypto | Glamsterdam Hoodi testnet activation on 15 December 2026; mainnet undated | No dated mainnet activation in the horizon |
 
@@ -92,7 +95,7 @@ After the third selected date of 22 December 2026, the next sponsor-stated actio
 
 AnaptysBio, which manages a financial collaboration on Quimilza with Vanda, reports the PDUFA target action date of 12 December 2026 for Quimilza, an application that Vanda sponsors, so that date is admitted for Vanda and not for the reporting filer {{claim:screening:clm.sponsor-exclusions}}.
 
-The in-horizon items in the examined filings of the eight issuers that carry other in-horizon dates only date no action decision: Harmony Biosciences plans to present ARGUS data at the American Epilepsy Society Annual Meeting in December 2026, MoonLake expects a PDUFA date allocation and a Priority Review decision by mid-December 2026, Immunome expects to present a dataset at the ASH Annual Meeting on 14 December 2026, Palvella names a Chief Medical Officer effective 21 December 2026, Rafael Holdings lists a Day 60 FDA filing decision on 27 December 2026, Cingulate expects to resubmit an NDA between December 2026 and January 2027, Harrow expects an NDA submission in November or December 2026, and Ligand reports that Rezolute expects topline data in mid-December 2026, so none of these items is an action date {{claim:screening:clm.other-items}}.
+The in-horizon items in the examined filings of the eleven issuers that carry other in-horizon dates only date no action decision: Harmony Biosciences plans to present ARGUS data at the American Epilepsy Society Annual Meeting in December 2026, MoonLake expects a PDUFA date allocation and a Priority Review decision by mid-December 2026, Immunome expects to present a dataset at the ASH Annual Meeting on 14 December 2026, Palvella names a Chief Medical Officer effective 21 December 2026, Rafael Holdings lists a Day 60 FDA filing decision on 27 December 2026, Cingulate expects to resubmit an NDA between December 2026 and January 2027, Harrow expects an NDA submission in November or December 2026, Ligand announces its own investor day on 8 December and reports that Rezolute expects topline data in mid-December 2026, Agios Pharmaceuticals has abstracts accepted for presentation at ASH 2026, taking place 12 to 15 December 2026, Alnylam Pharmaceuticals will share ALN-6400 data at the 2026 ASH Annual Meeting, held 12 to 15 December, and Intellia Therapeutics lists the 23rd Global Cardiovascular Clinical Trialists Forum on 7 to 9 December among its upcoming events, so none of these items is an action date {{claim:screening:clm.other-items}}.
 
 ## Evidence limits
 

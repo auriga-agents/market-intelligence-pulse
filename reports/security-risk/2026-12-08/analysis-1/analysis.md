@@ -90,7 +90,7 @@ The UK Debt Management Office calendar is read from a text extraction of its pub
 
 ## What it means
 
-Three findings carry the case. The FDA decision on Quimilza, due by 12 December 2026, would either add another approved product for which the company has manufactured commercial supplies or leave that preparation without a product; the shares rose 25.46% and 41.49% in the sessions after the FDA approvals of NEREUS and BYSANTI were announced and fell 17.63% after the fourth-quarter 2025 results release; and a marketed portfolio with third-quarter 2026 revenues of $69.8 million, a cash position the company calls sufficient for at least the next 12 months and an action date public since August 2026 weigh against a move of the full size.
+Three findings carry the case. The FDA decision on Quimilza, due by 12 December 2026, would either add another approved product for which the company has manufactured commercial supplies or leave that preparation without a product; the shares rose 25.46% and 41.49% in the sessions after the FDA approvals of NEREUS and BYSANTI were announced and fell 17.63% after the fourth-quarter 2025 results release; and a marketed portfolio with third-quarter 2026 revenues of $69.8 million, a cash position the company calls sufficient for at least the next 12 months and a target action date already stated in Vanda's second-quarter 2026 results release, filed 5 August 2026, more than four months before the window opens, weigh against a move of the full size.
 
 The verdict would change if the target action date moved beyond the session of 14 December 2026, or if every official close inside the window differed from the $4.25 reference close by strictly less than the threshold in either direction.
 

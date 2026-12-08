@@ -18,7 +18,7 @@ The federal funds target range in force through the session was 3-3/4 to 4 perce
 
 ## Rate expectations
 
-A Reuters gold-market story written after the US close reported traders pricing in a 95 percent probability of a quarter-point increase at this week's meeting and a 5 percent chance of a half-point hike, citing CME FedWatch {{claim:macro:clm.rate-expectations}}. CME FedWatch itself rendered no probability table on cache-bypassed scrapes, so no figure is read from the tool directly for the reporting day.
+A Reuters gold-market story datelined 8 December, which quoted spot gold prices by 2:03 PM ET (19:03 UTC), reported traders pricing in a 95 percent probability of a quarter-point increase at this week's meeting and a 5 percent chance of a half-point hike, citing CME FedWatch {{claim:macro:clm.rate-expectations}}. CME FedWatch itself rendered no probability table on cache-bypassed scrapes, so no figure is read from the tool directly for the reporting day.
 
 ## Dollar
 
